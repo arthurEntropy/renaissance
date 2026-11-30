@@ -72,6 +72,13 @@ const normalizeShopItems = (items) => {
     .filter((id) => typeof id === 'string' && id.length > 0)
 }
 
+const getInvitationSummary = (campaign, userId) => ({
+  id: campaign.id,
+  name: campaign.name,
+  slug: campaign.slug,
+  members: [getCampaignMembership(campaign, userId)],
+})
+
 // GET /campaigns — returns campaigns the current user is a member of
 export const getUserCampaigns = (req, res) => {
   try {
@@ -79,7 +86,11 @@ export const getUserCampaigns = (req, res) => {
     const userCampaigns = allCampaigns.filter((c) =>
       c.members?.some((m) => m.userId === req.user.uid)
     )
-    res.json(userCampaigns)
+    res.json(userCampaigns.map((campaign) =>
+      getCampaignMembership(campaign, req.user.uid)?.status === CAMPAIGN_MEMBER_STATUS.ACCEPTED
+        ? campaign
+        : getInvitationSummary(campaign, req.user.uid)
+    ))
   } catch (err) {
     console.error('Error getting user campaigns:', err)
     res.status(500).json({ error: 'Failed to retrieve campaigns' })
@@ -270,7 +281,7 @@ export const respondToInvite = (req, res) => {
 
     const updated = { ...campaign, members: updatedMembers }
     saveFile(updated, CAMPAIGNS_DIRECTORY, campaign.name, campaign.id)
-    res.json(updated)
+    res.json(accept ? updated : getInvitationSummary(updated, req.user.uid))
   } catch (err) {
     console.error('Error responding to invite:', err)
     res.status(500).json({ error: 'Failed to respond to invitation' })
@@ -690,7 +701,7 @@ export const getPendingInvites = (req, res) => {
         (m) => m.userId === req.user.uid && m.status === CAMPAIGN_MEMBER_STATUS.PENDING
       )
     )
-    res.json(pending)
+    res.json(pending.map((campaign) => getInvitationSummary(campaign, req.user.uid)))
   } catch (err) {
     console.error('Error getting pending invites:', err)
     res.status(500).json({ error: 'Failed to retrieve pending invites' })

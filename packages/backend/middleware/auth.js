@@ -14,11 +14,14 @@ export const optionalVerifyToken = async (req, res, next) => {
     const auth = getAuth()
     if (!auth) return next()
 
-    const decodedToken = await auth.verifyIdToken(token)
+    const decodedToken = await auth.verifyIdToken(token, true)
+    const { getUserProfile } = await import('../controllers/userController.js')
+    const profile = await getUserProfile(decodedToken.uid)
     req.user = {
-      uid: decodedToken.uid,
-      role: decodedToken.role || USER_ROLE.USER,
-      ...decodedToken
+      ...decodedToken,
+      role: profile?.role === USER_ROLE.ADMIN && profile.status === USER_STATUS.APPROVED
+        ? USER_ROLE.ADMIN
+        : USER_ROLE.USER,
     }
     next()
   } catch {
@@ -45,13 +48,16 @@ export const verifyToken = async (req, res, next) => {
     }
     
     // Verify the token with Firebase Admin
-    const decodedToken = await auth.verifyIdToken(token)
+    const decodedToken = await auth.verifyIdToken(token, true)
+    const { getUserProfile } = await import('../controllers/userController.js')
+    const profile = await getUserProfile(decodedToken.uid)
     
     // Add user info to request object
     req.user = {
-      uid: decodedToken.uid,
-      role: decodedToken.role || USER_ROLE.USER,
-      ...decodedToken
+      ...decodedToken,
+      role: profile?.role === USER_ROLE.ADMIN && profile.status === USER_STATUS.APPROVED
+        ? USER_ROLE.ADMIN
+        : USER_ROLE.USER,
     }
     
     next()
@@ -70,16 +76,22 @@ export const requireAuth = (req, res, next) => {
 }
 
 // Middleware to require admin role
-export const requireAdmin = (req, res, next) => {
+export const requireAdmin = async (req, res, next) => {
   if (!req.user) {
     return res.status(401).json({ error: 'Authentication required' })
   }
   
-  if (req.user.role !== USER_ROLE.ADMIN) {
-    return res.status(403).json({ error: 'Admin access required' })
+  try {
+    const { getUserProfile } = await import('../controllers/userController.js')
+    const profile = await getUserProfile(req.user.uid)
+    if (!profile || profile.role !== USER_ROLE.ADMIN || profile.status !== USER_STATUS.APPROVED) {
+      return res.status(403).json({ error: 'Admin access required' })
+    }
+    next()
+  } catch (error) {
+    console.error('Error checking admin status:', error)
+    res.status(500).json({ error: 'Error verifying admin status' })
   }
-  
-  next()
 }
 
 // Middleware to require approved user status
@@ -97,7 +109,7 @@ export const requireApproved = async (req, res, next) => {
       return res.status(403).json({ error: 'User profile not found' })
     }
     
-    if (userProfile.status !== USER_STATUS.APPROVED && userProfile.role !== USER_ROLE.ADMIN) {
+    if (userProfile.status !== USER_STATUS.APPROVED) {
       return res.status(403).json({ 
         error: 'Account pending approval',
         status: userProfile.status 

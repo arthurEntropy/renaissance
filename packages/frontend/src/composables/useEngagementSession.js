@@ -13,6 +13,7 @@ import { useEngagementRoll } from './useEngagementRoll.js'
 import { useEngagementSuccesses } from './useEngagementSuccesses.js'
 import { useRollsStore } from '@/stores/rollsStore'
 import { useCharactersStore } from '@/stores/charactersStore'
+import { useCampaignStore } from '@/stores/campaignStore'
 import tabletopSocketService from '@/services/sessions/tabletopSocketService'
 import { SESSION_STATUS } from '@shared/constants/sessionStatus.js'
 import { SESSION_EVENTS } from '@shared/constants/sessionEvents.js'
@@ -40,6 +41,7 @@ export function useEngagementSession() {
   const successManager = useEngagementSuccesses()
   const rollsStore = useRollsStore()
   const charactersStore = useCharactersStore()
+  const campaignStore = useCampaignStore()
   
   // Store character for use in event handlers
   const currentCharacter = ref(null)
@@ -184,7 +186,7 @@ export function useEngagementSession() {
     
     // Initialize connection and auto-join
     baseSession.initializeConnection(() => {
-      engagementSessionService.autoJoinOrCreate(character, selectedDice, characterSuccessIds)
+      engagementSessionService.autoJoinOrCreate(character, selectedDice, characterSuccessIds, campaignStore.activeCampaign?.id || null)
     })
 
     // After the session ID becomes available, persist engagement presence to character data

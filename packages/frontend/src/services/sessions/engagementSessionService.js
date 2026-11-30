@@ -20,7 +20,7 @@ class EngagementSessionService extends BaseSessionService {
     })
   }
 
-  async autoJoinOrCreate(characterInfo, selectedDice, engagementSuccesses) {
+  async autoJoinOrCreate(characterInfo, selectedDice, engagementSuccesses, campaignId) {
     try {
       if (!this.socket) await this.connect()
       
@@ -32,7 +32,8 @@ class EngagementSessionService extends BaseSessionService {
       this.socket.emit(SESSION_EVENTS.AUTO_JOIN_OR_CREATE, {
         characterInfo,
         selectedDice,
-        engagementSuccesses
+        engagementSuccesses,
+        campaignId
       })
     } catch (error) {
       console.error(`${this.constructor.name}: Error in auto-join-or-create:`, error)
