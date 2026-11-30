@@ -16,6 +16,7 @@ import {
   deleteCleanupItems,
 } from './controllers/adminCleanupController.js'
 import { exportData, importData } from './controllers/adminDataController.js'
+import { listFiles, readFile, createFile, updateFile, deleteFile } from './controllers/adminFilesController.js'
 import { sendDiscordMessage } from './controllers/discordController.js'
 import { setupEngagementHandlers } from './controllers/sessionController.js'
 import { setupTabletopSocketHandlers } from './controllers/tabletopSocketController.js'
@@ -109,6 +110,7 @@ io.use(socketAuthMiddleware)
 io.use(socketRequireApproved)
 const PORT = process.env.PORT || 3000
 
+app.use('/admin/files', express.json({ limit: '20mb' }))
 app.use(express.json())
 app.use(cors(corsOptions))
 
@@ -145,6 +147,11 @@ app.delete('/users/admin/:userId', requireAuth, requireAdmin, deleteUser)
 // Admin data sync routes
 app.get('/admin/data/export', verifyToken, requireAuth, requireAdmin, exportData)
 app.post('/admin/data/import', express.raw({ limit: '200mb', type: 'application/octet-stream' }), verifyToken, requireAuth, requireAdmin, importData)
+app.get('/admin/files', verifyToken, requireAuth, requireAdmin, listFiles)
+app.get('/admin/files/content', verifyToken, requireAuth, requireAdmin, readFile)
+app.post('/admin/files', verifyToken, requireAuth, requireAdmin, createFile)
+app.put('/admin/files', verifyToken, requireAuth, requireAdmin, updateFile)
+app.delete('/admin/files', verifyToken, requireAuth, requireAdmin, deleteFile)
 
 // Admin cleanup routes
 app.get('/admin/cleanup/scan', verifyToken, requireAuth, requireAdmin, scanCleanup)

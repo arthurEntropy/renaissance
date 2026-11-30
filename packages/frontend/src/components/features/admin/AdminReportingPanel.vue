@@ -1,7 +1,9 @@
 <template>
     <CollapsibleAdminSection title="Reporting">
         <div class="reporting-panel">
-            <ActionButton variant="primary" size="small" text="Run Report" :disabled="isRunning" @click="runReport" />
+            <ActionButton variant="primary" size="small" :text="isRunning ? 'Running...' : 'Run Report'"
+                :disabled="isRunning" @click="runReport" />
+            <p v-if="error" class="report-error" role="alert">{{ error }}</p>
 
             <div v-if="report" class="report-results">
                 <!-- Skill mention counts -->
@@ -10,12 +12,13 @@
                     <p class="report-description">
                         Number of times each skill name appears in ability and equipment descriptions.
                     </p>
-                    <div class="report-rows">
+                    <div v-if="report.skillCounts.length" class="report-rows">
                         <div v-for="entry in report.skillCounts" :key="entry.skill" class="report-row">
                             <span class="report-label">{{ entry.skill }}</span>
                             <span class="report-value">{{ entry.count }}</span>
                         </div>
                     </div>
+                    <p v-else class="report-empty">No skill mentions found.</p>
                 </div>
 
                 <!-- Roll vs. combination counts -->
@@ -43,91 +46,45 @@ import CollapsibleAdminSection from './CollapsibleAdminSection.vue'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import { useAbilitiesStore } from '@/stores/abilitiesStore'
 import { useEquipmentStore } from '@/stores/equipmentStore'
+import { SKILLS, VIRTUES } from '@shared/constants/characterConstants'
+import apiCache from '@/services/api/cache'
+import { buildAdminReport } from './adminReport'
 
 const abilitiesStore = useAbilitiesStore()
 const equipmentStore = useEquipmentStore()
 
-// Skill list — kept in sync with autoLinkifyRolls.js
-const SKILLS = [
-    'Awe', 'Strength', 'Dexterity', 'Fortitude', 'Craft',
-    'Perform', 'Insight', 'Courtesy', 'Spirit', 'Aid',
-    'Persuade', 'Awareness', 'Stealth', 'Lore', 'Riddle'
-]
-
-const SKILLS_PATTERN = SKILLS.join('|')
-
-// Matches "Roll X vs Y" or "Roll X vs. Y"
-const VS_PATTERN = new RegExp(
-    `[Rr]oll\\s+(${SKILLS_PATTERN})\\s+vs\\.?\\s+(${SKILLS_PATTERN})`,
-    'g'
-)
-
-// Matches any individual skill name as a whole word
-const SKILL_WORD_PATTERN = new RegExp(`\\b(${SKILLS_PATTERN})\\b`, 'g')
-
-/** Strip HTML tags from a description string. */
-function stripHtml(html) {
-    if (!html || typeof html !== 'string') return ''
-    return html.replace(/<[^>]*>/g, ' ')
+function textFromHtml(html) {
+    const template = document.createElement('template')
+    template.innerHTML = html
+    template.content.querySelectorAll('script, style').forEach(element => element.remove())
+    template.content.querySelectorAll('p, div, li, br, h1, h2, h3, h4, h5, h6').forEach(element => {
+        element.before(document.createTextNode(' '))
+        element.after(document.createTextNode(' '))
+    })
+    return template.content.textContent
 }
 
 const isRunning = ref(false)
 const report = ref(null)
+const error = ref('')
 
-function runReport() {
+async function runReport() {
     isRunning.value = true
+    error.value = ''
+    report.value = null
     try {
-        // Collect all description text from abilities and equipment
-        const allItems = [
-            ...abilitiesStore.abilities,
-            ...equipmentStore.equipment,
-        ]
-
-        const rawTexts = allItems
-            .filter((item) => !item.isDeleted && item.description)
-            .map((item) => stripHtml(item.description))
-
-        // --- Skill mention counts ---
-        const skillTotals = {}
-        for (const skill of SKILLS) {
-            skillTotals[skill] = 0
-        }
-
-        for (const text of rawTexts) {
-            SKILL_WORD_PATTERN.lastIndex = 0
-            let m
-            while ((m = SKILL_WORD_PATTERN.exec(text)) !== null) {
-                const skill = m[1]
-                if (Object.prototype.hasOwnProperty.call(skillTotals, skill)) {
-                    skillTotals[skill]++
-                }
-            }
-        }
-
-        const skillCounts = Object.entries(skillTotals)
-            .map(([skill, count]) => ({ skill, count }))
-            .filter((e) => e.count > 0)
-            .sort((a, b) => b.count - a.count)
-
-        // --- Roll vs. combination counts ---
-        const vsTotals = {}
-        for (const text of rawTexts) {
-            VS_PATTERN.lastIndex = 0
-            let m
-            while ((m = VS_PATTERN.exec(text)) !== null) {
-                const skillA = m[1]
-                const skillB = m[2]
-                // Normalise key so "A vs B" and "B vs A" are counted separately
-                const key = `${skillA} vs ${skillB}`
-                vsTotals[key] = (vsTotals[key] || 0) + 1
-            }
-        }
-
-        const vsCounts = Object.entries(vsTotals)
-            .map(([pair, count]) => ({ pair, count }))
-            .sort((a, b) => b.count - a.count)
-
-        report.value = { skillCounts, vsCounts }
+        apiCache.invalidate('get', '/abilities')
+        apiCache.invalidate('get', '/equipment')
+        await Promise.all([abilitiesStore.fetch(), equipmentStore.fetch()])
+        report.value = buildAdminReport(
+            abilitiesStore.abilities,
+            equipmentStore.equipment,
+            Object.values(SKILLS).map(skill => skill.label),
+            Object.values(VIRTUES).map(virtue => virtue.label),
+            textFromHtml
+        )
+    } catch (err) {
+        error.value = `Unable to run report: ${err.message}`
     } finally {
         isRunning.value = false
     }
@@ -202,4 +159,5 @@ function runReport() {
     font-style: italic;
     margin: 0;
 }
+.report-error { color: var(--color-danger); margin: 0; }
 </style>

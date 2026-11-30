@@ -1,7 +1,5 @@
 <template>
     <div class="user-settings-section">
-        <h3 class="section-title">Personal Settings</h3>
-
         <div class="setting-item">
             <label class="setting-label">
                 <input type="checkbox" :checked="showCardArtwork" @change="toggleArtwork" class="setting-checkbox" />
@@ -42,13 +40,6 @@ const toggleArtwork = async () => {
     border-radius: var(--radius-10);
     padding: var(--space-lg);
     margin-bottom: var(--space-xl);
-}
-
-.section-title {
-    margin: 0 0 var(--space-md) 0;
-    font-size: var(--font-size-18);
-    font-weight: var(--font-weight-bold);
-    color: var(--color-text-primary);
 }
 
 .setting-item {

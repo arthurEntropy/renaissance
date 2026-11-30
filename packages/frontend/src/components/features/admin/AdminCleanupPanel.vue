@@ -1,5 +1,5 @@
 <template>
-    <CollapsibleAdminSection title="Data Sync">
+    <CollapsibleAdminSection v-if="section === 'sync'" title="Data Sync">
         <div class="data-sync-panel">
             <p class="data-sync-description">
                 Download all server data as a <code>.tar.gz</code> archive (e.g. to sync back to the repo), or upload
@@ -32,7 +32,7 @@
         </div>
     </CollapsibleAdminSection>
 
-    <CollapsibleAdminSection title="Data Cleanup">
+    <CollapsibleAdminSection v-if="section === 'cleanup'" title="Data Cleanup">
         <div class="cleanup-panel">
             <div class="cleanup-actions">
                 <ActionButton variant="primary" :text="isScanning ? 'Scanning...' : 'Clean Up Data'"
@@ -82,6 +82,8 @@ import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import AdminCleanupService from '@/services/admin/adminCleanupService'
 import AdminDataService from '@/services/admin/adminDataService'
 import { useConfirm } from '@/composables/useConfirm'
+
+defineProps({ section: { type: String, required: true } })
 
 // Data Sync state
 const fileInput = ref(null)
