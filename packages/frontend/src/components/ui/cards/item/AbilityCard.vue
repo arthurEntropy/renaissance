@@ -62,11 +62,11 @@
 
   <!-- Confirm Purchase modal: shown when adding an ability to a character -->
   <ConfirmPurchaseModal v-if="showConfirmModal" item-type="ability" :item-name="ability.name"
-    :cost="ability.xpCost ?? null" :character-balance="character?.xp ?? 0" currency-label="XP"
+    :cost="ability.xpCost ?? null" :character="character" :character-balance="character?.xp ?? 0" currency-label="XP"
     @confirm-spend="confirmAddWithSpend" @confirm-free="confirmAddFree" @close="showConfirmModal = false" />
 
   <!-- Confirm Removal modal: shown when removing an ability from a character -->
-  <ConfirmRemovalModal v-if="showConfirmRemovalModal" :item-name="ability.name" :cost="ability.xpCost ?? null"
+  <ConfirmRemovalModal v-if="showConfirmRemovalModal" :item-name="ability.name" :cost="ability.xpCost ?? null" :character="character"
     :character-balance="character?.xp ?? 0" currency-label="XP" @confirm-refund="confirmRemoveWithRefund"
     @confirm-no-refund="confirmRemoveNoRefund" @close="showConfirmRemovalModal = false" />
 </template>

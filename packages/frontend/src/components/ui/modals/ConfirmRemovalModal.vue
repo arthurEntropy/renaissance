@@ -32,14 +32,14 @@
                     <ActionButton v-if="mode === 'sell'" variant="primary" size="large"
                         :text="`Sell For ${sellAmount} Treasure`" @click="handleSell" />
                     <template v-else>
-                        <ActionButton v-if="cost !== null && cost > 0" variant="primary" size="large"
+                        <ActionButton v-if="hasCost" variant="primary" size="large"
                             :text="`Remove & Refund ${cost} ${currencyLabel}`" @click="handleRemoveWithRefund" />
                         <ActionButton v-else variant="primary" size="large" text="Remove"
                             @click="handleRemoveNoRefund" />
                     </template>
                     <ActionButton variant="neutral" size="large" text="Cancel" @click="$emit('close')" />
                 </div>
-                <a v-if="mode !== 'sell' && cost !== null && cost > 0" href="#" class="remove-free-link"
+                <a v-if="mode !== 'sell' && hasCost" href="#" class="remove-free-link"
                     @click.prevent="handleRemoveNoRefund">Remove Without Refund</a>
             </div>
         </template>
@@ -52,6 +52,7 @@ import { ArrowLongRightIcon } from '@heroicons/vue/24/outline'
 import BaseModal from './BaseModal.vue'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import keepingIcon from '@/assets/icons/keeping/keeping.png'
+import { isBeastTemplate, isBeastInstance } from '@/utils/characterTypeGuards'
 
 const props = defineProps({
     /** Display name of the item being removed */
@@ -64,6 +65,7 @@ const props = defineProps({
         type: Number,
         default: null,
     },
+    character: { type: Object, default: null },
     /** The current XP or Treasure balance of the character. */
     characterBalance: {
         type: Number,
@@ -86,10 +88,12 @@ const emit = defineEmits(['confirm-refund', 'confirm-no-refund', 'confirm-sell',
 
 const removed = ref(false)
 
+const hasCost = computed(() => !isBeastTemplate(props.character) && !isBeastInstance(props.character) &&
+    props.cost !== null && props.cost > 0)
 const sellAmount = computed(() => Math.floor((props.cost ?? 0) / 2))
 const shouldShowBalanceLine = computed(() => {
     if (props.mode === 'sell') return true
-    return props.cost !== null && props.cost > 0
+    return hasCost.value
 })
 const balanceAfter = computed(() => {
     if (props.mode === 'sell') return props.characterBalance + sellAmount.value
@@ -97,7 +101,7 @@ const balanceAfter = computed(() => {
 })
 const modalTitle = computed(() => {
     if (props.mode === 'sell') return 'Sell Item'
-    return props.cost !== null && props.cost > 0 ? 'Remove Item' : 'Confirm Remove'
+    return hasCost.value ? 'Remove Item' : 'Confirm Remove'
 })
 
 async function showRemovedAndClose() {

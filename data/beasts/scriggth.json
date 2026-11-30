@@ -2,24 +2,24 @@
   "id": "c215e08b-e997-4102-bfd5-1fe9df6b2065",
   "isDeleted": false,
   "createdAt": "2026-11-18T15:00:42.852Z",
-  "lastModified": "2026-11-18T15:01:13.922Z",
+  "lastModified": "2026-11-30T13:18:47.703Z",
   "characterType": "beast",
   "name": "Scriggth",
   "featuredArtUrls": [
     "https://cdn.midjourney.com/123207e4-2849-4d46-b710-911e5aa16db4/0_0.png"
   ],
   "speed": {
-    "current": 0,
-    "base": 0
+    "current": 20,
+    "base": 20
   },
   "notes": "",
-  "body": 0,
-  "heart": 0,
-  "wits": 0,
+  "body": 14,
+  "heart": 1,
+  "wits": 5,
   "skills": [
     {
       "key": "awe",
-      "ranks": 0,
+      "ranks": 5,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -27,7 +27,7 @@
     },
     {
       "key": "strength",
-      "ranks": 0,
+      "ranks": 5,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -35,7 +35,7 @@
     },
     {
       "key": "dexterity",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -43,7 +43,7 @@
     },
     {
       "key": "fortitude",
-      "ranks": 0,
+      "ranks": 3,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -83,7 +83,7 @@
     },
     {
       "key": "spirit",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -107,8 +107,8 @@
     },
     {
       "key": "awareness",
-      "ranks": 0,
-      "isFavored": false,
+      "ranks": 5,
+      "isFavored": true,
       "isIllFavored": false,
       "diceMod": 0,
       "manualDiceMod": 0
@@ -117,7 +117,7 @@
       "key": "stealth",
       "ranks": 0,
       "isFavored": false,
-      "isIllFavored": false,
+      "isIllFavored": true,
       "diceMod": 0,
       "manualDiceMod": 0
     },
@@ -139,16 +139,16 @@
     }
   ],
   "endurance": {
-    "current": 0,
-    "base": 0
+    "current": 70,
+    "base": 70
   },
   "hope": {
-    "current": 0,
-    "base": 0
+    "current": 2,
+    "base": 2
   },
   "defense": {
-    "current": 0,
-    "base": 0
+    "current": 5,
+    "base": 5
   },
   "load": 0,
   "shadow": 0,
@@ -180,7 +180,49 @@
     "current": 0,
     "base": 0
   },
-  "abilities": [],
+  "abilities": [
+    {
+      "id": "8600ec44-6e04-4639-8771-85487c989825",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 0
+    },
+    {
+      "id": "bfe93949-2e88-40dd-9e6e-657362567486",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 0
+    },
+    {
+      "id": "827fe553-cc72-4dd2-bdde-adfcf8498b9e",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 1
+    },
+    {
+      "id": "194a8503-f70d-4fed-be8d-27c96eeab069",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 1
+    },
+    {
+      "id": "f90926c6-c4ad-4b47-99a3-fc01a63526fe",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 2,
+      "difficulty": null
+    }
+  ],
   "groupAbilitiesBySource": false,
   "groupAbilitiesByManaColor": false,
   "groupAbilitiesByCustom": false,
@@ -257,7 +299,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 7,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -267,8 +309,16 @@
   "climbSpeed": 0,
   "flySpeed": 0,
   "swimSpeed": 0,
-  "biomeTagsAugment": [],
-  "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T15:01:13.922Z"
+  "biomeTagsAugment": [
+    "corrupted"
+  ],
+  "biomeTagsInhibit": [
+    "enchanted",
+    "water"
+  ],
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000002"
+  ],
+  "updatedAt": "2026-11-30T13:18:47.703Z",
+  "challenge": 42
 }

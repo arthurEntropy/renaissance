@@ -168,6 +168,7 @@ const spikesColor = computed(() => {
 }
 
 .vtt-token__label {
+    pointer-events: none;
     position: absolute;
     bottom: -1.7em;
     left: 50%;

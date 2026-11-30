@@ -19,7 +19,9 @@
                 </div>
                 <template v-else>
                     <TransitionGroup name="chatlog-entry" tag="div" class="chatlog-entries">
-                        <div v-for="entry in displayedRollLog" :key="entry.id" class="chatlog-entry">
+                        <div v-for="entry in displayedRollLog" :key="entry.id" class="chatlog-entry"
+                            @mouseenter="canRerollEntry(entry) ? hoveredRerollEntryId = entry.id : null"
+                            @mouseleave="hoveredRerollEntryId = null">
                             <!-- Portrait -->
                             <div class="entry-portrait-wrap">
                                 <img v-if="resolveEntryPortraitUrl(entry)" :src="resolveEntryPortraitUrl(entry)"
@@ -28,6 +30,11 @@
                                     :style="{ color: tokenBorderColor(entry) }">
                                     {{ initials(entry.characterName) }}
                                 </span>
+                                <!-- Reroll button: overlays the portrait while the entry is hovered -->
+                                <button v-if="hoveredRerollEntryId === entry.id" type="button"
+                                    class="entry-reroll-button" @click.stop="handleRerollEntry(entry)">
+                                    Reroll
+                                </button>
                             </div>
 
                             <!-- Combined engagement entry: single row showing both characters -->
@@ -67,23 +74,17 @@
                                     {{ entry.sourceName }}
                                 </div>
                                 <!-- Dice row wrapper: tracks hover to show the centered reroll button -->
-                                <div v-if="entry.type !== RollTypes.CHAT_LINK" class="entry-dice-row-wrap"
-                                    @mouseenter="canRerollEntry(entry) ? hoveredRerollEntryId = entry.id : null"
-                                    @mouseleave="hoveredRerollEntryId = null">
+                                <div v-if="entry.type !== RollTypes.CHAT_LINK" class="entry-dice-row-wrap">
                                     <div class="entry-dice-row">
                                         <div class="entry-dice-icons">
                                             <span v-for="(die, i) in entry.diceResults" :key="i" class="entry-die"
-                                                :class="dieClass(die)">
+                                                :class="dieClass(die)" @mouseenter="onDieEnter(entry, die, $event)"
+                                                @mouseleave="successHover = null">
                                                 <i :class="die.cssClass" />
                                                 <!-- Only show emoji annotations for feat-die roll types -->
                                                 <span v-if="die.emoji && die.emoji !== ''" class="entry-die-emoji">{{
                                                     die.emoji }}</span>
                                             </span>
-                                            <!-- Reroll button: centered over just the dice icon group so it never covers the total -->
-                                            <button v-if="hoveredRerollEntryId === entry.id" type="button"
-                                                class="entry-reroll-button" @click.stop="handleRerollEntry(entry)">
-                                                Reroll
-                                            </button>
                                         </div>
                                         <!-- Inline modifier note for damage, initiative, and custom rolls -->
                                         <span
@@ -93,9 +94,6 @@
                                             }}</span>
                                         <span class="entry-total" :class="outcomeClass(entry)">{{ rollTotal(entry)
                                             }}</span>
-                                        <span v-if="entrySuccessCount(entry) > 0" class="entry-success-stars"
-                                            @click.stop="openSuccessPopup(entry)">{{
-                                                '\u2728'.repeat(entrySuccessCount(entry)) }}</span>
                                         <EyeSlashIcon v-if="isCurrentUserGM && isEntryHiddenFromPlayers(entry)"
                                             class="entry-hidden-icon" />
                                     </div>
@@ -122,9 +120,9 @@
         </div>
     </div>
 
-    <!-- Skill Check Success Popup -->
-    <SkillCheckSuccessPopup v-if="successPopupData" :success-count="successPopupData.successCount" :centered="true"
-        :character="successPopupData.character" @close="successPopupData = null" />
+    <!-- Success popup shown while hovering a ✨ die -->
+    <SkillCheckSuccessPopup v-if="successHover" :success-count="successHover.successCount"
+        :pointer="successHover.pointer" :character="successHover.character" hover @close="successHover = null" />
 </template>
 
 <script setup>
@@ -132,7 +130,6 @@ import { ref, computed, nextTick, watch, onMounted, onUnmounted } from 'vue'
 import { EyeSlashIcon } from '@heroicons/vue/24/outline'
 import FloatingActionButton from '@/components/ui/buttons/FloatingActionButton.vue'
 import BaneBoonTracker from '@/components/features/campaigns/BaneBoonTracker.vue'
-import SkillCheckSuccessPopup from '@/components/features/characterSheet/diceBox/SkillCheckSuccessPopup.vue'
 import { useTabletopChatlogState } from '@/composables/useTabletopChatlogState'
 import { FAB_TYPES, FAB_SIZES, FAB_VISIBILITIES } from '@/constants/fab'
 import { RollTypes } from '@/constants/rollTypes'
@@ -153,6 +150,7 @@ import DamageRollService from '@/services/rolls/damageRollService'
 import CustomRollService from '@/services/rolls/customRollService'
 import InitiativeRollService from '@/services/rolls/initiativeRollService'
 import InjuryRollService from '@/services/rolls/injuryRollService'
+import SkillCheckSuccessPopup from '@/components/features/characterSheet/diceBox/SkillCheckSuccessPopup.vue'
 import { SPECIAL_ROLLS, EMOJI } from '@shared/constants/dice'
 
 const props = defineProps({
@@ -224,7 +222,7 @@ function resolveCharacterById(id) {
  * entry (character owner or GM; engagement results are never rerollable).
  */
 function canRerollEntry(entry) {
-    if (entry.type === RollTypes.ENGAGEMENT) return false
+    if (entry.type === RollTypes.ENGAGEMENT || entry.type === RollTypes.CHAT_LINK) return false
     if (campaignStore.isGMInActiveCampaign) return true
     const uid = authStore.user?.uid
     if (!uid || !entry.characterId) return false
@@ -490,20 +488,17 @@ function dieClass(die) {
     }
 }
 
-// ── Skill Check Success Popup ─────────────────────────────────────────────────
+// ── Success popup (hover a ✨ die) ─────────────────────────────────────────────
 
-const successPopupData = ref(null)
+const successHover = ref(null)
 
-function entrySuccessCount(entry) {
-    if (entry.type !== RollTypes.SKILL_CHECK) return 0
-    return (entry.diceResults ?? []).filter(d => d.rolledMaxValue && (d.die?.dieSize ?? d.dieSize) === 6).length
-}
-
-function openSuccessPopup(entry) {
-    const character = resolveCharacterById(entry.characterId)
-    successPopupData.value = {
-        successCount: entrySuccessCount(entry),
-        character: character ?? null,
+function onDieEnter(entry, die, event) {
+    if (die.emoji !== EMOJI.SUCCESS || die.isDropped) return
+    const successCount = (entry.diceResults ?? []).filter(d => d.emoji === EMOJI.SUCCESS && !d.isDropped).length
+    successHover.value = {
+        successCount,
+        pointer: { x: event.clientX, y: event.clientY },
+        character: resolveCharacterById(entry.characterId),
     }
 }
 
@@ -637,6 +632,7 @@ function openSuccessPopup(entry) {
 
 /* Portrait */
 .entry-portrait-wrap {
+    position: relative;
     flex-shrink: 0;
     width: 50px;
     height: 50px;
@@ -704,8 +700,7 @@ function openSuccessPopup(entry) {
     font-family: var(--font-family-dice);
 }
 
-/* Dice icon group: positioning context so the reroll button overlays only the
-   dice icons and never the roll total. */
+/* Dice icon group */
 .entry-dice-icons {
     position: relative;
     display: flex;
@@ -714,14 +709,15 @@ function openSuccessPopup(entry) {
     align-items: center;
 }
 
-/* Reroll button: overlaid, centered over just the dice icon group */
+/* Reroll button: overlays the entry portrait */
 .entry-reroll-button {
     position: absolute;
     inset: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--color-bg-primary);
+    width: 100%;
+    background: var(--overlay-black-heavy);
     border: 1px solid var(--color-gray-medium);
     border-radius: var(--radius-5);
     color: var(--color-text-primary);
@@ -730,9 +726,6 @@ function openSuccessPopup(entry) {
     cursor: pointer;
     transition: background var(--transition-fast), border-color var(--transition-fast);
     z-index: var(--z-raised);
-    width: 50px;
-    /* Calculate 50% of the dice row width, minus half the gap between dice icons (3px) */
-    left: calc(50% - 25px - 1.5px);
 }
 
 .entry-reroll-button:hover {
@@ -833,14 +826,6 @@ function openSuccessPopup(entry) {
     color: var(--color-danger);
     flex-shrink: 0;
     margin-left: var(--space-xs);
-    align-self: center;
-}
-
-.entry-success-stars {
-    font-size: var(--font-size-14);
-    line-height: 1;
-    cursor: pointer;
-    user-select: none;
     align-self: center;
 }
 

@@ -29,7 +29,7 @@
                 </template>
 
                 <!-- Tokens -->
-                <div class="witchcraft-group">
+                <div class="witchcraft-group" :class="{ 'witchcraft-group--centered': heartScore === 0 }">
                     <span class="witchcraft-group__label">Tokens</span>
                     <div v-if="heartScore === 0" class="witchcraft-empty-hint">
                         Set a HEART score to use token slots.
@@ -277,6 +277,11 @@ function removeTalisman(talisman) {
     padding: var(--space-xs) var(--space-sm);
 }
 
+.witchcraft-group--centered {
+    align-self: stretch;
+    align-items: center;
+}
+
 .witchcraft-group__label {
     writing-mode: vertical-rl;
     transform: rotate(180deg);
@@ -341,6 +346,6 @@ function removeTalisman(talisman) {
     font-size: var(--font-size-13);
     color: var(--color-text-muted);
     font-style: italic;
-    padding: var(--space-sm) 0;
+    padding-left: 20px;
 }
 </style>

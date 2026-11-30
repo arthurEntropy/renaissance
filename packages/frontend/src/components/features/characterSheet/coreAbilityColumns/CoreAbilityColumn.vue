@@ -118,7 +118,7 @@ const isMaxVirtueAuto = computed(() => {
   return true
 })
 
-// Armor defense bonus — sum of defenseBonus for all worn armor items, halved (floor) for untrained items
+// Defense bonus — sum of defenseBonus for all wielded equipment; untrained armor is halved (floor)
 const armorTrainedGrades = computed(() => {
   if (!character.value?.mestiereId) return []
   const mestiere = conceptsStore.mestieri.find(m => m.id === character.value.mestiereId)
@@ -136,8 +136,8 @@ const armorDefenseBonus = computed(() => {
     .reduce((sum, entry) => {
       const eq = allEquipment.value.find(e => e.id === entry.id)
 
-      if (eq?.type === ARMOR_TYPE_ID && eq.defenseBonus > 0) {
-        const bonus = isBeast
+      if (eq?.defenseBonus > 0) {
+        const bonus = isBeast || eq.type !== ARMOR_TYPE_ID
           ? eq.defenseBonus
           : trainedGrades.includes(eq.grade)
             ? eq.defenseBonus

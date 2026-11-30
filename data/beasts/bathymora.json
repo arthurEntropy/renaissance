@@ -2,20 +2,20 @@
   "id": "7b299779-bb48-4c00-a660-02758a44e193",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:36:02.255Z",
-  "lastModified": "2026-11-19T18:27:54.878Z",
+  "lastModified": "2026-11-30T21:25:10.400Z",
   "characterType": "beast",
   "name": "Bathymora",
   "featuredArtUrls": [
     "https://cdn.midjourney.com/312b9332-40ed-42ec-90cb-7e8d758670a0/0_2.png"
   ],
   "speed": {
-    "current": 10,
-    "base": 10
+    "current": 0,
+    "base": 0
   },
   "notes": "",
-  "body": 16,
+  "body": 17,
   "heart": 1,
-  "wits": 6,
+  "wits": 5,
   "skills": [
     {
       "key": "awe",
@@ -35,7 +35,7 @@
     },
     {
       "key": "dexterity",
-      "ranks": 1,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -107,7 +107,7 @@
     },
     {
       "key": "awareness",
-      "ranks": 3,
+      "ranks": 4,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -115,7 +115,7 @@
     },
     {
       "key": "stealth",
-      "ranks": 3,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -139,16 +139,16 @@
     }
   ],
   "endurance": {
-    "current": 80,
-    "base": 80
+    "current": 85,
+    "base": 85
   },
   "hope": {
     "current": 2,
     "base": 2
   },
   "defense": {
-    "current": 21,
-    "base": 21
+    "current": 15,
+    "base": 19
   },
   "load": 0,
   "shadow": 0,
@@ -173,13 +173,6 @@
   "engagementDiceStatuses": {},
   "equipment": [
     {
-      "id": "4535f135-96b8-4fc4-a8db-3e41cce2c926",
-      "quantity": 1,
-      "isCarried": true,
-      "isWielding": true,
-      "collapsed": false
-    },
-    {
       "id": "db418790-1337-43d4-8d92-53a29b16a240",
       "quantity": 1,
       "isCarried": true,
@@ -187,7 +180,7 @@
       "collapsed": false
     },
     {
-      "id": "fd713178-3701-4c8f-adf9-c740b0877018",
+      "id": "a4badd7b-f986-477a-be7b-0ebf5bc89db0",
       "quantity": 1,
       "isCarried": true,
       "isWielding": true,
@@ -208,40 +201,28 @@
       "collapsed": false,
       "showImprovements": false,
       "showSuccesses": false,
-      "isActive": false,
-      "columnIndex": 0
-    },
-    {
-      "id": "67386067-a62a-46c1-b753-776767804d2a",
-      "collapsed": false,
-      "showImprovements": false,
-      "showSuccesses": false,
-      "isActive": false,
-      "columnIndex": 0
+      "isActive": false
     },
     {
       "id": "2b1f3cf5-5d30-4234-8328-40bf9f4680be",
       "collapsed": false,
       "showImprovements": false,
       "showSuccesses": false,
-      "isActive": false,
-      "columnIndex": 1
+      "isActive": false
     },
     {
-      "id": "b62162c2-751b-49f0-a602-db5da4d388da",
+      "id": "bfe93949-2e88-40dd-9e6e-657362567486",
       "collapsed": false,
       "showImprovements": false,
       "showSuccesses": false,
-      "isActive": false,
-      "columnIndex": 1
+      "isActive": false
     },
     {
       "id": "762bbac7-6087-43c5-a810-a35706f7f315",
       "collapsed": false,
       "showImprovements": false,
       "showSuccesses": false,
-      "isActive": false,
-      "columnIndex": 2
+      "isActive": false
     }
   ],
   "groupAbilitiesBySource": false,
@@ -254,7 +235,7 @@
     "states": true,
     "baseEndurance": true,
     "baseHope": true,
-    "baseDefense": false
+    "baseDefense": true
   },
   "rollStats": {
     "skillChecks": {
@@ -319,7 +300,7 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "description": "",
+  "description": "Massive and fearsome beasts of the deepest waters, the Bathymora rise to the surface annually to gorge themselves on unsuspecting prey before returning to the depths to digest for another year.",
   "size": 5,
   "reach": 10,
   "hasDarkvision": true,
@@ -344,6 +325,6 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-11-19T18:27:54.878Z",
-  "challenge": 37
+  "updatedAt": "2026-11-30T21:25:10.400Z",
+  "challenge": 40
 }

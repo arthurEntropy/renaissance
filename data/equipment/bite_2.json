@@ -1,8 +1,8 @@
 {
-  "id": "4535f135-96b8-4fc4-a8db-3e41cce2c926",
+  "id": "8d285cae-6f01-4b30-850a-2c2fb3b46bb8",
   "isDeleted": false,
   "createdAt": "2026-07-21T23:50:41.944Z",
-  "lastModified": "2026-11-19T18:13:59.272Z",
+  "lastModified": "2026-11-23T19:52:15.110Z",
   "name": "Bite",
   "artUrl": null,
   "description": "",
@@ -28,14 +28,11 @@
   "piercing": false,
   "projectile": false,
   "damageDice": [
-    12
+    10
   ],
   "engagementDice": [
-    12
+    10
   ],
-  "engagementSuccesses": [
-    "a3b4c5d6-e7f8-49a0-b1c2-d3e4f5a6b7c8",
-    "a1b2c3d4-e5f6-47a8-b9c0-d1e2f3a4b5c6"
-  ],
+  "engagementSuccesses": [],
   "defenseBonus": 0
 }

@@ -45,7 +45,7 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted, onBeforeUnmount, watch } from 'vue'
+import { ref, computed, onMounted, onBeforeUnmount, watch, nextTick } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useExpansionsStore } from '@/stores/expansionsStore'
 import { useSourcesStore } from '@/stores/sourcesStore'
@@ -208,10 +208,12 @@ const updateConceptUrl = (conceptName) => {
 const createConcept = () => {
   emit('create')
   showConceptDetail.value = true
+  nextTick(() => window.scrollTo(0, 0))
 }
 
 const openConceptDetail = (concept) => {
   emit('select', concept)
+  nextTick(() => window.scrollTo(0, 0))
   if (props.useExternalModal) return
   showConceptDetail.value = true
   updateConceptUrl(concept.name)
@@ -312,6 +314,7 @@ onMounted(async () => {
 watch(() => route.params.id, (newId, oldId) => {
   if (newId !== oldId) {
     if (newId) {
+      nextTick(() => window.scrollTo(0, 0))
       const conceptToOpen = findConceptBySlug(props.concepts, newId)
       if (conceptToOpen) {
         emit('select', conceptToOpen)

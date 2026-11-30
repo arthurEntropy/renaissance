@@ -35,23 +35,10 @@
 
     <!-- DISPLAY MODE -->
     <div v-else>
-      <div class="playlist-nav-wrapper" @mouseenter="showNav = true" @mouseleave="showNav = false">
-        <button v-if="showNav && totalPages > 1" class="nav-button left" @click="prevPage" aria-label="Previous page">
-          <ChevronLeftIcon class="nav-icon" />
-        </button>
-        <div class="playlist-page">
-          <div v-for="(playlist, index) in currentPagePlaylists" :key="currentPage * 2 + index" class="playlist-embed"
-            v-html="safeEmbed(playlist)">
-          </div>
+      <div class="playlist-page">
+        <div v-for="(playlist, index) in localPlaylists" :key="index" class="playlist-embed"
+          v-html="safeEmbed(playlist)">
         </div>
-        <button v-if="showNav && totalPages > 1" class="nav-button right" @click="nextPage" aria-label="Next page">
-          <ChevronRightIcon class="nav-icon" />
-        </button>
-      </div>
-      <div v-if="totalPages > 1" class="playlist-dots">
-        <span v-for="page in totalPages" :key="page - 1" class="playlist-dot"
-          :class="{ active: page - 1 === currentPage }" @click="currentPage = page - 1">
-        </span>
       </div>
     </div>
   </ConceptSection>
@@ -62,7 +49,7 @@ import { ref, computed, watch } from 'vue'
 import '@/styles/concept-components.css'
 import ConceptSection from '../shared/ConceptSection.vue'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
-import { ChevronUpIcon, ChevronDownIcon, ChevronLeftIcon, ChevronRightIcon } from '@heroicons/vue/24/outline'
+import { ChevronUpIcon, ChevronDownIcon } from '@heroicons/vue/24/outline'
 import { sanitizeEmbedHtml } from '@/utils/sanitizeHtml'
 import { useConceptsStore } from '@/stores/conceptsStore'
 
@@ -78,12 +65,6 @@ const concept = computed(() => conceptsStore.selectedConcept)
 
 const localPlaylists = ref([])
 const isSectionEditing = ref(false)
-const currentPage = ref(0)
-const showNav = ref(false)
-
-const totalPages = computed(() => Math.ceil(localPlaylists.value.length / 2))
-const currentPagePlaylists = computed(() => localPlaylists.value.slice(currentPage.value * 2, currentPage.value * 2 + 2))
-
 const hasPlaylists = computed(() => {
   return localPlaylists.value && localPlaylists.value.length > 0
 })
@@ -91,9 +72,6 @@ const hasPlaylists = computed(() => {
 const syncLocalPlaylists = (sourceConcept) => {
   if (!sourceConcept) return
   localPlaylists.value = sourceConcept.playlists ? [...sourceConcept.playlists] : []
-  if (currentPage.value >= Math.ceil(localPlaylists.value.length / 2)) {
-    currentPage.value = Math.max(0, Math.ceil(localPlaylists.value.length / 2) - 1)
-  }
 }
 
 const togglePlaylistEditing = async () => {
@@ -186,14 +164,6 @@ const processAppleEmbedCodes = () => {
   localPlaylists.value = localPlaylists.value.map(normalizeEmbedCode)
 }
 
-const prevPage = () => {
-  currentPage.value = (currentPage.value - 1 + totalPages.value) % totalPages.value
-}
-
-const nextPage = () => {
-  currentPage.value = (currentPage.value + 1) % totalPages.value
-}
-
 // Normalize first (restore sandbox + enforce height), then sanitize.
 // Normalization must come before sanitize because DOMPurify would strip sandbox otherwise.
 const safeEmbed = (html) => sanitizeEmbedHtml(normalizeEmbedCode(html))
@@ -211,10 +181,6 @@ watch(concept, (newConcept) => {
   margin-bottom: var(--space-xs);
 }
 
-.playlist-nav-wrapper {
-  position: relative;
-}
-
 .playlist-page {
   display: flex;
   flex-direction: column;
@@ -226,61 +192,6 @@ watch(concept, (newConcept) => {
   width: 100%;
   background: var(--overlay-white-subtle);
   border-radius: var(--radius-10);
-}
-
-.nav-button {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background: var(--overlay-black-medium);
-  border: none;
-  color: var(--color-white);
-  border-radius: var(--radius-full);
-  width: 40px;
-  height: 40px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  z-index: var(--z-raised);
-}
-
-.nav-button:hover {
-  background: var(--overlay-black-heavy);
-}
-
-.nav-button.left {
-  left: var(--space-xs);
-}
-
-.nav-button.right {
-  right: var(--space-xs);
-}
-
-.nav-icon {
-  width: 20px;
-  height: 20px;
-}
-
-.playlist-dots {
-  display: flex;
-  justify-content: center;
-  gap: 6px;
-  margin-top: var(--space-xs);
-  align-items: center;
-}
-
-.playlist-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: var(--radius-full);
-  background: var(--overlay-white-medium);
-  cursor: pointer;
-  transition: background var(--transition-normal);
-}
-
-.playlist-dot.active {
-  background: var(--color-white);
 }
 
 .no-playlists {

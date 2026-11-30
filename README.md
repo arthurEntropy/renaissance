@@ -15,6 +15,8 @@ Let me be unequivocal: this game is a sort of head cheese of parts both invented
 - **Equipment System:** Comprehensive equipment management with engagement dice, successes, and wielding mechanics
 - **Rich Text Editing:** Integrated TipTap editor for game design buildout by admin and some character fields for users
 - **Data Management:** JSON-based data storage for characters, abilities, ancestries, cultures, equipment, and world elements
+- **Admin tools:** Browse tools alphabetically from the desktop sidebar or mobile sections. The Data Viewer searches filenames and UTF-8 file contents under `DATA_DIR`, and lets admins create, edit, and delete files in existing directories. Edits affect live data; export a backup first and reload the page afterward to refresh other tools. JSON must be valid, binary files cannot be edited or searched by content, symbolic links are excluded, and file submissions are limited to 20 MB. Changes made elsewhere must be reloaded before saving or deleting.
+- **Admin reporting:** Run a report on current ability and equipment descriptions to count skill mentions and directional `Roll X vs Y` combinations, including rolls against attributes such as Defense.
 - **Discord Integration:** Automated webhook notifications for skill checks and engagement results with rich embeds showing dice rolls, outcomes, and character information
 
 ## Tech Stack

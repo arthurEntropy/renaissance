@@ -2,20 +2,20 @@
   "id": "c7efd167-fd20-4919-9dbf-6fab2bf2471d",
   "isDeleted": false,
   "createdAt": "2026-11-16T21:54:34.105Z",
-  "lastModified": "2026-11-16T21:54:45.556Z",
+  "lastModified": "2026-11-30T13:03:09.339Z",
   "characterType": "beast",
   "name": "Cutpurse",
   "featuredArtUrls": [
     "https://cdn.midjourney.com/fc06517b-c6cb-4d18-b75f-c067a731338c/0_2.png"
   ],
   "speed": {
-    "current": 0,
-    "base": 0
+    "current": 35,
+    "base": 35
   },
   "notes": "",
-  "body": 0,
-  "heart": 0,
-  "wits": 0,
+  "body": 3,
+  "heart": 3,
+  "wits": 7,
   "skills": [
     {
       "key": "awe",
@@ -35,7 +35,7 @@
     },
     {
       "key": "dexterity",
-      "ranks": 0,
+      "ranks": 3,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -59,7 +59,7 @@
     },
     {
       "key": "perform",
-      "ranks": 0,
+      "ranks": 3,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -107,7 +107,7 @@
     },
     {
       "key": "awareness",
-      "ranks": 0,
+      "ranks": 3,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -115,7 +115,7 @@
     },
     {
       "key": "stealth",
-      "ranks": 0,
+      "ranks": 4,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -139,16 +139,16 @@
     }
   ],
   "endurance": {
-    "current": 0,
-    "base": 0
+    "current": 15,
+    "base": 15
   },
   "hope": {
-    "current": 0,
-    "base": 0
+    "current": 6,
+    "base": 6
   },
   "defense": {
-    "current": 0,
-    "base": 0
+    "current": 7,
+    "base": 7
   },
   "load": 0,
   "shadow": 0,
@@ -171,16 +171,39 @@
   "engagementDice": [],
   "engagementSuccesses": [],
   "engagementDiceStatuses": {},
-  "equipment": [],
+  "equipment": [
+    {
+      "id": "bd44fb02-5a2b-4b75-abe8-af5976f0de2f",
+      "quantity": 1,
+      "isCarried": true,
+      "isWielding": true,
+      "collapsed": false
+    }
+  ],
   "groupEquipmentBySource": false,
   "groupEquipmentByCustom": false,
   "equipmentSortOption": "",
   "equipmentCustomGroups": [],
   "mp": {
-    "current": 0,
-    "base": 0
+    "current": 3,
+    "base": 3
   },
-  "abilities": [],
+  "abilities": [
+    {
+      "id": "d81ce6a8-6410-4548-a511-298c7439702a",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    },
+    {
+      "id": "db4c452b-cfd5-4c90-8962-3e1ddb7e7be7",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    }
+  ],
   "groupAbilitiesBySource": false,
   "groupAbilitiesByManaColor": false,
   "groupAbilitiesByCustom": false,
@@ -244,7 +267,11 @@
   "ownerId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
   "isPublicPreview": false,
   "sectionOrder": [],
-  "martialTrainingOverrides": {},
+  "martialTrainingOverrides": {
+    "meleeGrades": [
+      "ad30b114-3c19-413f-aad2-5f270bd95684"
+    ]
+  },
   "pronouns": "",
   "ancestryIds": [],
   "cultureIds": [],
@@ -256,8 +283,8 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "description": "",
-  "size": 0,
+  "description": "\"Youth, youth thou hadst better been starvd by thy Nurse\n/ Then live to be hangd for cutting a purse.\"",
+  "size": 1,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -267,10 +294,13 @@
   "climbSpeed": 0,
   "flySpeed": 0,
   "swimSpeed": 0,
-  "biomeTagsAugment": [],
+  "biomeTagsAugment": [
+    "civilized"
+  ],
   "biomeTagsInhibit": [],
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-00000000000a"
   ],
-  "updatedAt": "2026-11-16T21:54:45.556Z"
+  "updatedAt": "2026-11-30T13:03:09.339Z",
+  "challenge": 18
 }

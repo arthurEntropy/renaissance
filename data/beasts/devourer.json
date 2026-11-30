@@ -2,20 +2,20 @@
   "id": "95b34e0d-6929-4eb3-89ba-8561a9534003",
   "isDeleted": false,
   "createdAt": "2026-11-17T21:57:37.543Z",
-  "lastModified": "2026-11-18T13:04:50.979Z",
+  "lastModified": "2026-11-30T13:03:56.214Z",
   "characterType": "beast",
   "name": "Devourer",
   "featuredArtUrls": [
     "https://cdn.midjourney.com/be359087-7f3e-4b41-aff2-e39c96832912/0_3.png"
   ],
   "speed": {
-    "current": 0,
-    "base": 0
+    "current": 10,
+    "base": 10
   },
   "notes": "",
-  "body": 0,
+  "body": 1,
   "heart": 0,
-  "wits": 0,
+  "wits": 3,
   "skills": [
     {
       "key": "awe",
@@ -27,7 +27,7 @@
     },
     {
       "key": "strength",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -115,7 +115,7 @@
     },
     {
       "key": "stealth",
-      "ranks": 0,
+      "ranks": 3,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -139,16 +139,16 @@
     }
   ],
   "endurance": {
-    "current": 0,
-    "base": 0
+    "current": 5,
+    "base": 5
   },
   "hope": {
     "current": 0,
     "base": 0
   },
   "defense": {
-    "current": 0,
-    "base": 0
+    "current": 3,
+    "base": 3
   },
   "load": 0,
   "shadow": 0,
@@ -180,7 +180,29 @@
     "current": 0,
     "base": 0
   },
-  "abilities": [],
+  "abilities": [
+    {
+      "id": "3626a325-5896-4ebe-97e2-d00770e38585",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    },
+    {
+      "id": "ecdf35ab-278b-4ec1-b183-121e9e54f180",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    },
+    {
+      "id": "2b1f3cf5-5d30-4234-8328-40bf9f4680be",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    }
+  ],
   "groupAbilitiesBySource": false,
   "groupAbilitiesByManaColor": false,
   "groupAbilitiesByCustom": false,
@@ -256,8 +278,8 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "description": "",
-  "size": 0,
+  "description": "Many mistake the body of the Devourer's victim for the creature itself, which is in fact a grim, one-eyed hood of toothy flesh that has consumed nearly all the life force from the body it rides. Dozens of them will hang together in cave passages for years, waiting for their next meal to walk underneath them.",
+  "size": 1,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -267,8 +289,16 @@
   "climbSpeed": 0,
   "flySpeed": 0,
   "swimSpeed": 0,
-  "biomeTagsAugment": [],
-  "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T13:04:50.979Z"
+  "biomeTagsAugment": [
+    "underground",
+    "corrupted"
+  ],
+  "biomeTagsInhibit": [
+    "cold"
+  ],
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000002"
+  ],
+  "updatedAt": "2026-11-30T13:03:56.214Z",
+  "challenge": 9
 }

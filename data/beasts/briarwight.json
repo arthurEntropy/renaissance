@@ -2,24 +2,24 @@
   "id": "9fd171e4-2c51-455f-b3c5-11ae9ec59207",
   "isDeleted": false,
   "createdAt": "2026-11-12T21:27:28.276Z",
-  "lastModified": "2026-11-18T19:58:24.696Z",
+  "lastModified": "2026-11-30T13:02:16.703Z",
   "characterType": "beast",
   "name": "Briarwight",
   "featuredArtUrls": [
     "https://cdn.midjourney.com/461011fb-33aa-4531-86cb-192f3f707514/0_2.png"
   ],
   "speed": {
-    "current": 0,
-    "base": 0
+    "current": 30,
+    "base": 30
   },
   "notes": "",
-  "body": 0,
-  "heart": 0,
-  "wits": 0,
+  "body": 12,
+  "heart": 7,
+  "wits": 8,
   "skills": [
     {
       "key": "awe",
-      "ranks": 0,
+      "ranks": 3,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -27,7 +27,7 @@
     },
     {
       "key": "strength",
-      "ranks": 0,
+      "ranks": 3,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -35,7 +35,7 @@
     },
     {
       "key": "dexterity",
-      "ranks": 0,
+      "ranks": 3,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -43,7 +43,7 @@
     },
     {
       "key": "fortitude",
-      "ranks": 0,
+      "ranks": 3,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -67,7 +67,7 @@
     },
     {
       "key": "insight",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -75,7 +75,7 @@
     },
     {
       "key": "courtesy",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -83,7 +83,7 @@
     },
     {
       "key": "spirit",
-      "ranks": 0,
+      "ranks": 4,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -107,7 +107,7 @@
     },
     {
       "key": "awareness",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -115,7 +115,7 @@
     },
     {
       "key": "stealth",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -123,7 +123,7 @@
     },
     {
       "key": "lore",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -131,7 +131,7 @@
     },
     {
       "key": "riddle",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -139,16 +139,16 @@
     }
   ],
   "endurance": {
-    "current": 0,
-    "base": 0
+    "current": 60,
+    "base": 60
   },
   "hope": {
-    "current": 0,
-    "base": 0
+    "current": 14,
+    "base": 14
   },
   "defense": {
-    "current": 0,
-    "base": 0
+    "current": 8,
+    "base": 8
   },
   "load": 0,
   "shadow": 0,
@@ -171,16 +171,46 @@
   "engagementDice": [],
   "engagementSuccesses": [],
   "engagementDiceStatuses": {},
-  "equipment": [],
+  "equipment": [
+    {
+      "id": "5e1d4505-66a5-4078-ae5e-774b74d08b06",
+      "quantity": 1,
+      "isCarried": true,
+      "isWielding": true,
+      "collapsed": false
+    }
+  ],
   "groupEquipmentBySource": false,
   "groupEquipmentByCustom": false,
   "equipmentSortOption": "",
   "equipmentCustomGroups": [],
   "mp": {
-    "current": 0,
-    "base": 0
+    "current": 2,
+    "base": 2
   },
-  "abilities": [],
+  "abilities": [
+    {
+      "id": "5e1844ca-ffeb-44a6-bf35-8a12783fd52b",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    },
+    {
+      "id": "2b1f3cf5-5d30-4234-8328-40bf9f4680be",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    },
+    {
+      "id": "cd3f87e9-c467-438e-b9df-e5cd4e926e54",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    }
+  ],
   "groupAbilitiesBySource": false,
   "groupAbilitiesByManaColor": false,
   "groupAbilitiesByCustom": false,
@@ -256,7 +286,7 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "description": "",
+  "description": "Fierce spirits of undergrowth, Briarwights lurk amid tangles of vines, ensnaring their victims in a thorny embrace.",
   "size": 1,
   "reach": 0,
   "hasDarkvision": false,
@@ -281,5 +311,6 @@
     "b7e57001-0000-4000-a000-000000000008",
     "b7e57001-0000-4000-a000-00000000000e"
   ],
-  "updatedAt": "2026-11-18T19:58:24.696Z"
+  "updatedAt": "2026-11-30T13:02:16.703Z",
+  "challenge": 38
 }

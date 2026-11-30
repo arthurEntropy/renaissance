@@ -2,24 +2,24 @@
   "id": "5fad8060-11da-429c-9e8d-1080c94b22a0",
   "isDeleted": false,
   "createdAt": "2026-11-18T15:06:26.085Z",
-  "lastModified": "2026-11-18T15:06:35.014Z",
+  "lastModified": "2026-11-30T13:02:41.755Z",
   "characterType": "beast",
   "name": "Cleaver",
   "featuredArtUrls": [
     "https://cdn.midjourney.com/ebc65ab6-8b31-48e0-b537-256151309e64/0_1.png"
   ],
   "speed": {
-    "current": 0,
-    "base": 0
+    "current": 30,
+    "base": 30
   },
   "notes": "",
-  "body": 0,
-  "heart": 0,
-  "wits": 0,
+  "body": 8,
+  "heart": 2,
+  "wits": 2,
   "skills": [
     {
       "key": "awe",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -27,7 +27,7 @@
     },
     {
       "key": "strength",
-      "ranks": 0,
+      "ranks": 3,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -35,7 +35,7 @@
     },
     {
       "key": "dexterity",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -43,7 +43,7 @@
     },
     {
       "key": "fortitude",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -59,7 +59,7 @@
     },
     {
       "key": "perform",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -67,7 +67,7 @@
     },
     {
       "key": "insight",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -107,7 +107,7 @@
     },
     {
       "key": "awareness",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -131,7 +131,7 @@
     },
     {
       "key": "riddle",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -139,16 +139,16 @@
     }
   ],
   "endurance": {
-    "current": 0,
-    "base": 0
+    "current": 40,
+    "base": 40
   },
   "hope": {
-    "current": 0,
-    "base": 0
+    "current": 4,
+    "base": 4
   },
   "defense": {
-    "current": 0,
-    "base": 0
+    "current": 2,
+    "base": 2
   },
   "load": 0,
   "shadow": 0,
@@ -171,7 +171,15 @@
   "engagementDice": [],
   "engagementSuccesses": [],
   "engagementDiceStatuses": {},
-  "equipment": [],
+  "equipment": [
+    {
+      "id": "798b595b-0622-4ee1-a229-844ee4f0db64",
+      "quantity": 1,
+      "isCarried": true,
+      "isWielding": true,
+      "collapsed": false
+    }
+  ],
   "groupEquipmentBySource": false,
   "groupEquipmentByCustom": false,
   "equipmentSortOption": "",
@@ -180,7 +188,15 @@
     "current": 0,
     "base": 0
   },
-  "abilities": [],
+  "abilities": [
+    {
+      "id": "e46831c5-1ae5-482e-8941-8fdffbd03eaf",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    }
+  ],
   "groupAbilitiesBySource": false,
   "groupAbilitiesByManaColor": false,
   "groupAbilitiesByCustom": false,
@@ -244,7 +260,11 @@
   "ownerId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
   "isPublicPreview": false,
   "sectionOrder": [],
-  "martialTrainingOverrides": {},
+  "martialTrainingOverrides": {
+    "meleeGrades": [
+      "ebcc2bcb-8221-4ca0-bef3-000fb7e59e96"
+    ]
+  },
   "pronouns": "",
   "ancestryIds": [],
   "cultureIds": [],
@@ -256,10 +276,10 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "description": "",
-  "size": 0,
+  "description": "Foul beings bred to serve as executioners for some dark lord in the deep past, Cleavers swing their fearful blades with abandon, taking joy only in the the severing of limbs and heads.",
+  "size": 2,
   "reach": 0,
-  "hasDarkvision": false,
+  "hasDarkvision": true,
   "hasBlindsight": false,
   "hasTremorsense": false,
   "hasTruesight": false,
@@ -267,8 +287,18 @@
   "climbSpeed": 0,
   "flySpeed": 0,
   "swimSpeed": 0,
-  "biomeTagsAugment": [],
-  "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T15:06:35.014Z"
+  "biomeTagsAugment": [
+    "underground",
+    "corrupted"
+  ],
+  "biomeTagsInhibit": [
+    "enchanted"
+  ],
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000002",
+    "b7e57001-0000-4000-a000-00000000000a",
+    "b7e57001-0000-4000-a000-00000000000e"
+  ],
+  "updatedAt": "2026-11-30T13:02:41.755Z",
+  "challenge": 18
 }

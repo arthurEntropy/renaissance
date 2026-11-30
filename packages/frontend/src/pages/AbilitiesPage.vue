@@ -596,6 +596,7 @@ const updateAbilityShowSuccesses = (abilityId, showSuccesses) => {
 const createAbility = async () => {
   // Apply current source-tag filter to new ability when exactly one source is selected.
   const initialData = {}
+  if (beastAbilitiesOnly.value) initialData.isBeastAbility = true
   const selectedSourceTags = (abilityTagFilters.value || [])
     .filter((tag) => tag.startsWith(TAG_PREFIX.SOURCE))
     .map((tag) => tag.slice(TAG_PREFIX.SOURCE.length))

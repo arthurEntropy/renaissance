@@ -2,7 +2,7 @@
   "id": "731421e9-f9cb-41c1-b902-76993e0bef6f",
   "isDeleted": false,
   "createdAt": "2026-05-18T19:00:51.372Z",
-  "lastModified": "2026-11-16T21:43:45.604Z",
+  "lastModified": "2026-11-29T20:34:36.331Z",
   "characterType": "beast",
   "name": "Mycoderm",
   "featuredArtUrls": [
@@ -178,13 +178,6 @@
       "isCarried": true,
       "isWielding": true,
       "collapsed": false
-    },
-    {
-      "id": "4d9fd1b5-b468-431c-961f-82a84c91de39",
-      "quantity": 1,
-      "isCarried": true,
-      "isWielding": true,
-      "collapsed": false
     }
   ],
   "groupEquipmentBySource": false,
@@ -198,6 +191,13 @@
   "abilities": [
     {
       "id": "85e0d4e1-3abf-472d-b04f-8ea069dfed46",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    },
+    {
+      "id": "194a8503-f70d-4fed-be8d-27c96eeab069",
       "collapsed": false,
       "showImprovements": false,
       "showSuccesses": false,
@@ -278,8 +278,8 @@
   "description": "",
   "size": 3,
   "reach": 5,
-  "updatedAt": "2026-11-16T21:43:45.604Z",
-  "challenge": 17,
+  "updatedAt": "2026-11-29T20:34:36.331Z",
+  "challenge": 19,
   "sectionOrder": [],
   "martialTrainingOverrides": {},
   "hasDarkvision": true,

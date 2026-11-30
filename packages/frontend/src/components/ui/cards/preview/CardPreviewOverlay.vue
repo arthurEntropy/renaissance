@@ -237,8 +237,12 @@ const isOverlayOnLeftSide = computed(() => {
     border-radius: var(--radius-10);
     filter: drop-shadow(var(--shadow-lg));
     pointer-events: auto;
-    /* Prevent scrollbars from causing layout shifts inside the preview */
-    scrollbar-width: thin;
+    /* Hide the scrollbar so it doesn't cover the card */
+    scrollbar-width: none;
+}
+
+.card-preview-overlay::-webkit-scrollbar {
+    display: none;
 }
 
 /* Fade in from the side the card is on */

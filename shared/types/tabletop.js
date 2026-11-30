@@ -32,6 +32,8 @@ import { createBaseEntity } from './baseEntity.js'
  * @property {string} url - Image URL
  * @property {number} naturalWidth - Original image width in pixels
  * @property {number} naturalHeight - Original image height in pixels
+ * @property {boolean} [reflectionEnabled] - Whether map edges are reflected
+ * @property {number} [reflectionExtent] - Reflection extent as a percentage of map dimensions (5–50)
  */
 
 /**

@@ -1,0 +1,23 @@
+{
+  "id": "b5e6555d-1443-4c7f-a2fc-e3b41398f644",
+  "isDeleted": false,
+  "createdAt": "2026-11-24T15:12:31.695Z",
+  "lastModified": "2026-11-24T15:17:44.837Z",
+  "name": "Sonic Blast",
+  "artUrl": null,
+  "description": "<p>Roll Awe vs Fortitude against each creature within medium range. On each win, the creature takes 2d6+BODY damage. On each loss, half damage.</p><p>Additionally, all fragile objects within medium range shatter, precarious objects topple, and any sections of ground made of loose material like sand or gravel behave like liquids for 1 round.</p>",
+  "successes": "<p>✨: +1d damage.</p><p>🌞: Win or loss, each creature within medium range is knocked prone.</p>",
+  "improvements": [],
+  "source": "6012a723-b5b9-4b3f-abcb-7c8d268654ab",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": 6,
+  "xpCost": 40,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

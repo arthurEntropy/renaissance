@@ -19,10 +19,9 @@ export function useCharactersLayout(charactersStore, equipmentStore, abilitiesSt
     const url = artPlaceholdersStore.getRandomUrl()
     return url ? { ...entity, featuredArtUrls: [url] } : entity
   }
-  const characters = computed(() => 
-    beastMode 
-      ? (charactersStore.filteredBeasts || [])
-      : (charactersStore.filteredCharacters || [])
+  const characters = computed(() =>
+    [...(beastMode ? charactersStore.filteredBeasts : charactersStore.filteredCharacters)]
+      .sort((a, b) => (a.name || '').localeCompare(b.name || ''))
   )
 
   const applyCharacterTypeDefaults = (entity) => {
@@ -30,6 +29,7 @@ export function useCharactersLayout(charactersStore, equipmentStore, abilitiesSt
 
     entity.characterType = 'beast'
     entity.name = 'New Beast'
+    entity.size = 0.5
     return entity
   }
 

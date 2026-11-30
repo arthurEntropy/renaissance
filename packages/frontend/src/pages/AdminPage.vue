@@ -1,11 +1,16 @@
 <template>
-    <div class="admin-page">
-        <UserSettings />
+    <AdminToolsLayout :names="toolNames">
+        <template #PersonalSettings>
+            <CollapsibleAdminSection title="Personal Settings"><UserSettings /></CollapsibleAdminSection>
+        </template>
 
-        <UserManager />
+        <template #UserManagement><UserManager /></template>
 
-        <AdminCleanupPanel />
+        <template #DataCleanup><AdminCleanupPanel section="cleanup" /></template>
+        <template #DataSync><AdminCleanupPanel section="sync" /></template>
+        <template #DataViewer><CollapsibleAdminSection title="Data Viewer"><DataViewer /></CollapsibleAdminSection></template>
 
+        <template #Expansions>
         <AdminListManager title="Expansions" item-name="Expansion" :store="expansionsStore"
             :default-item="{ name: '', logoUrl: '', isAdminVisible: true, isPublic: false, index: 0 }">
             <template #fields="{ item, update }">
@@ -28,7 +33,9 @@
                 </div>
             </template>
         </AdminListManager>
+        </template>
 
+        <template #EquipmentTypes>
         <AdminListManager title="Equipment Types" item-name="Type" :store="equipmentTypesStore"
             :default-item="{ name: '', description: '', index: 0 }">
             <template #fields="{ item, update }">
@@ -36,16 +43,20 @@
                 <input v-model="item.description" @blur="update" class="field-input flex-1" placeholder="Description" />
             </template>
         </AdminListManager>
+        </template>
 
+        <template #EquipmentSubtypes>
         <AdminListManager title="Equipment Subtypes" item-name="Subtype" :store="equipmentSubtypesStore"
-            :group-by-store="equipmentTypesStore" group-by-key="typeId"
-            :default-item="{ name: '', description: '', typeId: null, index: 0 }">
+            :group-by-store="equipmentTypesStore" group-by-key="parentTypeId"
+            :default-item="{ name: '', description: '', parentTypeId: null, index: 0 }">
             <template #fields="{ item, update }">
                 <input v-model="item.name" @blur="update" class="field-input" placeholder="Subtype Name" />
                 <input v-model="item.description" @blur="update" class="field-input flex-1" placeholder="Description" />
             </template>
         </AdminListManager>
+        </template>
 
+        <template #EquipmentGrades>
         <AdminListManager title="Equipment Grades" item-name="Grade" :store="equipmentGradesStore"
             :default-item="{ name: '', description: '', index: 0 }">
             <template #fields="{ item, update }">
@@ -53,15 +64,19 @@
                 <input v-model="item.description" @blur="update" class="field-input flex-1" placeholder="Description" />
             </template>
         </AdminListManager>
+        </template>
 
+        <template #EquipmentRanges>
         <AdminListManager title="Equipment Ranges" item-name="Range" :store="equipmentRangesStore"
-            :default-item="{ name: '', distance: '', index: 0 }">
+            :default-item="{ name: '', description: '', index: 0 }">
             <template #fields="{ item, update }">
                 <input v-model="item.name" @blur="update" class="field-input" placeholder="Range Name" />
-                <input v-model="item.distance" @blur="update" class="field-input flex-1" placeholder="Distance" />
+                <input v-model="item.description" @blur="update" class="field-input flex-1" placeholder="Distance" />
             </template>
         </AdminListManager>
+        </template>
 
+        <template #EngagementSuccesses>
         <AdminListManager title="Engagement Successes" item-name="Success" :store="engagementSuccessesStore"
             :default-item="{ name: '', description: '', index: 0 }">
             <template #fields="{ item, update }">
@@ -69,7 +84,9 @@
                 <input v-model="item.description" @blur="update" class="field-input flex-1" placeholder="Description" />
             </template>
         </AdminListManager>
+        </template>
 
+        <template #SkillCheckSuccesses>
         <AdminListManager title="Skill Check Successes" item-name="Success" :store="skillCheckSuccessesStore"
             :default-item="{ name: '', description: '', index: 0 }">
             <template #fields="{ item, update }">
@@ -77,7 +94,9 @@
                 <input v-model="item.description" @blur="update" class="field-input flex-1" placeholder="Description" />
             </template>
         </AdminListManager>
+        </template>
 
+        <template #BeastTypes>
         <AdminListManager title="Beast Types" item-name="Beast Type" :store="beastTypesStore"
             :default-item="{ name: '', description: '', artUrl: '', index: 0 }">
             <template #fields="{ item, update }">
@@ -95,7 +114,9 @@
                 </div>
             </template>
         </AdminListManager>
+        </template>
 
+        <template #Biomes>
         <AdminListManager title="Biomes" item-name="Biome" :store="biomesStore"
             :default-item="{ name: '', description: '', artUrl: '', tags: [], index: 0 }">
             <template #fields="{ item, update }">
@@ -111,7 +132,9 @@
                 </div>
             </template>
         </AdminListManager>
+        </template>
 
+        <template #AbilitySchools>
         <AdminListManager title="Ability Schools" item-name="School" :store="abilitySchoolsStore"
             :group-by-store="mestriereGroupStore" group-by-key="sourceId"
             :default-item="{ name: '', description: '', color: '', sourceId: null, index: 0 }">
@@ -122,7 +145,9 @@
                     title="Badge color" />
             </template>
         </AdminListManager>
+        </template>
 
+        <template #Keeping>
         <AdminListManager title="Keeping" item-name="Keeping" :store="keepingStore"
             :default-item="{ name: '', description: '', cost: 0, imageUrl: '', gratuiti: '', isEquipmentOnly: false, index: 0 }">
             <template #fields="{ item, update }">
@@ -146,7 +171,9 @@
                 </div>
             </template>
         </AdminListManager>
+        </template>
 
+        <template #ArtPlaceholders>
         <AdminListManager title="Art Placeholders" item-name="Placeholder" :store="artPlaceholdersStore"
             :delete-confirm-message="() => 'Delete this placeholder image?'" :default-item="{ url: '', index: 0 }">
             <template #fields="{ item, update }">
@@ -156,7 +183,9 @@
                 </div>
             </template>
         </AdminListManager>
+        </template>
 
+        <template #BeastItemThemes>
         <AdminListManager title="Beast Item Themes" item-name="Beast Item Theme" :store="beastItemThemesStore"
             :default-item="{ name: '', cardBackgroundImage: '', index: 0 }">
             <template #fields="{ item, update }">
@@ -171,12 +200,16 @@
                 </div>
             </template>
         </AdminListManager>
+        </template>
 
-        <AdminReportingPanel />
-    </div>
+        <template #Reporting><AdminReportingPanel /></template>
+    </AdminToolsLayout>
 </template>
 
 <script setup>
+import AdminToolsLayout from '@/components/features/admin/AdminToolsLayout.vue'
+import CollapsibleAdminSection from '@/components/features/admin/CollapsibleAdminSection.vue'
+import DataViewer from '@/components/features/admin/DataViewer.vue'
 import AdminListManager from '@/components/features/admin/AdminListManager.vue'
 import AdminCleanupPanel from '@/components/features/admin/AdminCleanupPanel.vue'
 import AdminReportingPanel from '@/components/features/admin/AdminReportingPanel.vue'
@@ -198,6 +231,13 @@ import { useKeepingStore } from '@/stores/keepingStore'
 import { useArtPlaceholdersStore } from '@/stores/artPlaceholdersStore'
 import { computed } from 'vue'
 import BiomeTagsCyclePicker from '@/components/ui/biome/BiomeTagsCyclePicker.vue'
+
+const toolNames = [
+    'Ability Schools', 'Art Placeholders', 'Beast Item Themes', 'Beast Types', 'Biomes',
+    'Data Cleanup', 'Data Sync', 'Data Viewer', 'Engagement Successes', 'Equipment Grades',
+    'Equipment Ranges', 'Equipment Subtypes', 'Equipment Types', 'Expansions', 'Keeping',
+    'Personal Settings', 'Reporting', 'Skill Check Successes', 'User Management'
+]
 
 const expansionsStore = useExpansionsStore()
 const equipmentTypesStore = useEquipmentTypesStore()
@@ -223,15 +263,6 @@ const mestriereGroupStore = computed(() => ({
 </script>
 
 <style scoped>
-.admin-page {
-    min-width: 700px;
-    max-width: 700px;
-    margin: var(--space-xl);
-    padding: var(--space-xl);
-    background: var(--color-bg-secondary);
-    border-radius: var(--radius-10);
-}
-
 .expansion-admin-fields {
     display: flex;
     flex-direction: column;
@@ -361,5 +392,12 @@ const mestriereGroupStore = computed(() => ({
     display: flex;
     align-items: center;
     gap: var(--space-sm);
+}
+
+@media (max-width: 899px) {
+    .expansion-top-row, .keeping-top-row, .beast-type-top-row, .biome-art-row {
+        flex-wrap: wrap;
+    }
+    .biome-art-preview { max-width: 100%; }
 }
 </style>

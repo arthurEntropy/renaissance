@@ -1,0 +1,23 @@
+{
+  "id": "c64ee107-1ac1-496d-b1d3-4ba2ae458d75",
+  "isDeleted": false,
+  "createdAt": "2026-11-23T19:14:55.408Z",
+  "lastModified": "2026-11-29T17:47:42.365Z",
+  "name": "Whirlwind",
+  "artUrl": null,
+  "description": "<p>Roll Strength vs Dexterity against each adjacent creature. On each win, the creature is knocked prone and pushed 10 ft away from you.</p>",
+  "successes": "<p>✨: On each win, the creature is pushed 10 additional feet.</p><p>🌞: On each win, the creature takes 2d6 damage. On each loss, the creature is knocked prone.</p>",
+  "improvements": [],
+  "source": "846dfa85-03d9-45c9-8cf8-90d96f9f7e6e",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": 1,
+  "xpCost": 10,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

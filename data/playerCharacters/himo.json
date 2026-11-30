@@ -2,7 +2,7 @@
   "id": "54f77e58-eca4-4e28-ac76-6d55493470cc",
   "isDeleted": false,
   "createdAt": "2026-08-17T14:48:57.453Z",
-  "lastModified": "2026-11-12T00:41:22.577Z",
+  "lastModified": "2026-11-23T20:23:01.252Z",
   "characterType": "playerCharacter",
   "name": "Himo",
   "featuredArtUrls": [
@@ -139,7 +139,7 @@
     }
   ],
   "endurance": {
-    "current": 1,
+    "current": 0,
     "base": 10
   },
   "hope": {
@@ -309,19 +309,21 @@
   },
   "rollStats": {
     "skillChecks": {
-      "attempts": 27,
-      "successes": 27,
-      "totalSum": 357,
+      "attempts": 30,
+      "successes": 30,
+      "totalSum": 385,
       "bestTotal": 27,
       "hardestSuccess": null,
       "bySkill": {
-        "Dexterity": 23,
+        "Dexterity": 24,
         "Craft": 2,
-        "Stealth": 2
+        "Stealth": 2,
+        "Awareness": 1,
+        "Fortitude": 1
       },
       "solCount": 1,
       "morteCount": 1,
-      "successCount": 13
+      "successCount": 14
     },
     "contests": {
       "engagement": {
@@ -335,9 +337,9 @@
         "draws": 0
       }
     },
-    "xpEarned": 54,
+    "xpEarned": 85,
     "xpSpent": 0,
-    "treasureEarned": 77,
+    "treasureEarned": 105,
     "treasureSpent": 208
   },
   "biomeTags": [
@@ -400,7 +402,7 @@
   "weight": 179,
   "keeping": "4d5e6f7a-8b9c-4d0e-1f2a-3b4c5d6e7f8a",
   "treasure": 4,
-  "xp": 1,
+  "xp": 9,
   "description": "",
-  "updatedAt": "2026-11-12T00:41:22.577Z"
+  "updatedAt": "2026-11-23T20:23:01.252Z"
 }

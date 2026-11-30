@@ -1,0 +1,23 @@
+{
+  "id": "827fe553-cc72-4dd2-bdde-adfcf8498b9e",
+  "isDeleted": false,
+  "createdAt": "2026-11-30T13:09:00.343Z",
+  "lastModified": "2026-11-30T13:10:54.701Z",
+  "name": "Bellow",
+  "artUrl": null,
+  "description": "<p>Roll Awe vs Fortitude against each creature within short range. On each win, the creature checks a Condition.</p>",
+  "successes": "<p>✨: On each win, the creature's Fortitude rolls are ill-favored for the next minute.</p><p>🌞: On each win, the creature checks an additional Condition. On each loss, the creature checks a Condition.</p>",
+  "improvements": [],
+  "source": "4064763c-377d-46f8-bc9a-74e1e621e875",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": 2,
+  "xpCost": 25,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

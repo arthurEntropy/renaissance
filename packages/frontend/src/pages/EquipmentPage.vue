@@ -756,6 +756,7 @@ const createEquipment = async () => {
     // Apply currently selected singular filters to new equipment defaults.
     const { sourceIds, typeIds, subtypeIds, gradeIds } = parsedTagFilters.value
     const initialData = {}
+    if (beastEquipmentOnly.value) initialData.isBeastEquipment = true
 
     if (sourceIds.length === 1) {
         initialData.source = sourceIds[0]

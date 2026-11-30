@@ -2,7 +2,7 @@
   "id": "b9bdb136-cfc4-4180-bec9-a0a7db624366",
   "isDeleted": false,
   "createdAt": "2026-11-16T21:39:31.111Z",
-  "lastModified": "2026-11-16T21:40:08.663Z",
+  "lastModified": "2026-11-29T20:36:39.095Z",
   "characterType": "beast",
   "name": "Myconoid",
   "featuredArtUrls": [
@@ -271,7 +271,8 @@
   "biomeTagsInhibit": [],
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-00000000000d",
-    "b7e57001-0000-4000-a000-00000000000a"
+    "b7e57001-0000-4000-a000-00000000000a",
+    "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-11-16T21:40:08.663Z"
+  "updatedAt": "2026-11-29T20:36:39.095Z"
 }

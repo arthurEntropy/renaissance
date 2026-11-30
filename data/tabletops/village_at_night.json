@@ -1,0 +1,2046 @@
+{
+  "id": "a4418e38-7e01-4947-8efd-c25cd7a7b02c",
+  "isDeleted": false,
+  "createdAt": "2026-11-30T15:20:30.791Z",
+  "lastModified": "2026-11-30T21:32:19.942Z",
+  "campaignId": "f6d702d9-5f46-4ca5-b5c1-f6aca2fca9cd",
+  "name": "Village at Night",
+  "backgroundImage": {
+    "url": "https://cdn.midjourney.com/6e7faeb4-c1f1-4842-811a-d0226b69de27/0_1_2048_N.webp",
+    "naturalWidth": 1456,
+    "naturalHeight": 816,
+    "reflectionEnabled": true,
+    "reflectionExtent": 10
+  },
+  "items": [
+    {
+      "id": "f74437a5-bc2f-44f5-b52f-d109474a729b",
+      "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "isBeast": false,
+      "isNpc": false,
+      "name": "Banyu",
+      "portraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "size": 1,
+      "x": 1240,
+      "y": 440,
+      "zIndex": 98
+    },
+    {
+      "id": "f53c55a5-4def-41d3-8539-c61298bb6e8d",
+      "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+      "isBeast": false,
+      "isNpc": false,
+      "name": "Kemetra",
+      "portraitUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
+      "size": 1,
+      "x": 1200,
+      "y": 480,
+      "zIndex": 103
+    },
+    {
+      "id": "d1c89b40-1017-43b5-9784-01279a16eedc",
+      "characterId": "68983bda-9934-4315-9378-f654a9ec00eb",
+      "isBeast": false,
+      "isNpc": false,
+      "name": "Yrsa",
+      "portraitUrl": "https://cdn.midjourney.com/288f124b-86d2-4da9-ac21-16f1a8745363/0_3_640_N.webp",
+      "size": 1,
+      "x": 1320,
+      "y": 400,
+      "zIndex": 81
+    },
+    {
+      "id": "b9677e96-0f21-423c-ac85-d1fb61d351f6",
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "size": 2,
+      "x": 1040,
+      "y": 560,
+      "zIndex": 113
+    },
+    {
+      "id": "830c5348-ebe8-4914-9854-b19be74d2186",
+      "characterId": "87517a72-aab5-48ca-b177-c575bc2c5076",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Arqminid 🅕",
+      "portraitUrl": "https://cdn.midjourney.com/07a48877-e173-4687-9eab-62c4d03da15f/0_0.png",
+      "size": 1,
+      "x": 1120,
+      "y": 600,
+      "zIndex": 114
+    },
+    {
+      "id": "b3adbecb-89a9-47af-b309-980db649fdbd",
+      "characterId": "28eede66-1857-41d3-9dbc-eb4b6c621f76",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Fox 🅩",
+      "portraitUrl": "https://cdn.midjourney.com/42110070-a6fb-44f9-a33a-d7b30daf26bc/0_0.png",
+      "size": 0.5,
+      "x": 1200,
+      "y": 600,
+      "zIndex": 128
+    },
+    {
+      "id": "546a05cb-cfef-48c4-b0fa-bc193e0e688a",
+      "characterId": "293f1096-7cc5-45ac-86a8-40b8db985bdf",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Cat 🅦",
+      "portraitUrl": "https://cdn.midjourney.com/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/0_3.png",
+      "size": 0.5,
+      "x": 1200,
+      "y": 600,
+      "zIndex": 141
+    },
+    {
+      "id": "3268633c-d3f1-4382-b18a-f8c529439d42",
+      "characterId": "6f5c4601-9ccf-477c-a569-0e6c80dcde71",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Fox 🅚",
+      "portraitUrl": "https://cdn.midjourney.com/42110070-a6fb-44f9-a33a-d7b30daf26bc/0_0.png",
+      "size": 0.5,
+      "x": 1200,
+      "y": 600,
+      "zIndex": 132
+    },
+    {
+      "id": "d4ebc3a0-da06-47e1-8212-72908617206c",
+      "characterId": "b549b558-61c4-468e-b221-626a03ee3cb1",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Fox 🅥",
+      "portraitUrl": "https://cdn.midjourney.com/42110070-a6fb-44f9-a33a-d7b30daf26bc/0_0.png",
+      "size": 0.5,
+      "x": 1200,
+      "y": 600,
+      "zIndex": 133
+    },
+    {
+      "id": "d8824f02-973b-4970-a869-5ba49780ded8",
+      "characterId": "b276be1c-5657-4a11-81fc-1039aea0d5e5",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Fox 🅦",
+      "portraitUrl": "https://cdn.midjourney.com/42110070-a6fb-44f9-a33a-d7b30daf26bc/0_0.png",
+      "size": 0.5,
+      "x": 1200,
+      "y": 600,
+      "zIndex": 136
+    }
+  ],
+  "transform": {
+    "scale": 0.5402688845019735,
+    "x": 57.207326960062346,
+    "y": 214.99308476484322
+  },
+  "gridSize": 40,
+  "gridColor": "#ffffff",
+  "gridOpacity": 0.06,
+  "mapScale": 2.1,
+  "showPaths": true,
+  "radiusAreas": [],
+  "rollLog": [
+    {
+      "id": "330900b7-2ce7-4a44-afa8-5d46cf00222d_1796052708156_f1o6",
+      "timestamp": 1796052708156,
+      "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "characterName": "Banyu",
+      "portraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "initiative",
+      "skillName": "Initiative",
+      "total": 6,
+      "diceTotal": 3,
+      "modifier": 3,
+      "modifierLabel": "WITS",
+      "success": null,
+      "difficulty": null,
+      "footer": null,
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-3"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "090a8ea1-a54b-46bd-b026-1e9fd0a04563_1796052708157_jsab",
+      "timestamp": 1796052708157,
+      "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+      "characterName": "Kemetra",
+      "portraitUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "initiative",
+      "skillName": "Initiative",
+      "total": 4,
+      "diceTotal": 2,
+      "modifier": 2,
+      "modifierLabel": "WITS",
+      "success": null,
+      "difficulty": null,
+      "footer": null,
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 2,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-2"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "68983bda-9934-4315-9378-f654a9ec00eb_1796052708157_u4en",
+      "timestamp": 1796052708157,
+      "characterId": "68983bda-9934-4315-9378-f654a9ec00eb",
+      "characterName": "Yrsa",
+      "portraitUrl": "https://cdn.midjourney.com/288f124b-86d2-4da9-ac21-16f1a8745363/0_3_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "initiative",
+      "skillName": "Initiative",
+      "total": 3,
+      "diceTotal": 2,
+      "modifier": 1,
+      "modifierLabel": "WITS",
+      "success": null,
+      "difficulty": null,
+      "footer": null,
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 2,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-2"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b_1796052709321_45q1",
+      "timestamp": 1796052709321,
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "characterName": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "isNpc": false,
+      "isBeast": true,
+      "type": "initiative",
+      "skillName": "Initiative",
+      "total": 13,
+      "diceTotal": 10,
+      "modifier": 3,
+      "modifierLabel": "WITS",
+      "success": null,
+      "difficulty": null,
+      "footer": null,
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 10,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-10"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "330900b7-2ce7-4a44-afa8-5d46cf00222d_1796052810912_29hq",
+      "timestamp": 1796052810912,
+      "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "characterName": "Banyu",
+      "portraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "skill_check",
+      "skillName": "Courtesy",
+      "total": 17,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 12,
+          "emoji": "🌞",
+          "isDropped": false,
+          "rolledMaxValue": true,
+          "cssClass": "df-d12-12"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-5"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b_1796052816030_hkqu",
+      "timestamp": 1796052816030,
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "characterName": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "isNpc": false,
+      "isBeast": true,
+      "type": "skill_check",
+      "skillName": "Courtesy",
+      "total": 7,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 7,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-7"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "330900b7-2ce7-4a44-afa8-5d46cf00222d_1796052855121_bi5c",
+      "timestamp": 1796052855121,
+      "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "characterName": "Banyu",
+      "portraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "chat_link",
+      "skillName": null,
+      "total": null,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": null,
+      "difficulty": null,
+      "footer": null,
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Good Form",
+      "diceResults": [],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "330900b7-2ce7-4a44-afa8-5d46cf00222d_1796052927540_2c0s",
+      "timestamp": 1796052927540,
+      "type": "engagement",
+      "combined": true,
+      "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "characterName": "Banyu",
+      "portraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "result": "win",
+      "userWins": 3,
+      "opponentWins": 1,
+      "diceResults": [
+        {
+          "dieSize": 4,
+          "dieRollValue": 2,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d4-2"
+        },
+        {
+          "dieSize": 4,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d4-3"
+        },
+        {
+          "dieSize": 4,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d4-3"
+        },
+        {
+          "dieSize": 8,
+          "dieRollValue": 6,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-6"
+        }
+      ],
+      "opponentCharacterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "opponentName": "Caraclaw 🅢",
+      "opponentPortraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "opponentIsNpc": false,
+      "opponentIsBeast": true,
+      "opponentResult": "loss",
+      "opponentDiceResults": [
+        {
+          "dieSize": 8,
+          "dieRollValue": 8,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": true,
+          "cssClass": "df-d8-8"
+        },
+        {
+          "dieSize": 8,
+          "dieRollValue": 1,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-1"
+        }
+      ]
+    },
+    {
+      "id": "330900b7-2ce7-4a44-afa8-5d46cf00222d_1796052955864_lq5i",
+      "timestamp": 1796052955864,
+      "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "characterName": "Banyu",
+      "portraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "skill_check",
+      "skillName": "Dexterity",
+      "total": 14,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "",
+      "favoredStatus": "favored",
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Rapier",
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 4,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-4"
+        },
+        {
+          "dieSize": 12,
+          "dieRollValue": 0,
+          "emoji": null,
+          "isDropped": true,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-3"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-5"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-5"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "330900b7-2ce7-4a44-afa8-5d46cf00222d_1796052966555_8yjc",
+      "timestamp": 1796052966555,
+      "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "characterName": "Banyu",
+      "portraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "damage",
+      "skillName": "Rapier",
+      "total": 8,
+      "diceTotal": 6,
+      "modifier": 2,
+      "modifierLabel": "BODY",
+      "success": null,
+      "difficulty": null,
+      "footer": "+ BODY",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Rapier",
+      "diceResults": [
+        {
+          "dieSize": 8,
+          "dieRollValue": 6,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-6"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "68983bda-9934-4315-9378-f654a9ec00eb_1796053139369_g9zi",
+      "timestamp": 1796053139369,
+      "characterId": "68983bda-9934-4315-9378-f654a9ec00eb",
+      "characterName": "Yrsa",
+      "portraitUrl": "https://cdn.midjourney.com/288f124b-86d2-4da9-ac21-16f1a8745363/0_3_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "skill_check",
+      "skillName": "Spirit",
+      "total": 12,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Enfeeblement",
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 11,
+          "emoji": "💀",
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-11"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 6,
+          "emoji": "✨",
+          "isDropped": false,
+          "rolledMaxValue": true,
+          "cssClass": "df-d6-6"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 6,
+          "emoji": "✨",
+          "isDropped": false,
+          "rolledMaxValue": true,
+          "cssClass": "df-d6-6"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b_1796053146038_72xa",
+      "timestamp": 1796053146038,
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "characterName": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "isNpc": false,
+      "isBeast": true,
+      "type": "skill_check",
+      "skillName": "Spirit",
+      "total": 5,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "Troubled",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-5"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "330900b7-2ce7-4a44-afa8-5d46cf00222d_1796053504118_1i7d",
+      "timestamp": 1796053504118,
+      "type": "engagement",
+      "combined": true,
+      "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "characterName": "Banyu",
+      "portraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "result": "draw",
+      "userWins": 1,
+      "opponentWins": 1,
+      "diceResults": [
+        {
+          "dieSize": 4,
+          "dieRollValue": 2,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d4-2"
+        },
+        {
+          "dieSize": 4,
+          "dieRollValue": 4,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": true,
+          "cssClass": "df-d4-4"
+        },
+        {
+          "dieSize": 4,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d4-3"
+        }
+      ],
+      "opponentCharacterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "opponentName": "Caraclaw 🅢",
+      "opponentPortraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "opponentIsNpc": false,
+      "opponentIsBeast": true,
+      "opponentResult": "draw",
+      "opponentDiceResults": [
+        {
+          "dieSize": 8,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-3"
+        },
+        {
+          "dieSize": 8,
+          "dieRollValue": 6,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-6"
+        },
+        {
+          "dieSize": 10,
+          "dieRollValue": 8,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d10-8"
+        }
+      ]
+    },
+    {
+      "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b_1796053522073_5rkq",
+      "timestamp": 1796053522073,
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "characterName": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "isNpc": false,
+      "isBeast": true,
+      "type": "skill_check",
+      "skillName": "Strength",
+      "total": 13,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "Troubled",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Claws",
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 11,
+          "emoji": "💀",
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-11"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-5"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 4,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-4"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 4,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-4"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b_1796053530090_9kl5",
+      "timestamp": 1796053530090,
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "characterName": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "isNpc": false,
+      "isBeast": true,
+      "type": "damage",
+      "skillName": "Claws",
+      "total": 14,
+      "diceTotal": 7,
+      "modifier": 7,
+      "modifierLabel": "BODY",
+      "success": null,
+      "difficulty": null,
+      "footer": "+ BODY",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Claws",
+      "diceResults": [
+        {
+          "dieSize": 8,
+          "dieRollValue": 7,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-7"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b_1796053551458_65r6",
+      "timestamp": 1796053551458,
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "characterName": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "isNpc": false,
+      "isBeast": true,
+      "type": "skill_check",
+      "skillName": "Strength",
+      "total": 5,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "Troubled",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Claws",
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 11,
+          "emoji": "💀",
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-11"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 2,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-2"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 2,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-2"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 1,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-1"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "68983bda-9934-4315-9378-f654a9ec00eb_1796053590076_hbiv",
+      "timestamp": 1796053590076,
+      "characterId": "68983bda-9934-4315-9378-f654a9ec00eb",
+      "characterName": "Yrsa",
+      "portraitUrl": "https://cdn.midjourney.com/288f124b-86d2-4da9-ac21-16f1a8745363/0_3_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "chat_link",
+      "skillName": null,
+      "total": null,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": null,
+      "difficulty": null,
+      "footer": null,
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Retributive Curses",
+      "diceResults": [],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "330900b7-2ce7-4a44-afa8-5d46cf00222d_1796053638542_3hup",
+      "timestamp": 1796053638542,
+      "type": "engagement",
+      "combined": true,
+      "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "characterName": "Banyu",
+      "portraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "result": "win",
+      "userWins": 3,
+      "opponentWins": 0,
+      "diceResults": [
+        {
+          "dieSize": 4,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d4-3"
+        },
+        {
+          "dieSize": 4,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d4-3"
+        },
+        {
+          "dieSize": 8,
+          "dieRollValue": 4,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-4"
+        }
+      ],
+      "opponentCharacterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "opponentName": "Caraclaw 🅢",
+      "opponentPortraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "opponentIsNpc": false,
+      "opponentIsBeast": true,
+      "opponentResult": "loss",
+      "opponentDiceResults": []
+    },
+    {
+      "id": "330900b7-2ce7-4a44-afa8-5d46cf00222d_1796053671667_lox5",
+      "timestamp": 1796053671667,
+      "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "characterName": "Banyu",
+      "portraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "skill_check",
+      "skillName": "Dexterity",
+      "total": 15,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Rapier",
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 10,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-10"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 4,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-4"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 1,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-1"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "330900b7-2ce7-4a44-afa8-5d46cf00222d_1796053678132_l4mg",
+      "timestamp": 1796053678132,
+      "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "characterName": "Banyu",
+      "portraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "damage",
+      "skillName": "Rapier",
+      "total": 3,
+      "diceTotal": 1,
+      "modifier": 2,
+      "modifierLabel": "BODY",
+      "success": null,
+      "difficulty": null,
+      "footer": "+ BODY",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Rapier",
+      "diceResults": [
+        {
+          "dieSize": 8,
+          "dieRollValue": 1,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-1"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "090a8ea1-a54b-46bd-b026-1e9fd0a04563_1796053740440_kxaj",
+      "timestamp": 1796053740440,
+      "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+      "characterName": "Kemetra",
+      "portraitUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "skill_check",
+      "skillName": "Spirit",
+      "total": 21,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "Insecure, Troubled",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 6,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-6"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 6,
+          "emoji": "✨",
+          "isDropped": false,
+          "rolledMaxValue": true,
+          "cssClass": "df-d6-6"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 6,
+          "emoji": "✨",
+          "isDropped": false,
+          "rolledMaxValue": true,
+          "cssClass": "df-d6-6"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 2,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-2"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 1,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-1"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b_1796053749237_d800",
+      "timestamp": 1796053749237,
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "characterName": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "isNpc": false,
+      "isBeast": true,
+      "type": "skill_check",
+      "skillName": "Dexterity",
+      "total": 5,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "Troubled",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-5"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "090a8ea1-a54b-46bd-b026-1e9fd0a04563_1796053813154_ks7n",
+      "timestamp": 1796053813154,
+      "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+      "characterName": "Kemetra",
+      "portraitUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "damage",
+      "skillName": "1d8 damage",
+      "total": 5,
+      "diceTotal": 5,
+      "modifier": 0,
+      "modifierLabel": "BODY",
+      "success": null,
+      "difficulty": null,
+      "footer": "+ BODY",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Description",
+      "diceResults": [
+        {
+          "dieSize": 8,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-5"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "090a8ea1-a54b-46bd-b026-1e9fd0a04563_1796053831492_qx3y",
+      "timestamp": 1796053831492,
+      "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+      "characterName": "Kemetra",
+      "portraitUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "chat_link",
+      "skillName": null,
+      "total": null,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": null,
+      "difficulty": null,
+      "footer": null,
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Shockwave",
+      "diceResults": [],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "090a8ea1-a54b-46bd-b026-1e9fd0a04563_1796053840575_n5la",
+      "timestamp": 1796053840575,
+      "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+      "characterName": "Kemetra",
+      "portraitUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "damage",
+      "skillName": "1d8 damage",
+      "total": 8,
+      "diceTotal": 8,
+      "modifier": 0,
+      "modifierLabel": "BODY",
+      "success": null,
+      "difficulty": null,
+      "footer": "+BODY",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Description",
+      "diceResults": [
+        {
+          "dieSize": 8,
+          "dieRollValue": 8,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": true,
+          "cssClass": "df-d8-8"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "330900b7-2ce7-4a44-afa8-5d46cf00222d_1796053984288_m939",
+      "timestamp": 1796053984288,
+      "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "characterName": "Banyu",
+      "portraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "skill_check",
+      "skillName": "Dexterity",
+      "total": 15,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Pistol",
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 9,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-9"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-5"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 1,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-1"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "330900b7-2ce7-4a44-afa8-5d46cf00222d_1796053999759_r73k",
+      "timestamp": 1796053999759,
+      "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "characterName": "Banyu",
+      "portraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "damage",
+      "skillName": "Pistol",
+      "total": 5,
+      "diceTotal": 3,
+      "modifier": 2,
+      "modifierLabel": "BODY",
+      "success": null,
+      "difficulty": null,
+      "footer": "+ BODY",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Pistol",
+      "diceResults": [
+        {
+          "dieSize": 6,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-3"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b_1796054041393_k9r7",
+      "timestamp": 1796054041393,
+      "type": "engagement",
+      "combined": true,
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "characterName": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "isNpc": false,
+      "isBeast": true,
+      "result": "loss",
+      "userWins": 0,
+      "opponentWins": 3,
+      "diceResults": [
+        {
+          "dieSize": 8,
+          "dieRollValue": 2,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-2"
+        },
+        {
+          "dieSize": 8,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-3"
+        },
+        {
+          "dieSize": 10,
+          "dieRollValue": 9,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d10-9"
+        }
+      ],
+      "opponentCharacterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+      "opponentName": "Banyu",
+      "opponentPortraitUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+      "opponentIsNpc": false,
+      "opponentIsBeast": false,
+      "opponentResult": "win",
+      "opponentDiceResults": [
+        {
+          "dieSize": 4,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d4-3"
+        },
+        {
+          "dieSize": 4,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d4-3"
+        },
+        {
+          "dieSize": 4,
+          "dieRollValue": 4,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": true,
+          "cssClass": "df-d4-4"
+        },
+        {
+          "dieSize": 4,
+          "dieRollValue": 2,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d4-2"
+        }
+      ]
+    },
+    {
+      "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b_1796054069137_lo75",
+      "timestamp": 1796054069137,
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "characterName": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "isNpc": false,
+      "isBeast": true,
+      "type": "skill_check",
+      "skillName": "Strength",
+      "total": 18,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "Troubled",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 8,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-8"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-5"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 4,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-4"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 1,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-1"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b_1796054090557_x7bm",
+      "timestamp": 1796054090557,
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "characterName": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "isNpc": false,
+      "isBeast": true,
+      "type": "skill_check",
+      "skillName": "Strength",
+      "total": 17,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "Troubled",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Claws",
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 4,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-4"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-5"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-5"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-3"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "68983bda-9934-4315-9378-f654a9ec00eb_1796054119506_xsuo",
+      "timestamp": 1796054119506,
+      "characterId": "68983bda-9934-4315-9378-f654a9ec00eb",
+      "characterName": "Yrsa",
+      "portraitUrl": "https://cdn.midjourney.com/288f124b-86d2-4da9-ac21-16f1a8745363/0_3_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "custom_roll",
+      "skillName": "Custom Roll",
+      "total": 8,
+      "diceTotal": 6,
+      "modifier": 2,
+      "modifierLabel": null,
+      "success": null,
+      "difficulty": null,
+      "footer": "",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 8,
+          "dieRollValue": 6,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-6"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b_1796054129371_kkyc",
+      "timestamp": 1796054129371,
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "characterName": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "isNpc": false,
+      "isBeast": true,
+      "type": "skill_check",
+      "skillName": "Strength",
+      "total": 16,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "Troubled",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Claws",
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 4,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-4"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 6,
+          "emoji": "✨",
+          "isDropped": false,
+          "rolledMaxValue": true,
+          "cssClass": "df-d6-6"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-5"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 1,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-1"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b_1796054136136_amrx",
+      "timestamp": 1796054136136,
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "characterName": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "isNpc": false,
+      "isBeast": true,
+      "type": "damage",
+      "skillName": "Claws",
+      "total": 11,
+      "diceTotal": 4,
+      "modifier": 7,
+      "modifierLabel": "BODY",
+      "success": null,
+      "difficulty": null,
+      "footer": "+ BODY",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Claws",
+      "diceResults": [
+        {
+          "dieSize": 8,
+          "dieRollValue": 4,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-4"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "090a8ea1-a54b-46bd-b026-1e9fd0a04563_1796054218738_bwoy",
+      "timestamp": 1796054218738,
+      "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+      "characterName": "Kemetra",
+      "portraitUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "chat_link",
+      "skillName": null,
+      "total": null,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": null,
+      "difficulty": null,
+      "footer": null,
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Shocking Grasp",
+      "diceResults": [],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "090a8ea1-a54b-46bd-b026-1e9fd0a04563_1796054223108_fjkh",
+      "timestamp": 1796054223108,
+      "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+      "characterName": "Kemetra",
+      "portraitUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "skill_check",
+      "skillName": "Spirit",
+      "total": 25,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "Guilty, Troubled",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Shocking Grasp",
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 8,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-8"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 6,
+          "emoji": "✨",
+          "isDropped": false,
+          "rolledMaxValue": true,
+          "cssClass": "df-d6-6"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-5"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 4,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-4"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 2,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-2"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b_1796054228001_qwss",
+      "timestamp": 1796054228001,
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "characterName": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "isNpc": false,
+      "isBeast": true,
+      "type": "skill_check",
+      "skillName": "Dexterity",
+      "total": 6,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "Troubled",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 6,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-6"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "090a8ea1-a54b-46bd-b026-1e9fd0a04563_1796054242602_waat",
+      "timestamp": 1796054242602,
+      "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+      "characterName": "Kemetra",
+      "portraitUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "damage",
+      "skillName": "1d8+HEART damage",
+      "total": 8,
+      "diceTotal": 4,
+      "modifier": 4,
+      "modifierLabel": "BODY",
+      "success": null,
+      "difficulty": null,
+      "footer": "+ BODY",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": "Shocking Grasp",
+      "diceResults": [
+        {
+          "dieSize": 8,
+          "dieRollValue": 4,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d8-4"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "090a8ea1-a54b-46bd-b026-1e9fd0a04563_1796065076908_m1lq",
+      "timestamp": 1796065076908,
+      "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+      "characterName": "Kemetra",
+      "portraitUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "skill_check",
+      "skillName": "Spirit",
+      "total": 26,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "Guilty, Troubled",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 10,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-10"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 6,
+          "emoji": "✨",
+          "isDropped": false,
+          "rolledMaxValue": true,
+          "cssClass": "df-d6-6"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-5"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-3"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 2,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-2"
+        }
+      ],
+      "wasTokenVisible": true
+    }
+  ],
+  "combatGroups": [
+    {
+      "id": "group-1796052414200-fowxqh",
+      "name": "Group 1",
+      "combatants": []
+    },
+    {
+      "id": "group-1796052321938-tz78kx",
+      "name": "Our Heroes",
+      "combatants": []
+    },
+    {
+      "id": "group-1796052390277-t33lm6",
+      "name": "Raiders",
+      "combatants": []
+    },
+    {
+      "id": "group-1796052427491-azhzin",
+      "name": "Baddies",
+      "combatants": [
+        {
+          "id": "beast:391f6a48-9c9b-47fd-a32f-eda29acf677b",
+          "type": "beast",
+          "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b"
+        },
+        {
+          "id": "beast:87517a72-aab5-48ca-b177-c575bc2c5076",
+          "type": "beast",
+          "characterId": "87517a72-aab5-48ca-b177-c575bc2c5076"
+        },
+        {
+          "id": "beast:28eede66-1857-41d3-9dbc-eb4b6c621f76",
+          "type": "beast",
+          "characterId": "28eede66-1857-41d3-9dbc-eb4b6c621f76"
+        },
+        {
+          "id": "beast:293f1096-7cc5-45ac-86a8-40b8db985bdf",
+          "type": "beast",
+          "characterId": "293f1096-7cc5-45ac-86a8-40b8db985bdf"
+        },
+        {
+          "id": "beast:6f5c4601-9ccf-477c-a569-0e6c80dcde71",
+          "type": "beast",
+          "characterId": "6f5c4601-9ccf-477c-a569-0e6c80dcde71"
+        },
+        {
+          "id": "beast:b549b558-61c4-468e-b221-626a03ee3cb1",
+          "type": "beast",
+          "characterId": "b549b558-61c4-468e-b221-626a03ee3cb1"
+        },
+        {
+          "id": "beast:b276be1c-5657-4a11-81fc-1039aea0d5e5",
+          "type": "beast",
+          "characterId": "b276be1c-5657-4a11-81fc-1039aea0d5e5"
+        }
+      ],
+      "initiativeResults": {
+        "groupTotal": 13,
+        "members": [
+          {
+            "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+            "name": "Caraclaw 🅢",
+            "individualTotal": 13,
+            "diceRoll": 10,
+            "isSol": false,
+            "isMorte": false,
+            "isCaughtOffGuard": false,
+            "emoji": null,
+            "role": "only",
+            "success": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "group-1796052333704-6007i8",
+      "name": "Our Heroes",
+      "combatants": [
+        {
+          "id": "pc:330900b7-2ce7-4a44-afa8-5d46cf00222d",
+          "type": "pc",
+          "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d"
+        },
+        {
+          "id": "pc:090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+          "type": "pc",
+          "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563"
+        },
+        {
+          "id": "pc:68983bda-9934-4315-9378-f654a9ec00eb",
+          "type": "pc",
+          "characterId": "68983bda-9934-4315-9378-f654a9ec00eb"
+        }
+      ],
+      "initiativeResults": {
+        "groupTotal": 9,
+        "members": [
+          {
+            "characterId": "330900b7-2ce7-4a44-afa8-5d46cf00222d",
+            "name": "Banyu",
+            "individualTotal": 6,
+            "diceRoll": 3,
+            "isSol": false,
+            "isMorte": false,
+            "isCaughtOffGuard": false,
+            "emoji": null,
+            "role": "highest",
+            "success": true
+          },
+          {
+            "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+            "name": "Kemetra",
+            "individualTotal": 4,
+            "diceRoll": 2,
+            "isSol": false,
+            "isMorte": false,
+            "isCaughtOffGuard": false,
+            "emoji": null,
+            "role": "middle",
+            "success": true
+          },
+          {
+            "characterId": "68983bda-9934-4315-9378-f654a9ec00eb",
+            "name": "Yrsa",
+            "individualTotal": 3,
+            "diceRoll": 2,
+            "isSol": false,
+            "isMorte": false,
+            "isCaughtOffGuard": false,
+            "emoji": null,
+            "role": "lowest",
+            "success": true
+          }
+        ]
+      }
+    }
+  ],
+  "pixelsPerMile": 40,
+  "characterTokenSize": 40,
+  "cultureTokenSize": 60,
+  "cultureTokensLocked": false
+}

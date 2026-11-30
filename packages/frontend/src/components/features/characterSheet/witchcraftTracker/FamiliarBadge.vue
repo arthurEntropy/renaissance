@@ -55,7 +55,7 @@ const isCustomImage = computed(() => /^https?:\/\//i.test(artUrl.value ?? ''))
 
 async function handleRemove() {
     const { confirm } = useConfirm()
-    const confirmed = await confirm('Remove this familiar? The character copy will remain in your characters list.')
+    const confirmed = await confirm('Remove this familiar? This cannot be undone.')
     if (confirmed) emit('remove')
 }
 </script>

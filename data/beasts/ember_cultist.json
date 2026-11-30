@@ -2,7 +2,7 @@
   "id": "47cda637-fd5b-48ed-baf6-d97d375f62cd",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:33:04.148Z",
-  "lastModified": "2026-11-18T13:33:23.984Z",
+  "lastModified": "2026-11-30T13:04:22.341Z",
   "characterType": "beast",
   "name": "Ember Cultist",
   "featuredArtUrls": [
@@ -270,5 +270,5 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "beastTypeIds": [],
-  "updatedAt": "2026-11-18T13:33:23.984Z"
+  "updatedAt": "2026-11-30T13:04:22.341Z"
 }

@@ -1,0 +1,23 @@
+{
+  "id": "cf779da1-e78f-4e2f-ae39-55aa03fc6124",
+  "isDeleted": false,
+  "createdAt": "2026-11-29T18:20:25.243Z",
+  "lastModified": "2026-11-29T19:46:20.532Z",
+  "name": "Fortified",
+  "artUrl": null,
+  "description": "<p>Increase your base Endurance by 20.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "6012a723-b5b9-4b3f-abcb-7c8d268654ab",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": 40,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

@@ -1,0 +1,23 @@
+{
+  "id": "8608ce4f-c0cd-450b-999c-44bcc932aaf0",
+  "isDeleted": false,
+  "createdAt": "2026-11-24T14:20:24.286Z",
+  "lastModified": "2026-11-24T14:31:05.462Z",
+  "name": "Fire Aspect",
+  "artUrl": null,
+  "description": "<p>All damage that would be dealt to you by heat or fire is reduced to zero. Ignore any effects that would be imposed upon you by heat or fire.</p><p>Whenever you deal damage with an unarmed melee attack, your fiery aspect adds 1d4 damage.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "8ed6067c-6899-41b7-9bd0-a56d8b9d4b5f",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": 10,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

@@ -50,30 +50,24 @@
       </template>
       <template v-else>
         <!-- Challenge Badge (beasts only) -->
-        <FloatingActionButton v-if="authStore.isAdmin && canEdit" :variant="FAB_TYPES.REFRESH" class="challenge-refresh"
-          title="Calculate challenge" :disabled="calculatingChallenge" @click="refreshChallenge" />
         <div class="challenge-badge">
           <span class="challenge-label">CHALLENGE:</span>
-          <NumberInput :model-value="character.challenge || 0" :disabled="!canEdit"
-            @update:model-value="character.challenge = $event" :min="0" :step="1" :size="NUMBER_INPUT_SIZES.MEDIUM" />
+          <span class="challenge-value">{{ challengeScore }}</span>
         </div>
-        <span v-if="challengeError" class="challenge-error" role="alert">{{ challengeError }}</span>
       </template>
     </div>
   </CharacterSheetSection>
 </template>
 
 <script setup>
-import { computed, ref } from 'vue'
+import { computed, onMounted, watch } from 'vue'
 import keepingIcon from '@/assets/icons/keeping/keeping.png'
 import CharacterArt from './CharacterArt.vue'
 import CharacterPhysicalStats from './CharacterPhysicalStats.vue'
 import CharacterVitals from './CharacterVitals.vue'
 import CharacterSheetSection from '@/components/ui/containers/CharacterSheetSection.vue'
 import NumberInput from '@/components/ui/forms/NumberInput.vue'
-import FloatingActionButton from '@/components/ui/buttons/FloatingActionButton.vue'
 import { NUMBER_INPUT_SIZES } from '@/constants/numberInput'
-import { FAB_TYPES } from '@/constants/fab'
 import { useCharactersStore } from '@/stores/charactersStore'
 import { useKeepingStore } from '@/stores/keepingStore'
 import { useBeastTypesStore } from '@/stores/beastTypesStore'
@@ -115,8 +109,6 @@ const abilitiesStore = useAbilitiesStore()
 const equipmentTypesStore = useEquipmentTypesStore()
 const equipmentSubtypesStore = useEquipmentSubtypesStore()
 const conceptsStore = useConceptsStore()
-const calculatingChallenge = ref(false)
-const challengeError = ref('')
 
 const character = computed(() => props.characterOverride ?? charactersStore.selectedCharacter ?? { characterType: 'playerCharacter' })
 
@@ -138,36 +130,38 @@ const canEdit = computed(() => {
   return charactersStore.canEditSelectedCharacter
 })
 
-async function refreshChallenge() {
+const challengeScore = computed(() => {
   const target = character.value
-  calculatingChallenge.value = true
-  challengeError.value = ''
+  if (!isBeastCharacter.value) return target?.challenge || 0
   try {
-    await Promise.all([
-      equipmentStore.fetch(), abilitiesStore.fetch(), keepingStore.fetch(),
-      equipmentTypesStore.fetch(), equipmentSubtypesStore.fetch(), conceptsStore.fetch(),
-    ])
     const mestiere = target.mestiereId ? conceptsStore.getById(target.mestiereId) : null
-    if (target.mestiereId && !mestiere) throw new Error(`Mestiere not found: ${target.mestiereId}`)
-    const challenge = calculateBeastChallenge(target, equipmentStore.equipment, abilitiesStore.abilities, keepingStore.keeping, (item) => {
+    return calculateBeastChallenge(target, equipmentStore.equipment, abilitiesStore.abilities, keepingStore.keeping, (item) => {
       const type = item.type ? equipmentTypesStore.getById(item.type) : null
       const subtype = item.subtype ? equipmentSubtypesStore.getById(item.subtype) : null
-      if (item.type && !type) throw new Error(`Equipment type not found: ${item.type}`)
-      if (item.subtype && !subtype) throw new Error(`Equipment subtype not found: ${item.subtype}`)
       const trainingKey = getMartialTrainingKey({
         equipmentTypeId: item.type, equipmentTypeName: type?.name,
         equipmentSubtypeName: subtype?.name, armorTypeId: ARMOR_TYPE_ID,
       })
       return !characterLacksTraining({ character: target, trainingKey, equipmentGradeId: item.grade, mestiere })
     })
-    if (character.value === target && canEdit.value && authStore.isAdmin) target.challenge = challenge
-  } catch (error) {
-    console.error('Error calculating beast challenge:', error)
-    challengeError.value = `Unable to calculate challenge: ${error.message}`
-  } finally {
-    calculatingChallenge.value = false
+  } catch {
+    return target.challenge || 0
   }
-}
+})
+
+onMounted(() => {
+  Promise.all([
+    equipmentStore.fetch(), abilitiesStore.fetch(), keepingStore.fetch(),
+    equipmentTypesStore.fetch(), equipmentSubtypesStore.fetch(), conceptsStore.fetch(),
+  ]).catch(error => console.error('Error loading challenge data:', error))
+})
+
+// Persist the live score so other views reading character.challenge stay in sync
+watch(challengeScore, (score) => {
+  if (isBeastCharacter.value && canEdit.value && authStore.isAdmin && character.value.challenge !== score) {
+    character.value.challenge = score
+  }
+})
 
 const keepingImageUrl = computed(() => {
   if (!character.value?.keeping) return ''
@@ -313,22 +307,10 @@ const keepingBadgeStyle = computed(() => {
   z-index: var(--z-raised);
 }
 
-.challenge-refresh {
-  align-self: center;
-  margin-right: var(--space-xs);
-}
-
-.character-profile:hover :deep(.challenge-refresh),
-.character-profile:focus-within :deep(.challenge-refresh) {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-.challenge-error {
-  color: var(--color-danger);
-  font-size: var(--font-size-12);
-  align-self: flex-end;
-  margin-bottom: var(--space-xl);
+.challenge-value {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-14);
+  font-weight: var(--font-weight-bold);
 }
 
 .challenge-label {

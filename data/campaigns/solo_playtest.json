@@ -1,0 +1,41 @@
+{
+  "id": "f6d702d9-5f46-4ca5-b5c1-f6aca2fca9cd",
+  "isDeleted": false,
+  "createdAt": "2026-11-30T14:21:56.839Z",
+  "lastModified": "2026-11-30T15:24:41.522Z",
+  "slug": "solo-playtest",
+  "name": "Solo Playtest",
+  "description": "",
+  "coverImageUrl": "https://cdn.midjourney.com/e483f807-07b7-468e-a582-e03999d0ddbc/0_1.png",
+  "foundingGmUserId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
+  "members": [
+    {
+      "userId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
+      "role": "gm",
+      "status": "accepted",
+      "characterIds": [
+        "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+        "68983bda-9934-4315-9378-f654a9ec00eb",
+        "330900b7-2ce7-4a44-afa8-5d46cf00222d"
+      ]
+    }
+  ],
+  "includedConceptIds": [],
+  "shops": [],
+  "lobbyState": {
+    "inactiveNpcIds": [],
+    "hiddenNpcIds": [],
+    "inactivePlayerCharacterIds": []
+  },
+  "combatGroups": [],
+  "campaignQuestions": [],
+  "tabletopIds": [
+    "a4418e38-7e01-4947-8efd-c25cd7a7b02c",
+    "a1b10ebd-b910-4160-bbbe-ad3c1f1c68fd",
+    "8fa76e2c-ff5b-4356-b29b-a01bffb7c496",
+    "42741fe3-7f5b-4ede-832c-dc6abe6300d2"
+  ],
+  "activeTabletopId": null,
+  "worldMapTabletopId": null,
+  "baneBoonPosition": 0.5
+}

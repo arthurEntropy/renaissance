@@ -2,7 +2,7 @@
   "id": "cc9e8ded-03ba-4035-95af-193c28869cff",
   "isDeleted": false,
   "createdAt": "2026-11-16T21:33:06.980Z",
-  "lastModified": "2026-11-16T21:38:22.158Z",
+  "lastModified": "2026-11-30T14:20:23.250Z",
   "characterType": "beast",
   "name": "Grasping Vine",
   "featuredArtUrls": [
@@ -272,5 +272,5 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-00000000000d"
   ],
-  "updatedAt": "2026-11-16T21:38:22.158Z"
+  "updatedAt": "2026-11-30T14:20:23.250Z"
 }

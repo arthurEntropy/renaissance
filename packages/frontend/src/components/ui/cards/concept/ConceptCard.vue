@@ -1,7 +1,7 @@
 <template>
   <div class="concept-card" role="button" tabindex="0" :aria-label="`Select ${concept.name}`"
-    @click="$emit('select', concept)" @keydown.enter="$emit('select', concept)"
-    @keydown.space.prevent="$emit('select', concept)">
+    @click="$emit('select', concept, $event)" @keydown.enter="$emit('select', concept, $event)"
+    @keydown.space.prevent="$emit('select', concept, $event)">
     <img v-if="expansionLogoUrl" :src="expansionLogoUrl" alt="Expansion Logo" class="expansion-logo-badge" />
     <span v-if="concept.characterType === 'beast'" class="challenge-badge">
       {{ concept.challenge ?? 0 }}
@@ -9,6 +9,7 @@
     <img v-if="conceptArtUrl" :src="optimizedConceptArtUrl" :alt="`${concept.name} concept art`"
       class="concept-card-image" />
     <p ref="nameRef" class="concept-card-name">{{ concept.name }}</p>
+    <slot />
   </div>
 </template>
 

@@ -22,6 +22,13 @@ test('type, search and challenge ordering combine', () => {
   assert.deepEqual(filterBeasts(beasts, { ...defaults, orderBy: 'challenge-desc' }).map(b => b.id), ['a', 'c', 'b'])
 })
 
+test('challenge ordering reflects changed scores and names', () => {
+  const updated = beasts.map(beast => ({ ...beast }))
+  updated[0].challenge = 1
+  updated[0].name = 'Zulu'
+  assert.deepEqual(filterBeasts(updated, { ...defaults, orderBy: 'challenge-asc' }).map(b => b.id), ['b', 'a', 'c'])
+})
+
 test('grouping uses unique, alphabetically named type combinations regardless of ID order', () => {
   const grouped = groupBeastsByType([
     ...beasts,

@@ -104,13 +104,16 @@ const groups = computed(() => {
     return props.groupByStore.items || []
 })
 
-const getItemsByGroup = (groupId) => {
-    return items.value.filter(item => item[props.groupByKey] === groupId).sort((a, b) => {
+const itemsByGroup = computed(() => new Map(groups.value.map(group => [
+    group.id,
+    items.value.filter(item => item[props.groupByKey] === group.id).sort((a, b) => {
         const aVal = a.index ?? 999
         const bVal = b.index ?? 999
         return aVal - bVal
     })
-}
+])))
+
+const getItemsByGroup = (groupId) => itemsByGroup.value.get(groupId) || []
 
 const sortedItems = computed(() => {
     return [...items.value].sort((a, b) => {
@@ -251,6 +254,11 @@ onMounted(async () => {
     font-size: var(--font-size-24);
     margin-bottom: 1rem;
     color: var(--color-primary);
+}
+
+@media (max-width: 899px) {
+    .list-item { flex-wrap: wrap; }
+    :deep(.field-input) { min-width: 0; max-width: 100%; }
 }
 
 :deep(.field-input),

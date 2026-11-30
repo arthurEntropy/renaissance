@@ -1,0 +1,23 @@
+{
+  "id": "d14cbd55-e8fb-4d9f-b13b-26b731f24d39",
+  "isDeleted": false,
+  "createdAt": "2026-11-24T14:25:34.403Z",
+  "lastModified": "2026-11-24T14:29:21.298Z",
+  "name": "Detonate",
+  "artUrl": null,
+  "description": "<p>You explode and are destroyed utterly. You deal damage to each creature within short range equal to your current Endurance minus the creature's Defense. Then your Endurance is reduced to 0 and you die outright.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "8ed6067c-6899-41b7-9bd0-a56d8b9d4b5f",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": null,
+  "xpCost": 15,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}
