@@ -231,7 +231,7 @@ import { createBaseEntity } from './baseEntity.js'
  * @typedef {Object} BeastFields
  * @property {number} challenge - Challenge rating for beasts (0 = not applicable)
  * @property {string} description - Beast description
- * @property {number} size - Beast size value (supports ¼=0.25, ½=0.5, and whole numbers)
+ * @property {number} size - Beast size value (supports ½=0.5 and whole numbers)
  * @property {number} reach - Beast reach, in feet
  *
  * // Senses
@@ -423,7 +423,7 @@ function createDefaultBeastFields() {
   return {
     challenge: 0,
     description: '',
-    size: 0,
+    size: 0.5,
     reach: 0,
 
     // Senses

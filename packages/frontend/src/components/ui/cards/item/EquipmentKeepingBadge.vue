@@ -5,11 +5,11 @@
             :is-interactive="!!character" :hidden-by-default="hiddenUntilRowHover" @toggle="handleToggle" />
 
         <ConfirmPurchaseModal v-if="showConfirmPurchaseModal" item-type="equipment" :item-name="equipment.name"
-            :cost="keepingCost" :character-balance="character?.treasure ?? 0" currency-label="Treasure"
+            :cost="keepingCost" :character="character" :character-balance="character?.treasure ?? 0" currency-label="Treasure"
             @confirm-spend="confirmAddWithSpend" @confirm-free="confirmAddFree"
             @close="showConfirmPurchaseModal = false" />
 
-        <ConfirmRemovalModal v-if="showConfirmRemovalModal" :item-name="equipment.name" :cost="keepingCost"
+        <ConfirmRemovalModal v-if="showConfirmRemovalModal" :item-name="equipment.name" :cost="keepingCost" :character="character"
             :character-balance="character?.treasure ?? 0" currency-label="Treasure"
             @confirm-refund="confirmRemoveWithRefund" @confirm-no-refund="confirmRemoveNoRefund"
             @close="showConfirmRemovalModal = false" />

@@ -2,7 +2,7 @@
   "id": "7b299779-bb48-4c00-a660-02758a44e193",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:36:02.255Z",
-  "lastModified": "2026-11-30T18:25:39.378Z",
+  "lastModified": "2026-11-30T21:25:10.400Z",
   "characterType": "beast",
   "name": "Bathymora",
   "featuredArtUrls": [
@@ -148,7 +148,7 @@
   },
   "defense": {
     "current": 15,
-    "base": 15
+    "base": 19
   },
   "load": 0,
   "shadow": 0,
@@ -325,6 +325,6 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-11-30T18:25:39.378Z",
+  "updatedAt": "2026-11-30T21:25:10.400Z",
   "challenge": 40
 }

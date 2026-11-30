@@ -1,13 +1,13 @@
 <template>
-    <BaseModal :title="cost !== null && cost > 0 ? 'Confirm Purchase' : 'Confirm Add'" width="360px"
+    <BaseModal :title="hasCost ? 'Confirm Purchase' : 'Confirm Add'" width="360px"
         @close="$emit('close')">
         <div class="confirm-purchase-body">
             <!-- Confirmation message shown briefly after adding -->
             <div v-show="!added" class="purchase-content">
                 <p class="item-name-message">
-                    {{ cost !== null && cost > 0 ? 'Purchase' : 'Add' }} <strong>{{ itemName }}</strong>?
+                    {{ hasCost ? 'Purchase' : 'Add' }} <strong>{{ itemName }}</strong>?
                 </p>
-                <p v-if="cost !== null && cost > 0" class="balance-line"
+                <p v-if="hasCost" class="balance-line"
                     :class="{ 'balance-line--danger': isInsufficientBalance }">
                     <strong>{{ characterBalance }}</strong><template v-if="currencyLabel === 'Treasure'"> <img
                             :src="keepingIcon" alt="treasure" class="currency-icon" /></template><template v-else> {{
@@ -28,13 +28,13 @@
         <template #actions>
             <div v-if="!added" class="confirm-purchase-actions">
                 <div class="primary-actions">
-                    <ActionButton v-if="cost !== null && cost > 0" variant="primary" size="large"
+                    <ActionButton v-if="hasCost" variant="primary" size="large"
                         :text="`Spend ${cost} ${currencyLabel}`" :disabled="isInsufficientBalance"
                         @click="handleSpend" />
-                    <ActionButton v-else variant="primary" size="large" text="Add" @click="handleSpend" />
+                    <ActionButton v-else variant="primary" size="large" text="Add" @click="isBeast ? handleFree() : handleSpend()" />
                     <ActionButton variant="neutral" size="large" text="Cancel" @click="$emit('close')" />
                 </div>
-                <a v-if="cost !== null && cost > 0" href="#" class="add-free-link" @click.prevent="handleFree">Add
+                <a v-if="hasCost" href="#" class="add-free-link" @click.prevent="handleFree">Add
                     Without Spending</a>
             </div>
         </template>
@@ -47,6 +47,7 @@ import { ArrowLongRightIcon } from '@heroicons/vue/24/outline'
 import BaseModal from './BaseModal.vue'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import keepingIcon from '@/assets/icons/keeping/keeping.png'
+import { isBeastTemplate, isBeastInstance } from '@/utils/characterTypeGuards'
 
 const props = defineProps({
     /** Display name of the item being purchased */
@@ -64,6 +65,7 @@ const props = defineProps({
         type: Number,
         default: null,
     },
+    character: { type: Object, default: null },
     /** The current XP or Treasure of the character. */
     characterBalance: {
         type: Number,
@@ -80,8 +82,10 @@ const emit = defineEmits(['confirm-spend', 'confirm-free', 'close'])
 
 const added = ref(false)
 
+const isBeast = computed(() => isBeastTemplate(props.character) || isBeastInstance(props.character))
+const hasCost = computed(() => !isBeast.value && props.cost !== null && props.cost > 0)
 const isInsufficientBalance = computed(() =>
-    props.cost !== null && props.cost > 0 && props.characterBalance < props.cost
+    hasCost.value && props.characterBalance < props.cost
 )
 
 async function showAddedAndClose() {

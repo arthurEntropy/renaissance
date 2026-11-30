@@ -140,7 +140,11 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
         if (!url) { clearBackgroundImage(); return }
         const img = new Image()
         img.onload = () => {
-            backgroundImage.value = { url, naturalWidth: img.naturalWidth, naturalHeight: img.naturalHeight }
+            backgroundImage.value = {
+                url, naturalWidth: img.naturalWidth, naturalHeight: img.naturalHeight,
+                reflectionEnabled: backgroundImage.value?.reflectionEnabled ?? false,
+                reflectionExtent: backgroundImage.value?.reflectionExtent ?? 25,
+            }
             saveState()
             resetView()
         }
@@ -150,6 +154,17 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
 
     const clearBackgroundImage = () => {
         backgroundImage.value = null
+        saveState()
+    }
+
+    const setReflectionEnabled = (enabled) => {
+        if (!backgroundImage.value) return
+        backgroundImage.value.reflectionEnabled = enabled
+        saveState()
+    }
+    const setReflectionExtent = (extent) => {
+        if (!backgroundImage.value) return
+        backgroundImage.value.reflectionExtent = extent
         saveState()
     }
 
@@ -1470,6 +1485,8 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
         decreaseMapScale,
         setBackgroundImage,
         clearBackgroundImage,
+        setReflectionEnabled,
+        setReflectionExtent,
         setGridColor,
         setGridOpacity,
         showPaths,

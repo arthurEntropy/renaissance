@@ -98,7 +98,7 @@
 
     <!-- Confirm Purchase Modal (from FAB add) -->
     <ConfirmPurchaseModal v-if="showConfirmPurchaseModal && pendingEquipmentToAdd" item-type="equipment"
-      :item-name="pendingEquipmentToAdd?.name" :cost="pendingEquipmentKeepingCost"
+      :item-name="pendingEquipmentToAdd?.name" :cost="pendingEquipmentKeepingCost" :character="selectedCharacter"
       :character-balance="selectedCharacter?.treasure ?? 0" currency-label="Treasure"
       @confirm-spend="handleConfirmAddEquipmentWithSpend" @confirm-free="handleConfirmAddEquipmentFree"
       @close="showConfirmPurchaseModal = false" />

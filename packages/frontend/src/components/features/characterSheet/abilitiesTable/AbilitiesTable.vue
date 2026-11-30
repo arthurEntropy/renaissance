@@ -89,7 +89,7 @@
 
     <!-- Confirm Purchase Modal (from FAB add) -->
     <ConfirmPurchaseModal v-if="showConfirmPurchaseModal && pendingAbilityToAdd" item-type="ability"
-      :item-name="pendingAbilityToAdd?.name" :cost="pendingAbilityToAdd?.xpCost ?? null"
+      :item-name="pendingAbilityToAdd?.name" :cost="pendingAbilityToAdd?.xpCost ?? null" :character="selectedCharacter"
       :character-balance="selectedCharacter?.xp ?? 0" currency-label="XP"
       @confirm-spend="handleConfirmAddAbilityWithSpend" @confirm-free="handleConfirmAddAbilityFree"
       @close="showConfirmPurchaseModal = false" />

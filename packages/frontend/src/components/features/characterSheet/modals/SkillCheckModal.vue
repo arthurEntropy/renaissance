@@ -42,7 +42,8 @@
     <!-- Roll Type Toggle -->
     <div class="roll-type-toggle">
       <ActionButton :variant="rollType === RollTypes.SKILL_CHECK ? 'primary' : 'outline'" size="large"
-        text="vs Difficulty" @click="toggleDifficulty" />
+        :class="{ 'difficulty-toggle--inactive': rollType !== RollTypes.SKILL_CHECK }"
+        :aria-pressed="rollType === RollTypes.SKILL_CHECK" text="vs Difficulty" @click="toggleDifficulty" />
     </div>
 
     <!-- Difficulty Wheel -->
@@ -425,6 +426,10 @@ onBeforeUnmount(() => window.removeEventListener('keydown', handleEscape))
 .difficulty-wheel-section--disabled {
   opacity: 0.5;
   pointer-events: none;
+}
+
+.difficulty-toggle--inactive {
+  opacity: 0.5;
 }
 
 /* ── Footer discord toggle ───────────────── */

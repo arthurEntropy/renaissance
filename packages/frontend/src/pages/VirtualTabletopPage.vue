@@ -14,7 +14,16 @@
             <div class="canvas" :style="[canvasTransformStyle, canvasSizeStyle]">
 
                 <!-- Background map image -->
-                <img v-if="backgroundImage" :src="backgroundImage.url" class="canvas-bg-image" draggable="false" />
+                <div v-if="backgroundImage" class="canvas-bg-layer"
+                    :style="{ clipPath: `inset(-${backgroundImage.reflectionEnabled ? (backgroundImage.reflectionExtent ?? 25) : 0}%)` }">
+                    <template v-if="backgroundImage.reflectionEnabled">
+                        <img v-for="tile in reflectionTiles" :key="`${tile.x},${tile.y}`"
+                            :src="backgroundImage.url" class="canvas-bg-image"
+                            :style="{ left: `${tile.x * 100}%`, top: `${tile.y * 100}%`, transform: `scale(${tile.x ? -1 : 1}, ${tile.y ? -1 : 1})` }"
+                            alt="" draggable="false" />
+                    </template>
+                    <img :src="backgroundImage.url" class="canvas-bg-image" alt="" draggable="false" />
+                </div>
 
                 <!-- Persistent radius areas: inside .canvas so they sit above the map
                      but below tokens (canvas-items each have z-index ≥ 1). -->
@@ -32,7 +41,7 @@
                 <div v-for="item in displayCanvasItems" :key="item.id" class="canvas-item edit-hover-area"
                     :ref="(el) => registerTokenRef(item.id, el)"
                     :class="{ 'is-dragging': isDragging(item.id), 'is-hidden-token': item.isHidden }"
-                    :style="{ transform: `translate(${item.x}px, ${item.y}px)`, zIndex: item.zIndex }"
+                    :style="{ transform: `translate(${item.x}px, ${item.y}px)`, left: `${halfTokenOffsetPixels.get(item.id)?.x ?? 0}px`, top: `${halfTokenOffsetPixels.get(item.id)?.y ?? 0}px`, zIndex: item.size === 0.5 ? halfTokenZBase + (item.zIndex ?? 0) : item.zIndex }"
                     @mousedown="(e) => { clearBubbles(); handleTokenMousedown(item, e); handleTokenRightClick(item, e); handleTokenCmdClick(item, e) }"
                     @dblclick="(e) => handleTokenDoubleClick(item, e)">
                     <TabletopToken :name="item.name" :portrait-url="item.portraitUrl" :is-beast="item.isBeast"
@@ -40,6 +49,7 @@
                         :in-engagement="isCharacterInEngagement(item)" />
                     <TabletopTokenInfoArea
                         v-if="singleSelectedToken?.id === item.id && canViewTokenInfo && !activeBubbles[item.id]"
+                        :style="item.size === 0.5 ? { bottom: `calc(100% + ${halfTokenOffsetPixels.get(item.id)?.y ?? 0}px)` } : null"
                         :character="singleSelectedCharacter" :can-edit="canEditTokenInfo"
                         :is-in-engagement="canSpectateSelectedToken" :can-toggle-visibility="isGM" :cmd-held="isCmdHeld"
                         :is-hidden="item.isHidden ?? false" @expand="openCharacterSheetPopup"
@@ -49,7 +59,7 @@
 
                 <!-- Roll speech bubbles (one per canvas item that has an active roll) -->
                 <TabletopRollBubble v-for="(bubble, itemId) in visibleActiveBubbles" :key="itemId" :entry="bubble.entry"
-                    :expanded="bubble.expanded" :canvas-item-x="canvasItemById(itemId)?.x ?? 0"
+                    :expanded="bubble.expanded" :canvas-item-x="(canvasItemById(itemId)?.x ?? 0) + (halfTokenOffsetPixels.get(itemId)?.x ?? 0)"
                     :canvas-item-y="canvasItemById(itemId)?.y ?? 0"
                     :token-px="(canvasItemById(itemId)?.size ?? 1) * gridSize"
                     :is-beast="canvasItemById(itemId)?.isBeast ?? false"
@@ -106,11 +116,14 @@
                     :tabletops="campaignStore.tabletops" :current-tabletop-id="tabletopId"
                     :active-tabletop-id="campaignStore.activeCampaign?.activeTabletopId ?? null"
                     :current-tabletop-name="currentTabletopName" :map-scale="mapScale"
+                    :reflection-enabled="backgroundImage?.reflectionEnabled ?? false"
+                    :reflection-extent="backgroundImage?.reflectionExtent ?? 25"
                     :current-background-url="backgroundImage?.url ?? ''" @zoom-in="adjustZoom(1.2)"
                     @zoom-out="adjustZoom(1 / 1.2)" @increase-grid="increaseGridSize" @decrease-grid="decreaseGridSize"
                     @increase-map-scale="increaseMapScale" @decrease-map-scale="decreaseMapScale" @clear-all="clearAll"
                     @undo="undo" @redo="redo" @set-background="setBackgroundImage"
                     @clear-background="clearBackgroundImage" @update-grid-color="setGridColor"
+                    @update-reflection-enabled="setReflectionEnabled" @update-reflection-extent="setReflectionExtent"
                     @update-grid-opacity="setGridOpacity" @toggle-active-tabletop="handleToggleActiveTabletop"
                     @switch-tabletop="handleSwitchTabletop" @clear-log="clearRollLog" />
             </div>
@@ -167,6 +180,7 @@ import { useEngagementSession, engagedCharacterIds } from '@/composables/useEnga
 import { useCharacterContextStore } from '@/stores/characterContextStore'
 import { useRollsStore } from '@/stores/rollsStore'
 import { isBeastInstance } from '@/utils/characterTypeGuards'
+import { getHalfTokenOffsets } from '@/utils/tabletopTokenLayout'
 import InitiativeRollService from '@/services/rolls/initiativeRollService'
 import InjuryRollService from '@/services/rolls/injuryRollService'
 import SkillCheckService from '@/services/rolls/skillCheckService'
@@ -241,6 +255,8 @@ const {
     decreaseMapScale,
     setBackgroundImage,
     clearBackgroundImage,
+    setReflectionEnabled,
+    setReflectionExtent,
     setGridColor,
     setGridOpacity,
     showPaths,
@@ -460,6 +476,12 @@ const displayCanvasItems = computed(() => {
     if (isGM.value) return canvasItems.value
     return canvasItems.value.filter(item => !item.isHidden)
 })
+
+const reflectionTiles = [-1, 0, 1].flatMap(y =>
+    [-1, 0, 1].filter(x => x || y).map(x => ({ x, y })))
+
+const halfTokenZBase = computed(() => Math.max(0, ...displayCanvasItems.value.map(item => item.zIndex ?? 0)) + 1)
+const halfTokenOffsetPixels = computed(() => getHalfTokenOffsets(displayCanvasItems.value, gridSize.value))
 
 // The single selected canvas token (only when exactly one is selected)
 const singleSelectedToken = computed(() => {
@@ -845,10 +867,17 @@ onUnmounted(() => {
     z-index: 2;
 }
 
+.canvas-bg-layer {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
 /* Background map image – fills the bounded canvas */
 .canvas-bg-image {
     position: absolute;
-    inset: 0;
+    top: 0;
+    left: 0;
     width: 100%;
     height: 100%;
     object-fit: fill;

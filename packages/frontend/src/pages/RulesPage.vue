@@ -177,7 +177,7 @@ onMounted(async () => {
 
 <style scoped>
 .rules-view {
-  height: calc(100vh - 50px);
+  height: calc(100vh - 60px);
   display: flex;
   flex-direction: column;
   width: 80%;

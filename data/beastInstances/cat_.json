@@ -1,10 +1,10 @@
 {
-  "id": "05a81540-47e1-402c-8ca0-86a1e80f0fe6",
+  "id": "293f1096-7cc5-45ac-86a8-40b8db985bdf",
   "isDeleted": false,
-  "createdAt": "2026-11-30T19:47:32.791Z",
-  "lastModified": "2026-11-30T19:47:32.832Z",
+  "createdAt": "2026-11-30T19:55:14.624Z",
+  "lastModified": "2026-11-30T19:55:14.645Z",
   "characterType": "beastInstance",
-  "name": "Cat 🅑",
+  "name": "Cat 🅦",
   "featuredArtUrls": [
     "https://cdn.midjourney.com/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/0_3.png"
   ],
@@ -277,9 +277,9 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "updatedAt": "2026-11-30T18:52:37.779Z",
+  "updatedAt": "2026-11-30T19:51:33.882Z",
   "description": "",
-  "size": 0.25,
+  "size": 0.5,
   "reach": 5,
   "hasDarkvision": true,
   "hasBlindsight": false,

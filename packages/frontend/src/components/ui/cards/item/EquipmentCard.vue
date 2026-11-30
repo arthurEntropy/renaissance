@@ -10,7 +10,7 @@
 
     <!-- Defense bonus in collapsed header (not shown when expanded since it appears in the card body) -->
     <template v-if="collapsed && equipment.defenseBonus > 0" #meta-prefix>
-      <span class="defense-meta-text">+{{ equipment.defenseBonus }}</span><span class="defense-meta-separator">, </span>
+      <span class="defense-meta-text">+{{ equipment.defenseBonus }}</span><span v-if="equipment.weight" class="defense-meta-separator">, </span>
     </template>
 
     <!-- Description with categories, properties, dice, and successes -->
@@ -184,11 +184,11 @@
 
   <!-- Confirm Purchase modal: shown when adding equipment to a character -->
   <ConfirmPurchaseModal v-if="showConfirmPurchaseModal" item-type="equipment" :item-name="equipment.name"
-    :cost="keepingCost" :character-balance="character?.treasure ?? 0" currency-label="Treasure"
+    :cost="keepingCost" :character="character" :character-balance="character?.treasure ?? 0" currency-label="Treasure"
     @confirm-spend="confirmAddWithSpend" @confirm-free="confirmAddFree" @close="showConfirmPurchaseModal = false" />
 
   <!-- Confirm Removal modal: shown when removing equipment from a character -->
-  <ConfirmRemovalModal v-if="showConfirmRemovalModal" :item-name="equipment.name" :cost="keepingCost"
+  <ConfirmRemovalModal v-if="showConfirmRemovalModal" :item-name="equipment.name" :cost="keepingCost" :character="character"
     :character-balance="character?.treasure ?? 0" currency-label="Treasure" @confirm-refund="confirmRemoveWithRefund"
     @confirm-no-refund="confirmRemoveNoRefund" @close="showConfirmRemovalModal = false" />
 

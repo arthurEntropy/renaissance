@@ -164,8 +164,6 @@
                     <div class="beast-number-field">
                         <label for="size" class="left-aligned">Size:</label>
                         <select id="size" v-model="formData.size" class="modal-input beast-size-select">
-                            <option :value="0">0</option>
-                            <option :value="0.25">¼</option>
                             <option :value="0.5">½</option>
                             <option :value="1">1</option>
                             <option :value="2">2</option>
@@ -327,7 +325,7 @@ const formData = ref({
     heightInches: 0,
     weight: 0,
     description: '',
-    size: 0,
+    size: 0.5,
     reach: 0,
     featuredArtUrl: '',
     hasDarkvision: false,
@@ -383,7 +381,7 @@ onMounted(() => {
         heightInches: character.heightInches || 0,
         weight: character.weight || 0,
         description: character.description || '',
-        size: character.size ?? 0,
+        size: Math.max(0.5, character.size ?? 0.5),
         reach: character.reach || 0,
         featuredArtUrl: character.featuredArtUrls?.[0] || '',
         hasDarkvision: character.hasDarkvision || false,
