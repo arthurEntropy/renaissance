@@ -2,7 +2,7 @@
   "id": "a4418e38-7e01-4947-8efd-c25cd7a7b02c",
   "isDeleted": false,
   "createdAt": "2026-11-30T15:20:30.791Z",
-  "lastModified": "2026-11-30T19:16:05.446Z",
+  "lastModified": "2026-11-30T19:48:07.153Z",
   "campaignId": "f6d702d9-5f46-4ca5-b5c1-f6aca2fca9cd",
   "name": "Village at Night",
   "backgroundImage": {
@@ -46,12 +46,120 @@
       "x": 1320,
       "y": 400,
       "zIndex": 81
+    },
+    {
+      "id": "b9677e96-0f21-423c-ac85-d1fb61d351f6",
+      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Caraclaw 🅢",
+      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+      "size": 2,
+      "x": 1040,
+      "y": 560,
+      "zIndex": 113
+    },
+    {
+      "id": "830c5348-ebe8-4914-9854-b19be74d2186",
+      "characterId": "87517a72-aab5-48ca-b177-c575bc2c5076",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Arqminid 🅕",
+      "portraitUrl": "https://cdn.midjourney.com/07a48877-e173-4687-9eab-62c4d03da15f/0_0.png",
+      "size": 1,
+      "x": 1120,
+      "y": 600,
+      "zIndex": 114
+    },
+    {
+      "id": "6f6d74b9-713a-4f3e-8fe9-4706b0d645e9",
+      "characterId": "05a81540-47e1-402c-8ca0-86a1e80f0fe6",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Cat 🅑",
+      "portraitUrl": "https://cdn.midjourney.com/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/0_3.png",
+      "size": 0.25,
+      "x": 1160,
+      "y": 600,
+      "zIndex": 115
+    },
+    {
+      "id": "a4001c2d-22b0-49b1-8ac0-a53839b66d0e",
+      "characterId": "56496af2-d10e-40a5-b5a8-aeb128a5f33e",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Cat 🅚",
+      "portraitUrl": "https://cdn.midjourney.com/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/0_3.png",
+      "size": 0.25,
+      "x": 1080,
+      "y": 680,
+      "zIndex": 107
+    },
+    {
+      "id": "6f116655-c4c7-4c33-8a34-47d8c395ab11",
+      "characterId": "7d158ca6-58ba-400c-aee8-bc7daddf8544",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Cat 🅕",
+      "portraitUrl": "https://cdn.midjourney.com/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/0_3.png",
+      "size": 0.25,
+      "x": 1120,
+      "y": 680,
+      "zIndex": 108
+    },
+    {
+      "id": "80c8f28a-a6af-4149-923c-74be9858c4ab",
+      "characterId": "8175e1e3-0529-45e7-846c-8bbc94fb8d8c",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Cat 🅣",
+      "portraitUrl": "https://cdn.midjourney.com/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/0_3.png",
+      "size": 0.25,
+      "x": 1160,
+      "y": 680,
+      "zIndex": 109
+    },
+    {
+      "id": "703eada6-d960-459f-aad9-f55880539667",
+      "characterId": "1a892e2d-9da0-41e0-9a6d-22d4350aa153",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Cat 🅝",
+      "portraitUrl": "https://cdn.midjourney.com/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/0_3.png",
+      "size": 0.25,
+      "x": 1080,
+      "y": 720,
+      "zIndex": 110
+    },
+    {
+      "id": "60aed696-0b6c-45a9-b385-e4e6437d7c20",
+      "characterId": "2992a2b6-5b26-4987-8db9-589fbd5f4124",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Cat 🅞",
+      "portraitUrl": "https://cdn.midjourney.com/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/0_3.png",
+      "size": 0.25,
+      "x": 1120,
+      "y": 720,
+      "zIndex": 111
+    },
+    {
+      "id": "f446f61b-5066-449a-b692-18795543a0be",
+      "characterId": "a168ea9e-9c28-4a05-a690-7d02d2eaf471",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Cat 🅠",
+      "portraitUrl": "https://cdn.midjourney.com/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/0_3.png",
+      "size": 0.25,
+      "x": 1160,
+      "y": 720,
+      "zIndex": 112
     }
   ],
   "transform": {
-    "scale": 0.7938322410201685,
-    "x": -301.6116715751914,
-    "y": -19.88636795295838
+    "scale": 1.2597119999999988,
+    "x": -816.0224986512108,
+    "y": -375.4074538302226
   },
   "gridSize": 40,
   "gridColor": "#ffffff",
@@ -1834,12 +1942,52 @@
     },
     {
       "id": "group-1796052427491-azhzin",
-      "name": "Caraclaw",
+      "name": "Baddies",
       "combatants": [
         {
           "id": "beast:391f6a48-9c9b-47fd-a32f-eda29acf677b",
           "type": "beast",
           "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b"
+        },
+        {
+          "id": "beast:87517a72-aab5-48ca-b177-c575bc2c5076",
+          "type": "beast",
+          "characterId": "87517a72-aab5-48ca-b177-c575bc2c5076"
+        },
+        {
+          "id": "beast:05a81540-47e1-402c-8ca0-86a1e80f0fe6",
+          "type": "beast",
+          "characterId": "05a81540-47e1-402c-8ca0-86a1e80f0fe6"
+        },
+        {
+          "id": "beast:56496af2-d10e-40a5-b5a8-aeb128a5f33e",
+          "type": "beast",
+          "characterId": "56496af2-d10e-40a5-b5a8-aeb128a5f33e"
+        },
+        {
+          "id": "beast:7d158ca6-58ba-400c-aee8-bc7daddf8544",
+          "type": "beast",
+          "characterId": "7d158ca6-58ba-400c-aee8-bc7daddf8544"
+        },
+        {
+          "id": "beast:8175e1e3-0529-45e7-846c-8bbc94fb8d8c",
+          "type": "beast",
+          "characterId": "8175e1e3-0529-45e7-846c-8bbc94fb8d8c"
+        },
+        {
+          "id": "beast:1a892e2d-9da0-41e0-9a6d-22d4350aa153",
+          "type": "beast",
+          "characterId": "1a892e2d-9da0-41e0-9a6d-22d4350aa153"
+        },
+        {
+          "id": "beast:2992a2b6-5b26-4987-8db9-589fbd5f4124",
+          "type": "beast",
+          "characterId": "2992a2b6-5b26-4987-8db9-589fbd5f4124"
+        },
+        {
+          "id": "beast:a168ea9e-9c28-4a05-a690-7d02d2eaf471",
+          "type": "beast",
+          "characterId": "a168ea9e-9c28-4a05-a690-7d02d2eaf471"
         }
       ],
       "initiativeResults": {

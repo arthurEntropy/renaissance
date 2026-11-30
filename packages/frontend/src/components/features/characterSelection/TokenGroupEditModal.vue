@@ -1,9 +1,11 @@
 <template>
-    <BaseModal :open="true" width="min(560px, 94vw)" @close="emit('close')">
+    <BaseModal :open="true" width="min(560px, 94vw)" :close-on-escape="!showPicker && !localCharSheetCharacter"
+        @close="emit('close')">
         <template #header>
             <div class="tge-header">
                 <input v-model="localName" class="tge-name-input" placeholder="Group name…" @blur="saveName"
                     @keyup.enter="($event.target).blur()" @keyup.escape="cancelNameEdit" />
+                <span class="tge-challenge">Challenge: {{ currentChallenge }}</span>
                 <button class="tge-close-btn" aria-label="Close" @click="emit('close')">
                     <XMarkIcon class="tge-close-icon" />
                 </button>
@@ -29,7 +31,7 @@
                 </draggable>
 
                 <!-- Ghost + slot: always at the end of the grid -->
-                <button type="button" class="tge-add-slot" @click="openPicker" aria-label="Add combatant">
+                <button type="button" class="tge-add-slot" @click="showPicker = true" aria-label="Add combatant">
                     <PlusIcon class="tge-add-slot-icon" />
                 </button>
             </div>
@@ -47,63 +49,18 @@
             </div>
         </template>
 
-        <!-- Cascade picker (teleported to body via CascadeMenuFrame) -->
-        <CascadeMenuFrame v-if="showPicker" :overlay="false" :anchor-position="pickerAnchorPos"
-            :close-on-outside-click="true" anchor-mode="anchorY" @close="closePicker">
-            <div class="tge-picker-menu">
-                <div ref="sourceTypeColRef" class="cascade-col tge-type-col"
-                    :style="[getColumnStyle('sourceType'), pickerColMaxHeightStyle]">
-                    <div v-for="option in sourceTypeOptions" :key="option.id" class="cascade-item-wrap"
-                        :class="{ active: selectedType === option.id }" @mouseenter="handleHoverType(option, $event)">
-                        <button class="cascade-btn" tabindex="-1" type="button">
-                            <span class="cascade-btn-label">{{ option.label }}</span>
-                            <span class="cascade-chevron">›</span>
-                            <span class="cascade-count">{{ option.count }}</span>
-                        </button>
-                    </div>
-                </div>
-                <div ref="itemsColRef" class="cascade-col tge-items-col"
-                    :style="[getColumnStyle('items'), pickerColMaxHeightStyle]">
-                    <input v-model="pickerSearch" class="cascade-search" placeholder="Search combatants…"
-                        @keydown.escape="closePicker" />
-                    <div v-if="pickerItems.length > 0" class="cascade-items-list">
-                        <template v-for="item in pickerItems" :key="item.id">
-                            <!-- Section header (non-clickable) -->
-                            <div v-if="item.type === 'header'" class="cascade-section-header">
-                                {{ item.label }}
-                            </div>
-                            <!-- Add All Active action -->
-                            <div v-else-if="item.type === 'action'"
-                                class="cascade-item-wrap cascade-item-wrap--leaf cascade-item-wrap--action"
-                                @click="addAllActiveCombatants(item.actionType)">
-                                <button class="cascade-btn cascade-btn--leaf cascade-btn--action" tabindex="-1"
-                                    type="button">
-                                    <span class="cascade-btn-label">{{ item.name }}</span>
-                                </button>
-                            </div>
-                            <!-- Regular combatant item -->
-                            <div v-else class="cascade-item-wrap cascade-item-wrap--leaf" @click="addCombatant(item)">
-                                <button class="cascade-btn cascade-btn--leaf" tabindex="-1" type="button">
-                                    <span class="cascade-btn-label">{{ item.name }}</span>
-                                </button>
-                            </div>
-                        </template>
-                    </div>
-                    <div v-else class="cascade-empty">
-                        <span>No matching combatants.</span>
-                    </div>
-                </div>
-            </div>
-        </CascadeMenuFrame>
     </BaseModal>
 
+    <TokenGroupSelectionModal v-if="showPicker" :combatants="localCombatants"
+        :current-challenge="currentChallenge" :add-combatants="addCombatants" :save-group="persistToTabletop"
+        @close="showPicker = false" />
     <!-- Local CharacterSheetPopup (opens when a token is clicked) -->
     <CharacterSheetPopup v-if="localCharSheetCharacter" :character="localCharSheetCharacter"
         @close="closeLocalCharSheet" />
 </template>
 
 <script setup>
-import { computed, onUnmounted, ref, watch } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { PlusIcon, XMarkIcon } from '@heroicons/vue/24/outline'
 import draggable from 'vuedraggable'
@@ -111,16 +68,16 @@ import BaseModal from '@/components/ui/modals/BaseModal.vue'
 import FloatingActionButton from '@/components/ui/buttons/FloatingActionButton.vue'
 import CharacterToken from '@/components/features/characterSelection/CharacterToken.vue'
 import BeastToken from '@/components/features/characterSelection/BeastToken.vue'
-import CascadeMenuFrame from '@/components/ui/pickers/CascadeMenuFrame.vue'
+import TokenGroupSelectionModal from '@/components/features/characterSelection/TokenGroupSelectionModal.vue'
 import { FAB_TYPES, FAB_SIZES, FAB_VISIBILITIES } from '@/constants/fab'
 import { useCharacterContextStore } from '@/stores/characterContextStore'
 import { useCharactersStore } from '@/stores/charactersStore'
 import { useCampaignStore } from '@/stores/campaignStore'
 import { useTabletopSharedCanvas } from '@/composables/useTabletopSharedCanvas'
-import { useCascadeColumnPositioning } from '@/composables/useCascadeColumnPositioning'
 import { pickNextCircledSuffix } from '@shared/utils/letterSuffix'
 import { useConfirm } from '@/composables/useConfirm'
 import CharacterSheetPopup from '@/components/features/tabletop/CharacterSheetPopup.vue'
+import { groupChallenge } from './groupChallenge'
 
 const props = defineProps({
     groupId: { type: String, required: true },
@@ -139,6 +96,7 @@ const { placedCharacterIds, hiddenCharacterIds, setCharactersVisibility, removeT
 const group = computed(() => characterContextStore.pinnedGroupsById[props.groupId])
 const localName = ref(group.value?.name ?? '')
 const localCombatants = ref([...(group.value?.combatants ?? [])])
+const currentChallenge = computed(() => groupChallenge(localCombatants.value.map(c => resolveCharacterById(c.characterId))))
 
 // Sync name if group changes externally
 watch(() => group.value?.name, (name) => {
@@ -268,151 +226,23 @@ function commitCombatants() {
 function persistToTabletop() {
     const tabletopId = route.params.tabletopId
     const cid = campaignStore.activeCampaign?.id
-    if (!tabletopId || !cid) return
+    if (!tabletopId || !cid) {
+        console.error('[TokenGroupEditModal] Cannot persist group without a campaign and tabletop.')
+        return Promise.resolve(false)
+    }
     const combatGroups = characterContextStore.toCombatGroupsFormat()
-    campaignStore.updateTabletop(cid, tabletopId, { combatGroups })
-        .catch(err => console.error('[TokenGroupEditModal] Failed to persist:', err))
+    return campaignStore.updateTabletop(cid, tabletopId, { combatGroups })
+        .then(() => true)
+        .catch(err => {
+            console.error('[TokenGroupEditModal] Failed to persist:', err)
+            return false
+        })
 }
-
-// ─── Cascade picker ───────────────────────────────────────────────────────────
 
 const showPicker = ref(false)
-const pickerAnchorPos = ref(null)
-const pickerTriggerTop = ref(null)
-const selectedType = ref('pcs')
-const pickerSearch = ref('')
-const sourceTypeColRef = ref(null)
-const itemsColRef = ref(null)
 const creatingBeastTemplateIdSet = ref(new Set())
-
-const campaign = computed(() => campaignStore.activeCampaign)
-const npcs = computed(() => campaignStore.campaignNPCs)
 const beasts = computed(() => campaignStore.campaignBeastInstances)
-const beastPickerTemplates = computed(() =>
-    (charactersStore.filteredBeasts || []).filter(b => b?.id)
-)
-const campaignPlayerCharacters = computed(() => {
-    const allCharIds = new Set(
-        (campaign.value?.members || []).flatMap(m => m.characterIds || [])
-    )
-    return charactersStore.characters.filter(c => allCharIds.has(c.id))
-})
-
-// Active / inactive IDs from lobby state
-const inactivePcIds = computed(() => new Set(campaign.value?.lobbyState?.inactivePlayerCharacterIds || []))
-const inactiveNpcIdSet = computed(() => new Set(campaign.value?.lobbyState?.inactiveNpcIds || []))
-
-const sourceTypeOptions = computed(() => [
-    { id: 'pcs', label: 'PCs', count: campaignPlayerCharacters.value.length },
-    { id: 'npcs', label: 'NPCs', count: npcs.value.length },
-    { id: 'beasts', label: 'Beasts', count: beastPickerTemplates.value.length },
-])
-
-const pickerItems = computed(() => {
-    const search = pickerSearch.value.trim().toLowerCase()
-
-    if (selectedType.value === 'beasts') {
-        const items = beastPickerTemplates.value.map(c => ({ id: c.id, name: c.name, type: 'beast' }))
-        return search ? items.filter(i => i.name?.toLowerCase().includes(search)) : items
-    }
-
-    if (selectedType.value === 'pcs') {
-        const all = campaignPlayerCharacters.value.map(c => ({ id: c.id, name: c.name, type: 'pc' }))
-        const filtered = search ? all.filter(i => i.name?.toLowerCase().includes(search)) : all
-        const active = filtered.filter(i => !inactivePcIds.value.has(i.id))
-        const inactive = filtered.filter(i => inactivePcIds.value.has(i.id))
-        const result = []
-        if (!search) result.push({ id: '__add-all-active-pcs', name: 'Add All Active PCs', type: 'action', actionType: 'add-all-active-pcs' })
-        if (active.length) result.push({ id: '__header-active-pcs', type: 'header', label: 'Active' }, ...active)
-        if (inactive.length) result.push({ id: '__header-inactive-pcs', type: 'header', label: 'Inactive' }, ...inactive)
-        return result
-    }
-
-    // NPCs
-    const all = npcs.value.map(c => ({ id: c.id, name: c.name, type: 'npc' }))
-    const filtered = search ? all.filter(i => i.name?.toLowerCase().includes(search)) : all
-    const active = filtered.filter(i => !inactiveNpcIdSet.value.has(i.id))
-    const inactive = filtered.filter(i => inactiveNpcIdSet.value.has(i.id))
-    const result = []
-    if (!search) result.push({ id: '__add-all-active-npcs', name: 'Add All Active NPCs', type: 'action', actionType: 'add-all-active-npcs' })
-    if (active.length) result.push({ id: '__header-active-npcs', type: 'header', label: 'Active' }, ...active)
-    if (inactive.length) result.push({ id: '__header-inactive-npcs', type: 'header', label: 'Inactive' }, ...inactive)
-    return result
-})
-
-const getViewportBounds = () => {
-    if (typeof window === 'undefined') return { top: 8, bottom: 0 }
-    const navH = Number.parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav-height'))
-    return { top: (Number.isFinite(navH) ? navH : 0) + 10, bottom: window.innerHeight - 8 }
-}
-
-const { getColumnStyle, positionColumnByCenter } = useCascadeColumnPositioning({
-    columnKeys: ['sourceType', 'items'],
-    getViewportBounds,
-    getBaselineTop: () => pickerAnchorPos.value?.y ?? getViewportBounds().top,
-})
-
-const pickerColMaxHeightStyle = computed(() => {
-    const b = getViewportBounds()
-    return { maxHeight: `${Math.max(220, b.bottom - b.top)}px` }
-})
-
-const pickerAnchorCenterY = computed(() => {
-    const b = getViewportBounds()
-    if (Number.isFinite(pickerTriggerTop.value)) {
-        return Math.max(b.top + 16, pickerTriggerTop.value - 16)
-    }
-    return b.top + 40
-})
-
-const handleScrollWhilePicker = () => { if (showPicker.value) closePicker() }
-const handlePointerDownWhilePicker = (e) => {
-    if (!showPicker.value) return
-    if (!(e.target instanceof HTMLElement)) return
-    if (!e.target.closest('.cascade-menu')) closePicker()
-}
-
-watch(showPicker, (isOpen) => {
-    if (isOpen) {
-        window.addEventListener('scroll', handleScrollWhilePicker, true)
-        window.addEventListener('pointerdown', handlePointerDownWhilePicker, true)
-        void positionColumnByCenter('sourceType', sourceTypeColRef, pickerAnchorCenterY.value)
-        void positionColumnByCenter('items', itemsColRef, pickerAnchorCenterY.value)
-    } else {
-        window.removeEventListener('scroll', handleScrollWhilePicker, true)
-        window.removeEventListener('pointerdown', handlePointerDownWhilePicker, true)
-    }
-})
-
-function openPicker(event) {
-    const trigger = event?.currentTarget
-    if (!(trigger instanceof HTMLElement)) return
-    const rect = trigger.getBoundingClientRect()
-    const bounds = getViewportBounds()
-    pickerAnchorPos.value = {
-        x: Math.round(rect.right + 8),
-        y: Math.max(bounds.top, Math.round(rect.top - 100)),
-    }
-    pickerTriggerTop.value = rect.top
-    selectedType.value = 'pcs'
-    pickerSearch.value = ''
-    showPicker.value = true
-    void positionColumnByCenter('sourceType', sourceTypeColRef, pickerAnchorCenterY.value)
-    void positionColumnByCenter('items', itemsColRef, pickerAnchorCenterY.value)
-}
-
-function closePicker() {
-    showPicker.value = false
-}
-
-function handleHoverType(option, event) {
-    selectedType.value = option.id
-    const target = event?.currentTarget
-    if (target?.getBoundingClientRect) {
-        const rect = target.getBoundingClientRect()
-        void positionColumnByCenter('items', itemsColRef, rect.top + rect.height / 2)
-    }
-}
+const beastPickerTemplates = computed(() => (charactersStore.filteredBeasts || []).filter(b => b?.id))
 
 const getNextBeastInstanceName = (baseName) => {
     // Collect all beast instance IDs currently on this tabletop (across all groups)
@@ -468,57 +298,40 @@ async function duplicateBeastInstance(combatant) {
     commitCombatants()
 }
 
-async function addCombatant(item) {
-    closePicker()
-    if (item.type === 'beast') {
-        const created = await createBeastInstance(item.id)
-        if (!created?.id) return
-        localCombatants.value = [
-            ...localCombatants.value,
-            { id: `beast:${created.id}`, type: 'beast', characterId: created.id },
-        ]
-    } else {
-        // Avoid duplicates
-        if (localCombatants.value.some(c => c.characterId === item.id)) return
-        localCombatants.value = [
-            ...localCombatants.value,
-            { id: `${item.type}:${item.id}`, type: item.type, characterId: item.id },
-        ]
+async function addCombatants(items) {
+    const remaining = []
+    let changed = false
+    for (const item of items) {
+        if (item.type !== 'beast') {
+            if (!localCombatants.value.some(c => c.characterId === item.character.id)) {
+                localCombatants.value = [...localCombatants.value, {
+                    id: `${item.type}:${item.character.id}`, type: item.type, characterId: item.character.id,
+                }]
+                characterContextStore.updateGroupCombatants(props.groupId, [...localCombatants.value])
+                changed = true
+            }
+            continue
+        }
+        for (let i = 0; i < item.quantity; i++) {
+            const created = await createBeastInstance(item.character.id)
+            if (!created?.id) {
+                remaining.push({ ...item, quantity: item.quantity - i })
+                break
+            }
+            localCombatants.value = [...localCombatants.value, {
+                id: `beast:${created.id}`, type: 'beast', characterId: created.id,
+            }]
+            characterContextStore.updateGroupCombatants(props.groupId, [...localCombatants.value])
+            changed = true
+        }
     }
-    commitCombatants()
+    const saveFailed = changed && !await persistToTabletop()
+    if (remaining.length) alert('Some creatures could not be added. Please try again.')
+    return { remaining, saveFailed }
 }
-
-/**
- * Adds all active PCs or NPCs (depending on actionType) to the group,
- * skipping any that are already members.
- */
-async function addAllActiveCombatants(actionType) {
-    closePicker()
-    const isPc = actionType === 'add-all-active-pcs'
-    const inactiveIds = isPc ? inactivePcIds.value : inactiveNpcIdSet.value
-    const source = isPc ? campaignPlayerCharacters.value : npcs.value
-    const type = isPc ? 'pc' : 'npc'
-
-    const toAdd = source
-        .filter(c => !inactiveIds.has(c.id))
-        .filter(c => !localCombatants.value.some(m => m.characterId === c.id))
-
-    if (!toAdd.length) return
-
-    const newEntries = toAdd.map(c => ({ id: `${type}:${c.id}`, type, characterId: c.id }))
-    localCombatants.value = [...localCombatants.value, ...newEntries]
-    commitCombatants()
-}
-
-onUnmounted(() => {
-    window.removeEventListener('scroll', handleScrollWhilePicker, true)
-    window.removeEventListener('pointerdown', handlePointerDownWhilePicker, true)
-})
 </script>
 
 <style scoped>
-@import '@/styles/cascade-picker.css';
-
 /* ─── Header ──────────────────────────────────────────────────────────────── */
 .tge-header {
     display: flex;
@@ -544,6 +357,15 @@ onUnmounted(() => {
 
 .tge-name-input:focus {
     border-bottom-color: var(--color-primary);
+}
+
+.tge-challenge {
+    background: var(--color-danger-hover);
+    color: var(--color-text-primary);
+    border-radius: var(--radius-5);
+    padding: var(--space-xs) var(--space-sm);
+    font-weight: var(--font-weight-bold);
+    white-space: nowrap;
 }
 
 .tge-close-btn {
@@ -652,41 +474,4 @@ onUnmounted(() => {
     width: 100%;
 }
 
-/* ─── Cascade picker ──────────────────────────────────────────────────────── */
-.tge-picker-menu {
-    display: flex;
-    flex-direction: row;
-    gap: 3px;
-    overflow: visible;
-}
-
-.tge-type-col {
-    width: 160px;
-}
-
-.tge-items-col {
-    width: 240px;
-}
-
-/* Section header in the picker item list */
-.cascade-section-header {
-    padding: var(--space-xs) var(--space-md);
-    font-size: var(--font-size-10);
-    font-weight: var(--font-weight-semibold);
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--color-text-secondary);
-    pointer-events: none;
-    user-select: none;
-}
-
-/* "Add All Active" action item */
-.cascade-btn--action {
-    color: var(--color-primary);
-    font-weight: var(--font-weight-semibold);
-}
-
-.cascade-item-wrap--action:hover .cascade-btn--action {
-    color: var(--color-primary-hover);
-}
 </style>

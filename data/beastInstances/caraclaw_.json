@@ -2,7 +2,7 @@
   "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
   "isDeleted": false,
   "createdAt": "2026-11-30T15:27:21.876Z",
-  "lastModified": "2026-11-30T15:57:08.437Z",
+  "lastModified": "2026-11-30T19:22:56.112Z",
   "characterType": "beastInstance",
   "name": "Caraclaw 🅢",
   "featuredArtUrls": [
@@ -333,7 +333,7 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-11-30T15:57:08.437Z",
+  "updatedAt": "2026-11-30T19:22:56.112Z",
   "challenge": 21,
   "templateId": "dfd4a7d0-10d5-49c7-8ee2-1de1d1ad4093"
 }

@@ -88,6 +88,10 @@ const props = defineProps({
         type: Object,
         default: null,
     },
+    closeOnEscape: {
+        type: Boolean,
+        default: true,
+    },
 })
 
 const emit = defineEmits(['close'])
@@ -109,7 +113,7 @@ const modalBoxStyle = computed(() => {
 const scrollLockDisabled = inject('disableScrollLock', false)
 
 const handleEscape = (e) => {
-    if (!props.open) return
+    if (!props.open || !props.closeOnEscape) return
     if (e.key === 'Escape') emit('close')
 }
 
