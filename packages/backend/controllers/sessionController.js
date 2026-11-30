@@ -2,6 +2,12 @@ import { v4 as uuidv4 } from 'uuid'
 import { SESSION_STATUS } from '../../../shared/constants/sessionStatus.js'
 import { SESSION_EVENTS } from '../../../shared/constants/sessionEvents.js'
 import { engagementConfig } from './sessionConfigs/engagementConfig.js'
+import { socketAuthMiddleware, socketRequireApproved, validateSocketPayloads } from '../middleware/socketAuth.js'
+import { getCampaignById, getCampaignMembership } from '../utils/campaignUtils.js'
+import { getCharacterRecordById } from '../utils/fileService.js'
+import { CAMPAIGN_MEMBER_STATUS, CAMPAIGN_ROLE } from '../../../shared/constants/campaignConstants.js'
+import { getUserProfile } from './userController.js'
+import { USER_ROLE, USER_STATUS } from '../../../shared/constants/userConstants.js'
 
 const SESSION_CLEANUP_INTERVAL = 5 * 60 * 1000 // 5 minutes
 const SESSION_MAX_AGE = 30 * 60 * 1000 // 30 minutes
@@ -16,16 +22,55 @@ function createSessionController(config) {
 
   const activeSessions = new Map()
   let sessionIO = null
-  let availableSessionId = null
+  const availableSessions = new Map()
+
+  const isCampaignMember = (campaignId, userId) => {
+    try {
+      const campaign = getCampaignById(campaignId)
+      return getCampaignMembership(campaign || {}, userId)?.status === CAMPAIGN_MEMBER_STATUS.ACCEPTED
+    } catch (error) {
+      console.error('Error verifying engagement campaign membership:', error)
+      return false
+    }
+  }
+
+  const getParticipant = (socket, sessionId, ...characterIds) => {
+    const session = activeSessions.get(sessionId)
+    const participant = session?.users.find((user) => user.socketId === socket.id)
+    if (!participant || (characterIds.length && participant.characterInfo.id !== characterIds[0]) ||
+        (session.campaignId && !isCampaignMember(session.campaignId, socket.user.uid))) {
+      socket.emit(SESSION_EVENTS.ERROR, { error: 'Session access denied' })
+      return null
+    }
+    return { session, participant }
+  }
+
+  const emitSession = (sessionId, event, data, excludeSocketId = null) => {
+    const session = activeSessions.get(sessionId)
+    if (!session) return
+    for (const id of sessionIO.adapter.rooms.get(sessionId) || []) {
+      const recipient = sessionIO.sockets.get(id)
+      if (!recipient) continue
+      if (session.campaignId && !isCampaignMember(session.campaignId, recipient.user.uid)) {
+        recipient.leave(sessionId)
+        recipient.emit(SESSION_EVENTS.ERROR, { error: 'Session access denied' })
+      } else if (id !== excludeSocketId) {
+        recipient.emit(event, data)
+      }
+    }
+  }
 
   const setupSocketHandlers = (io) => {
     sessionIO = io.of(namespace)
-    
+    sessionIO.use(socketAuthMiddleware)
+    sessionIO.use(socketRequireApproved)
+
     sessionIO.on('connection', (socket) => {
+      validateSocketPayloads(socket, SESSION_EVENTS.ERROR)
       setupCommonHandlers(socket)
       
       additionalSocketHandlers.forEach(handler => {
-        handler(socket, { activeSessions, sessionIO, sessionType })
+        handler(socket, { activeSessions, sessionIO, sessionType, getParticipant, emitSession, isCampaignMember })
       })
     })
     
@@ -35,14 +80,17 @@ function createSessionController(config) {
         const sessionAge = now - session.createdAt
         if (sessionAge > SESSION_MAX_AGE) {
           // Notify all connected clients before cleanup
-          sessionIO.to(sessionId).emit(SESSION_EVENTS.SESSION_EXPIRED, {
+          emitSession(sessionId, SESSION_EVENTS.SESSION_EXPIRED, {
             message: `${sessionType.charAt(0).toUpperCase() + sessionType.slice(1)} expired due to inactivity`,
             sessionId
           })
           activeSessions.delete(sessionId)
+          if (availableSessions.get(session.campaignId) === sessionId) {
+            availableSessions.delete(session.campaignId)
+          }
         }
       }
-    }, SESSION_CLEANUP_INTERVAL)
+    }, SESSION_CLEANUP_INTERVAL).unref()
   }
 
   // We only send a cancellation message if both users haven't accepted results.
@@ -52,7 +100,7 @@ function createSessionController(config) {
                              session.users.every(user => user.accepted === true)
     
     if (!bothUsersAccepted) {
-      sessionIO.to(sessionId).emit(SESSION_EVENTS.SESSION_CANCELLED, { 
+      emitSession(sessionId, SESSION_EVENTS.SESSION_CANCELLED, {
         message: `Opponent has left the ${sessionType}`,
         characterName: characterName
       })
@@ -62,46 +110,69 @@ function createSessionController(config) {
   // Handlers used by all session types
   const setupCommonHandlers = (socket) => {
 
-    socket.on(SESSION_EVENTS.AUTO_JOIN_OR_CREATE, (data) => {
-      if (availableSessionId && activeSessions.has(availableSessionId)) {
-        const session = activeSessions.get(availableSessionId)
-        
-        // Ensure the session is still waiting for a second user
-        if (session.users.length === 1 && session.status === SESSION_STATUS.WAITING) {
-          const userData = createUserData(data, socket.id)
-          session.users.push(userData)
-          
-          // When the second user joins, the session becomes ACTIVE
-          session.status = SESSION_STATUS.ACTIVE
-          socket.join(availableSessionId)
-          
-          sessionIO.to(availableSessionId).emit(SESSION_EVENTS.SESSION_UPDATED, { 
-            sessionId: availableSessionId, 
-            session 
-          })
-          
-          availableSessionId = null
-          
-          return
+    socket.on(SESSION_EVENTS.AUTO_JOIN_OR_CREATE, async (data) => {
+      try {
+        const profile = await getUserProfile(socket.user.uid)
+        if (!socket.connected) return
+        if (socket.data.engagementSessionId && activeSessions.has(socket.data.engagementSessionId)) {
+          return socket.emit(SESSION_EVENTS.ERROR, { error: 'Already in an engagement session' })
         }
+        if (!profile || profile.status !== USER_STATUS.APPROVED) {
+          return socket.emit(SESSION_EVENTS.ERROR, { error: 'Account access denied' })
+        }
+        const campaignId = data.campaignId || null
+        const campaign = campaignId && getCampaignById(campaignId)
+        const member = campaign && getCampaignMembership(campaign, socket.user.uid)
+        if (campaignId && member?.status !== CAMPAIGN_MEMBER_STATUS.ACCEPTED) {
+          return socket.emit(SESSION_EVENTS.ERROR, { error: 'Campaign access denied' })
+        }
+        const character = getCharacterRecordById(data.characterInfo?.id)?.character
+        const canControlCharacter = character && !character.isDeleted &&
+          (!character.campaignId || character.campaignId === campaignId) &&
+          (profile.role === USER_ROLE.ADMIN || character.ownerId === socket.user.uid ||
+            (character.campaignId === campaignId && campaignId && member?.role === CAMPAIGN_ROLE.GM))
+        if (!canControlCharacter || !Array.isArray(data.selectedDice) || !Array.isArray(data.engagementSuccesses)) {
+          return socket.emit(SESSION_EVENTS.ERROR, { error: 'Invalid or unauthorized character' })
+        }
+        const userData = createUserData({
+          ...data,
+          characterInfo: { ...data.characterInfo, name: character.name, ownerId: character.ownerId, campaignId: character.campaignId },
+        }, socket.id)
+        const availableSessionId = availableSessions.get(campaignId)
+        if (availableSessionId && activeSessions.has(availableSessionId)) {
+          const session = activeSessions.get(availableSessionId)
+          if (session.users.length === 1 && session.status === SESSION_STATUS.WAITING) {
+            session.users.push(userData)
+            session.status = SESSION_STATUS.ACTIVE
+            socket.join(availableSessionId)
+            socket.data.engagementSessionId = availableSessionId
+
+            emitSession(availableSessionId, SESSION_EVENTS.SESSION_UPDATED, {
+              sessionId: availableSessionId,
+              session
+            })
+            availableSessions.delete(campaignId)
+            return
+          }
+        }
+
+        const sessionId = uuidv4()
+        const newSession = {
+          id: sessionId,
+          createdAt: new Date(),
+          users: [userData],
+          campaignId,
+          status: SESSION_STATUS.WAITING
+        }
+        activeSessions.set(sessionId, newSession)
+        availableSessions.set(campaignId, sessionId)
+        socket.join(sessionId)
+        socket.data.engagementSessionId = sessionId
+        socket.emit(SESSION_EVENTS.SESSION_CREATED, { sessionId, session: newSession })
+      } catch (error) {
+        console.error('Error joining engagement session:', error)
+        socket.emit(SESSION_EVENTS.ERROR, { error: 'Failed to join engagement session' })
       }
-      
-      // No available session, create a new one, with status WAITING
-      const sessionId = uuidv4()
-      const userData = createUserData(data, socket.id)
-      
-      const newSession = {
-        id: sessionId,
-        createdAt: new Date(),
-        users: [userData],
-        status: SESSION_STATUS.WAITING
-      }
-      
-      // Store and announce the new session
-      activeSessions.set(sessionId, newSession)
-      availableSessionId = sessionId
-      socket.join(sessionId)
-      socket.emit(SESSION_EVENTS.SESSION_CREATED, { sessionId, session: newSession })
     })
 
     socket.on(SESSION_EVENTS.DISCONNECT, () => {
@@ -114,15 +185,15 @@ function createSessionController(config) {
           
           session.users.splice(userIndex, 1)
           
-          if (sessionId === availableSessionId && session.users.length === 0) {
-            availableSessionId = null
+          if (availableSessions.get(session.campaignId) === sessionId && session.users.length === 0) {
+            availableSessions.delete(session.campaignId)
           }
           
           // If no users remain, delete the session entirely
           // (spectators may still be in the Socket.IO room — notify them first)
           // Otherwise, notify remaining user of cancellation
           if (session.users.length === 0) {
-            sessionIO.to(sessionId).emit(SESSION_EVENTS.SESSION_CANCELLED, {
+            emitSession(sessionId, SESSION_EVENTS.SESSION_CANCELLED, {
               message: `${sessionType.charAt(0).toUpperCase() + sessionType.slice(1)} ended`,
               characterName,
             })
@@ -136,30 +207,26 @@ function createSessionController(config) {
     })
 
     socket.on(SESSION_EVENTS.CANCEL_SESSION, ({ sessionId }) => {
-      if (activeSessions.has(sessionId)) {
-        const session = activeSessions.get(sessionId)
-        
-        const cancellingUser = session.users.find(user => user.socketId === socket.id)
-        const characterName = cancellingUser?.characterInfo?.name
+      const access = getParticipant(socket, sessionId)
+      if (access) {
+        const { session, participant } = access
+        const characterName = participant.characterInfo?.name
         
         // Notify users of cancellation if needed
         sendCancellationMessage(sessionId, session, characterName)
         
         activeSessions.delete(sessionId)
+        if (availableSessions.get(session.campaignId) === sessionId) {
+          availableSessions.delete(session.campaignId)
+        }
       }
     })
 
     socket.on(SESSION_EVENTS.ACCEPTANCE_STATE_UPDATED, ({ sessionId, characterId, accepted }) => {
-      if (activeSessions.has(sessionId)) {
-        const session = activeSessions.get(sessionId)
-        
-        const user = session.users.find(u => u.characterInfo.id === characterId)
-        if (user) {
-          user.accepted = accepted
-        }
-        
-        socket.to(sessionId).emit(SESSION_EVENTS.ACCEPTANCE_STATE_UPDATED, { characterId, accepted })
-      }
+      const access = getParticipant(socket, sessionId, characterId)
+      if (!access || typeof accepted !== 'boolean') return
+      access.participant.accepted = accepted
+      emitSession(sessionId, SESSION_EVENTS.ACCEPTANCE_STATE_UPDATED, { characterId, accepted }, socket.id)
     })
   }
 

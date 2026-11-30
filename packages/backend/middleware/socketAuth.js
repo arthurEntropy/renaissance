@@ -1,5 +1,16 @@
 import { getAuth } from '../config/firebase.js'
 
+export const validateSocketPayloads = (socket, errorEvent, noPayloadEvents = []) => {
+  socket.use(([event, payload], next) => {
+    if (payload === undefined && noPayloadEvents.includes(event)) return next()
+    if (!payload || typeof payload !== 'object' || Array.isArray(payload)) {
+      socket.emit(errorEvent, { error: 'Invalid event payload', message: 'Invalid event payload' })
+      return
+    }
+    next()
+  })
+}
+
 // Socket.IO middleware to verify Firebase token
 export const socketAuthMiddleware = async (socket, next) => {
   try {
@@ -16,7 +27,7 @@ export const socketAuthMiddleware = async (socket, next) => {
     }
     
     // Verify the token with Firebase Admin
-    const decodedToken = await auth.verifyIdToken(token)
+    const decodedToken = await auth.verifyIdToken(token, true)
     
     // Add user info to socket object
     socket.user = {
@@ -47,7 +58,7 @@ export const socketRequireApproved = async (socket, next) => {
       return next(new Error('User profile not found'))
     }
     
-    if (userProfile.status !== 'approved' && userProfile.role !== 'admin') {
+    if (userProfile.status !== 'approved') {
       return next(new Error('Account pending approval'))
     }
     

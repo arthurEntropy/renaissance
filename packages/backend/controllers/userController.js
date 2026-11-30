@@ -35,6 +35,9 @@ export const syncUserProfile = async (req, res) => {
     }
     
     let userProfile = await getUserProfile(uid)
+    if (!userProfile && getAllDataByDirectory(USERS_DIRECTORY).some(user => user.id === uid && user.isDeleted)) {
+      return res.status(403).json({ error: 'Account has been deleted' })
+    }
     
     if (userProfile) {
       // Update existing profile
@@ -287,6 +290,11 @@ export const updateUser = async (req, res) => {
         role: updatedProfile.role,
         status: updatedProfile.status 
       })
+      if (updates.role !== undefined || updates.status !== undefined) {
+        await auth.revokeRefreshTokens(userId)
+      }
+    } else {
+      throw new Error('Authentication service unavailable')
     }
     
     res.json(updatedProfile)
@@ -301,7 +309,7 @@ export const deleteUser = async (req, res) => {
   try {
     const { userId } = req.params
     
-    const userProfile = await getUserProfile(userId)
+    const userProfile = getAllDataByDirectory(USERS_DIRECTORY).find(user => user.id === userId)
     
     if (!userProfile) {
       return res.status(404).json({ error: 'User not found' })
@@ -314,7 +322,13 @@ export const deleteUser = async (req, res) => {
       deletedAt: new Date().toISOString(),
     }
     
-    saveFile(deletedProfile, USERS_DIRECTORY)
+    saveFile(deletedProfile, USERS_DIRECTORY, userProfile.name, userProfile.id)
+
+    const auth = getAuth()
+    if (!auth) throw new Error('Authentication service unavailable')
+    await auth.updateUser(userId, { disabled: true })
+    await auth.setCustomUserClaims(userId, null)
+    await auth.revokeRefreshTokens(userId)
     
     res.json({ message: 'User deleted successfully' })
   } catch (error) {

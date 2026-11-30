@@ -19,6 +19,11 @@ Let me be unequivocal: this game is a sort of head cheese of parts both invented
 - **Admin reporting:** Run a report on current ability and equipment descriptions to count skill mentions and directional `Roll X vs Y` combinations, including rolls against attributes such as Defense.
 - **Discord Integration:** Automated webhook notifications for skill checks and engagement results with rich embeds showing dice rolls, outcomes, and character information
 
+Engagement matchmaking is scoped to the active campaign; sessions started without
+an active campaign match only other sessions without a campaign. Only accepted
+members of the associated campaign can spectate, so sessions without a campaign
+cannot be spectated. Participants must control the character they select.
+
 ## Tech Stack
 
 - **Frontend:** Vue 3, Vite, Pinia, Vue Router
