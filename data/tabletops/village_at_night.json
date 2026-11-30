@@ -2,7 +2,7 @@
   "id": "a4418e38-7e01-4947-8efd-c25cd7a7b02c",
   "isDeleted": false,
   "createdAt": "2026-11-30T15:20:30.791Z",
-  "lastModified": "2026-11-30T21:23:31.387Z",
+  "lastModified": "2026-11-30T21:32:19.942Z",
   "campaignId": "f6d702d9-5f46-4ca5-b5c1-f6aca2fca9cd",
   "name": "Village at Night",
   "backgroundImage": {
@@ -10,7 +10,7 @@
     "naturalWidth": 1456,
     "naturalHeight": 816,
     "reflectionEnabled": true,
-    "reflectionExtent": 0
+    "reflectionExtent": 10
   },
   "items": [
     {
@@ -135,9 +135,9 @@
     }
   ],
   "transform": {
-    "scale": 0.42888285933766884,
-    "x": 190.74706517050117,
-    "y": 392.69064418283165
+    "scale": 0.5402688845019735,
+    "x": 57.207326960062346,
+    "y": 214.99308476484322
   },
   "gridSize": 40,
   "gridColor": "#ffffff",

@@ -3,6 +3,7 @@ import { useTabletopDragState } from './useTabletopDragState'
 import { useTabletopSelectionState } from './useTabletopSelectionState'
 import { useCampaignStore } from '@/stores/campaignStore'
 import { useConfirm } from './useConfirm'
+import { clampReflectionExtent } from '@/utils/tabletopReflection'
 
 const MIN_SCALE = 0.1
 const MAX_SCALE = 4
@@ -125,6 +126,9 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
     // ─── Background image (defines canvas bounds) ────────────────────────────
     // { url, naturalWidth, naturalHeight } or null for an unbounded canvas
     const backgroundImage = ref(null)
+    const normalizeBackgroundImage = (image) => image?.reflectionExtent == null
+        ? image
+        : { ...image, reflectionExtent: clampReflectionExtent(image.reflectionExtent) }
 
     // When a background image is set, the canvas div gets a fixed size so that
     // tokens are bounded to the map area.
@@ -143,7 +147,7 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
             backgroundImage.value = {
                 url, naturalWidth: img.naturalWidth, naturalHeight: img.naturalHeight,
                 reflectionEnabled: backgroundImage.value?.reflectionEnabled ?? false,
-                reflectionExtent: backgroundImage.value?.reflectionExtent ?? 25,
+                reflectionExtent: clampReflectionExtent(backgroundImage.value?.reflectionExtent),
             }
             saveState()
             resetView()
@@ -164,7 +168,7 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
     }
     const setReflectionExtent = (extent) => {
         if (!backgroundImage.value) return
-        backgroundImage.value.reflectionExtent = extent
+        backgroundImage.value.reflectionExtent = clampReflectionExtent(extent)
         saveState()
     }
 
@@ -1312,7 +1316,7 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
                 canvasItems.value = snapshot.items
                 topZIndex.value = Math.max(1, ...snapshot.items.map((i) => i.zIndex ?? 0))
             }
-            if (snapshot.backgroundImage !== undefined) backgroundImage.value = snapshot.backgroundImage
+            if (snapshot.backgroundImage !== undefined) backgroundImage.value = normalizeBackgroundImage(snapshot.backgroundImage)
             if (snapshot.gridSize != null) gridSize.value = snapshot.gridSize
             if (snapshot.gridColor) gridColor.value = snapshot.gridColor
             if (snapshot.gridOpacity != null) gridOpacity.value = snapshot.gridOpacity
@@ -1345,7 +1349,7 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
             topZIndex.value = Math.max(1, ...tabletop.items.map((i) => i.zIndex ?? 0))
         }
         if (tabletop.transform) transform.value = tabletop.transform
-        if (tabletop.backgroundImage) backgroundImage.value = tabletop.backgroundImage
+        if (tabletop.backgroundImage) backgroundImage.value = normalizeBackgroundImage(tabletop.backgroundImage)
         if (tabletop.gridSize) gridSize.value = tabletop.gridSize
         if (tabletop.gridColor) gridColor.value = tabletop.gridColor
         if (tabletop.gridOpacity != null) gridOpacity.value = tabletop.gridOpacity

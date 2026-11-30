@@ -31,7 +31,7 @@
                         @change="$emit('update-reflection-enabled', $event.target.checked)" />
                     Reflect edges
                 </label>
-                <input type="range" class="grid-opacity-slider" min="0" max="100" step="5"
+                <input type="range" class="grid-opacity-slider" :min="MIN_REFLECTION_EXTENT" :max="MAX_REFLECTION_EXTENT" step="5"
                     :value="reflectionExtent" :disabled="!reflectionEnabled" title="Reflection extent (% of map)"
                     aria-label="Reflection extent (% of map)"
                     @input="$emit('update-reflection-extent', Number($event.target.value))" />
@@ -138,6 +138,7 @@
 import { ref, computed, nextTick } from 'vue'
 import { ArrowUturnLeftIcon, ArrowUturnRightIcon, MapIcon, BoltIcon, BoltSlashIcon } from '@heroicons/vue/24/outline'
 import TabletopSwitcherModal from './TabletopSwitcherModal.vue'
+import { MIN_REFLECTION_EXTENT, MAX_REFLECTION_EXTENT, DEFAULT_REFLECTION_EXTENT } from '@/utils/tabletopReflection'
 
 const props = defineProps({
     scale: Number,
@@ -151,7 +152,7 @@ const props = defineProps({
     currentBackgroundUrl: { type: String, default: '' },
     mapScale: { type: Number, default: 1 },
     reflectionEnabled: { type: Boolean, default: false },
-    reflectionExtent: { type: Number, default: 25 },
+    reflectionExtent: { type: Number, default: DEFAULT_REFLECTION_EXTENT },
     isGM: { type: Boolean, default: false },
     tabletops: { type: Array, default: () => [] },
     currentTabletopId: { type: String, default: null },

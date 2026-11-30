@@ -2,19 +2,21 @@
   "id": "a1b10ebd-b910-4160-bbbe-ad3c1f1c68fd",
   "isDeleted": false,
   "createdAt": "2026-11-30T15:22:11.620Z",
-  "lastModified": "2026-11-30T15:22:26.805Z",
+  "lastModified": "2026-11-30T21:32:43.976Z",
   "campaignId": "f6d702d9-5f46-4ca5-b5c1-f6aca2fca9cd",
   "name": "Bone Road",
   "backgroundImage": {
     "url": "https://cdn.midjourney.com/25eb94f8-e86d-49e0-9e7f-fab3c4c07aa0/0_1_2048_N.webp",
     "naturalWidth": 1456,
-    "naturalHeight": 816
+    "naturalHeight": 816,
+    "reflectionEnabled": true,
+    "reflectionExtent": 5
   },
   "items": [],
   "transform": {
     "scale": 1,
-    "x": 232,
-    "y": 88.5
+    "x": 122,
+    "y": 258.5
   },
   "gridSize": 40,
   "gridColor": "#ffffff",

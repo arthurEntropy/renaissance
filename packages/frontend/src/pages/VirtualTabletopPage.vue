@@ -15,12 +15,17 @@
 
                 <!-- Background map image -->
                 <div v-if="backgroundImage" class="canvas-bg-layer"
-                    :style="{ clipPath: `inset(-${backgroundImage.reflectionEnabled ? (backgroundImage.reflectionExtent ?? 25) : 0}%)` }">
+                    :style="{ clipPath: `inset(-${backgroundImage.reflectionEnabled ? reflectionExtent : 0}%)` }">
                     <template v-if="backgroundImage.reflectionEnabled">
-                        <img v-for="tile in reflectionTiles" :key="`${tile.x},${tile.y}`"
-                            :src="backgroundImage.url" class="canvas-bg-image"
-                            :style="{ left: `${tile.x * 100}%`, top: `${tile.y * 100}%`, transform: `scale(${tile.x ? -1 : 1}, ${tile.y ? -1 : 1})` }"
-                            alt="" draggable="false" />
+                        <div v-for="tile in reflectionTiles" :key="`${tile.x},${tile.y}`" class="canvas-bg-tile"
+                            :style="{ left: `${tile.x * 100}%`, top: `${tile.y * 100}%`, maskImage: reflectionMask(tile.x, reflectionExtent, 'x') }">
+                            <div class="canvas-bg-tile-mask"
+                                :style="{ maskImage: reflectionMask(tile.y, reflectionExtent, 'y') }">
+                                <img :src="backgroundImage.url" class="canvas-bg-image"
+                                    :style="{ transform: `scale(${tile.x ? -1 : 1}, ${tile.y ? -1 : 1})` }"
+                                    alt="" draggable="false" />
+                            </div>
+                        </div>
                     </template>
                     <img :src="backgroundImage.url" class="canvas-bg-image" alt="" draggable="false" />
                 </div>
@@ -117,7 +122,7 @@
                     :active-tabletop-id="campaignStore.activeCampaign?.activeTabletopId ?? null"
                     :current-tabletop-name="currentTabletopName" :map-scale="mapScale"
                     :reflection-enabled="backgroundImage?.reflectionEnabled ?? false"
-                    :reflection-extent="backgroundImage?.reflectionExtent ?? 25"
+                    :reflection-extent="reflectionExtent"
                     :current-background-url="backgroundImage?.url ?? ''" @zoom-in="adjustZoom(1.2)"
                     @zoom-out="adjustZoom(1 / 1.2)" @increase-grid="increaseGridSize" @decrease-grid="decreaseGridSize"
                     @increase-map-scale="increaseMapScale" @decrease-map-scale="decreaseMapScale" @clear-all="clearAll"
@@ -181,6 +186,7 @@ import { useCharacterContextStore } from '@/stores/characterContextStore'
 import { useRollsStore } from '@/stores/rollsStore'
 import { isBeastInstance } from '@/utils/characterTypeGuards'
 import { getHalfTokenOffsets } from '@/utils/tabletopTokenLayout'
+import { clampReflectionExtent, reflectionMask } from '@/utils/tabletopReflection'
 import InitiativeRollService from '@/services/rolls/initiativeRollService'
 import InjuryRollService from '@/services/rolls/injuryRollService'
 import SkillCheckService from '@/services/rolls/skillCheckService'
@@ -479,6 +485,7 @@ const displayCanvasItems = computed(() => {
 
 const reflectionTiles = [-1, 0, 1].flatMap(y =>
     [-1, 0, 1].filter(x => x || y).map(x => ({ x, y })))
+const reflectionExtent = computed(() => clampReflectionExtent(backgroundImage.value?.reflectionExtent))
 
 const halfTokenZBase = computed(() => Math.max(0, ...displayCanvasItems.value.map(item => item.zIndex ?? 0)) + 1)
 const halfTokenOffsetPixels = computed(() => getHalfTokenOffsets(displayCanvasItems.value, gridSize.value))
@@ -871,6 +878,17 @@ onUnmounted(() => {
     position: absolute;
     inset: 0;
     pointer-events: none;
+}
+
+.canvas-bg-tile {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.canvas-bg-tile-mask {
+    width: 100%;
+    height: 100%;
 }
 
 /* Background map image – fills the bounded canvas */
