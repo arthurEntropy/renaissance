@@ -1,19 +1,19 @@
 {
-  "id": "075052bc-329f-460b-adc9-38dd8914a3b0",
+  "id": "e5ad7fbb-4a83-4d8d-a0bf-97a4cfd03cc6",
   "isDeleted": false,
-  "createdAt": "2026-08-25T18:32:04.665Z",
-  "lastModified": "2026-08-26T14:38:06.434Z",
-  "characterType": "beastInstance",
-  "name": "Skeleton 🅨",
+  "createdAt": "2026-11-18T14:59:46.588Z",
+  "lastModified": "2026-11-29T20:37:57.248Z",
+  "characterType": "beast",
+  "name": "Fleshcowl",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/38d41c47-c917-4004-9849-1889abfc5f6c/0_0.png"
+    "https://cdn.midjourney.com/4c18a4a2-b69d-4d46-85fd-c4e5a0fad6a6/0_1.png"
   ],
   "speed": {
-    "current": 30,
-    "base": 30
+    "current": 0,
+    "base": 0
   },
   "notes": "",
-  "body": 3,
+  "body": 0,
   "heart": 0,
   "wits": 0,
   "skills": [
@@ -23,17 +23,15 @@
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
+      "manualDiceMod": 0
     },
     {
       "key": "strength",
-      "ranks": 1,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
+      "manualDiceMod": 0
     },
     {
       "key": "dexterity",
@@ -41,17 +39,15 @@
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
+      "manualDiceMod": 0
     },
     {
       "key": "fortitude",
-      "ranks": 2,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
+      "manualDiceMod": 0
     },
     {
       "key": "craft",
@@ -59,8 +55,7 @@
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
+      "manualDiceMod": 0
     },
     {
       "key": "perform",
@@ -144,16 +139,16 @@
     }
   ],
   "endurance": {
-    "current": 1,
-    "base": 15
+    "current": 0,
+    "base": 0
   },
   "hope": {
     "current": 0,
     "base": 0
   },
   "defense": {
-    "current": 3,
-    "base": 3
+    "current": 0,
+    "base": 0
   },
   "load": 0,
   "shadow": 0,
@@ -175,32 +170,8 @@
   },
   "engagementDice": [],
   "engagementSuccesses": [],
-  "engagementDiceStatuses": {
-    "7a024694-31ab-4f17-a652-2c15c7b8925e_0": "expended"
-  },
-  "equipment": [
-    {
-      "id": "76522314-9ed4-4408-b72a-02fbe4500782",
-      "quantity": 1,
-      "isCarried": true,
-      "isWielding": true,
-      "collapsed": false
-    },
-    {
-      "id": "7a024694-31ab-4f17-a652-2c15c7b8925e",
-      "quantity": 1,
-      "isCarried": true,
-      "collapsed": false,
-      "isWielding": true
-    },
-    {
-      "id": "d3548df0-323f-4551-913d-0cee9852be8d",
-      "quantity": 1,
-      "isCarried": true,
-      "isWielding": true,
-      "collapsed": false
-    }
-  ],
+  "engagementDiceStatuses": {},
+  "equipment": [],
   "groupEquipmentBySource": false,
   "groupEquipmentByCustom": false,
   "equipmentSortOption": "",
@@ -209,15 +180,7 @@
     "current": 0,
     "base": 0
   },
-  "abilities": [
-    {
-      "id": "1a6edbcc-da4c-4b3c-939a-29f31434799e",
-      "collapsed": false,
-      "showImprovements": false,
-      "showSuccesses": false,
-      "isActive": false
-    }
-  ],
+  "abilities": [],
   "groupAbilitiesBySource": false,
   "groupAbilitiesByManaColor": false,
   "groupAbilitiesByCustom": false,
@@ -232,23 +195,21 @@
   },
   "rollStats": {
     "skillChecks": {
-      "attempts": 3,
-      "successes": 3,
-      "totalSum": 39,
-      "bestTotal": 15,
+      "attempts": 0,
+      "successes": 0,
+      "totalSum": 0,
+      "bestTotal": null,
       "hardestSuccess": null,
-      "bySkill": {
-        "Strength": 3
-      },
+      "bySkill": {},
       "solCount": 0,
       "morteCount": 0,
-      "successCount": 1
+      "successCount": 0
     },
     "contests": {
       "engagement": {
-        "wins": 1,
-        "losses": 4,
-        "draws": 2
+        "wins": 0,
+        "losses": 0,
+        "draws": 0
       },
       "contest": {
         "wins": 0,
@@ -279,32 +240,11 @@
   "witchFamiliar": null,
   "summonerVessels": [],
   "hunterTraps": [],
-  "campaignId": "84b00fc0-eae8-4808-9151-949bf59928ff",
+  "campaignId": null,
   "ownerId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
   "isPublicPreview": false,
   "sectionOrder": [],
-  "martialTrainingOverrides": {
-    "meleeGrades": [
-      "847d1092-fd43-4d58-b3da-002e6f3b7f3d",
-      "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
-      "ad30b114-3c19-413f-aad2-5f270bd95684"
-    ],
-    "armorGrades": [
-      "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
-      "ad30b114-3c19-413f-aad2-5f270bd95684",
-      "847d1092-fd43-4d58-b3da-002e6f3b7f3d"
-    ],
-    "polearmGrades": [
-      "ad30b114-3c19-413f-aad2-5f270bd95684",
-      "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
-      "847d1092-fd43-4d58-b3da-002e6f3b7f3d"
-    ],
-    "rangedGrades": [
-      "ad30b114-3c19-413f-aad2-5f270bd95684",
-      "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
-      "847d1092-fd43-4d58-b3da-002e6f3b7f3d"
-    ]
-  },
+  "martialTrainingOverrides": {},
   "pronouns": "",
   "ancestryIds": [],
   "cultureIds": [],
@@ -317,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 1,
+  "size": 0,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -327,18 +267,8 @@
   "climbSpeed": 0,
   "flySpeed": 0,
   "swimSpeed": 0,
-  "biomeTagsAugment": [
-    "corrupted",
-    "ruined",
-    "underground"
-  ],
-  "biomeTagsInhibit": [
-    "enchanted"
-  ],
-  "beastTypeIds": [
-    "b7e57001-0000-4000-a000-00000000000e"
-  ],
-  "updatedAt": "2026-08-26T14:38:06.434Z",
-  "challenge": 7,
-  "templateId": "785562af-0611-4d1f-817b-9888b379dd4d"
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "beastTypeIds": [],
+  "updatedAt": "2026-11-29T20:37:57.248Z"
 }

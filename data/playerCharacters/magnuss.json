@@ -2,7 +2,7 @@
   "id": "4083afd8-0594-4647-ac06-09b8a2a8cefc",
   "isDeleted": false,
   "createdAt": "2026-08-17T17:37:39.448Z",
-  "lastModified": "2026-09-24T19:44:29.114Z",
+  "lastModified": "2026-11-23T20:24:18.488Z",
   "characterType": "playerCharacter",
   "name": "Magnuss",
   "featuredArtUrls": [
@@ -151,7 +151,7 @@
     }
   ],
   "endurance": {
-    "current": 15,
+    "current": 0,
     "base": 15
   },
   "hope": {
@@ -329,16 +329,17 @@
   },
   "rollStats": {
     "skillChecks": {
-      "attempts": 12,
-      "successes": 10,
-      "totalSum": 174,
+      "attempts": 14,
+      "successes": 12,
+      "totalSum": 192,
       "bestTotal": 23,
       "hardestSuccess": null,
       "bySkill": {
-        "Fortitude": 1,
+        "Fortitude": 2,
         "Spirit": 9,
         "Dexterity": 1,
-        "Strength": 1
+        "Strength": 1,
+        "Awareness": 1
       },
       "solCount": 0,
       "morteCount": 2,
@@ -356,10 +357,10 @@
         "draws": 0
       }
     },
-    "xpEarned": 135,
+    "xpEarned": 185,
     "xpSpent": 0,
-    "treasureEarned": 550,
-    "treasureSpent": 280
+    "treasureEarned": 645,
+    "treasureSpent": 285
   },
   "biomeTags": [],
   "biomeId": null,
@@ -368,9 +369,15 @@
   "swaggerIconIndex": 0,
   "swaggerColor": "#ffffff",
   "manaPool": {
-    "white": [],
+    "white": [
+      false
+    ],
     "blue": [],
-    "black": [],
+    "black": [
+      false,
+      false,
+      false
+    ],
     "red": [],
     "green": [],
     "colorless": []
@@ -403,7 +410,7 @@
   "weight": 237,
   "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
   "treasure": 10,
-  "xp": 2,
+  "xp": 10,
   "description": "",
-  "updatedAt": "2026-09-24T19:44:29.114Z"
+  "updatedAt": "2026-11-23T20:24:18.488Z"
 }

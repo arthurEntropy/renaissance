@@ -2,7 +2,7 @@
   "id": "cb86452b-fb7b-409a-835b-b3383c93f11e",
   "isDeleted": false,
   "createdAt": "2026-07-21T23:35:22.100Z",
-  "lastModified": "2026-11-12T18:42:59.621Z",
+  "lastModified": "2026-11-24T14:35:24.243Z",
   "characterType": "beast",
   "name": "Fox",
   "featuredArtUrls": [
@@ -277,7 +277,7 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "updatedAt": "2026-11-12T18:42:59.621Z",
+  "updatedAt": "2026-11-24T14:35:24.243Z",
   "description": "",
   "size": 0.5,
   "reach": 0,
@@ -302,5 +302,6 @@
   "beastTypeIds": [
     "68d4459c-1c9f-4b98-b3be-d8d795a51372",
     "b7e57001-0000-4000-a000-000000000002"
-  ]
+  ],
+  "challenge": 3
 }

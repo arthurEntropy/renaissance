@@ -2,7 +2,7 @@
   "id": "dfd4a7d0-10d5-49c7-8ee2-1de1d1ad4093",
   "isDeleted": false,
   "createdAt": "2026-08-13T00:41:27.714Z",
-  "lastModified": "2026-11-19T16:47:45.283Z",
+  "lastModified": "2026-11-30T13:02:30.863Z",
   "characterType": "beast",
   "name": "Caraclaw",
   "featuredArtUrls": [
@@ -296,7 +296,7 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "description": "",
+  "description": "With feline head and eagle-like wings and talons, the Caraclaw is a lone hunter of the night, swooping down out of darkness to catch its prey.",
   "size": 2,
   "reach": 0,
   "hasDarkvision": true,
@@ -321,6 +321,6 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-11-19T16:47:45.283Z",
+  "updatedAt": "2026-11-30T13:02:30.863Z",
   "challenge": 21
 }

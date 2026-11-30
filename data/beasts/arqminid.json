@@ -2,7 +2,7 @@
   "id": "45713a00-85c3-46d2-be44-3dbdc2c27cfe",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:10:25.587Z",
-  "lastModified": "2026-11-19T16:40:46.661Z",
+  "lastModified": "2026-11-29T17:36:58.571Z",
   "characterType": "beast",
   "name": "Arqminid",
   "featuredArtUrls": [
@@ -14,7 +14,7 @@
   },
   "notes": "",
   "body": 3,
-  "heart": 9,
+  "heart": 10,
   "wits": 4,
   "skills": [
     {
@@ -67,7 +67,7 @@
     },
     {
       "key": "insight",
-      "ranks": 4,
+      "ranks": 5,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -144,7 +144,7 @@
   },
   "hope": {
     "current": 18,
-    "base": 18
+    "base": 20
   },
   "defense": {
     "current": 4,
@@ -183,7 +183,7 @@
   "abilities": [
     {
       "id": "67386067-a62a-46c1-b753-776767804d2a",
-      "collapsed": true,
+      "collapsed": false,
       "showImprovements": false,
       "showSuccesses": false,
       "isActive": false,
@@ -191,7 +191,7 @@
     },
     {
       "id": "5310ad14-12d9-485a-a8cc-1e595fff9f97",
-      "collapsed": true,
+      "collapsed": false,
       "showImprovements": false,
       "showSuccesses": false,
       "isActive": false,
@@ -199,7 +199,7 @@
     },
     {
       "id": "65f9dc5c-9bc5-479d-86ed-2db0584f0403",
-      "collapsed": true,
+      "collapsed": false,
       "showImprovements": false,
       "showSuccesses": false,
       "isActive": false,
@@ -207,7 +207,7 @@
     },
     {
       "id": "7493c2fb-49e1-4116-94ff-f032ae3e367d",
-      "collapsed": true,
+      "collapsed": false,
       "showImprovements": false,
       "showSuccesses": false,
       "isActive": false,
@@ -215,7 +215,7 @@
     },
     {
       "id": "c769d4e0-12bc-4198-94f7-c10953e32670",
-      "collapsed": true,
+      "collapsed": false,
       "showImprovements": false,
       "showSuccesses": false,
       "isActive": false,
@@ -223,7 +223,7 @@
     },
     {
       "id": "db4d3c08-997a-4dea-8e58-d1ff0abd1a1d",
-      "collapsed": true,
+      "collapsed": false,
       "showImprovements": false,
       "showSuccesses": false,
       "isActive": false,
@@ -231,7 +231,7 @@
     },
     {
       "id": "f184a393-0daa-4b9c-b591-8e82ee0586f7",
-      "collapsed": true,
+      "collapsed": false,
       "showImprovements": false,
       "showSuccesses": false,
       "isActive": false,
@@ -300,11 +300,7 @@
   "campaignId": null,
   "ownerId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
   "isPublicPreview": false,
-  "sectionOrder": [
-    "engagement",
-    "equipment",
-    "abilities"
-  ],
+  "sectionOrder": [],
   "martialTrainingOverrides": {},
   "pronouns": "",
   "ancestryIds": [],
@@ -317,7 +313,7 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "description": "",
+  "description": "Strange adherents to an obscure and ancient tradition of mind-magic, Arqminids weave illusion and confusion around themselves, avoiding direct conflict whenever possible.",
   "size": 1,
   "reach": 0,
   "hasDarkvision": false,
@@ -333,8 +329,9 @@
   ],
   "biomeTagsInhibit": [],
   "beastTypeIds": [
-    "b7e57001-0000-4000-a000-000000000008"
+    "b7e57001-0000-4000-a000-000000000008",
+    "b7e57001-0000-4000-a000-00000000000a"
   ],
-  "updatedAt": "2026-11-19T16:40:46.661Z",
-  "challenge": 31
+  "updatedAt": "2026-11-29T17:36:58.571Z",
+  "challenge": 32
 }

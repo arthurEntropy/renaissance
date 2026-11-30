@@ -1,0 +1,31 @@
+{
+  "id": "8fa76e2c-ff5b-4356-b29b-a01bffb7c496",
+  "isDeleted": false,
+  "createdAt": "2026-11-30T15:22:47.137Z",
+  "lastModified": "2026-11-30T15:23:10.346Z",
+  "campaignId": "f6d702d9-5f46-4ca5-b5c1-f6aca2fca9cd",
+  "name": "Goo Beach",
+  "backgroundImage": {
+    "url": "https://cdn.midjourney.com/32f60497-cf8a-4360-9ad6-6a1c1463940a/0_1_2048_N.webp",
+    "naturalWidth": 1456,
+    "naturalHeight": 816
+  },
+  "items": [],
+  "transform": {
+    "scale": 1,
+    "x": -552,
+    "y": -1.5
+  },
+  "gridSize": 40,
+  "gridColor": "#ffffff",
+  "gridOpacity": 0.06,
+  "mapScale": 1.5,
+  "showPaths": true,
+  "radiusAreas": [],
+  "rollLog": [],
+  "combatGroups": [],
+  "pixelsPerMile": 40,
+  "characterTokenSize": 40,
+  "cultureTokenSize": 60,
+  "cultureTokensLocked": false
+}

@@ -1,0 +1,23 @@
+{
+  "id": "e46831c5-1ae5-482e-8941-8fdffbd03eaf",
+  "isDeleted": false,
+  "createdAt": "2026-11-29T17:20:08.105Z",
+  "lastModified": "2026-11-29T17:32:00.908Z",
+  "name": "Death Blow",
+  "artUrl": null,
+  "description": "<p>Whenever you make a melee attack with a Heavy or Great weapon, you may halve your current Endurance to increase the strength of the attack. If you do, on a hit, +1d damage, and the creature rolls Injury.</p>",
+  "successes": "",
+  "improvements": [],
+  "source": "6012a723-b5b9-4b3f-abcb-7c8d268654ab",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": 15,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

@@ -1,0 +1,23 @@
+{
+  "id": "8475a7aa-0260-4da7-a4b6-9ba6573b27d2",
+  "isDeleted": false,
+  "createdAt": "2026-11-30T00:13:21.238Z",
+  "lastModified": "2026-11-30T00:22:57.616Z",
+  "name": "Major Conjuration",
+  "artUrl": null,
+  "description": "<p>You conjure an object of your choosing no larger than 5 ft in any dimension into being. The object appears in an unoccupied space of your choosing within short range.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "27cb6e69-76ec-4a0f-9c1b-7213558930b2",
+  "school": null,
+  "isMagical": true,
+  "isBeastAbility": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": 3,
+  "xpCost": 20,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

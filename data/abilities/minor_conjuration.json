@@ -1,0 +1,23 @@
+{
+  "id": "474f1062-0683-4df5-8646-4652ac8fb203",
+  "isDeleted": false,
+  "createdAt": "2026-11-30T00:10:08.372Z",
+  "lastModified": "2026-11-30T00:23:02.465Z",
+  "name": "Minor Conjuration",
+  "artUrl": null,
+  "description": "<p>You conjure an object of your choosing no larger than 1 ft in any dimension into being. The object appears between your hands.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "27cb6e69-76ec-4a0f-9c1b-7213558930b2",
+  "school": null,
+  "isMagical": true,
+  "isBeastAbility": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": 1,
+  "xpCost": 10,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

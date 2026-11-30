@@ -1,33 +1,24 @@
 {
-  "id": "a6ba27ab-daf0-4a16-8a9f-56bc38c74ad8",
+  "id": "68983bda-9934-4315-9378-f654a9ec00eb",
   "isDeleted": false,
-  "createdAt": "2026-08-25T18:32:08.732Z",
-  "lastModified": "2026-08-26T14:37:12.918Z",
-  "characterType": "beastInstance",
-  "name": "Skeleton 🅠",
+  "createdAt": "2026-11-30T14:39:07.401Z",
+  "lastModified": "2026-11-30T16:04:28.482Z",
+  "characterType": "playerCharacter",
+  "name": "Yrsa",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/38d41c47-c917-4004-9849-1889abfc5f6c/0_0.png"
+    "https://cdn.midjourney.com/288f124b-86d2-4da9-ac21-16f1a8745363/0_3_640_N.webp"
   ],
   "speed": {
     "current": 30,
     "base": 30
   },
   "notes": "",
-  "body": 3,
-  "heart": 0,
-  "wits": 0,
+  "body": 2,
+  "heart": 2,
+  "wits": 1,
   "skills": [
     {
       "key": "awe",
-      "ranks": 0,
-      "isFavored": false,
-      "isIllFavored": false,
-      "diceMod": 0,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
-    },
-    {
-      "key": "strength",
       "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
@@ -36,7 +27,7 @@
       "isIllFavoredAutocalc": false
     },
     {
-      "key": "dexterity",
+      "key": "strength",
       "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
@@ -45,8 +36,17 @@
       "isIllFavoredAutocalc": false
     },
     {
+      "key": "dexterity",
+      "ranks": 1,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0,
+      "isIllFavoredAutocalc": false
+    },
+    {
       "key": "fortitude",
-      "ranks": 2,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -88,7 +88,7 @@
     },
     {
       "key": "spirit",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -136,7 +136,7 @@
     },
     {
       "key": "riddle",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -144,18 +144,18 @@
     }
   ],
   "endurance": {
-    "current": 9,
-    "base": 15
+    "current": 10,
+    "base": 10
   },
   "hope": {
-    "current": 0,
-    "base": 0
+    "current": 4,
+    "base": 4
   },
   "defense": {
-    "current": 3,
-    "base": 3
+    "current": 4,
+    "base": 4
   },
-  "load": 0,
+  "load": 3,
   "shadow": 0,
   "injury": 0,
   "states": {
@@ -175,30 +175,36 @@
   },
   "engagementDice": [],
   "engagementSuccesses": [],
-  "engagementDiceStatuses": {
-    "7a024694-31ab-4f17-a652-2c15c7b8925e_0": "expended"
-  },
+  "engagementDiceStatuses": {},
   "equipment": [
     {
-      "id": "76522314-9ed4-4408-b72a-02fbe4500782",
+      "id": "435f108f-4833-4c7f-846e-f1185e9eb9ad",
       "quantity": 1,
       "isCarried": true,
-      "isWielding": true,
-      "collapsed": false
-    },
-    {
-      "id": "7a024694-31ab-4f17-a652-2c15c7b8925e",
-      "quantity": 1,
-      "isCarried": true,
-      "collapsed": false,
       "isWielding": true
     },
     {
-      "id": "d3548df0-323f-4551-913d-0cee9852be8d",
+      "id": "db841b27-d7c3-4efe-96fc-ef92aeede14c",
       "quantity": 1,
       "isCarried": true,
-      "isWielding": true,
-      "collapsed": false
+      "isWielding": true
+    },
+    {
+      "id": "6c38a6c8-4ffc-422d-b0ae-25ffcb1efe89",
+      "quantity": 1,
+      "isCarried": true,
+      "isWielding": true
+    },
+    {
+      "id": "70b7f038-2006-46a3-9f81-410a662f63f5",
+      "quantity": 1,
+      "isCarried": true
+    },
+    {
+      "id": "45af2431-d29c-4391-9c6c-bd96c9983eb0",
+      "quantity": 1,
+      "isCarried": true,
+      "isWielding": true
     }
   ],
   "groupEquipmentBySource": false,
@@ -206,16 +212,89 @@
   "equipmentSortOption": "",
   "equipmentCustomGroups": [],
   "mp": {
-    "current": 0,
-    "base": 0
+    "current": 8,
+    "base": 10
   },
   "abilities": [
     {
-      "id": "1a6edbcc-da4c-4b3c-939a-29f31434799e",
-      "collapsed": false,
+      "id": "4fbf9ccb-0fbb-45d0-9f8f-7b7fcfb811fb",
+      "collapsed": true,
       "showImprovements": false,
       "showSuccesses": false,
-      "isActive": false
+      "isActive": false,
+      "columnIndex": 0
+    },
+    {
+      "id": "754a7883-71a7-414f-bda4-504a147e68cc",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 0
+    },
+    {
+      "id": "ad7f2d4c-75cc-4b7c-8066-57eb1ccaf54a",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 0
+    },
+    {
+      "id": "1a4ad71f-ecc7-48c8-b071-f0cc57f88529",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 0
+    },
+    {
+      "id": "fc251bc8-4a9a-43c1-9ad1-2ed1c7a6fef7",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 0
+    },
+    {
+      "id": "0697db22-c8a1-4c8c-afb3-8b14a82b2c8d",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 1
+    },
+    {
+      "id": "e5f027b7-ef18-461e-9c0c-5b549df17af2",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 1
+    },
+    {
+      "id": "b308ec76-149a-480c-a2f6-f8a98272e659",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 1
+    },
+    {
+      "id": "8651d1f3-0c22-4d8a-8942-647630191628",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 2
+    },
+    {
+      "id": "730c80ee-011d-4942-85e3-93f5e42eb1a8",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 2
     }
   ],
   "groupAbilitiesBySource": false,
@@ -234,21 +313,21 @@
     "skillChecks": {
       "attempts": 1,
       "successes": 1,
-      "totalSum": 4,
-      "bestTotal": 4,
+      "totalSum": 12,
+      "bestTotal": 12,
       "hardestSuccess": null,
       "bySkill": {
-        "Strength": 1
+        "Spirit": 1
       },
       "solCount": 0,
-      "morteCount": 0,
-      "successCount": 0
+      "morteCount": 1,
+      "successCount": 2
     },
     "contests": {
       "engagement": {
         "wins": 0,
-        "losses": 1,
-        "draws": 1
+        "losses": 0,
+        "draws": 0
       },
       "contest": {
         "wins": 0,
@@ -256,9 +335,9 @@
         "draws": 0
       }
     },
-    "xpEarned": 0,
+    "xpEarned": 17,
     "xpSpent": 0,
-    "treasureEarned": 0,
+    "treasureEarned": 9,
     "treasureSpent": 0
   },
   "biomeTags": [],
@@ -276,69 +355,33 @@
     "colorless": []
   },
   "witchcraftTokens": [],
-  "witchFamiliar": null,
+  "witchFamiliar": {
+    "characterId": "84ba3b33-40ec-44d6-bbda-ea8c596de8b1"
+  },
   "summonerVessels": [],
   "hunterTraps": [],
-  "campaignId": "84b00fc0-eae8-4808-9151-949bf59928ff",
+  "campaignId": null,
   "ownerId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
   "isPublicPreview": false,
   "sectionOrder": [],
-  "martialTrainingOverrides": {
-    "meleeGrades": [
-      "847d1092-fd43-4d58-b3da-002e6f3b7f3d",
-      "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
-      "ad30b114-3c19-413f-aad2-5f270bd95684"
-    ],
-    "armorGrades": [
-      "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
-      "ad30b114-3c19-413f-aad2-5f270bd95684",
-      "847d1092-fd43-4d58-b3da-002e6f3b7f3d"
-    ],
-    "polearmGrades": [
-      "ad30b114-3c19-413f-aad2-5f270bd95684",
-      "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
-      "847d1092-fd43-4d58-b3da-002e6f3b7f3d"
-    ],
-    "rangedGrades": [
-      "ad30b114-3c19-413f-aad2-5f270bd95684",
-      "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
-      "847d1092-fd43-4d58-b3da-002e6f3b7f3d"
-    ]
-  },
-  "pronouns": "",
-  "ancestryIds": [],
-  "cultureIds": [],
-  "mestiereId": null,
-  "age": 0,
-  "heightFeet": 0,
-  "heightInches": 0,
-  "weight": 0,
-  "keeping": null,
-  "treasure": 0,
-  "xp": 0,
+  "martialTrainingOverrides": {},
+  "pronouns": "she/her",
+  "ancestryIds": [
+    "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "77e4f81a-728f-49a7-a013-4d6f666353e2"
+  ],
+  "cultureIds": [
+    "3531c0c2-5f33-4421-ab1f-24e2e6ba82a1",
+    "a3a54cb6-09c4-42e3-b142-3053b7c1d4e8"
+  ],
+  "mestiereId": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
+  "age": 29,
+  "heightFeet": 4,
+  "heightInches": 2,
+  "weight": 100,
+  "keeping": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
+  "treasure": 1,
+  "xp": 8,
   "description": "",
-  "size": 1,
-  "reach": 0,
-  "hasDarkvision": false,
-  "hasBlindsight": false,
-  "hasTremorsense": false,
-  "hasTruesight": false,
-  "burrowSpeed": 0,
-  "climbSpeed": 0,
-  "flySpeed": 0,
-  "swimSpeed": 0,
-  "biomeTagsAugment": [
-    "corrupted",
-    "ruined",
-    "underground"
-  ],
-  "biomeTagsInhibit": [
-    "enchanted"
-  ],
-  "beastTypeIds": [
-    "b7e57001-0000-4000-a000-00000000000e"
-  ],
-  "updatedAt": "2026-08-26T14:37:12.917Z",
-  "challenge": 7,
-  "templateId": "785562af-0611-4d1f-817b-9888b379dd4d"
+  "updatedAt": "2026-11-30T16:04:28.482Z"
 }

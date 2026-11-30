@@ -2,7 +2,7 @@
   "id": "e5ccf49a-de26-4459-9e67-0be307c23db1",
   "isDeleted": false,
   "createdAt": "2026-08-14T01:47:47.720Z",
-  "lastModified": "2026-11-19T16:47:58.178Z",
+  "lastModified": "2026-11-30T13:02:10.896Z",
   "characterType": "beast",
   "name": "Bogle",
   "featuredArtUrls": [
@@ -316,7 +316,7 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "description": "",
+  "description": "Uncouth brigands, Bogles typically move in bands led by a chieftain, adorning themselves in the gear of those they have killed.",
   "size": 1,
   "reach": 0,
   "hasDarkvision": false,
@@ -343,6 +343,6 @@
     "b7e57001-0000-4000-a000-00000000000a",
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-11-19T16:47:58.178Z",
-  "challenge": 10
+  "updatedAt": "2026-11-30T13:02:10.896Z",
+  "challenge": 12
 }

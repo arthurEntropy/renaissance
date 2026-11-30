@@ -1,21 +1,21 @@
 {
-  "id": "7aa748ca-6794-4cf4-bb77-84e8cdfb8e1e",
+  "id": "3930fb9c-a9b3-4fe7-909a-9f46b515b2a6",
   "isDeleted": false,
-  "createdAt": "2026-08-25T18:32:06.626Z",
-  "lastModified": "2026-08-26T14:40:41.805Z",
-  "characterType": "beastInstance",
-  "name": "Skeleton 🅔",
+  "createdAt": "2026-11-18T15:03:00.251Z",
+  "lastModified": "2026-11-29T20:38:01.414Z",
+  "characterType": "beast",
+  "name": "Mycolith",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/38d41c47-c917-4004-9849-1889abfc5f6c/0_0.png"
+    "https://cdn.midjourney.com/2eb66535-1634-4a76-85f6-226ea624397e/0_1.png"
   ],
   "speed": {
-    "current": 30,
-    "base": 30
+    "current": 0,
+    "base": 0
   },
   "notes": "",
-  "body": 3,
-  "heart": 0,
-  "wits": 0,
+  "body": 6,
+  "heart": 1,
+  "wits": 5,
   "skills": [
     {
       "key": "awe",
@@ -23,35 +23,31 @@
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
+      "manualDiceMod": 0
     },
     {
       "key": "strength",
-      "ranks": 1,
-      "isFavored": false,
-      "isIllFavored": false,
-      "diceMod": 0,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
-    },
-    {
-      "key": "dexterity",
-      "ranks": 0,
-      "isFavored": false,
-      "isIllFavored": false,
-      "diceMod": 0,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
-    },
-    {
-      "key": "fortitude",
       "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
+      "manualDiceMod": 0
+    },
+    {
+      "key": "dexterity",
+      "ranks": 3,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "fortitude",
+      "ranks": 1,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
     },
     {
       "key": "craft",
@@ -59,8 +55,7 @@
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
+      "manualDiceMod": 0
     },
     {
       "key": "perform",
@@ -88,7 +83,7 @@
     },
     {
       "key": "spirit",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -106,70 +101,65 @@
       "key": "persuade",
       "ranks": 0,
       "isFavored": false,
-      "isIllFavored": true,
-      "diceMod": -1,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": true
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
     },
     {
       "key": "awareness",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
-      "isIllFavored": true,
-      "diceMod": -1,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": true
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
     },
     {
       "key": "stealth",
-      "ranks": 0,
+      "ranks": 3,
       "isFavored": false,
-      "isIllFavored": true,
-      "diceMod": -1,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": true
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
     },
     {
       "key": "lore",
       "ranks": 0,
       "isFavored": false,
-      "isIllFavored": true,
-      "diceMod": -1,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": true
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
     },
     {
       "key": "riddle",
       "ranks": 0,
       "isFavored": false,
-      "isIllFavored": true,
-      "diceMod": -1,
-      "manualDiceMod": 0,
-      "isIllFavoredAutocalc": true
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
     }
   ],
   "endurance": {
-    "current": 8,
-    "base": 15
+    "current": 30,
+    "base": 30
   },
   "hope": {
-    "current": 0,
-    "base": 0
+    "current": 2,
+    "base": 2
   },
   "defense": {
-    "current": 3,
-    "base": 3
+    "current": 10,
+    "base": 10
   },
   "load": 0,
   "shadow": 0,
-  "injury": 4,
+  "injury": 0,
   "states": {
     "weary": false,
     "twiceWeary": false,
     "miserable": false,
     "twiceMiserable": false,
-    "helpless": true,
-    "twiceHelpless": true
+    "helpless": false,
+    "twiceHelpless": false
   },
   "conditions": {
     "insecure": false,
@@ -180,27 +170,17 @@
   },
   "engagementDice": [],
   "engagementSuccesses": [],
-  "engagementDiceStatuses": {
-    "mestiere_0": "expended",
-    "7a024694-31ab-4f17-a652-2c15c7b8925e_0": "expended"
-  },
+  "engagementDiceStatuses": {},
   "equipment": [
     {
-      "id": "76522314-9ed4-4408-b72a-02fbe4500782",
+      "id": "3a61c9aa-09ba-4b44-9efb-529795835e69",
       "quantity": 1,
       "isCarried": true,
       "isWielding": true,
       "collapsed": false
     },
     {
-      "id": "7a024694-31ab-4f17-a652-2c15c7b8925e",
-      "quantity": 1,
-      "isCarried": true,
-      "collapsed": false,
-      "isWielding": true
-    },
-    {
-      "id": "d3548df0-323f-4551-913d-0cee9852be8d",
+      "id": "a77e5e36-1c1d-4a15-865f-da6748d815b7",
       "quantity": 1,
       "isCarried": true,
       "isWielding": true,
@@ -217,7 +197,14 @@
   },
   "abilities": [
     {
-      "id": "1a6edbcc-da4c-4b3c-939a-29f31434799e",
+      "id": "2b1f3cf5-5d30-4234-8328-40bf9f4680be",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    },
+    {
+      "id": "1c1f3916-a328-4a4d-88f5-dfa4bb585644",
       "collapsed": false,
       "showImprovements": false,
       "showSuccesses": false,
@@ -238,22 +225,20 @@
   },
   "rollStats": {
     "skillChecks": {
-      "attempts": 5,
-      "successes": 4,
-      "totalSum": 44,
-      "bestTotal": 13,
+      "attempts": 0,
+      "successes": 0,
+      "totalSum": 0,
+      "bestTotal": null,
       "hardestSuccess": null,
-      "bySkill": {
-        "Strength": 5
-      },
-      "solCount": 1,
-      "morteCount": 2,
+      "bySkill": {},
+      "solCount": 0,
+      "morteCount": 0,
       "successCount": 0
     },
     "contests": {
       "engagement": {
-        "wins": 3,
-        "losses": 3,
+        "wins": 0,
+        "losses": 0,
         "draws": 0
       },
       "contest": {
@@ -285,32 +270,11 @@
   "witchFamiliar": null,
   "summonerVessels": [],
   "hunterTraps": [],
-  "campaignId": "84b00fc0-eae8-4808-9151-949bf59928ff",
+  "campaignId": null,
   "ownerId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
   "isPublicPreview": false,
   "sectionOrder": [],
-  "martialTrainingOverrides": {
-    "meleeGrades": [
-      "847d1092-fd43-4d58-b3da-002e6f3b7f3d",
-      "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
-      "ad30b114-3c19-413f-aad2-5f270bd95684"
-    ],
-    "armorGrades": [
-      "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
-      "ad30b114-3c19-413f-aad2-5f270bd95684",
-      "847d1092-fd43-4d58-b3da-002e6f3b7f3d"
-    ],
-    "polearmGrades": [
-      "ad30b114-3c19-413f-aad2-5f270bd95684",
-      "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
-      "847d1092-fd43-4d58-b3da-002e6f3b7f3d"
-    ],
-    "rangedGrades": [
-      "ad30b114-3c19-413f-aad2-5f270bd95684",
-      "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
-      "847d1092-fd43-4d58-b3da-002e6f3b7f3d"
-    ]
-  },
+  "martialTrainingOverrides": {},
   "pronouns": "",
   "ancestryIds": [],
   "cultureIds": [],
@@ -322,7 +286,7 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "description": "",
+  "description": "A four-legged agglomeration of stones given form, life and ferocity by an intelligent network of mycelia, Mycoliths leap suddenly from the forest floor to attack intruders.",
   "size": 1,
   "reach": 0,
   "hasDarkvision": false,
@@ -334,17 +298,18 @@
   "flySpeed": 0,
   "swimSpeed": 0,
   "biomeTagsAugment": [
-    "corrupted",
-    "ruined",
-    "underground"
+    "forest",
+    "wetland",
+    "hot"
   ],
   "biomeTagsInhibit": [
-    "enchanted"
+    "desert",
+    "cold"
   ],
   "beastTypeIds": [
-    "b7e57001-0000-4000-a000-00000000000e"
+    "b7e57001-0000-4000-a000-000000000002",
+    "b7e57001-0000-4000-a000-00000000000d"
   ],
-  "updatedAt": "2026-08-26T14:40:41.805Z",
-  "challenge": 7,
-  "templateId": "785562af-0611-4d1f-817b-9888b379dd4d"
+  "updatedAt": "2026-11-29T20:38:01.414Z",
+  "challenge": 15
 }

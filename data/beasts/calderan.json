@@ -2,24 +2,24 @@
   "id": "15af26a9-e92e-49e1-a683-06669836b15d",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:43:07.492Z",
-  "lastModified": "2026-11-18T19:59:13.134Z",
+  "lastModified": "2026-11-30T13:01:40.274Z",
   "characterType": "beast",
   "name": "Calderan",
   "featuredArtUrls": [
     "https://cdn.midjourney.com/96aafd70-781f-4d05-a124-1ae03120a047/0_0.png"
   ],
   "speed": {
-    "current": 0,
-    "base": 0
+    "current": 30,
+    "base": 30
   },
   "notes": "",
-  "body": 0,
-  "heart": 0,
-  "wits": 0,
+  "body": 5,
+  "heart": 1,
+  "wits": 3,
   "skills": [
     {
       "key": "awe",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -35,7 +35,7 @@
     },
     {
       "key": "dexterity",
-      "ranks": 0,
+      "ranks": 3,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -43,7 +43,7 @@
     },
     {
       "key": "fortitude",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -83,7 +83,7 @@
     },
     {
       "key": "spirit",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -107,7 +107,7 @@
     },
     {
       "key": "awareness",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -115,7 +115,7 @@
     },
     {
       "key": "stealth",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -139,16 +139,16 @@
     }
   ],
   "endurance": {
-    "current": 0,
-    "base": 0
+    "current": 25,
+    "base": 25
   },
   "hope": {
-    "current": 0,
-    "base": 0
+    "current": 2,
+    "base": 2
   },
   "defense": {
-    "current": 0,
-    "base": 0
+    "current": 3,
+    "base": 3
   },
   "load": 0,
   "shadow": 0,
@@ -180,7 +180,29 @@
     "current": 0,
     "base": 0
   },
-  "abilities": [],
+  "abilities": [
+    {
+      "id": "8608ce4f-c0cd-450b-999c-44bcc932aaf0",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    },
+    {
+      "id": "76d0f3b6-94d6-4a55-962a-fefb74f52fd0",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    },
+    {
+      "id": "d14cbd55-e8fb-4d9f-b13b-26b731f24d39",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    }
+  ],
   "groupAbilitiesBySource": false,
   "groupAbilitiesByManaColor": false,
   "groupAbilitiesByCustom": false,
@@ -256,7 +278,7 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "description": "",
+  "description": "Mischievous and reckless spirits found most often in or near active lava flows, Calderans are said to embody the destructive nature of the earth itself.",
   "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
@@ -280,5 +302,6 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-11-18T19:59:13.134Z"
+  "updatedAt": "2026-11-30T13:01:40.274Z",
+  "challenge": 15
 }

@@ -1,25 +1,25 @@
 {
-  "id": "924fa30a-b15b-4f52-bf12-d06a4eeae3cc",
+  "id": "84ba3b33-40ec-44d6-bbda-ea8c596de8b1",
   "isDeleted": false,
-  "createdAt": "2026-08-27T15:08:24.538Z",
-  "lastModified": "2026-08-27T15:09:10.775Z",
+  "createdAt": "2026-11-30T14:55:00.574Z",
+  "lastModified": "2026-11-30T16:04:24.920Z",
   "characterType": "beastInstance",
-  "name": "Banshee 🅐",
+  "name": "Droolet",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/2c3a08ae-00ce-4adc-82a3-c4406135f442/0_0.png"
+    "https://cdn.midjourney.com/42997fdb-fb42-4c42-a6a4-32f01012b57a/0_3.png"
   ],
   "speed": {
     "current": 0,
     "base": 0
   },
   "notes": "",
-  "body": 5,
-  "heart": 4,
-  "wits": 4,
+  "body": 0,
+  "heart": 0,
+  "wits": 0,
   "skills": [
     {
       "key": "awe",
-      "ranks": 2,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -35,7 +35,7 @@
     },
     {
       "key": "dexterity",
-      "ranks": 1,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -43,7 +43,7 @@
     },
     {
       "key": "fortitude",
-      "ranks": 2,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -67,7 +67,7 @@
     },
     {
       "key": "insight",
-      "ranks": 1,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -83,7 +83,7 @@
     },
     {
       "key": "spirit",
-      "ranks": 3,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -107,7 +107,7 @@
     },
     {
       "key": "awareness",
-      "ranks": 1,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -115,7 +115,7 @@
     },
     {
       "key": "stealth",
-      "ranks": 1,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -123,7 +123,7 @@
     },
     {
       "key": "lore",
-      "ranks": 1,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -131,7 +131,7 @@
     },
     {
       "key": "riddle",
-      "ranks": 1,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -139,16 +139,16 @@
     }
   ],
   "endurance": {
-    "current": 25,
-    "base": 25
+    "current": 0,
+    "base": 0
   },
   "hope": {
-    "current": 8,
-    "base": 8
+    "current": 0,
+    "base": 0
   },
   "defense": {
-    "current": 4,
-    "base": 4
+    "current": 0,
+    "base": 0
   },
   "load": 0,
   "shadow": 0,
@@ -180,43 +180,7 @@
     "current": 0,
     "base": 0
   },
-  "abilities": [
-    {
-      "id": "a0523847-8b7a-42a8-bede-0998056f855c",
-      "collapsed": false,
-      "showImprovements": false,
-      "showSuccesses": false,
-      "isActive": false
-    },
-    {
-      "id": "fa16ede3-6c97-4f97-9bc1-c5b5f6e723b3",
-      "collapsed": false,
-      "showImprovements": false,
-      "showSuccesses": false,
-      "isActive": false
-    },
-    {
-      "id": "cd3f87e9-c467-438e-b9df-e5cd4e926e54",
-      "collapsed": false,
-      "showImprovements": false,
-      "showSuccesses": false,
-      "isActive": false
-    },
-    {
-      "id": "762bbac7-6087-43c5-a810-a35706f7f315",
-      "collapsed": false,
-      "showImprovements": false,
-      "showSuccesses": false,
-      "isActive": false
-    },
-    {
-      "id": "56f8aa66-e5e4-48db-87c5-5e95751386ec",
-      "collapsed": false,
-      "showImprovements": false,
-      "showSuccesses": true,
-      "isActive": false
-    }
-  ],
+  "abilities": [],
   "groupAbilitiesBySource": false,
   "groupAbilitiesByManaColor": false,
   "groupAbilitiesByCustom": false,
@@ -254,9 +218,9 @@
       }
     },
     "xpEarned": 0,
-    "xpSpent": 0,
+    "xpSpent": 8,
     "treasureEarned": 0,
-    "treasureSpent": 0
+    "treasureSpent": 1
   },
   "biomeTags": [],
   "biomeId": null,
@@ -276,7 +240,7 @@
   "witchFamiliar": null,
   "summonerVessels": [],
   "hunterTraps": [],
-  "campaignId": "84b00fc0-eae8-4808-9151-949bf59928ff",
+  "campaignId": "f6d702d9-5f46-4ca5-b5c1-f6aca2fca9cd",
   "ownerId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
   "isPublicPreview": false,
   "sectionOrder": [],
@@ -292,28 +256,21 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
+  "challenge": 0,
   "description": "",
-  "size": 1,
+  "size": 0,
   "reach": 0,
-  "hasDarkvision": true,
+  "hasDarkvision": false,
   "hasBlindsight": false,
   "hasTremorsense": false,
   "hasTruesight": false,
   "burrowSpeed": 0,
   "climbSpeed": 0,
-  "flySpeed": 40,
+  "flySpeed": 0,
   "swimSpeed": 0,
-  "biomeTagsAugment": [
-    "corrupted",
-    "ruined"
-  ],
-  "biomeTagsInhibit": [
-    "enchanted"
-  ],
-  "beastTypeIds": [
-    "b7e57001-0000-4000-a000-00000000000e"
-  ],
-  "updatedAt": "2026-08-27T15:09:10.775Z",
-  "challenge": 33,
-  "templateId": "c9cf91be-efe9-48b1-9a3f-efb36d1c0ead"
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "beastTypeIds": [],
+  "templateId": "8f77da30-8c32-4356-afc8-2ce2f42e3cd6",
+  "updatedAt": "2026-11-30T16:04:24.920Z"
 }

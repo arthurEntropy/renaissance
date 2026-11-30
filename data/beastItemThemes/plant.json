@@ -1,0 +1,16 @@
+{
+  "id": "4ab1b29f-e293-4edf-b112-b678c25b205d",
+  "isDeleted": false,
+  "createdAt": "2026-11-24T13:49:44.530Z",
+  "lastModified": "2026-11-24T13:50:49.441Z",
+  "conceptType": "BEAST_ITEM_THEME",
+  "name": "Plant",
+  "description": "",
+  "featuredArtUrls": [
+    "https://cdn.midjourney.com/a8a36740-b7d3-4aef-bea3-a95039bec06f/0_2.png"
+  ],
+  "backgroundImage": "",
+  "cardBackgroundImage": "https://cdn.midjourney.com/40b62040-9c6c-46a3-a4d4-0a609c493150/0_0.png",
+  "expansion": "",
+  "index": 7
+}

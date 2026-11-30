@@ -1,0 +1,23 @@
+{
+  "id": "0a60c35b-bf8b-4a98-a213-13a50fca6539",
+  "isDeleted": false,
+  "createdAt": "2026-11-24T14:45:13.678Z",
+  "lastModified": "2026-11-24T14:57:47.101Z",
+  "name": "Fearful Aspect",
+  "artUrl": null,
+  "description": "<p>Whenever you roll initiative, roll Awe to set the Difficulty. Each time a creature starts its turn and can see you, it must roll Spirit against the Difficulty. On a failure, it may not move closer to you for 1 round.</p><p>You may spend an action and 1 MP to re-roll Awe to reset the Difficulty. You must use the new result.</p>",
+  "successes": "<p>✨: Increase the Difficulty by 2.</p><p>🌞: Whenever a creature rolls against the Difficulty and fails, it must immediately spend its full movement to move as far away from you as possible, and it may not attack you for 1 round.</p>",
+  "improvements": [],
+  "source": "27cb6e69-76ec-4a0f-9c1b-7213558930b2",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": 20,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": true
+}

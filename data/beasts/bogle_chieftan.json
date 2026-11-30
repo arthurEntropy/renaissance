@@ -2,7 +2,7 @@
   "id": "f2f7d744-aca8-4cc1-8d48-e94a854f66f4",
   "isDeleted": false,
   "createdAt": "2026-08-14T02:06:37.404Z",
-  "lastModified": "2026-11-19T16:47:29.836Z",
+  "lastModified": "2026-11-30T13:01:51.735Z",
   "characterType": "beast",
   "name": "Bogle Chieftan",
   "featuredArtUrls": [
@@ -342,7 +342,7 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "description": "",
+  "description": "Leader of a roving band of brigands, the Bogle Chieftain is the fiercest among them and is outfitted with the best of the spoils from their exploits.",
   "size": 1,
   "reach": 0,
   "hasDarkvision": false,
@@ -369,6 +369,6 @@
     "b7e57001-0000-4000-a000-00000000000a",
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-11-19T16:47:29.836Z",
-  "challenge": 25
+  "updatedAt": "2026-11-30T13:01:51.735Z",
+  "challenge": 27
 }

@@ -1,25 +1,25 @@
 {
-  "id": "e5ad7fbb-4a83-4d8d-a0bf-97a4cfd03cc6",
+  "id": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
   "isDeleted": false,
-  "createdAt": "2026-11-18T14:59:46.588Z",
-  "lastModified": "2026-11-18T14:59:55.410Z",
-  "characterType": "beast",
-  "name": "Coweller",
+  "createdAt": "2026-11-30T15:27:21.876Z",
+  "lastModified": "2026-11-30T15:57:08.437Z",
+  "characterType": "beastInstance",
+  "name": "Caraclaw 🅢",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/4c18a4a2-b69d-4d46-85fd-c4e5a0fad6a6/0_1.png"
+    "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png"
   ],
   "speed": {
-    "current": 0,
-    "base": 0
+    "current": 40,
+    "base": 40
   },
   "notes": "",
-  "body": 0,
+  "body": 7,
   "heart": 0,
-  "wits": 0,
+  "wits": 3,
   "skills": [
     {
       "key": "awe",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -27,7 +27,7 @@
     },
     {
       "key": "strength",
-      "ranks": 0,
+      "ranks": 3,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -43,7 +43,7 @@
     },
     {
       "key": "fortitude",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -53,9 +53,10 @@
       "key": "craft",
       "ranks": 0,
       "isFavored": false,
-      "isIllFavored": false,
-      "diceMod": 0,
-      "manualDiceMod": 0
+      "isIllFavored": true,
+      "diceMod": -1,
+      "manualDiceMod": 0,
+      "isIllFavoredAutocalc": true
     },
     {
       "key": "perform",
@@ -93,9 +94,10 @@
       "key": "aid",
       "ranks": 0,
       "isFavored": false,
-      "isIllFavored": false,
-      "diceMod": 0,
-      "manualDiceMod": 0
+      "isIllFavored": true,
+      "diceMod": -1,
+      "manualDiceMod": 0,
+      "isIllFavoredAutocalc": true
     },
     {
       "key": "persuade",
@@ -107,7 +109,7 @@
     },
     {
       "key": "awareness",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -115,7 +117,7 @@
     },
     {
       "key": "stealth",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -133,22 +135,23 @@
       "key": "riddle",
       "ranks": 0,
       "isFavored": false,
-      "isIllFavored": false,
-      "diceMod": 0,
-      "manualDiceMod": 0
+      "isIllFavored": true,
+      "diceMod": -1,
+      "manualDiceMod": 0,
+      "isIllFavoredAutocalc": true
     }
   ],
   "endurance": {
-    "current": 0,
-    "base": 0
+    "current": 6,
+    "base": 35
   },
   "hope": {
     "current": 0,
     "base": 0
   },
   "defense": {
-    "current": 0,
-    "base": 0
+    "current": 8,
+    "base": 8
   },
   "load": 0,
   "shadow": 0,
@@ -166,12 +169,41 @@
     "guilty": false,
     "angry": false,
     "afraid": false,
-    "troubled": false
+    "troubled": true
   },
   "engagementDice": [],
   "engagementSuccesses": [],
-  "engagementDiceStatuses": {},
-  "equipment": [],
+  "engagementDiceStatuses": {
+    "91ad10eb-b140-4a30-a98b-e1c0056e71e9_0": "expended",
+    "e0867661-0d29-441c-bde5-e18aa4c5f96b_0": "expended",
+    "3a61c9aa-09ba-4b44-9efb-529795835e69_0": "expended"
+  },
+  "equipment": [
+    {
+      "id": "3a61c9aa-09ba-4b44-9efb-529795835e69",
+      "quantity": 1,
+      "isCarried": true,
+      "collapsed": false,
+      "columnIndex": 0,
+      "isWielding": true
+    },
+    {
+      "id": "91ad10eb-b140-4a30-a98b-e1c0056e71e9",
+      "quantity": 1,
+      "isCarried": true,
+      "collapsed": false,
+      "columnIndex": 1,
+      "isWielding": true
+    },
+    {
+      "id": "e0867661-0d29-441c-bde5-e18aa4c5f96b",
+      "quantity": 1,
+      "isCarried": true,
+      "collapsed": false,
+      "columnIndex": 2,
+      "isWielding": true
+    }
+  ],
   "groupEquipmentBySource": false,
   "groupEquipmentByCustom": false,
   "equipmentSortOption": "",
@@ -180,7 +212,22 @@
     "current": 0,
     "base": 0
   },
-  "abilities": [],
+  "abilities": [
+    {
+      "id": "bfe93949-2e88-40dd-9e6e-657362567486",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    },
+    {
+      "id": "8600ec44-6e04-4639-8771-85487c989825",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    }
+  ],
   "groupAbilitiesBySource": false,
   "groupAbilitiesByManaColor": false,
   "groupAbilitiesByCustom": false,
@@ -195,21 +242,26 @@
   },
   "rollStats": {
     "skillChecks": {
-      "attempts": 0,
-      "successes": 0,
-      "totalSum": 0,
-      "bestTotal": null,
+      "attempts": 9,
+      "successes": 9,
+      "totalSum": 92,
+      "bestTotal": 18,
       "hardestSuccess": null,
-      "bySkill": {},
+      "bySkill": {
+        "Courtesy": 1,
+        "Spirit": 1,
+        "Strength": 5,
+        "Dexterity": 2
+      },
       "solCount": 0,
-      "morteCount": 0,
-      "successCount": 0
+      "morteCount": 2,
+      "successCount": 1
     },
     "contests": {
       "engagement": {
         "wins": 0,
-        "losses": 0,
-        "draws": 0
+        "losses": 3,
+        "draws": 1
       },
       "contest": {
         "wins": 0,
@@ -220,7 +272,7 @@
     "xpEarned": 0,
     "xpSpent": 0,
     "treasureEarned": 0,
-    "treasureSpent": 0
+    "treasureSpent": 1
   },
   "biomeTags": [],
   "biomeId": null,
@@ -240,7 +292,7 @@
   "witchFamiliar": null,
   "summonerVessels": [],
   "hunterTraps": [],
-  "campaignId": null,
+  "campaignId": "f6d702d9-5f46-4ca5-b5c1-f6aca2fca9cd",
   "ownerId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
   "isPublicPreview": false,
   "sectionOrder": [],
@@ -256,19 +308,32 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "description": "",
-  "size": 0,
+  "description": "With feline head and eagle-like wings and talons, the Caraclaw is a lone hunter of the night, swooping down out of darkness to catch its prey.",
+  "size": 2,
   "reach": 0,
-  "hasDarkvision": false,
+  "hasDarkvision": true,
   "hasBlindsight": false,
   "hasTremorsense": false,
   "hasTruesight": false,
   "burrowSpeed": 0,
   "climbSpeed": 0,
-  "flySpeed": 0,
+  "flySpeed": 20,
   "swimSpeed": 0,
-  "biomeTagsAugment": [],
-  "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T14:59:55.410Z"
+  "biomeTagsAugment": [
+    "forest",
+    "plains",
+    "mountain",
+    "desert"
+  ],
+  "biomeTagsInhibit": [
+    "civilized",
+    "ruined",
+    "corrupted"
+  ],
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000002"
+  ],
+  "updatedAt": "2026-11-30T15:57:08.437Z",
+  "challenge": 21,
+  "templateId": "dfd4a7d0-10d5-49c7-8ee2-1de1d1ad4093"
 }

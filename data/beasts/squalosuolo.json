@@ -1,25 +1,25 @@
 {
-  "id": "932947a7-2e4a-4e3b-9ec3-eb699ab46174",
+  "id": "a6d6d415-9f9f-4992-a1f5-67c9e09b13fb",
   "isDeleted": false,
-  "createdAt": "2026-11-19T18:30:00.321Z",
-  "lastModified": "2026-11-19T18:35:10.572Z",
-  "characterType": "beastInstance",
-  "name": "Bathymora 🅔",
+  "createdAt": "2026-11-18T15:07:32.750Z",
+  "lastModified": "2026-11-30T00:03:39.828Z",
+  "characterType": "beast",
+  "name": "Squalosuolo",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/312b9332-40ed-42ec-90cb-7e8d758670a0/0_2.png"
+    "https://cdn.midjourney.com/79e01599-88ea-4472-bb5d-1c4cc7b6a8b1/0_0.png"
   ],
   "speed": {
-    "current": 10,
-    "base": 10
+    "current": 0,
+    "base": 0
   },
   "notes": "",
-  "body": 16,
-  "heart": 1,
-  "wits": 6,
+  "body": 0,
+  "heart": 0,
+  "wits": 0,
   "skills": [
     {
       "key": "awe",
-      "ranks": 5,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -27,7 +27,7 @@
     },
     {
       "key": "strength",
-      "ranks": 5,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -35,7 +35,7 @@
     },
     {
       "key": "dexterity",
-      "ranks": 1,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -43,7 +43,7 @@
     },
     {
       "key": "fortitude",
-      "ranks": 5,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -83,7 +83,7 @@
     },
     {
       "key": "spirit",
-      "ranks": 1,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -107,7 +107,7 @@
     },
     {
       "key": "awareness",
-      "ranks": 3,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -115,7 +115,7 @@
     },
     {
       "key": "stealth",
-      "ranks": 3,
+      "ranks": 0,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -139,16 +139,16 @@
     }
   ],
   "endurance": {
-    "current": 80,
-    "base": 80
+    "current": 0,
+    "base": 0
   },
   "hope": {
-    "current": 2,
-    "base": 2
+    "current": 0,
+    "base": 0
   },
   "defense": {
-    "current": 21,
-    "base": 21
+    "current": 0,
+    "base": 0
   },
   "load": 0,
   "shadow": 0,
@@ -171,29 +171,7 @@
   "engagementDice": [],
   "engagementSuccesses": [],
   "engagementDiceStatuses": {},
-  "equipment": [
-    {
-      "id": "4535f135-96b8-4fc4-a8db-3e41cce2c926",
-      "quantity": 1,
-      "isCarried": true,
-      "isWielding": true,
-      "collapsed": false
-    },
-    {
-      "id": "db418790-1337-43d4-8d92-53a29b16a240",
-      "quantity": 1,
-      "isCarried": true,
-      "isWielding": true,
-      "collapsed": false
-    },
-    {
-      "id": "fd713178-3701-4c8f-adf9-c740b0877018",
-      "quantity": 1,
-      "isCarried": true,
-      "isWielding": true,
-      "collapsed": false
-    }
-  ],
+  "equipment": [],
   "groupEquipmentBySource": false,
   "groupEquipmentByCustom": false,
   "equipmentSortOption": "",
@@ -202,48 +180,7 @@
     "current": 0,
     "base": 0
   },
-  "abilities": [
-    {
-      "id": "21868d26-c1b9-455a-ac90-e5f4d33af7bb",
-      "collapsed": false,
-      "showImprovements": false,
-      "showSuccesses": false,
-      "isActive": false,
-      "columnIndex": 0
-    },
-    {
-      "id": "67386067-a62a-46c1-b753-776767804d2a",
-      "collapsed": false,
-      "showImprovements": false,
-      "showSuccesses": false,
-      "isActive": false,
-      "columnIndex": 0
-    },
-    {
-      "id": "2b1f3cf5-5d30-4234-8328-40bf9f4680be",
-      "collapsed": false,
-      "showImprovements": false,
-      "showSuccesses": false,
-      "isActive": false,
-      "columnIndex": 1
-    },
-    {
-      "id": "b62162c2-751b-49f0-a602-db5da4d388da",
-      "collapsed": false,
-      "showImprovements": false,
-      "showSuccesses": false,
-      "isActive": false,
-      "columnIndex": 1
-    },
-    {
-      "id": "762bbac7-6087-43c5-a810-a35706f7f315",
-      "collapsed": false,
-      "showImprovements": false,
-      "showSuccesses": false,
-      "isActive": false,
-      "columnIndex": 2
-    }
-  ],
+  "abilities": [],
   "groupAbilitiesBySource": false,
   "groupAbilitiesByManaColor": false,
   "groupAbilitiesByCustom": false,
@@ -254,7 +191,7 @@
     "states": true,
     "baseEndurance": true,
     "baseHope": true,
-    "baseDefense": false
+    "baseDefense": true
   },
   "rollStats": {
     "skillChecks": {
@@ -303,7 +240,7 @@
   "witchFamiliar": null,
   "summonerVessels": [],
   "hunterTraps": [],
-  "campaignId": "84b00fc0-eae8-4808-9151-949bf59928ff",
+  "campaignId": null,
   "ownerId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
   "isPublicPreview": false,
   "sectionOrder": [],
@@ -320,31 +257,18 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 5,
-  "reach": 10,
-  "hasDarkvision": true,
+  "size": 0,
+  "reach": 0,
+  "hasDarkvision": false,
   "hasBlindsight": false,
   "hasTremorsense": false,
   "hasTruesight": false,
   "burrowSpeed": 0,
   "climbSpeed": 0,
   "flySpeed": 0,
-  "swimSpeed": 60,
-  "biomeTagsAugment": [
-    "water",
-    "ruined"
-  ],
-  "biomeTagsInhibit": [
-    "forest",
-    "plains",
-    "mountain",
-    "desert",
-    "civilized"
-  ],
-  "beastTypeIds": [
-    "b7e57001-0000-4000-a000-000000000002"
-  ],
-  "updatedAt": "2026-11-19T18:35:10.572Z",
-  "challenge": 37,
-  "templateId": "7b299779-bb48-4c00-a660-02758a44e193"
+  "swimSpeed": 0,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "beastTypeIds": [],
+  "updatedAt": "2026-11-30T00:03:39.828Z"
 }

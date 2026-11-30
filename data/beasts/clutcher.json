@@ -2,7 +2,7 @@
   "id": "5a895b25-e3c9-40fd-81b2-91daa0a6051c",
   "isDeleted": false,
   "createdAt": "2026-11-18T15:04:26.571Z",
-  "lastModified": "2026-11-18T15:04:36.090Z",
+  "lastModified": "2026-11-30T13:03:02.144Z",
   "characterType": "beast",
   "name": "Clutcher",
   "featuredArtUrls": [
@@ -13,13 +13,13 @@
     "base": 0
   },
   "notes": "",
-  "body": 0,
+  "body": 25,
   "heart": 0,
-  "wits": 0,
+  "wits": 2,
   "skills": [
     {
       "key": "awe",
-      "ranks": 0,
+      "ranks": 5,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -27,7 +27,7 @@
     },
     {
       "key": "strength",
-      "ranks": 0,
+      "ranks": 5,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -35,7 +35,7 @@
     },
     {
       "key": "dexterity",
-      "ranks": 0,
+      "ranks": 1,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -43,7 +43,7 @@
     },
     {
       "key": "fortitude",
-      "ranks": 0,
+      "ranks": 5,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -107,7 +107,7 @@
     },
     {
       "key": "awareness",
-      "ranks": 0,
+      "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
       "diceMod": 0,
@@ -139,16 +139,16 @@
     }
   ],
   "endurance": {
-    "current": 0,
-    "base": 0
+    "current": 125,
+    "base": 125
   },
   "hope": {
     "current": 0,
     "base": 0
   },
   "defense": {
-    "current": 0,
-    "base": 0
+    "current": 12,
+    "base": 12
   },
   "load": 0,
   "shadow": 0,
@@ -171,7 +171,21 @@
   "engagementDice": [],
   "engagementSuccesses": [],
   "engagementDiceStatuses": {},
-  "equipment": [],
+  "equipment": [
+    {
+      "id": "a4badd7b-f986-477a-be7b-0ebf5bc89db0",
+      "quantity": 1,
+      "isCarried": true,
+      "isWielding": true,
+      "collapsed": false
+    },
+    {
+      "id": "db418790-1337-43d4-8d92-53a29b16a240",
+      "quantity": 1,
+      "isCarried": true,
+      "isWielding": true
+    }
+  ],
   "groupEquipmentBySource": false,
   "groupEquipmentByCustom": false,
   "equipmentSortOption": "",
@@ -180,7 +194,22 @@
     "current": 0,
     "base": 0
   },
-  "abilities": [],
+  "abilities": [
+    {
+      "id": "21868d26-c1b9-455a-ac90-e5f4d33af7bb",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    },
+    {
+      "id": "194a8503-f70d-4fed-be8d-27c96eeab069",
+      "collapsed": false,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false
+    }
+  ],
   "groupAbilitiesBySource": false,
   "groupAbilitiesByManaColor": false,
   "groupAbilitiesByCustom": false,
@@ -256,19 +285,27 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "description": "",
-  "size": 0,
+  "description": "Gargantuan many-legged beasts, a Clutcher drags its dozens of tendrils beneath itself to catch prey, often standing still in forests to blend in with surrounding trees and vines.",
+  "size": 10,
   "reach": 0,
   "hasDarkvision": false,
-  "hasBlindsight": false,
+  "hasBlindsight": true,
   "hasTremorsense": false,
   "hasTruesight": false,
   "burrowSpeed": 0,
   "climbSpeed": 0,
   "flySpeed": 0,
   "swimSpeed": 0,
-  "biomeTagsAugment": [],
-  "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T15:04:36.090Z"
+  "biomeTagsAugment": [
+    "forest",
+    "underground"
+  ],
+  "biomeTagsInhibit": [
+    "cold"
+  ],
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000002"
+  ],
+  "updatedAt": "2026-11-30T13:03:02.144Z",
+  "challenge": 39
 }

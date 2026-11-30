@@ -2,7 +2,7 @@
   "id": "13e267c3-f608-466d-9a8d-7442dcd5a7d4",
   "isDeleted": false,
   "createdAt": "2026-08-17T19:28:51.662Z",
-  "lastModified": "2026-11-19T18:33:42.900Z",
+  "lastModified": "2026-11-23T20:23:18.743Z",
   "characterType": "playerCharacter",
   "name": "Sukha",
   "featuredArtUrls": [
@@ -147,7 +147,7 @@
     }
   ],
   "endurance": {
-    "current": 1,
+    "current": 0,
     "base": 20
   },
   "hope": {
@@ -155,7 +155,7 @@
     "base": 6
   },
   "defense": {
-    "current": 2,
+    "current": 7,
     "base": 2
   },
   "load": 0,
@@ -275,15 +275,16 @@
   },
   "rollStats": {
     "skillChecks": {
-      "attempts": 35,
-      "successes": 34,
-      "totalSum": 676,
+      "attempts": 37,
+      "successes": 36,
+      "totalSum": 684,
       "bestTotal": 31,
       "hardestSuccess": null,
       "bySkill": {
         "Strength": 33,
-        "Fortitude": 1,
-        "Spirit": 1
+        "Fortitude": 2,
+        "Spirit": 1,
+        "Awareness": 1
       },
       "solCount": 2,
       "morteCount": 8,
@@ -301,9 +302,9 @@
         "draws": 0
       }
     },
-    "xpEarned": 440,
+    "xpEarned": 528,
     "xpSpent": 0,
-    "treasureEarned": 192,
+    "treasureEarned": 220,
     "treasureSpent": 874
   },
   "biomeTags": [],
@@ -343,7 +344,7 @@
   "weight": 144,
   "keeping": "1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d",
   "treasure": 4,
-  "xp": 8,
+  "xp": 16,
   "description": "",
-  "updatedAt": "2026-11-19T18:33:42.900Z"
+  "updatedAt": "2026-11-23T20:23:18.743Z"
 }

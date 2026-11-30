@@ -2,7 +2,7 @@
   "id": "da8bd375-e52c-4b5a-9cbf-d729eb2442cf",
   "isDeleted": false,
   "createdAt": "2026-08-17T18:10:20.190Z",
-  "lastModified": "2026-08-26T18:23:54.585Z",
+  "lastModified": "2026-11-23T20:23:30.508Z",
   "characterType": "playerCharacter",
   "name": "Palfrey",
   "featuredArtUrls": [
@@ -21,45 +21,45 @@
       "key": "awe",
       "ranks": 0,
       "isFavored": false,
-      "isIllFavored": false,
-      "diceMod": 0,
+      "isIllFavored": true,
+      "diceMod": -1,
       "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
+      "isIllFavoredAutocalc": true
     },
     {
       "key": "strength",
       "ranks": 2,
       "isFavored": false,
       "isIllFavored": false,
-      "diceMod": 0,
+      "diceMod": -1,
       "manualDiceMod": 0
     },
     {
       "key": "dexterity",
       "ranks": 0,
       "isFavored": false,
-      "isIllFavored": false,
-      "diceMod": 0,
+      "isIllFavored": true,
+      "diceMod": -1,
       "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
+      "isIllFavoredAutocalc": true
     },
     {
       "key": "fortitude",
       "ranks": 0,
       "isFavored": false,
-      "isIllFavored": false,
-      "diceMod": 0,
+      "isIllFavored": true,
+      "diceMod": -1,
       "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
+      "isIllFavoredAutocalc": true
     },
     {
       "key": "craft",
       "ranks": 0,
       "isFavored": false,
-      "isIllFavored": false,
-      "diceMod": 0,
+      "isIllFavored": true,
+      "diceMod": -1,
       "manualDiceMod": 0,
-      "isIllFavoredAutocalc": false
+      "isIllFavoredAutocalc": true
     },
     {
       "key": "perform",
@@ -143,7 +143,7 @@
     }
   ],
   "endurance": {
-    "current": 10,
+    "current": 0,
     "base": 10
   },
   "hope": {
@@ -151,14 +151,14 @@
     "base": 4
   },
   "defense": {
-    "current": 11,
+    "current": 16,
     "base": 11
   },
   "load": 4,
   "shadow": 0,
   "injury": 0,
   "states": {
-    "weary": false,
+    "weary": true,
     "twiceWeary": false,
     "miserable": false,
     "twiceMiserable": false,
@@ -176,8 +176,8 @@
   "engagementSuccesses": [],
   "engagementDiceStatuses": {
     "mestiere_0": "expended",
-    "mestiere_1": "available",
-    "adfa9a8b-7318-4512-b876-4bd1d857d287_0": "available"
+    "mestiere_1": "expended",
+    "adfa9a8b-7318-4512-b876-4bd1d857d287_0": "expended"
   },
   "equipment": [
     {
@@ -312,13 +312,15 @@
   },
   "rollStats": {
     "skillChecks": {
-      "attempts": 24,
-      "successes": 24,
-      "totalSum": 354,
+      "attempts": 27,
+      "successes": 27,
+      "totalSum": 382,
       "bestTotal": 24,
       "hardestSuccess": null,
       "bySkill": {
-        "Strength": 24
+        "Strength": 25,
+        "Awareness": 1,
+        "Fortitude": 1
       },
       "solCount": 3,
       "morteCount": 2,
@@ -326,7 +328,7 @@
     },
     "contests": {
       "engagement": {
-        "wins": 28,
+        "wins": 29,
         "losses": 9,
         "draws": 5
       },
@@ -336,9 +338,9 @@
         "draws": 0
       }
     },
-    "xpEarned": 144,
-    "xpSpent": 0,
-    "treasureEarned": 128,
+    "xpEarned": 285,
+    "xpSpent": 5,
+    "treasureEarned": 206,
     "treasureSpent": 871
   },
   "biomeTags": [],
@@ -379,7 +381,7 @@
   "weight": 175,
   "keeping": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
   "treasure": 6,
-  "xp": 8,
+  "xp": 16,
   "description": "",
-  "updatedAt": "2026-08-26T18:23:54.585Z"
+  "updatedAt": "2026-11-23T20:23:30.508Z"
 }
