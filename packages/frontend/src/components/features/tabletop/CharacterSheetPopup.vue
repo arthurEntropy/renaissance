@@ -106,6 +106,10 @@ const props = defineProps({
         type: Object,
         required: true,
     },
+    readonly: {
+        type: Boolean,
+        default: false,
+    },
 })
 
 const emit = defineEmits(['close', 'character-saved'])
@@ -123,6 +127,7 @@ const equipmentRangesStore = useEquipmentRangesStore()
 
 // Save / restore selectedCharacter around the popup's lifetime
 let prevSelectedCharacter = null
+watch(() => props.readonly, (value) => { charactersStore.forceReadonly = value }, { immediate: true })
 onMounted(() => {
     prevSelectedCharacter = charactersStore.selectedCharacter
     charactersStore.selectCharacter(props.character)
@@ -139,6 +144,7 @@ onMounted(() => {
     equipmentRangesStore.fetch()
 })
 onUnmounted(() => {
+    if (props.readonly) charactersStore.forceReadonly = false
     if (prevSelectedCharacter) {
         charactersStore.selectCharacter(prevSelectedCharacter)
     } else {

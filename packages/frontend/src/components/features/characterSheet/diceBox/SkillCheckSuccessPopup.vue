@@ -1,10 +1,10 @@
 <template>
     <teleport to="body">
         <!-- Backdrop: invisible, just catches outside clicks -->
-        <div class="scs-backdrop" @click="$emit('close')" />
+        <div v-if="!hover" class="scs-backdrop" @click="$emit('close')" />
 
         <!-- Popup card positioned relative to the trigger element -->
-        <div ref="popupEl" class="scs-popup" :style="popupStyle" @click.stop>
+        <div ref="popupEl" class="scs-popup" :class="{ 'scs-popup--hover': hover }" :style="popupStyle" @click.stop>
             <div class="scs-header">
                 <strong>Success Effects</strong>
                 <span class="scs-count">{{ '✨'.repeat(successCount) }}</span>
@@ -54,6 +54,16 @@ const props = defineProps({
         type: Boolean,
         default: false,
     },
+    // Pointer position (viewport px); the popup sits above and to its left
+    pointer: {
+        type: Object,
+        default: null,
+    },
+    // Hover mode: no backdrop and no pointer capture, so the anchor keeps its hover state
+    hover: {
+        type: Boolean,
+        default: false,
+    },
 })
 
 const emit = defineEmits(['close'])
@@ -84,6 +94,7 @@ const VIEWPORT_PADDING = 10
 
 const popupEl = ref(null)
 const positionStyle = ref({})
+const popupSize = ref(null)
 
 const calculatePosition = () => {
     if (!props.anchorEl || !popupEl.value) return
@@ -121,6 +132,17 @@ const calculatePosition = () => {
 }
 
 const popupStyle = computed(() => {
+    if (props.pointer) {
+        const { x, y } = props.pointer
+        // Before the first measurement, anchor by transform; afterwards clamp into the viewport
+        if (!popupSize.value) {
+            return { left: `${x - GAP}px`, top: `${y - GAP}px`, transform: 'translate(-100%, -100%)' }
+        }
+        const { width, height } = popupSize.value
+        const left = Math.max(VIEWPORT_PADDING, Math.min(x - GAP - width, window.innerWidth - VIEWPORT_PADDING - width))
+        const top = Math.max(VIEWPORT_PADDING, Math.min(y - GAP - height, window.innerHeight - VIEWPORT_PADDING - height))
+        return { left: `${left}px`, top: `${top}px` }
+    }
     if (props.centered) {
         return {
             top: '50%',
@@ -138,7 +160,10 @@ onMounted(async () => {
         await skillCheckSuccessesStore.fetch()
     }
     await nextTick()
-    if (!props.centered) {
+    if (props.pointer && popupEl.value) {
+        const { width, height } = popupEl.value.getBoundingClientRect()
+        popupSize.value = { width, height }
+    } else if (!props.centered) {
         calculatePosition()
     }
     window.addEventListener('scroll', onScroll, true)
@@ -166,6 +191,10 @@ onUnmounted(() => {
     min-width: 300px;
     max-width: 480px;
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.scs-popup--hover {
+    pointer-events: none;
 }
 
 .scs-header {

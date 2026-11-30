@@ -2,18 +2,18 @@
     <BaseModal title="Choose Familiar" width="420px" @close="emit('close')">
         <div class="familiar-modal-body">
             <p class="familiar-modal-hint">
-                Choose a creature with a Challenge of 0 to bond with as your familiar. A personal copy will be created
-                for you.
+                Choose a non-Humanoid creature of Challenge 5 or less as your familiar.
             </p>
 
             <div v-if="eligibleBeasts.length === 0" class="familiar-modal-empty">
-                No eligible creatures found (Challenge 0).
+                No eligible creatures found (non-Humanoid, Challenge 5 or less).
             </div>
 
             <div v-else class="beast-list">
-                <button v-for="beast in eligibleBeasts" :key="beast.id" type="button" class="beast-row"
-                    :class="{ 'beast-row--selected': selectedBeastId === beast.id }"
-                    @click="selectedBeastId = beast.id">
+                <div v-for="beast in eligibleBeasts" :key="beast.id" role="button" tabindex="0" class="beast-row"
+                    :class="{ 'beast-row--selected': selectedBeastId === beast.id }" @click="selectedBeastId = beast.id"
+                    @keydown.enter.self.prevent="selectedBeastId = beast.id"
+                    @keydown.space.self.prevent="selectedBeastId = beast.id">
                     <div class="beast-row__art">
                         <img v-if="beast.featuredArtUrls?.[0]" :src="beast.featuredArtUrls[0]" class="beast-row__img"
                             alt="" />
@@ -21,7 +21,10 @@
                     </div>
                     <span class="beast-row__name">{{ beast.name }}</span>
                     <CheckCircleIcon v-if="selectedBeastId === beast.id" class="beast-row__check" />
-                </button>
+                    <span class="beast-row__challenge" title="Challenge">{{ beast.challenge ?? 0 }}</span>
+                    <FloatingActionButton :variant="FAB_TYPES.EXPAND" :size="FAB_SIZES.SMALL"
+                        :visibility="FAB_VISIBILITIES.ALWAYS" title="View stats" @click.stop="previewCreature(beast)" />
+                </div>
             </div>
         </div>
 
@@ -31,13 +34,19 @@
                 @click="handleChoose" />
         </template>
     </BaseModal>
+
+    <CharacterSheetPopup v-if="previewBeast" :character="previewBeast" readonly @close="previewBeast = null" />
 </template>
 
 <script setup>
-import { ref, computed } from 'vue'
+import { ref, computed, inject } from 'vue'
 import { SparklesIcon, CheckCircleIcon } from '@heroicons/vue/24/outline'
 import BaseModal from '@/components/ui/modals/BaseModal.vue'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
+import FloatingActionButton from '@/components/ui/buttons/FloatingActionButton.vue'
+import CharacterSheetPopup from '@/components/features/tabletop/CharacterSheetPopup.vue'
+import { FAB_TYPES, FAB_SIZES, FAB_VISIBILITIES } from '@/constants/fab'
+import { useBeastTypesStore } from '@/stores/beastTypesStore'
 import { useCharactersStore } from '@/stores/charactersStore'
 import { useAuthStore } from '@/stores/authStore'
 import { useCampaignStore } from '@/stores/campaignStore'
@@ -50,11 +59,32 @@ const charactersStore = useCharactersStore()
 const authStore = useAuthStore()
 const campaignStore = useCampaignStore()
 
+const beastTypesStore = useBeastTypesStore()
+
+const MAX_FAMILIAR_CHALLENGE = 5
+const HUMANOID_TYPE_NAME = 'humanoid'
+
 const selectedBeastId = ref(null)
+const previewBeast = ref(null)
+
+// CharacterSheet owns the popup so it survives the selected-character swap; fall back to a local one elsewhere
+const openCharacterSheetPopup = inject('openCharacterSheetPopup', null)
+const previewCreature = (beast) => {
+    if (openCharacterSheetPopup) openCharacterSheetPopup(beast)
+    else previewBeast.value = beast
+}
 const isSaving = ref(false)
 
+beastTypesStore.fetch()
+
+const humanoidTypeIds = computed(() =>
+    beastTypesStore.items.filter(t => t.name?.toLowerCase() === HUMANOID_TYPE_NAME).map(t => t.id)
+)
+
 const eligibleBeasts = computed(() =>
-    charactersStore.filteredBeasts.filter(b => (b.challenge ?? 0) === 0)
+    charactersStore.filteredBeasts
+        .filter(b => (b.challenge ?? 0) <= MAX_FAMILIAR_CHALLENGE)
+        .filter(b => !(b.beastTypeIds ?? []).some(id => humanoidTypeIds.value.includes(id)))
         .slice().sort((a, b) => (a.name ?? '').localeCompare(b.name ?? ''))
 )
 
@@ -65,7 +95,7 @@ async function handleChoose() {
     if (!beast) return
 
     const { confirm } = useConfirm()
-    const confirmed = await confirm(`Choose "${beast.name}" as your familiar? A personal copy will be created.`)
+    const confirmed = await confirm(`Choose "${beast.name}" as your familiar?`)
     if (!confirmed) return
 
     isSaving.value = true
@@ -125,10 +155,11 @@ async function handleChoose() {
 }
 
 .familiar-modal-hint {
-    font-size: var(--font-size-13);
+    font-size: var(--font-size-12);
     color: var(--color-text-muted);
     font-style: italic;
     margin: 0;
+    text-align: center;
 }
 
 .familiar-modal-empty {
@@ -200,6 +231,22 @@ async function handleChoose() {
     flex: 1;
     font-size: var(--font-size-14);
     font-weight: var(--font-weight-medium);
+}
+
+.beast-row__challenge {
+    width: 26px;
+    height: 26px;
+    flex-shrink: 0;
+    border-radius: var(--radius-full);
+    background: var(--color-danger-hover);
+    color: var(--color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-bold);
+    box-shadow: var(--shadow-sm);
+    border: 2px solid var(--color-gray-dark);
 }
 
 .beast-row__check {

@@ -2,7 +2,7 @@
   "id": "e5b32942-2470-4758-aa4b-612b2cafd1a5",
   "isDeleted": false,
   "createdAt": "2026-07-21T19:53:18.803Z",
-  "lastModified": "2026-11-30T13:02:33.117Z",
+  "lastModified": "2026-11-30T18:52:37.779Z",
   "characterType": "beast",
   "name": "Cat",
   "featuredArtUrls": [
@@ -240,9 +240,9 @@
       }
     },
     "xpEarned": 0,
-    "xpSpent": 0,
+    "xpSpent": 24,
     "treasureEarned": 0,
-    "treasureSpent": 0
+    "treasureSpent": 3
   },
   "biomeTags": [],
   "biomeId": null,
@@ -277,7 +277,7 @@
   "keeping": null,
   "treasure": 0,
   "xp": 0,
-  "updatedAt": "2026-11-30T13:02:33.117Z",
+  "updatedAt": "2026-11-30T18:52:37.779Z",
   "description": "",
   "size": 0.25,
   "reach": 5,

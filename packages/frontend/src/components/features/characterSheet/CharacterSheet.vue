@@ -27,11 +27,16 @@
                 </template>
             </div>
         </div>
+
+        <!-- Read-only popup for characters opened from within a section (e.g. familiar choices).
+             Owned here because it swaps selectedCharacter, which would unmount character-specific sections. -->
+        <CharacterSheetPopup v-if="popupCharacter" :character="popupCharacter" readonly
+            @close="popupCharacter = null" />
     </div>
 </template>
 
 <script setup>
-import { computed } from 'vue'
+import { computed, provide, ref, watch } from 'vue'
 import { useCharacterStatWatchers } from '@/composables/useCharacterStatWatchers'
 import { useCharactersStore } from '@/stores/charactersStore'
 import { useEquipmentStore } from '@/stores/equipmentStore'
@@ -55,6 +60,7 @@ import BiomeSection from '@/components/features/characterSheet/biome/BiomeSectio
 import AcrobatSection from '@/components/features/characterSheet/acrobat/AcrobatSection.vue'
 import WitchcraftSection from '@/components/features/characterSheet/witchcraftTracker/WitchcraftSection.vue'
 import SummonerSection from '@/components/features/characterSheet/summonerSection/SummonerSection.vue'
+import CharacterSheetPopup from '@/components/features/tabletop/CharacterSheetPopup.vue'
 import HunterSection from '@/components/features/characterSheet/hunterSection/HunterSection.vue'
 
 const emit = defineEmits(['close'])
@@ -110,13 +116,23 @@ const SECTION_VISIBILITY = computed(() => ({
     hunter: showHunterSection.value,
 }))
 
+const popupCharacter = ref(null)
+provide('openCharacterSheetPopup', (character) => { popupCharacter.value = character })
+
 // Compute the ordered list of visible section keys, respecting character's saved order
-const orderedSectionKeys = computed(() => {
+const liveSectionKeys = computed(() => {
     const stored = selectedCharacter.value?.sectionOrder ?? []
     const base = stored.length
         ? [...stored.filter(k => DEFAULT_SECTION_ORDER.includes(k)), ...DEFAULT_SECTION_ORDER.filter(k => !stored.includes(k))]
         : DEFAULT_SECTION_ORDER
     return base.filter(k => SECTION_VISIBILITY.value[k])
+})
+
+// Freeze the section list while the popup is open: it temporarily selects another character,
+// and sections (and any modals they host) must stay mounted underneath it.
+const orderedSectionKeys = ref(liveSectionKeys.value)
+watch([liveSectionKeys, popupCharacter], ([keys, popup]) => {
+    if (!popup) orderedSectionKeys.value = keys
 })
 
 const handleClose = () => {

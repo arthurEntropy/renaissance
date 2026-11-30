@@ -2,7 +2,7 @@
   "id": "a4418e38-7e01-4947-8efd-c25cd7a7b02c",
   "isDeleted": false,
   "createdAt": "2026-11-30T15:20:30.791Z",
-  "lastModified": "2026-11-30T15:57:30.987Z",
+  "lastModified": "2026-11-30T19:16:05.446Z",
   "campaignId": "f6d702d9-5f46-4ca5-b5c1-f6aca2fca9cd",
   "name": "Village at Night",
   "backgroundImage": {
@@ -49,9 +49,9 @@
     }
   ],
   "transform": {
-    "scale": 0.9999999999999998,
-    "x": -308.7999064104263,
-    "y": 3.8577578425521324
+    "scale": 0.7938322410201685,
+    "x": -301.6116715751914,
+    "y": -19.88636795295838
   },
   "gridSize": 40,
   "gridColor": "#ffffff",
@@ -1743,6 +1743,74 @@
           "isDropped": false,
           "rolledMaxValue": false,
           "cssClass": "df-d8-4"
+        }
+      ],
+      "wasTokenVisible": true
+    },
+    {
+      "id": "090a8ea1-a54b-46bd-b026-1e9fd0a04563_1796065076908_m1lq",
+      "timestamp": 1796065076908,
+      "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
+      "characterName": "Kemetra",
+      "portraitUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
+      "isNpc": false,
+      "isBeast": false,
+      "type": "skill_check",
+      "skillName": "Spirit",
+      "total": 26,
+      "diceTotal": null,
+      "modifier": 0,
+      "modifierLabel": null,
+      "success": true,
+      "difficulty": null,
+      "footer": "Guilty, Troubled",
+      "favoredStatus": null,
+      "userWins": null,
+      "opponentWins": null,
+      "drawCount": null,
+      "result": null,
+      "opponentName": null,
+      "sourceName": null,
+      "diceResults": [
+        {
+          "dieSize": 12,
+          "dieRollValue": 10,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d12-10"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 6,
+          "emoji": "✨",
+          "isDropped": false,
+          "rolledMaxValue": true,
+          "cssClass": "df-d6-6"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 5,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-5"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 3,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-3"
+        },
+        {
+          "dieSize": 6,
+          "dieRollValue": 2,
+          "emoji": null,
+          "isDropped": false,
+          "rolledMaxValue": false,
+          "cssClass": "df-d6-2"
         }
       ],
       "wasTokenVisible": true

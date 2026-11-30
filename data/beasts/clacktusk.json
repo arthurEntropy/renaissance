@@ -2,7 +2,7 @@
   "id": "5291b09f-b87b-48ac-9411-2c438dd999a0",
   "isDeleted": false,
   "createdAt": "2026-11-18T14:40:06.671Z",
-  "lastModified": "2026-11-30T13:02:34.900Z",
+  "lastModified": "2026-11-30T18:26:07.451Z",
   "characterType": "beast",
   "name": "Clacktusk",
   "featuredArtUrls": [
@@ -308,6 +308,6 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-11-30T13:02:34.900Z",
+  "updatedAt": "2026-11-30T18:26:07.450Z",
   "challenge": 31
 }

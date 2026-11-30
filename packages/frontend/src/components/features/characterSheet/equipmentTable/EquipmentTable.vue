@@ -10,6 +10,8 @@
           @click="toggleAllEquipment" />
         <FloatingActionButton v-if="internalEditMode" :variant="FAB_TYPES.ADD" :size="FAB_SIZES.SMALL"
           :visibility="FAB_VISIBILITIES.ALWAYS" @click="openEquipmentSelectorFromButton" />
+        <ActionButton v-if="internalEditMode && isAdminViewingBeast" variant="outline" size="small" text="Create"
+          @click="createBeastEquipment" />
         <ActionButton v-if="internalEditMode && groupingOption === 'custom'" variant="outline" size="small"
           text="+ Group" @click="createEquipmentGroup" />
       </template>
@@ -45,7 +47,7 @@
         @rename-group="renameEquipmentGroup" @delete-group="deleteEquipmentGroup">
         <template #default="{ item }">
           <template v-if="item.equipment">
-            <EquipmentCard :equipment="item.equipment" :collapsed="item.collapsed || false" :editable="internalEditMode"
+            <EquipmentCard :equipment="item.equipment" :collapsed="item.collapsed || false" :editable="internalEditMode || isAdminViewingBeast"
               class="equipment-card" @edit="handleEquipmentEdit" @update="handleCharacterUpdate" :collapsible="true"
               :show-keeping-badge="true" :keeping-badge-hidden-by-default="true" :keeping-badge-zero-for-null="true"
               :character="selectedCharacter" :show-improvement-toggle="true" :show-improvements="item.showImprovements"
@@ -68,7 +70,7 @@
         @reorder="handleEquipmentReorder">
         <template #default="{ item }">
           <template v-if="item.equipment">
-            <EquipmentCard :equipment="item.equipment" :collapsed="item.collapsed || false" :editable="internalEditMode"
+            <EquipmentCard :equipment="item.equipment" :collapsed="item.collapsed || false" :editable="internalEditMode || isAdminViewingBeast"
               class="equipment-card" @edit="handleEquipmentEdit" @update="handleCharacterUpdate" :collapsible="true"
               :show-keeping-badge="true" :keeping-badge-hidden-by-default="true" :keeping-badge-zero-for-null="true"
               :character="selectedCharacter" :show-improvement-toggle="true" :show-improvements="item.showImprovements"
@@ -177,6 +179,7 @@ import { useEquipmentGradesStore } from '@/stores/equipmentGradesStore'
 import { useConceptsStore } from '@/stores/conceptsStore'
 import { useCampaignStore } from '@/stores/campaignStore'
 import { useAuthStore } from '@/stores/authStore'
+import { isBeastTemplate, isBeastInstance } from '@/utils/characterTypeGuards'
 import EngagementSuccessService from '@/services/entities/engagementSuccessService'
 import { SKILLS } from '@shared/constants/characterConstants'
 import { MESMER_MASK_SUBTYPE_ID } from '@/constants/mesmerConstants'
@@ -404,6 +407,15 @@ const { groupedItems: groupedEquipmentItems, hasGrouping: hasEquipmentGrouping }
 
 const isCreatingCustom = ref(false)
 
+const isAdminViewingBeast = computed(() =>
+  authStore.isAdmin && (isBeastTemplate(selectedCharacter.value) || isBeastInstance(selectedCharacter.value))
+)
+
+const createBeastEquipment = async () => {
+  const newEquipment = await equipmentStore.create({ isBeastEquipment: true })
+  openEditEquipmentModal(equipmentStore.equipment.find(e => e.id === newEquipment.id) ?? newEquipment)
+}
+
 const createAndAddCustomEquipment = async () => {
   if (isCreatingCustom.value) return
 
@@ -598,7 +610,7 @@ const toggleAllEquipment = () => {
 }
 
 const handleEquipmentEdit = async (equipment) => {
-  if (equipment.isCustom) {
+  if (equipment.isCustom || isAdminViewingBeast.value) {
     openEditEquipmentModal(equipment)
     return
   }

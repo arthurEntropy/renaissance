@@ -12,6 +12,8 @@
           @click="toggleAllAbilities" />
         <FloatingActionButton v-if="internalEditMode" :variant="FAB_TYPES.ADD" :size="FAB_SIZES.SMALL"
           :visibility="FAB_VISIBILITIES.ALWAYS" @click="openAbilitySelectorFromButton" />
+        <ActionButton v-if="isAdminViewingBeast && internalEditMode" variant="outline" size="small" text="Create"
+          @click="createBeastAbility" />
         <ActionButton v-if="internalEditMode && groupingOption === 'custom'" variant="outline" size="small"
           text="+ Group" @click="createAbilityGroup" />
       </template>
@@ -47,7 +49,8 @@
           <AbilityCard v-if="item" :ability="item" :collapsed="item.collapsed" class="ability-card" :collapsible="true"
             :show-xp-badge="true" :show-action-buttons="true" :character="selectedCharacter"
             :show-improvement-toggle="true" :show-improvements="item.showImprovements" :edit-mode="internalEditMode"
-            @update="handleCharacterUpdate" @update:collapsed="updateAbilityCollapsed(item.id, $event)"
+            :editable="isAdminViewingBeast" @edit="editAbilityById(item.id)" @update="handleCharacterUpdate"
+            @update:collapsed="updateAbilityCollapsed(item.id, $event)"
             @update:showImprovements="updateAbilityShowImprovements(item, $event)" :show-successes="item.showSuccesses"
             @update:showSuccesses="updateAbilityShowSuccesses(item, $event)" @roll-link="handleRollLink"
             :show-difficulty-badge="true" :difficulty-editable="true" @activate="setAbilityActive(item.id, true)"
@@ -63,7 +66,8 @@
           <AbilityCard v-if="ability" :ability="ability" :collapsed="ability.collapsed" class="ability-card"
             :collapsible="true" :show-xp-badge="true" :show-action-buttons="true" :character="selectedCharacter"
             :show-improvement-toggle="true" :show-improvements="ability.showImprovements" :edit-mode="internalEditMode"
-            @update="handleCharacterUpdate" @update:collapsed="updateAbilityCollapsed(ability.id, $event)"
+            :editable="isAdminViewingBeast" @edit="editAbilityById(ability.id)" @update="handleCharacterUpdate"
+            @update:collapsed="updateAbilityCollapsed(ability.id, $event)"
             @update:showImprovements="updateAbilityShowImprovements(ability, $event)"
             :show-successes="ability.showSuccesses" @update:showSuccesses="updateAbilityShowSuccesses(ability, $event)"
             @roll-link="handleRollLink" :show-difficulty-badge="true" :difficulty-editable="true"
@@ -72,6 +76,10 @@
         </template>
       </ThreeColumnLayout>
     </div>
+
+    <!-- Edit Ability Modal (admins on beasts) -->
+    <EditAbilityModal v-if="showEditAbilityModal" :ability="abilityToEdit" @update="saveEditedAbility"
+      @close="closeEditAbilityModal" @delete="deleteEditedAbility" />
 
     <!-- Add Ability Selector -->
     <CardCascadePicker v-if="showAbilitySelector" :picker="abilityPicker" fixed-category="ability"
@@ -119,6 +127,10 @@ import GroupedThreeColumnLayout from '@/components/ui/layouts/GroupedThreeColumn
 import SortingPicker from '@/components/ui/pickers/SortingPicker.vue'
 import SkillCheckModal from '@/components/features/characterSheet/modals/SkillCheckModal.vue'
 import ConfirmPurchaseModal from '@/components/ui/modals/ConfirmPurchaseModal.vue'
+import EditAbilityModal from '@/components/editModals/EditAbilityModal.vue'
+import { useEditModal } from '@/composables/useEditModal'
+import { useAuthStore } from '@/stores/authStore'
+import { isBeastTemplate, isBeastInstance } from '@/utils/characterTypeGuards'
 import CharacterService from '@/services/entities/characterService'
 import { useCardCascadePicker } from '@/composables/useCardCascadePicker'
 import { anchorFromTriggerEvent } from '@/composables/useAnchoredPickerTrigger'
@@ -151,6 +163,40 @@ const selectedCharacter = computed(() => props.character || charactersStore.sele
 const abilitiesStore = useAbilitiesStore()
 const allAbilities = computed(() => abilitiesStore.abilities || [])
 const conceptsStore = useConceptsStore()
+
+const authStore = useAuthStore()
+const isAdminViewingBeast = computed(() =>
+  authStore.isAdmin && (isBeastTemplate(selectedCharacter.value) || isBeastInstance(selectedCharacter.value))
+)
+
+const {
+  showModal: showEditAbilityModal,
+  itemToEdit: abilityToEdit,
+  openModal: openEditAbilityModal,
+  closeModal: closeEditAbilityModal,
+} = useEditModal()
+
+// Edit the stored ability, not the merged per-character view of it
+const editAbilityById = (id) => {
+  const ability = allAbilities.value.find(a => a.id === id)
+  if (ability) openEditAbilityModal(ability)
+}
+
+const createBeastAbility = async () => {
+  const newAbility = await abilitiesStore.create({ isBeastAbility: true })
+  openEditAbilityModal(newAbility)
+}
+
+const saveEditedAbility = async (editedAbility) => {
+  await abilitiesStore.update(editedAbility)
+  closeEditAbilityModal()
+}
+
+const deleteEditedAbility = async () => {
+  const ability = abilityToEdit.value
+  closeEditAbilityModal()
+  if (ability) await abilitiesStore.update({ ...ability, isDeleted: true })
+}
 
 const isChanneler = computed(() => {
   if (!selectedCharacter.value?.mestiereId) return false

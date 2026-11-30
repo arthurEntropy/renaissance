@@ -81,8 +81,9 @@ const stopTracking = () => {
         display: flex;
         flex-direction: column;
         justify-content: center;
-        width: 26px;
+        width: 48px;
         padding: var(--space-xs) 0;
+        isolation: isolate;
         touch-action: none;
         user-select: none;
         opacity: 0;
@@ -103,10 +104,28 @@ const stopTracking = () => {
         background: transparent;
         border: 0;
         font: inherit;
-        font-size: 10px;
+        font-size: 11px;
         line-height: 1;
         text-align: center;
         text-shadow: 0 1px 3px var(--color-black);
+        padding-left: 22px;
+        position: relative;
+    }
+
+    .alphabet-rail button::before {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: calc(50% + 11px);
+        width: 22px;
+        height: 22px;
+        transform: translate(-50%, -50%) scale(0.5);
+        border-radius: var(--radius-full);
+        background: var(--color-accent-cyan);
+        box-shadow: var(--glow-lg);
+        opacity: 0;
+        z-index: -1;
+        transition: opacity 0.1s ease-in, transform 0.1s ease-in;
     }
 
     .alphabet-rail button.unavailable {
@@ -114,8 +133,14 @@ const stopTracking = () => {
     }
 
     .alphabet-rail button.active {
-        color: var(--color-accent-cyan);
+        color: var(--color-black);
         font-weight: var(--font-weight-bold);
+        text-shadow: none;
+    }
+
+    .alphabet-rail button.active::before {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
     }
 }
 </style>

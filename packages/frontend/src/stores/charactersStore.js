@@ -85,8 +85,12 @@ export const useCharactersStore = defineStore('characters', () => {
     return selectedCharacter.value !== null
   })
 
+  // Set by read-only character sheet popups so no descendant can edit or roll
+  const forceReadonly = ref(false)
+
   const canEditSelectedCharacter = computed(() => {
     if (!selectedCharacter.value) return false
+    if (forceReadonly.value) return false
     if (selectedCharacter.value.isPublicPreview && !authStore.isAdmin) return false
     // Beast template: only admins can edit
     if (isBeastTemplate(selectedCharacter.value)) {
@@ -197,6 +201,7 @@ export const useCharactersStore = defineStore('characters', () => {
     summonedBeast,
     hasSelectedCharacter,
     canEditSelectedCharacter,
+    forceReadonly,
     updateFromSocket,
     isSocketUpdatePending,
   }

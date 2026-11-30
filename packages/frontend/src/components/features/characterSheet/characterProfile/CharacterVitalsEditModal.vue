@@ -255,6 +255,21 @@
         </template>
     </BaseModal>
 
+    <!-- Single-ancestry genetics confirmation -->
+    <BaseModal v-if="singleGenetics" title="Apply Ancestry Genetics" width="min(1160px, 96vw)"
+        @close="singleGenetics = null">
+        <div class="single-genetics-abilities">
+            <AbilityCard v-for="ability in singleGenetics.abilities" :key="ability.id" :ability="ability"
+                :collapsed="false" :collapsible="true" :show-xp-badge="false" />
+        </div>
+        <p class="single-genetics-message">Add these abilities and set Speed to <span class="single-genetics-speed">{{
+            singleGenetics.speed }} ft</span>?</p>
+        <template #actions>
+            <ActionButton variant="neutral" size="large" text="Cancel" @click="singleGenetics = null" />
+            <ActionButton variant="primary" size="large" text="Apply" @click="confirmSingleAncestryGenetics" />
+        </template>
+    </BaseModal>
+
     <!-- Settings action modals -->
     <GeneticsWizardModal v-if="showGeneticsWizard && selectedAncestryAObject && selectedAncestryBObject"
         :ancestry-a="selectedAncestryAObject" :ancestry-b="selectedAncestryBObject"
@@ -270,6 +285,7 @@ import { useAbilitiesStore } from '@/stores/abilitiesStore'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import BaseModal from '@/components/ui/modals/BaseModal.vue'
 import GeneticsWizardModal from './GeneticsWizardModal.vue'
+import AbilityCard from '@/components/ui/cards/item/AbilityCard.vue'
 import BiomeTagsCyclePicker from '@/components/ui/biome/BiomeTagsCyclePicker.vue'
 import { isBeastTemplate, isBeastInstance } from '@/utils/characterTypeGuards'
 import { useConfirm } from '@/composables/useConfirm'
@@ -401,25 +417,24 @@ const handleGeneticsWizardClick = () => {
     }
 }
 
-const applySingleAncestryGenetics = async () => {
+const singleGenetics = ref(null)
+
+const applySingleAncestryGenetics = () => {
     const ancestryId = formData.value.ancestryIds[0] || formData.value.ancestryIds[1]
     const ancestry = conceptsStore.ancestries.find(a => a.id === ancestryId)
     if (!ancestry) return
 
-    const ancestryAbilities = (abilitiesStore.abilities || [])
+    const abilities = (abilitiesStore.abilities || [])
         .filter(a => a.source === ancestryId && !a.isDeleted)
         .sort((a, b) => a.name.localeCompare(b.name))
         .slice(0, 3)
 
-    const speed = ancestry.physiology?.speed ?? 30
-    const count = ancestryAbilities.length
+    singleGenetics.value = { abilities, speed: ancestry.physiology?.speed ?? 30 }
+}
 
-    const { confirm } = useConfirm()
-    const confirmed = await confirm(
-        `Add ${count} ${count === 1 ? 'ability' : 'abilities'} from ${ancestry.name} and set Speed to ${speed} ft/round?`,
-        { title: 'Apply Ancestry Genetics', confirmLabel: 'Apply', cancelLabel: 'Cancel' }
-    )
-    if (!confirmed) return
+const confirmSingleAncestryGenetics = () => {
+    const { abilities: ancestryAbilities, speed } = singleGenetics.value
+    singleGenetics.value = null
 
     if (!character.speed || typeof character.speed !== 'object') {
         character.speed = { current: speed, base: speed }
@@ -769,5 +784,23 @@ const randomizeVitals = () => {
     font-size: var(--font-size-12);
     color: var(--color-text-muted);
     cursor: pointer;
+}
+
+.single-genetics-abilities {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, var(--card-width)));
+    justify-content: center;
+    align-items: start;
+    gap: var(--space-lg);
+}
+
+.single-genetics-message {
+    margin: var(--space-xl);
+    text-align: right;
+    color: var(--color-text-primary);
+}
+
+.single-genetics-speed {
+    color: var(--color-accent-cyan);
 }
 </style>
