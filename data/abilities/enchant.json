@@ -1,0 +1,30 @@
+{
+  "id": "3a5d4810-658a-4858-995c-e19b5f42eee3",
+  "isDeleted": false,
+  "createdAt": "2026-12-08T14:35:23.384Z",
+  "lastModified": "2026-12-09T16:40:24.829Z",
+  "name": "Enchant",
+  "artUrl": "https://cdn.midjourney.com/19255890-27a0-4ef2-99c6-f6fc426c8839/0_3.png",
+  "description": "<p><em>Preparation time: the task time of the workbench you're using.</em></p><p>You expend 1 unit of precious material and apply a randomly-chosen enchantment to one non-magical item of any type. To determine which enchantment is applied, roll on the enchantment table for the item's type, using the die indicated by the workbench you're using. The item becomes magical and permanently gains the enchantment.</p><p><strong>Describe your process.</strong></p>",
+  "successes": null,
+  "improvements": [
+    {
+      "name": "Advanced Enchantment",
+      "description": "<p>Whenever you enchant a weapon, armor or a shield, roll on the enchantment table for that item's type as normal, then roll on the advanced enchantment table for that item's type. The item receives both enchantments.</p>",
+      "xpCost": 20,
+      "id": "734e03cd-a514-46a6-b35d-e6026e4a4487"
+    }
+  ],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": false,
+  "actionCost": "c7ea4889-0dc9-40cb-a437-70329cac43ab",
+  "mpCost": null,
+  "xpCost": 20,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

@@ -1,7 +1,8 @@
 import { google } from 'googleapis'
 import { access } from 'fs/promises'
 import { constants as fsConstants } from 'fs'
-import tar from 'tar'
+import { Readable } from 'stream'
+import * as tar from 'tar'
 import { getDirectory } from './fileService.js'
 
 let driveClient = null
@@ -66,13 +67,14 @@ export async function backupDataToDrive() {
   const filename = `renaissance-backup-${timestamp}.tar.gz`
 
   return new Promise((resolve, reject) => {
-    const tarStream = tar.c(
+    const tarStream = Readable.fromWeb(tar.c(
       {
         gzip: true,
         cwd: dataDir,
       },
       ['./']
-    )
+    ))
+    tarStream.on('error', reject)
 
     drive.files.create(
       {

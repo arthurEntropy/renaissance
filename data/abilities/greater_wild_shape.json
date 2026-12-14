@@ -1,25 +1,25 @@
 {
   "id": "53ee5622-541a-4851-a5f3-1f5ded6903d1",
   "createdAt": "2026-03-10T00:03:08.126Z",
-  "lastModified": "2026-07-14T18:46:04.598Z",
+  "lastModified": "2026-12-10T16:07:39.433Z",
   "name": "Greater Wild Shape",
   "artUrl": "https://cdn.midjourney.com/5e353aa2-9817-42a9-ac11-485a0963335f/0_1.png",
-  "description": "<p>You must have <em>Wild Shape </em>to gain this ability.</p><p>When you use <em>Wild Shape</em>, you may transform into any non-humanoid creature of up to Challenge 10 that you have seen.</p><p><strong>Describe your transformation.</strong></p>",
+  "description": "<p>You must have <em>Wild Shape </em>to gain this ability.</p><p>When you use <em>Wild Shape</em>, you may transform into any non-humanoid creature of up to Challenge 20 that you have seen.</p><p><strong>Describe your transformation.</strong></p>",
   "improvements": [
     {
       "name": "Superior Wild Shape",
-      "description": "<p>When you use <em>Wild Shape</em>, you may transform into any non-humanoid creature of up to Challenge 20 that you have seen.</p>",
+      "description": "<p>When you use <em>Wild Shape</em>, you may transform into any non-humanoid creature of up to Challenge 40 that you have seen.</p>",
       "xpCost": 25,
       "id": "34895912-5819-4d05-abfe-6d1f46cfb8d8"
     },
     {
       "name": "Shapechanger",
-      "description": "<p>When you use <em>Wild Shape</em>, you do not need to concentrate to sustain it, and you may sustain it for up to 1 day. During that time, you may shift between forms any number of times, as a half action.</p>",
+      "description": "<p>When you use <em>Wild Shape</em>, you do not need to concentrate to sustain it, and you may sustain it for up to 1 day. During that time, you may shift between forms any number of times, spending a half action each time.</p>",
       "xpCost": 40,
       "id": "02708c99-c7ed-4b93-a943-f0a579c7ad6b"
     },
     {
-      "name": "Animal Shapes",
+      "name": "Mass Shapechange",
       "description": "<p>You may spend 1 minute casting <em>Wild Shape </em>as a ritual. If you do, you may target any number of willing creatures within short range with the spell, spending 1 MP for each creature other than yourself and transforming them into any non-humanoid creature of up to Challenge 5 that you have seen.</p>",
       "xpCost": 50,
       "id": "88dbe0c5-71e2-4ebc-b167-99498ddbebfe"

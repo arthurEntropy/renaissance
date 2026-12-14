@@ -1,8 +1,8 @@
 {
   "id": "a6d6d415-9f9f-4992-a1f5-67c9e09b13fb",
-  "isDeleted": false,
+  "isDeleted": true,
   "createdAt": "2026-11-18T15:07:32.750Z",
-  "lastModified": "2026-11-30T00:03:39.828Z",
+  "lastModified": "2026-12-11T14:59:37.448Z",
   "characterType": "beast",
   "name": "Squalosuolo",
   "featuredArtUrls": [
@@ -270,5 +270,5 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "beastTypeIds": [],
-  "updatedAt": "2026-11-30T00:03:39.828Z"
+  "updatedAt": "2026-12-11T14:59:37.448Z"
 }

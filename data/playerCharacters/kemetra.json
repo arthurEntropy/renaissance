@@ -2,7 +2,7 @@
   "id": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
   "isDeleted": false,
   "createdAt": "2026-11-30T14:22:49.668Z",
-  "lastModified": "2026-11-30T18:57:57.172Z",
+  "lastModified": "2026-12-09T18:41:34.333Z",
   "characterType": "playerCharacter",
   "name": "Kemetra",
   "featuredArtUrls": [
@@ -280,7 +280,7 @@
     },
     {
       "id": "38aee0f6-4084-4ad7-9361-65634913cd2c",
-      "collapsed": false,
+      "collapsed": true,
       "showImprovements": false,
       "showSuccesses": false,
       "isActive": false,
@@ -309,17 +309,17 @@
   },
   "rollStats": {
     "skillChecks": {
-      "attempts": 3,
-      "successes": 3,
-      "totalSum": 72,
-      "bestTotal": 26,
+      "attempts": 2,
+      "successes": 2,
+      "totalSum": 46,
+      "bestTotal": 25,
       "hardestSuccess": null,
       "bySkill": {
-        "Spirit": 3
+        "Spirit": 2
       },
       "solCount": 0,
       "morteCount": 0,
-      "successCount": 4
+      "successCount": 3
     },
     "contests": {
       "engagement": {
@@ -335,7 +335,7 @@
     },
     "xpEarned": 9,
     "xpSpent": 0,
-    "treasureEarned": 66,
+    "treasureEarned": 98,
     "treasureSpent": 0
   },
   "biomeTags": [],
@@ -390,5 +390,5 @@
   "treasure": 33,
   "xp": 8,
   "description": "",
-  "updatedAt": "2026-11-30T18:57:57.171Z"
+  "updatedAt": "2026-12-09T18:41:34.333Z"
 }

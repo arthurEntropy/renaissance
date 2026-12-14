@@ -35,23 +35,113 @@
                     </div>
                     <p v-else class="report-empty">No "vs" combinations found.</p>
                 </div>
+
+                <div v-for="section in costSections" :key="section.key" class="report-section">
+                    <h4 class="report-section-title">{{ section.title }}</h4>
+                    <p class="report-description">
+                        Count, total and average cost. Missing costs are excluded from averages.
+                    </p>
+                    <div class="cost-table-wrapper">
+                        <table class="cost-table">
+                            <thead><tr>
+                                <th scope="col">Source</th>
+                                <th v-for="column in costColumns" :key="column.key" scope="col"
+                                    :aria-sort="sorts[section.key].key === column.key
+                                        ? (sorts[section.key].direction === 'asc' ? 'ascending' : 'descending') : undefined">
+                                    <button type="button" class="sort-header" @click="toggleSort(section.key, column.key)">
+                                        {{ column.label }}
+                                        <span v-if="sorts[section.key].key === column.key" aria-hidden="true">
+                                            {{ sorts[section.key].direction === 'asc' ? '↑' : '↓' }}
+                                        </span>
+                                    </button>
+                                </th>
+                            </tr></thead>
+                            <tbody>
+                                <template v-for="row in sortedCostRows[section.key]" :key="row.id">
+                                    <tr>
+                                        <th scope="row">
+                                            <button v-if="section.key === 'xp'" class="expand-button"
+                                                :aria-expanded="expanded.has(row.id)" @click="toggleExpanded(row.id)">
+                                                {{ expanded.has(row.id) ? '−' : '+' }} {{ row.name }}
+                                            </button>
+                                            <span v-else>{{ row.name }}</span>
+                                        </th>
+                                        <td>{{ row.count }}</td><td>{{ row.total }}</td>
+                                        <td :title="row.missing ? `${row.missing} missing cost(s)` : undefined">{{ formatAverage(row) }}</td>
+                                    </tr>
+                                    <template v-if="section.key === 'xp' && expanded.has(row.id)">
+                                        <tr v-for="kind in ['abilities', 'improvements']" :key="kind" class="breakdown-row">
+                                            <th scope="row">{{ kind === 'abilities' ? 'Abilities' : 'Improvements' }}</th>
+                                            <td>{{ row[kind].count }}</td><td>{{ row[kind].total }}</td>
+                                            <td :title="row[kind].missing ? `${row[kind].missing} missing cost(s)` : undefined">{{ formatAverage(row[kind]) }}</td>
+                                        </tr>
+                                    </template>
+                                </template>
+                            </tbody>
+                            <tfoot><tr>
+                                <th scope="row">Total</th>
+                                <td>{{ report.costs[section.key].total.count }}</td>
+                                <td>{{ report.costs[section.key].total.total }}</td>
+                                <td>{{ formatAverage(report.costs[section.key].total) }}</td>
+                            </tr></tfoot>
+                        </table>
+                    </div>
+                    <p v-if="report.costs[section.key].total.missing" class="report-description">
+                        {{ report.costs[section.key].total.missing }} item(s) have no cost.
+                    </p>
+                </div>
             </div>
         </div>
     </CollapsibleAdminSection>
 </template>
 
 <script setup>
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
 import CollapsibleAdminSection from './CollapsibleAdminSection.vue'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import { useAbilitiesStore } from '@/stores/abilitiesStore'
 import { useEquipmentStore } from '@/stores/equipmentStore'
+import { useConceptsStore } from '@/stores/conceptsStore'
+import { useKeepingStore } from '@/stores/keepingStore'
 import { SKILLS, VIRTUES } from '@shared/constants/characterConstants'
 import apiCache from '@/services/api/cache'
-import { buildAdminReport } from './adminReport'
+import { buildAdminReport, buildCostReports, sortCostRows } from './adminReport'
 
 const abilitiesStore = useAbilitiesStore()
 const equipmentStore = useEquipmentStore()
+const conceptsStore = useConceptsStore()
+const keepingStore = useKeepingStore()
+const costSections = [
+    { key: 'xp', title: 'XP Cost by Mestiere' },
+    { key: 'keeping', title: 'Keeping Cost by Culture' }
+]
+const costColumns = [
+    { key: 'count', label: 'Count' },
+    { key: 'total', label: 'Total' },
+    { key: 'average', label: 'Average' }
+]
+const sorts = ref({
+    xp: { key: null, direction: 'asc' },
+    keeping: { key: null, direction: 'asc' }
+})
+const sortedCostRows = computed(() => Object.fromEntries(costSections.map(({ key }) => [
+    key, sortCostRows(report.value.costs[key].rows, sorts.value[key].key, sorts.value[key].direction)
+])))
+const toggleSort = (section, key) => {
+    const current = sorts.value[section]
+    sorts.value[section] = {
+        key,
+        direction: current.key === key && current.direction === 'asc' ? 'desc' : 'asc'
+    }
+}
+const expanded = ref(new Set())
+const toggleExpanded = id => {
+    const next = new Set(expanded.value)
+    if (next.has(id)) next.delete(id)
+    else next.add(id)
+    expanded.value = next
+}
+const formatAverage = row => row.average === null ? '—' : row.average.toFixed(2)
 
 function textFromHtml(html) {
     const template = document.createElement('template')
@@ -75,13 +165,19 @@ async function runReport() {
     try {
         apiCache.invalidate('get', '/abilities')
         apiCache.invalidate('get', '/equipment')
-        await Promise.all([abilitiesStore.fetch(), equipmentStore.fetch()])
+        apiCache.invalidate('get', '/concepts')
+        apiCache.invalidate('get', '/keeping')
+        await Promise.all([abilitiesStore.fetch(), equipmentStore.fetch(), conceptsStore.fetch(), keepingStore.fetch()])
         report.value = buildAdminReport(
             abilitiesStore.abilities,
             equipmentStore.equipment,
             Object.values(SKILLS).map(skill => skill.label),
             Object.values(VIRTUES).map(virtue => virtue.label),
             textFromHtml
+        )
+        report.value.costs = buildCostReports(
+            abilitiesStore.abilities, equipmentStore.equipment,
+            conceptsStore.mestieri, conceptsStore.cultures, keepingStore.items
         )
     } catch (err) {
         error.value = `Unable to run report: ${err.message}`
@@ -99,11 +195,13 @@ async function runReport() {
 }
 
 .report-results {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: var(--space-xl);
+    align-items: start;
 }
 
+.reporting-panel > :first-child { align-self: flex-start; }
 .report-section {
     display: flex;
     flex-direction: column;
@@ -160,4 +258,17 @@ async function runReport() {
     margin: 0;
 }
 .report-error { color: var(--color-danger); margin: 0; }
+.cost-table-wrapper { overflow-x: auto; }
+.cost-table { width: 100%; border-collapse: collapse; font-size: var(--font-size-12); }
+.cost-table th, .cost-table td { padding: var(--space-xs); text-align: right; }
+.cost-table th:first-child { text-align: left; }
+.cost-table tbody tr:nth-child(odd) { background: var(--overlay-black-light); }
+.cost-table tfoot { border-top: 1px solid var(--color-gray-medium); font-weight: bold; }
+.breakdown-row { color: var(--color-text-secondary); font-style: italic; }
+.breakdown-row th { padding-left: var(--space-lg); font-weight: normal; }
+.sort-header { padding: 0; border: 0; color: inherit; background: none; font: inherit; cursor: pointer; white-space: nowrap; }
+.sort-header:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+.expand-button { padding: 0; border: 0; color: inherit; background: none; font: inherit; text-align: left; cursor: pointer; }
+@media (max-width: 1100px) { .report-results { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px) { .report-results { grid-template-columns: minmax(0, 1fr); } }
 </style>

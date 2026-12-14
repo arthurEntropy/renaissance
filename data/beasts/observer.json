@@ -2,7 +2,7 @@
   "id": "43451b1b-e431-4002-a43a-35f836cb9a81",
   "isDeleted": false,
   "createdAt": "2026-11-17T21:58:07.540Z",
-  "lastModified": "2026-11-17T21:58:16.424Z",
+  "lastModified": "2026-12-11T15:04:08.297Z",
   "characterType": "beast",
   "name": "Observer",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,8 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-17T21:58:16.424Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000008"
+  ],
+  "updatedAt": "2026-12-11T15:04:08.297Z"
 }

@@ -2,7 +2,7 @@
   "id": "067748ec-282a-4fb5-908e-5abeb67988e4",
   "isDeleted": false,
   "createdAt": "2026-08-13T01:11:15.498Z",
-  "lastModified": "2026-11-24T14:39:10.331Z",
+  "lastModified": "2026-12-11T15:07:56.449Z",
   "characterType": "beast",
   "name": "Ferrophage",
   "featuredArtUrls": [
@@ -304,9 +304,8 @@
   ],
   "biomeTagsInhibit": [],
   "beastTypeIds": [
-    "b7e57001-0000-4000-a000-00000000000b",
     "b7e57001-0000-4000-a000-000000000002"
   ],
   "challenge": 13,
-  "updatedAt": "2026-11-24T14:39:10.331Z"
+  "updatedAt": "2026-12-11T15:07:56.449Z"
 }

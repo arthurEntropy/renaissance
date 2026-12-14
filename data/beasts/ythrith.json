@@ -2,7 +2,7 @@
   "id": "ba7ab8e4-7681-4a5e-90f8-811aa4e3476d",
   "isDeleted": false,
   "createdAt": "2026-11-17T21:56:54.861Z",
-  "lastModified": "2026-11-18T13:07:19.932Z",
+  "lastModified": "2026-12-11T14:55:24.141Z",
   "characterType": "beast",
   "name": "Ythrith",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,8 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T13:07:19.932Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000008"
+  ],
+  "updatedAt": "2026-12-11T14:55:24.141Z"
 }

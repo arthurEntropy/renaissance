@@ -23,16 +23,16 @@
       <!-- Desktop Layout: Grid Rows -->
       <div v-if="isDesktop" class="concept-layout-grid">
 
-        <!-- Row 1: Art + Novizio (1fr) | Title + Description (2fr) -->
+        <!-- Row 1: Art (1fr) | Title, description and Novizio (2fr) -->
         <div class="concept-identity-row">
           <div class="concept-art-cell">
             <ConceptImageSection title="Featured Art" :show-title="false" :is-edit-mode="isEditMode"
               :mode="layout.combineFacesWithFeatured ? IMAGE_GALLERY_MODES.COMBINED : IMAGE_GALLERY_MODES.MANUAL" />
-            <NovizioSection v-if="layout.showNovizio" :editable="isEditMode" />
           </div>
           <div class="concept-description-cell">
             <ConceptTitle :is-edit-mode="isEditMode" />
             <ConceptDescription :is-edit-mode="isEditMode" />
+            <NovizioSection v-if="layout.showNovizio" :editable="isEditMode" />
             <PhysiologySection v-if="layout.showPhysiology" :is-edit-mode="isEditMode" />
           </div>
         </div>
@@ -81,9 +81,9 @@
       <div v-else class="concept-layout-mobile">
         <ConceptImageSection title="Featured Art" :show-title="false" :is-edit-mode="isEditMode"
           :mode="layout.combineFacesWithFeatured ? IMAGE_GALLERY_MODES.COMBINED : IMAGE_GALLERY_MODES.MANUAL" />
-        <NovizioSection v-if="layout.showNovizio" :editable="isEditMode" />
         <ConceptTitle :is-edit-mode="isEditMode" />
         <ConceptDescription :is-edit-mode="isEditMode" />
+        <NovizioSection v-if="layout.showNovizio" :editable="isEditMode" />
         <PhysiologySection v-if="layout.showPhysiology" :is-edit-mode="isEditMode" />
         <ConceptImageSection v-if="layout.showFaces" title="Faces" :is-edit-mode="isEditMode"
           :mode="IMAGE_GALLERY_MODES.AUTO" :auto-source-type="ART_TYPES.FACES" />
@@ -365,12 +365,24 @@ onBeforeUnmount(() => {
 </script>
 
 <style scoped>
+.concept-detail {
+  --concept-detail-card-width: var(--card-width);
+  width: 100%;
+  min-width: 0;
+}
+
 .concept-content {
   position: relative;
   z-index: var(--z-raised);
   width: 100%;
   max-width: 1160px;
   margin: 0 auto;
+}
+
+@media (max-width: 1023px) {
+  .concept-layout-mobile {
+    --card-width: min(var(--concept-detail-card-width), 100%);
+  }
 }
 
 .concept-detail-bg {
@@ -404,7 +416,7 @@ onBeforeUnmount(() => {
   text-align: left;
 }
 
-/* Row 1: Art/Novizio (1fr) | Title/Description (2fr) */
+/* Row 1: Art (1fr) | Title/Description/Novizio (2fr) */
 .concept-identity-row {
   display: grid;
   grid-template-columns: 1fr 2fr;

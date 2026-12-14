@@ -2,7 +2,7 @@
   "id": "800ae55a-b38e-4ac4-b6be-4d2a0948bb6a",
   "isDeleted": false,
   "createdAt": "2026-11-18T15:06:59.287Z",
-  "lastModified": "2026-11-18T15:07:06.985Z",
+  "lastModified": "2026-12-11T15:05:46.384Z",
   "characterType": "beast",
   "name": "Lich",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,10 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T15:07:06.985Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-00000000000a",
+    "b7e57001-0000-4000-a000-00000000000e",
+    "b7e57001-0000-4000-a000-000000000008"
+  ],
+  "updatedAt": "2026-12-11T15:05:46.384Z"
 }

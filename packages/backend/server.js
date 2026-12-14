@@ -218,6 +218,14 @@ app.post('/concepts', verifyToken, requireAuth, requireAdmin, createEntity('conc
 app.put('/concepts/:id', verifyToken, requireAuth, requireAdmin, updateEntity('concepts'))
 app.delete('/concepts/:id', verifyToken, requireAuth, requireAdmin, deleteEntity('concepts'))
 
+// These collections may not have a directory yet on a new installation.
+for (const entity of ['backgroundImages', 'skillCheckSuccesses']) {
+  app.get(`/${entity}`, getAllEntities(entity))
+  app.post(`/${entity}`, verifyToken, requireAuth, requireAdmin, createEntity(entity))
+  app.put(`/${entity}/:id`, verifyToken, requireAuth, requireAdmin, updateEntity(entity))
+  app.delete(`/${entity}/:id`, verifyToken, requireAuth, requireAdmin, deleteEntity(entity))
+}
+
 // Dynamically retrieve entity names from the "data" directory
 const entities = getEntityNames()
 
@@ -227,6 +235,8 @@ entities.forEach((entity) => {
   // Campaigns have their own routes above
   // Concept subdirectories are aggregated behind /concepts above
   if (
+    entity === 'backgroundImages' ||
+    entity === 'skillCheckSuccesses' ||
     entity === 'characters' ||
     entity === 'campaigns' ||
     entity === 'tabletops' ||

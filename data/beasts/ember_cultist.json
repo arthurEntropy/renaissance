@@ -2,7 +2,7 @@
   "id": "47cda637-fd5b-48ed-baf6-d97d375f62cd",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:33:04.148Z",
-  "lastModified": "2026-11-30T13:04:22.341Z",
+  "lastModified": "2026-12-11T15:08:25.963Z",
   "characterType": "beast",
   "name": "Ember Cultist",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,10 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-30T13:04:22.341Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000008",
+    "b7e57001-0000-4000-a000-00000000000a",
+    "b7e57001-0000-4000-a000-00000000000e"
+  ],
+  "updatedAt": "2026-12-11T15:08:25.963Z"
 }

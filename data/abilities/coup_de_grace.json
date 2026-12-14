@@ -1,0 +1,16 @@
+{
+  "id": "87472b58-4121-4140-b832-3993526aca61",
+  "isDeleted": false,
+  "createdAt": "2026-01-30T15:06:22.574Z",
+  "lastModified": "2026-12-11T16:41:00.923Z",
+  "name": "Coup de Grâce",
+  "artUrl": "https://cdn.midjourney.com/4f416294-3302-4c95-a1a0-b7dc6e24700d/0_3.png",
+  "description": "<p><em>Trigger: You win an engagement and it is at least the third consecutive engagement you've won against the same creature this combat.</em></p><p>The next time you hit the creature with an attack this turn, +1d damage and the creature rolls Injury. If the creature is prone, gain an additional +1d damage. If you roll 🌞 on the attack roll, the creature rolls Injury twice.</p><p><strong>Describe your killing blow.</strong></p>",
+  "source": "4eccfe5d-de19-4bc5-8c9c-374d793d67f0",
+  "actionCost": "c4df395c-8284-4c4f-bf01-e293ed51c58c",
+  "mpCost": 3,
+  "xpCost": 15,
+  "manaCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false
+}

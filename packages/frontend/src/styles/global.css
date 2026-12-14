@@ -74,10 +74,24 @@ body {
 
 /* Mobile background positioning */
 @media (max-width: 1023px) {
-  html,
+  html {
+    background: var(--color-bg-primary) !important;
+  }
+
   body {
-    /* All the cool stuff in the current background image is on the left */
-    background-position: left;
+    background: none !important;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image: var(--background-image-url, url('https://cdn.midjourney.com/b380594a-e352-4deb-b7b0-c3fff0095472/0_3.png'));
+    background-position: left center;
+    background-size: cover;
+    background-repeat: no-repeat;
   }
 }
 

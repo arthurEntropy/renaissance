@@ -1,7 +1,8 @@
 {
   "id": "b8c9d0e1-f2a3-44b5-c6d7-e8f9a0b1c2d3",
   "name": "Parry",
-  "description": "You deflect your opponent's incoming attack. You win this pair, regardless of who has the higher die result. If your opponent also uses Parry for this pair, the higher die result wins as normal.",
-  "index": 8,
-  "isDeleted": false
+  "description": "✨: You win one dice pair of your choice, regardless of who has the higher die result.",
+  "index": 7,
+  "isDeleted": false,
+  "lastModified": "2026-12-01T19:55:48.158Z"
 }

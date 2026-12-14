@@ -2,7 +2,7 @@
   "id": "faa00e2f-7333-475e-a668-ee01b25a99a9",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:42:49.024Z",
-  "lastModified": "2026-11-18T13:42:57.181Z",
+  "lastModified": "2026-12-11T15:00:34.034Z",
   "characterType": "beast",
   "name": "Shrive",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,9 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T13:42:57.181Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000002",
+    "b7e57001-0000-4000-a000-000000000008"
+  ],
+  "updatedAt": "2026-12-11T15:00:34.034Z"
 }

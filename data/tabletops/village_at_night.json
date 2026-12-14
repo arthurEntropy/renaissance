@@ -2,15 +2,13 @@
   "id": "a4418e38-7e01-4947-8efd-c25cd7a7b02c",
   "isDeleted": false,
   "createdAt": "2026-11-30T15:20:30.791Z",
-  "lastModified": "2026-11-30T21:32:19.942Z",
+  "lastModified": "2026-11-30T16:55:51.339Z",
   "campaignId": "f6d702d9-5f46-4ca5-b5c1-f6aca2fca9cd",
   "name": "Village at Night",
   "backgroundImage": {
     "url": "https://cdn.midjourney.com/6e7faeb4-c1f1-4842-811a-d0226b69de27/0_1_2048_N.webp",
     "naturalWidth": 1456,
-    "naturalHeight": 816,
-    "reflectionEnabled": true,
-    "reflectionExtent": 10
+    "naturalHeight": 816
   },
   "items": [
     {
@@ -48,96 +46,12 @@
       "x": 1320,
       "y": 400,
       "zIndex": 81
-    },
-    {
-      "id": "b9677e96-0f21-423c-ac85-d1fb61d351f6",
-      "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b",
-      "isBeast": true,
-      "isNpc": false,
-      "name": "Caraclaw 🅢",
-      "portraitUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
-      "size": 2,
-      "x": 1040,
-      "y": 560,
-      "zIndex": 113
-    },
-    {
-      "id": "830c5348-ebe8-4914-9854-b19be74d2186",
-      "characterId": "87517a72-aab5-48ca-b177-c575bc2c5076",
-      "isBeast": true,
-      "isNpc": false,
-      "name": "Arqminid 🅕",
-      "portraitUrl": "https://cdn.midjourney.com/07a48877-e173-4687-9eab-62c4d03da15f/0_0.png",
-      "size": 1,
-      "x": 1120,
-      "y": 600,
-      "zIndex": 114
-    },
-    {
-      "id": "b3adbecb-89a9-47af-b309-980db649fdbd",
-      "characterId": "28eede66-1857-41d3-9dbc-eb4b6c621f76",
-      "isBeast": true,
-      "isNpc": false,
-      "name": "Fox 🅩",
-      "portraitUrl": "https://cdn.midjourney.com/42110070-a6fb-44f9-a33a-d7b30daf26bc/0_0.png",
-      "size": 0.5,
-      "x": 1200,
-      "y": 600,
-      "zIndex": 128
-    },
-    {
-      "id": "546a05cb-cfef-48c4-b0fa-bc193e0e688a",
-      "characterId": "293f1096-7cc5-45ac-86a8-40b8db985bdf",
-      "isBeast": true,
-      "isNpc": false,
-      "name": "Cat 🅦",
-      "portraitUrl": "https://cdn.midjourney.com/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/0_3.png",
-      "size": 0.5,
-      "x": 1200,
-      "y": 600,
-      "zIndex": 141
-    },
-    {
-      "id": "3268633c-d3f1-4382-b18a-f8c529439d42",
-      "characterId": "6f5c4601-9ccf-477c-a569-0e6c80dcde71",
-      "isBeast": true,
-      "isNpc": false,
-      "name": "Fox 🅚",
-      "portraitUrl": "https://cdn.midjourney.com/42110070-a6fb-44f9-a33a-d7b30daf26bc/0_0.png",
-      "size": 0.5,
-      "x": 1200,
-      "y": 600,
-      "zIndex": 132
-    },
-    {
-      "id": "d4ebc3a0-da06-47e1-8212-72908617206c",
-      "characterId": "b549b558-61c4-468e-b221-626a03ee3cb1",
-      "isBeast": true,
-      "isNpc": false,
-      "name": "Fox 🅥",
-      "portraitUrl": "https://cdn.midjourney.com/42110070-a6fb-44f9-a33a-d7b30daf26bc/0_0.png",
-      "size": 0.5,
-      "x": 1200,
-      "y": 600,
-      "zIndex": 133
-    },
-    {
-      "id": "d8824f02-973b-4970-a869-5ba49780ded8",
-      "characterId": "b276be1c-5657-4a11-81fc-1039aea0d5e5",
-      "isBeast": true,
-      "isNpc": false,
-      "name": "Fox 🅦",
-      "portraitUrl": "https://cdn.midjourney.com/42110070-a6fb-44f9-a33a-d7b30daf26bc/0_0.png",
-      "size": 0.5,
-      "x": 1200,
-      "y": 600,
-      "zIndex": 136
     }
   ],
   "transform": {
-    "scale": 0.5402688845019735,
-    "x": 57.207326960062346,
-    "y": 214.99308476484322
+    "scale": 0.9999999999999998,
+    "x": -308.7999064104263,
+    "y": 3.8577578425521324
   },
   "gridSize": 40,
   "gridColor": "#ffffff",
@@ -1832,74 +1746,6 @@
         }
       ],
       "wasTokenVisible": true
-    },
-    {
-      "id": "090a8ea1-a54b-46bd-b026-1e9fd0a04563_1796065076908_m1lq",
-      "timestamp": 1796065076908,
-      "characterId": "090a8ea1-a54b-46bd-b026-1e9fd0a04563",
-      "characterName": "Kemetra",
-      "portraitUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
-      "isNpc": false,
-      "isBeast": false,
-      "type": "skill_check",
-      "skillName": "Spirit",
-      "total": 26,
-      "diceTotal": null,
-      "modifier": 0,
-      "modifierLabel": null,
-      "success": true,
-      "difficulty": null,
-      "footer": "Guilty, Troubled",
-      "favoredStatus": null,
-      "userWins": null,
-      "opponentWins": null,
-      "drawCount": null,
-      "result": null,
-      "opponentName": null,
-      "sourceName": null,
-      "diceResults": [
-        {
-          "dieSize": 12,
-          "dieRollValue": 10,
-          "emoji": null,
-          "isDropped": false,
-          "rolledMaxValue": false,
-          "cssClass": "df-d12-10"
-        },
-        {
-          "dieSize": 6,
-          "dieRollValue": 6,
-          "emoji": "✨",
-          "isDropped": false,
-          "rolledMaxValue": true,
-          "cssClass": "df-d6-6"
-        },
-        {
-          "dieSize": 6,
-          "dieRollValue": 5,
-          "emoji": null,
-          "isDropped": false,
-          "rolledMaxValue": false,
-          "cssClass": "df-d6-5"
-        },
-        {
-          "dieSize": 6,
-          "dieRollValue": 3,
-          "emoji": null,
-          "isDropped": false,
-          "rolledMaxValue": false,
-          "cssClass": "df-d6-3"
-        },
-        {
-          "dieSize": 6,
-          "dieRollValue": 2,
-          "emoji": null,
-          "isDropped": false,
-          "rolledMaxValue": false,
-          "cssClass": "df-d6-2"
-        }
-      ],
-      "wasTokenVisible": true
     }
   ],
   "combatGroups": [
@@ -1920,42 +1766,12 @@
     },
     {
       "id": "group-1796052427491-azhzin",
-      "name": "Baddies",
+      "name": "Caraclaw",
       "combatants": [
         {
           "id": "beast:391f6a48-9c9b-47fd-a32f-eda29acf677b",
           "type": "beast",
           "characterId": "391f6a48-9c9b-47fd-a32f-eda29acf677b"
-        },
-        {
-          "id": "beast:87517a72-aab5-48ca-b177-c575bc2c5076",
-          "type": "beast",
-          "characterId": "87517a72-aab5-48ca-b177-c575bc2c5076"
-        },
-        {
-          "id": "beast:28eede66-1857-41d3-9dbc-eb4b6c621f76",
-          "type": "beast",
-          "characterId": "28eede66-1857-41d3-9dbc-eb4b6c621f76"
-        },
-        {
-          "id": "beast:293f1096-7cc5-45ac-86a8-40b8db985bdf",
-          "type": "beast",
-          "characterId": "293f1096-7cc5-45ac-86a8-40b8db985bdf"
-        },
-        {
-          "id": "beast:6f5c4601-9ccf-477c-a569-0e6c80dcde71",
-          "type": "beast",
-          "characterId": "6f5c4601-9ccf-477c-a569-0e6c80dcde71"
-        },
-        {
-          "id": "beast:b549b558-61c4-468e-b221-626a03ee3cb1",
-          "type": "beast",
-          "characterId": "b549b558-61c4-468e-b221-626a03ee3cb1"
-        },
-        {
-          "id": "beast:b276be1c-5657-4a11-81fc-1039aea0d5e5",
-          "type": "beast",
-          "characterId": "b276be1c-5657-4a11-81fc-1039aea0d5e5"
         }
       ],
       "initiativeResults": {
@@ -2037,6 +1853,11 @@
           }
         ]
       }
+    },
+    {
+      "id": "group-1796057558959-ql85es",
+      "name": "Group 2",
+      "combatants": []
     }
   ],
   "pixelsPerMile": 40,

@@ -2,6 +2,7 @@
     <BaseModal title="Preferences" width="min(800px, 90vw)" @close="closeModal">
         <div class="preferences-section">
             <h3>BACKGROUND IMAGE</h3>
+            <p v-if="backgroundImagesStore.error" role="alert">Unable to load background images: {{ backgroundImagesStore.error }}</p>
             <div class="background-options">
                 <div v-for="(background, index) in sortedBackgrounds" :key="background.id" class="background-option"
                     :class="{ selected: isSelected(background.id, index) }" @click="selectBackground(background.id)">
@@ -17,20 +18,21 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import { useUserStore } from '@/stores/userStore'
-import { BACKGROUND_IMAGES } from '@/constants/backgroundImages'
+import { useBackgroundImagesStore } from '@/stores/backgroundImagesStore'
 import BaseModal from '@/components/ui/modals/BaseModal.vue'
 
 const emit = defineEmits(['close'])
 
 const userStore = useUserStore()
+const backgroundImagesStore = useBackgroundImagesStore()
 
 const selectedBackgroundId = ref(null)
 
-const sortedBackgrounds = computed(() => BACKGROUND_IMAGES)
+const sortedBackgrounds = computed(() => backgroundImagesStore.items)
 
 const isSelected = (backgroundId, index) => {
     return selectedBackgroundId.value === backgroundId ||
-        (selectedBackgroundId.value === null && index === 0)
+        (!sortedBackgrounds.value.some(background => background.id === selectedBackgroundId.value) && index === 0)
 }
 
 const selectBackground = async (backgroundId) => {

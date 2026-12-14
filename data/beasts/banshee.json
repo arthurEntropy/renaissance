@@ -2,7 +2,7 @@
   "id": "c9cf91be-efe9-48b1-9a3f-efb36d1c0ead",
   "isDeleted": false,
   "createdAt": "2026-08-14T01:15:26.843Z",
-  "lastModified": "2026-11-30T20:42:16.172Z",
+  "lastModified": "2026-12-01T17:01:19.977Z",
   "characterType": "beast",
   "name": "Banshee",
   "featuredArtUrls": [
@@ -182,39 +182,44 @@
   },
   "abilities": [
     {
-      "id": "a0523847-8b7a-42a8-bede-0998056f855c",
-      "collapsed": false,
-      "showImprovements": false,
-      "showSuccesses": false,
-      "isActive": false
-    },
-    {
       "id": "fa16ede3-6c97-4f97-9bc1-c5b5f6e723b3",
-      "collapsed": false,
+      "collapsed": true,
       "showImprovements": false,
       "showSuccesses": false,
-      "isActive": false
+      "isActive": false,
+      "columnIndex": 0
     },
     {
-      "id": "cd3f87e9-c467-438e-b9df-e5cd4e926e54",
-      "collapsed": false,
+      "id": "a0523847-8b7a-42a8-bede-0998056f855c",
+      "collapsed": true,
       "showImprovements": false,
       "showSuccesses": false,
-      "isActive": false
+      "isActive": false,
+      "columnIndex": 0
     },
     {
       "id": "762bbac7-6087-43c5-a810-a35706f7f315",
-      "collapsed": false,
+      "collapsed": true,
       "showImprovements": false,
       "showSuccesses": false,
-      "isActive": false
+      "isActive": false,
+      "columnIndex": 1
+    },
+    {
+      "id": "cd3f87e9-c467-438e-b9df-e5cd4e926e54",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 1
     },
     {
       "id": "56f8aa66-e5e4-48db-87c5-5e95751386ec",
-      "collapsed": false,
+      "collapsed": true,
       "showImprovements": false,
       "showSuccesses": false,
-      "isActive": false
+      "isActive": false,
+      "columnIndex": 2
     }
   ],
   "groupAbilitiesBySource": false,
@@ -314,6 +319,6 @@
     "b7e57001-0000-4000-a000-00000000000e",
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-11-30T20:42:16.172Z",
+  "updatedAt": "2026-12-01T17:01:19.976Z",
   "challenge": 37
 }

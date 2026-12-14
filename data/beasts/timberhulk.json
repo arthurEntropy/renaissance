@@ -2,7 +2,7 @@
   "id": "8febb8cc-5879-4e89-a061-795694d6307f",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:43:36.272Z",
-  "lastModified": "2026-11-18T13:43:48.636Z",
+  "lastModified": "2026-12-11T14:56:32.160Z",
   "characterType": "beast",
   "name": "Timberhulk",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,8 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T13:43:48.636Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000004"
+  ],
+  "updatedAt": "2026-12-11T14:56:32.160Z"
 }

@@ -75,7 +75,13 @@ const scrollPositions = {}
 const currentSection = computed(() => rulesStore.selectedSection)
 
 const safeSectionHtml = computed(() => {
-  return sanitizeHtml(currentSection.value?.content || '')
+  const template = document.createElement('template')
+  template.innerHTML = sanitizeHtml(currentSection.value?.content || '')
+  template.content.querySelectorAll('a[href]').forEach(link => {
+    link.setAttribute('target', '_blank')
+    link.setAttribute('rel', 'noopener noreferrer')
+  })
+  return template.innerHTML
 })
 
 const displayedSectionHtml = computed(() => {

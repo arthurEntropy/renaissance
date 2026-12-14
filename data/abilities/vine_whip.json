@@ -1,19 +1,12 @@
 {
   "id": "0353aa97-c033-47ff-979e-5ed5a0b565c8",
   "createdAt": "2026-03-06T19:11:12.294Z",
-  "lastModified": "2026-10-01T23:17:36.551Z",
+  "lastModified": "2026-12-11T15:47:59.609Z",
   "name": "Vine Whip",
-  "artUrl": "https://cdn.midjourney.com/1f7ca583-9157-450e-9102-d26f8f2a22ed/0_1.png",
-  "description": "<p>Your Ward Plant grows a long tendril that you may use as a melee weapon for the next minute. It has a reach of 5ft, has finesse, grants one d4 engagement die, and deals 1d4+BODY damage on a hit.</p><p><strong>Describe your whip.</strong></p>",
+  "artUrl": "https://cdn.midjourney.com/57aa5d34-a234-49c6-860d-3a22c1231280/0_0.png",
+  "description": "<p>Your Ward Plant grows a long tendril that you may use as a melee weapon for the next minute. It has a reach of 5ft, has finesse, grants one d4 engagement die, and deals 1d4+BODY damage on a hit.</p><p>Whenever you attempt to grapple a creature while wielding your vine whip, your roll is favored.</p><p><strong>Describe your whip.</strong></p>",
   "successes": "",
-  "improvements": [
-    {
-      "name": "Vine Rope",
-      "description": "<p>Once per rest: While Vine Whip is in effect, you may spend a half action to extend the tendril into a long vine that extends out to short range. It can grip and release objects at your command and can hold up to 300 lbs of weight.</p>",
-      "xpCost": 5,
-      "id": "f9c8266c-8326-42f3-9c72-00d18a302255"
-    }
-  ],
+  "improvements": [],
   "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
   "school": "f8572abf-975d-4007-b007-4cbe9bfdec01",
   "isMagical": true,

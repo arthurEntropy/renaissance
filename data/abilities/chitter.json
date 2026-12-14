@@ -1,9 +1,9 @@
 {
   "id": "bea391ca-bbfb-415f-88bf-3b69b94439bd",
   "createdAt": "2026-03-09T18:32:00.518Z",
-  "lastModified": "2026-07-21T18:34:55.233Z",
+  "lastModified": "2026-12-11T15:59:38.341Z",
   "name": "Chitter",
-  "artUrl": "https://cdn.midjourney.com/2b288143-a7bc-4c90-b130-3a018f458b05/0_3.png",
+  "artUrl": "https://cdn.midjourney.com/c814427c-2c10-40ba-9c0d-f4a736b46eda/0_0.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Your Colony makes a loud chittering sound, unsettling your foes. Each time a creature moves within short range of you, you may roll Spirit vs Fortitude against them. On a win, that creature must spend the rest of its available movement moving away from you.</p><p><strong>Describe the chittering.</strong></p>",
   "successes": "<p>✨: On a win, the creature takes -1 Defense.</p><p>🌞: On a win, the creature checks a Condition.</p>",
   "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",

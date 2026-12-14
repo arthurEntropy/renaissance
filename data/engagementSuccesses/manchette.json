@@ -1,7 +1,8 @@
 {
   "id": "a7b8c9d0-e1f2-43a4-b5c6-d7e8f9a0b1c2",
   "name": "Manchette",
-  "description": "You land a glancing blow. Your opponent takes 1 injury.",
-  "index": 7,
-  "isDeleted": false
+  "description": "✨: You land a glancing blow. Your opponent takes 1 Injury.",
+  "index": 6,
+  "isDeleted": false,
+  "lastModified": "2026-12-01T19:55:48.135Z"
 }

@@ -2,11 +2,11 @@
   "id": "68c1133a-6038-42d3-9556-9826e5029972",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:53:12.497Z",
-  "lastModified": "2026-11-18T13:53:22.140Z",
+  "lastModified": "2026-12-11T15:13:04.345Z",
   "characterType": "beast",
   "name": "Pyroclast",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/eddf3ee8-57ff-482a-b55f-66ca389b7d1c/0_0.png"
+    "https://cdn.midjourney.com/717affb8-05ab-422a-a225-d196d5ae83e4/0_0.png"
   ],
   "speed": {
     "current": 0,
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,8 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T13:53:22.140Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000008"
+  ],
+  "updatedAt": "2026-12-11T15:13:04.345Z"
 }

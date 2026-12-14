@@ -2,7 +2,7 @@
   "id": "a2a8a466-dc12-44f9-9f0b-89026ec0812a",
   "isDeleted": false,
   "createdAt": "2026-11-18T15:05:42.349Z",
-  "lastModified": "2026-11-18T15:05:51.005Z",
+  "lastModified": "2026-12-11T14:55:32.151Z",
   "characterType": "beast",
   "name": "Woolth",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,8 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T15:05:51.005Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000002"
+  ],
+  "updatedAt": "2026-12-11T14:55:32.151Z"
 }

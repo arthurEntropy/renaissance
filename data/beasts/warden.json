@@ -2,7 +2,7 @@
   "id": "013d31ae-bde5-495f-825f-f1a91e5de463",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:35:28.032Z",
-  "lastModified": "2026-11-18T13:35:50.022Z",
+  "lastModified": "2026-12-11T14:55:55.462Z",
   "characterType": "beast",
   "name": "Warden",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,8 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T13:35:50.022Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000008"
+  ],
+  "updatedAt": "2026-12-11T14:55:55.462Z"
 }

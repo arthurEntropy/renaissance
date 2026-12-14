@@ -1,10 +1,10 @@
 {
   "id": "fdc9ab63-b9b4-41de-a869-d2274cea32ec",
   "createdAt": "2026-03-04T18:21:43.269Z",
-  "lastModified": "2026-09-13T10:16:37.115Z",
+  "lastModified": "2026-12-11T14:46:22.346Z",
   "name": "Blight",
   "artUrl": "https://cdn.midjourney.com/82672e90-63da-404c-b2f0-c4da3585274e/0_3.png",
-  "description": "<p>Choose a creature within short range. You drain moisture and vitality from it. Roll Spirit vs Fortitude. On a win, the creature takes 8d8+HEART damage. On a loss, half damage.</p><p>If you target a plant creature, its roll is ill-favored and you automatically deal maximum damage to it on a win. If you target a mundane plant, it simply withers and dies, no roll required.</p><p><strong>Describe the blight.</strong></p>",
+  "description": "<p>Your Symbiotes exude a stream of spores that rapidly pull moisture out of a creature. Roll Spirit vs Fortitude against a creature within short range. If the creature is a plant, its roll is ill-favored. On a win, the creature takes 2d10+HEART damage. On a loss, half damage.</p><p><strong>Describe the blight.</strong></p>",
   "successes": "<p>✨: +1d damage.</p><p>🌞: You regain Endurance equal to half the damage dealt.</p>",
   "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
   "school": "c1bc149a-25c9-4414-a736-1a6cdffb5719",

@@ -2,7 +2,8 @@
   <div class="concept-card" role="button" tabindex="0" :aria-label="`Select ${concept.name}`"
     @click="$emit('select', concept, $event)" @keydown.enter="$emit('select', concept, $event)"
     @keydown.space.prevent="$emit('select', concept, $event)">
-    <img v-if="expansionLogoUrl" :src="expansionLogoUrl" alt="Expansion Logo" class="expansion-logo-badge" />
+    <img v-if="expansionLogoUrl" :src="expansionLogoUrl" :alt="`Expansion: ${expansion.name}`"
+      :title="`Expansion: ${expansion.name}`" class="expansion-logo-badge" />
     <span v-if="concept.characterType === 'beast'" class="challenge-badge">
       {{ concept.challenge ?? 0 }}
     </span>
@@ -14,7 +15,7 @@
 </template>
 
 <script setup>
-import { computed, ref, onMounted, watch, nextTick } from 'vue'
+import { computed, ref, onMounted, onBeforeUnmount, watch, nextTick } from 'vue'
 import { useOptimizedImage } from '@/composables/useOptimizedImage'
 import { MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'
 
@@ -28,14 +29,14 @@ const conceptArtUrl = computed(() => props.concept.featuredArtUrls?.[0] || '')
 // Optimize concept art URL
 const optimizedConceptArtUrl = useOptimizedImage(() => conceptArtUrl.value, MIDJOURNEY_IMAGE_CONTEXTS.SMALL)
 
-const expansionLogoUrl = computed(() => {
-  const expansion = props.expansions.find(e => e.id === props.concept.expansion)
-  return expansion?.logoUrl || ''
-})
+const expansion = computed(() => props.expansions.find(e => e.id === props.concept.expansion))
+const expansionLogoUrl = computed(() => expansion.value?.logoUrl || '')
 
 defineEmits(['select'])
 
 const nameRef = ref(null)
+let resizeObserver
+let lastWidth = 0
 
 const NAME_MAX_PX = 20
 const NAME_MIN_PX = 11
@@ -43,12 +44,15 @@ const NAME_MIN_PX = 11
 function fitNameText() {
   const nameEl = nameRef.value
   if (!nameEl) return
-  nameEl.style.fontSize = `${NAME_MAX_PX}px`
+  const cardWidth = nameEl.parentElement.getBoundingClientRect().width
+  const scale = window.matchMedia('(max-width: 1023px)').matches ? cardWidth / 240 : 1
+  const minSize = NAME_MIN_PX * scale
+  nameEl.style.fontSize = `${NAME_MAX_PX * scale}px`
   const lh = parseFloat(getComputedStyle(nameEl).lineHeight)
-  const lineHeight = isNaN(lh) ? NAME_MAX_PX * 1.4 : lh
+  const lineHeight = isNaN(lh) ? NAME_MAX_PX * scale * 1.4 : lh
   const maxHeight = lineHeight * 1
-  while (nameEl.scrollHeight > maxHeight && parseFloat(nameEl.style.fontSize) > NAME_MIN_PX) {
-    nameEl.style.fontSize = `${parseFloat(nameEl.style.fontSize) - 0.5}px`
+  while (nameEl.scrollHeight > maxHeight && parseFloat(nameEl.style.fontSize) > minSize) {
+    nameEl.style.fontSize = `${Math.max(minSize, parseFloat(nameEl.style.fontSize) - 0.5 * scale)}px`
   }
 }
 
@@ -60,7 +64,17 @@ watch(() => props.concept.name, async () => {
 onMounted(async () => {
   await nextTick()
   fitNameText()
+  resizeObserver = new ResizeObserver(entries => {
+    const width = entries[0].target.getBoundingClientRect().width
+    if (width !== lastWidth) {
+      lastWidth = width
+      fitNameText()
+    }
+  })
+  if (nameRef.value?.parentElement) resizeObserver.observe(nameRef.value.parentElement)
 })
+
+onBeforeUnmount(() => resizeObserver?.disconnect())
 </script>
 
 <style scoped>
@@ -112,7 +126,6 @@ onMounted(async () => {
   background: var(--color-gray-dark);
   object-fit: cover;
   border: 2px solid var(--color-gray-dark);
-  pointer-events: none;
 }
 
 .challenge-badge {

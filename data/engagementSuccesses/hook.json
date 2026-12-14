@@ -1,7 +1,8 @@
 {
   "id": "f2a3b4c5-d6e7-48f9-a0b1-c2d3e4f5a6b7",
   "name": "Hook",
-  "description": "Choose one piece of your opponent's armor or their shield. They lose the benefits of that item until their next turn.",
-  "index": 4,
-  "isDeleted": false
+  "description": "✨: Choose one piece of your opponent's armor or their shield. They lose the benefits of that item until the start of their next turn. If they have no armor or a shield, they instead take -1 Defense until the start of their next turn.",
+  "index": 3,
+  "isDeleted": false,
+  "lastModified": "2026-12-01T19:55:48.117Z"
 }
