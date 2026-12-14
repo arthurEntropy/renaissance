@@ -1,5 +1,6 @@
 import { writeFile, mkdir, rm, readdir, cp } from 'fs/promises'
 import { join } from 'path'
+import { Readable } from 'stream'
 import { v4 as uuidv4 } from 'uuid'
 import * as tar from 'tar'
 import { DATA_DIR } from '../utils/fileService.js'
@@ -12,15 +13,16 @@ export const exportData = async (req, res) => {
     res.setHeader('Content-Type', 'application/gzip')
     res.setHeader('Content-Disposition', `attachment; filename="${filename}"`)
 
-    const tarStream = tar.c({ gzip: true, cwd: DATA_DIR }, ['./'])
-    tarStream.pipe(res)
-
+    const tarStream = Readable.fromWeb(tar.c({ gzip: true, cwd: DATA_DIR }, ['./']))
     tarStream.on('error', (err) => {
       console.error('Export stream error:', err)
       if (!res.headersSent) {
         res.status(500).json({ error: 'Failed to export data' })
+      } else {
+        res.destroy(err)
       }
     })
+    tarStream.pipe(res)
   } catch (error) {
     console.error('Error exporting data:', error)
     if (!res.headersSent) {

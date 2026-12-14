@@ -38,7 +38,7 @@ See [`CONTRIBUTING.md`](CONTRIBUTING.md) for contribution guidelines and [`docs/
 
 ## Requirements
 
-- Node.js 18+
+- Node.js 22.12 or later
 - Yarn package manager
 
 ## Project Setup
