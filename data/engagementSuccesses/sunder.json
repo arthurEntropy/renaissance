@@ -1,7 +1,8 @@
 {
   "id": "a3b4c5d6-e7f8-49a0-b1c2-d3e4f5a6b7c8",
   "name": "Sunder",
-  "description": "Choose one piece of your opponent's armor or their shield. That item grants 1 less Defense, permanently. If they have only natural armor, their current Defense is reduced by 1.",
-  "index": 12,
-  "isDeleted": false
+  "description": "✨✨: Choose one piece of your opponent's armor or their shield. That item's Defense bonus, if any, is permanently reduced by 1. If they have no armor or shield, or only natural armor, their current Defense is reduced by 2.",
+  "index": 13,
+  "isDeleted": false,
+  "lastModified": "2026-12-01T19:55:58.674Z"
 }

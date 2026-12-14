@@ -2,7 +2,7 @@
   "id": "17887071-00bc-4921-9ecb-a633d1511d95",
   "isDeleted": false,
   "createdAt": "2026-11-18T15:02:32.508Z",
-  "lastModified": "2026-11-18T15:02:49.259Z",
+  "lastModified": "2026-12-11T15:01:32.224Z",
   "characterType": "beast",
   "name": "Pulslet",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,8 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T15:02:49.259Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000002"
+  ],
+  "updatedAt": "2026-12-11T15:01:32.224Z"
 }

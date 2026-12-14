@@ -2,7 +2,7 @@
   "id": "1cdf3d43-d126-43eb-9a1d-83845c344898",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:57:50.595Z",
-  "lastModified": "2026-11-18T13:58:00.029Z",
+  "lastModified": "2026-12-11T14:56:39.469Z",
   "characterType": "beast",
   "name": "Threnody",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,8 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T13:58:00.029Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-00000000000e"
+  ],
+  "updatedAt": "2026-12-11T14:56:39.469Z"
 }

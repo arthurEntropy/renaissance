@@ -2,7 +2,7 @@
   "id": "b5598cd4-814d-4ed7-8dc3-9fcc6de247cb",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:23:05.894Z",
-  "lastModified": "2026-11-18T13:24:00.542Z",
+  "lastModified": "2026-12-11T15:07:13.749Z",
   "characterType": "beast",
   "name": "Gabbro",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,8 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T13:24:00.542Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000008"
+  ],
+  "updatedAt": "2026-12-11T15:07:13.749Z"
 }

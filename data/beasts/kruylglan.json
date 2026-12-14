@@ -2,7 +2,7 @@
   "id": "6098f70f-8334-4119-80a4-b8b3023c2d96",
   "isDeleted": false,
   "createdAt": "2026-11-18T14:58:11.400Z",
-  "lastModified": "2026-11-18T14:58:38.896Z",
+  "lastModified": "2026-12-11T15:05:54.621Z",
   "characterType": "beast",
   "name": "Kruylglan",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,8 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T14:58:38.896Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000002"
+  ],
+  "updatedAt": "2026-12-11T15:05:54.621Z"
 }

@@ -2,7 +2,7 @@
   "id": "d6c4191f-9236-4cb9-a410-ec1dd1f14186",
   "isDeleted": false,
   "createdAt": "2026-08-14T02:20:06.594Z",
-  "lastModified": "2026-11-12T21:05:34.121Z",
+  "lastModified": "2026-12-11T14:53:45.823Z",
   "characterType": "beast",
   "name": "Flesh Reaver",
   "featuredArtUrls": [
@@ -325,9 +325,8 @@
     "enchanted"
   ],
   "beastTypeIds": [
-    "b7e57001-0000-4000-a000-00000000000b",
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-11-12T21:05:34.121Z",
+  "updatedAt": "2026-12-11T14:53:45.823Z",
   "challenge": 19
 }

@@ -370,7 +370,7 @@ onBeforeUnmount(() => {
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 90%;
+  width: 100%;
   margin: 0 auto;
 }
 
@@ -404,5 +404,26 @@ onBeforeUnmount(() => {
   width: 100%;
   display: flex;
   justify-content: center;
+}
+
+@media (max-width: 1023px) {
+  .concept-groups {
+    --card-width: 100%;
+  }
+
+  .concept-cards-container :deep(.concept-card),
+  .concept-groups :deep(.concept-card) {
+    box-sizing: border-box;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .concept-cards-container :deep(.concept-card-image),
+  .concept-groups :deep(.concept-card-image) {
+    height: auto;
+    aspect-ratio: 1;
+    margin-bottom: 4%;
+  }
 }
 </style>

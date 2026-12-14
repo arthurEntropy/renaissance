@@ -73,6 +73,7 @@ defineEmits(['toggle-edit'])
 
 .section-header {
     display: flex;
+    position: relative;
     align-items: center;
     justify-content: space-between;
     margin-top: 0;
@@ -96,6 +97,42 @@ defineEmits(['toggle-edit'])
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
+}
+
+@media (hover: hover) and (min-width: 1024px) {
+    .section-header-center {
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity var(--transition-medium);
+    }
+
+    .concept-section:hover .section-header-center,
+    .concept-section:focus-within .section-header-center {
+        opacity: 1;
+        pointer-events: auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .section-header-center {
+        transition: none;
+    }
+}
+
+@media (max-width: 1023px) {
+    .section-header.has-center {
+        flex-wrap: wrap;
+    }
+
+    .section-header-center {
+        position: static;
+        transform: none;
+        order: 1;
+        flex-basis: 100%;
+        align-items: flex-start;
+        flex-direction: column;
+        margin-top: var(--space-md);
+    }
 }
 
 .section-header-right {

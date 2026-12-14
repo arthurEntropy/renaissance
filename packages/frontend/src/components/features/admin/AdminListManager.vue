@@ -1,5 +1,6 @@
 <template>
     <CollapsibleAdminSection :title="title">
+        <p v-if="store.error" role="alert" class="list-error">{{ store.error }}</p>
         <!-- Grouped layout -->
         <template v-if="groupByStore">
             <div v-for="group in groups" :key="group.id" class="group-section">
@@ -190,6 +191,10 @@ onMounted(async () => {
 </script>
 
 <style scoped>
+.list-error {
+    color: var(--color-danger);
+}
+
 .item-list {
     display: flex;
     flex-direction: column;

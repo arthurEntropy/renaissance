@@ -2,7 +2,7 @@
   "id": "d90fd0e9-31db-42dd-bab8-9c13b1496f43",
   "isDeleted": false,
   "createdAt": "2026-11-18T14:56:27.367Z",
-  "lastModified": "2026-11-18T14:56:34.377Z",
+  "lastModified": "2026-12-11T15:00:57.495Z",
   "characterType": "beast",
   "name": "Scuttler",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,8 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T14:56:34.377Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000002"
+  ],
+  "updatedAt": "2026-12-11T15:00:57.495Z"
 }

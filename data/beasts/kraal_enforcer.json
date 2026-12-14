@@ -2,7 +2,7 @@
   "id": "eba31c9c-0457-4583-9202-f91926f10149",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:09:00.051Z",
-  "lastModified": "2026-11-18T13:09:12.034Z",
+  "lastModified": "2026-12-11T15:06:04.542Z",
   "characterType": "beast",
   "name": "Kraal Enforcer",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,9 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T13:09:12.034Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-00000000000a",
+    "b7e57001-0000-4000-a000-000000000002"
+  ],
+  "updatedAt": "2026-12-11T15:06:04.542Z"
 }

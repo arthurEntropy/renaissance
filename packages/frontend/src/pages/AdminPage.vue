@@ -185,6 +185,18 @@
         </AdminListManager>
         </template>
 
+        <template #BackgroundImages>
+        <AdminListManager title="Background Images" item-name="Background Image" :store="backgroundImagesStore"
+            :delete-confirm-message="() => 'Delete this background image?'" :default-item="{ imageUrl: '', index: 0 }">
+            <template #fields="{ item, update }">
+                <div class="placeholder-admin-fields">
+                    <input v-model="item.imageUrl" @blur="update" class="field-input flex-1" placeholder="Image URL" />
+                    <img v-if="item.imageUrl" :src="item.imageUrl" class="placeholder-preview" alt="Background preview" />
+                </div>
+            </template>
+        </AdminListManager>
+        </template>
+
         <template #BeastItemThemes>
         <AdminListManager title="Beast Item Themes" item-name="Beast Item Theme" :store="beastItemThemesStore"
             :default-item="{ name: '', cardBackgroundImage: '', index: 0 }">
@@ -229,11 +241,12 @@ import { useAbilitySchoolsStore } from '@/stores/abilitySchoolsStore'
 import { useConceptsStore } from '@/stores/conceptsStore'
 import { useKeepingStore } from '@/stores/keepingStore'
 import { useArtPlaceholdersStore } from '@/stores/artPlaceholdersStore'
+import { useBackgroundImagesStore } from '@/stores/backgroundImagesStore'
 import { computed } from 'vue'
 import BiomeTagsCyclePicker from '@/components/ui/biome/BiomeTagsCyclePicker.vue'
 
 const toolNames = [
-    'Ability Schools', 'Art Placeholders', 'Beast Item Themes', 'Beast Types', 'Biomes',
+    'Ability Schools', 'Art Placeholders', 'Background Images', 'Beast Item Themes', 'Beast Types', 'Biomes',
     'Data Cleanup', 'Data Sync', 'Data Viewer', 'Engagement Successes', 'Equipment Grades',
     'Equipment Ranges', 'Equipment Subtypes', 'Equipment Types', 'Expansions', 'Keeping',
     'Personal Settings', 'Reporting', 'Skill Check Successes', 'User Management'
@@ -253,6 +266,7 @@ const abilitySchoolsStore = useAbilitySchoolsStore()
 const conceptsStore = useConceptsStore()
 const keepingStore = useKeepingStore()
 const artPlaceholdersStore = useArtPlaceholdersStore()
+const backgroundImagesStore = useBackgroundImagesStore()
 
 // Group ability schools by mestiere; expose as a store-shaped object for AdminListManager.
 // computed() is required so that changes to conceptsStore.mestieri propagate reactively as a prop.

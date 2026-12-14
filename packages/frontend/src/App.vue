@@ -104,7 +104,7 @@ import CharacterSheet from '@/components/features/characterSheet/CharacterSheet.
 import { useAppCharacterSheetModal } from '@/composables/useAppCharacterSheetModal'
 import { useProgressiveOptimizedImage } from '@/composables/useOptimizedImage'
 import { PROGRESSIVE_IMAGE_CONTEXTS } from '@/constants/imageOptimization'
-import { BACKGROUND_IMAGES } from '@/constants/backgroundImages'
+import { useBackgroundImagesStore } from '@/stores/backgroundImagesStore'
 
 const { isOpen: isCharacterSheetOpen, close: closeCharacterSheet } = useAppCharacterSheetModal()
 
@@ -113,6 +113,7 @@ const route = useRoute()
 const router = useRouter()
 const authStore = useAuthStore()
 const userStore = useUserStore()
+const backgroundImagesStore = useBackgroundImagesStore()
 const charactersStore = useCharactersStore()
 const characterContextStore = useCharacterContextStore()
 const campaignStore = useCampaignStore()
@@ -159,11 +160,8 @@ const createCampaignError = ref('')
 // Compute selected background image from user preferences
 const selectedBackgroundImage = computed(() => {
   const backgroundImageId = userStore.userProfile?.preferences?.backgroundImageId
-  if (!backgroundImageId) return null
-
-  const selectedImage = BACKGROUND_IMAGES.find(
-    img => img.id === backgroundImageId
-  )
+  const selectedImage = backgroundImagesStore.items.find(img => img.id === backgroundImageId)
+    || backgroundImagesStore.items[0]
   return selectedImage?.imageUrl || null
 })
 
@@ -178,17 +176,11 @@ const {
 const updateBackground = () => {
   const bgUrl = activeBackgroundImageUrl.value
   if (bgUrl) {
-    // TODO: Figure out how to obviate the need for all three settings here.
-    // All three are needed: CSS variable for global.css, html for documentElement, body for body element
     document.documentElement.style.setProperty('--background-image-url', `url('${bgUrl}')`)
-    document.documentElement.style.setProperty('background-image', `url('${bgUrl}')`, 'important')
-    document.body.style.setProperty('background-image', `url('${bgUrl}')`, 'important')
     return
   }
 
   document.documentElement.style.removeProperty('--background-image-url')
-  document.documentElement.style.removeProperty('background-image')
-  document.body.style.removeProperty('background-image')
 }
 
 const toggleMenu = () => {
@@ -249,6 +241,7 @@ const submitCreateCampaign = async (payload) => {
 }
 
 onMounted(async () => {
+  backgroundImagesStore.fetch().catch(error => console.error('Unable to load background images:', error))
   // Initialize auth listener
   authStore.initializeAuth()
 

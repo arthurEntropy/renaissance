@@ -1,10 +1,10 @@
 {
   "id": "de2e226f-c1e2-489e-9f70-353153421262",
   "isDeleted": false,
-  "lastModified": "2026-03-16T20:27:25.659Z",
+  "lastModified": "2026-12-11T16:18:57.813Z",
   "name": "Lunge",
   "artUrl": "https://cdn.midjourney.com/175c01f0-b882-4d60-837c-fb799f829b67/0_0.png",
-  "description": "<p>Expend 4 engagement dice. If you did, make a melee attack.</p><p><strong>Describe your lunge.</strong></p>",
+  "description": "<p>Expend 4 engagement dice. If you did, make a melee attack, skipping engagement.</p><p><strong>Describe your lunge.</strong></p>",
   "source": "4eccfe5d-de19-4bc5-8c9c-374d793d67f0",
   "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
   "mpCost": 2,

@@ -1,0 +1,10 @@
+{
+  "id": "d32e0571-54c4-434f-b5fd-d75d3d4bbfe9",
+  "isDeleted": false,
+  "createdAt": "2026-12-03T16:35:42.131Z",
+  "lastModified": "2026-12-03T16:36:33.847Z",
+  "name": "Workbench",
+  "parentTypeId": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "description": "Work surfaces and kits used by Tinkers for crafting.",
+  "index": 3
+}

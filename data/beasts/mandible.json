@@ -2,7 +2,7 @@
   "id": "694e3f9a-9db8-4132-964f-8a47a268d3f6",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:41:16.429Z",
-  "lastModified": "2026-11-18T13:41:26.022Z",
+  "lastModified": "2026-12-11T15:05:28.932Z",
   "characterType": "beast",
   "name": "Mandible",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,8 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T13:41:26.022Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000002"
+  ],
+  "updatedAt": "2026-12-11T15:05:28.932Z"
 }

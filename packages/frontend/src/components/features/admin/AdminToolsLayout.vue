@@ -1,12 +1,7 @@
 <template>
     <div class="admin-layout">
-        <header class="page-heading">
-            <p class="eyebrow">ADMINISTRATION</p>
-            <h1>Admin tools</h1>
-            <p>Manage your site's settings and data.</p>
-        </header>
         <aside class="admin-sidebar">
-            <p class="sidebar-label">ADMINISTRATION</p>
+            <p class="sidebar-label">ADMIN TOOLS</p>
             <nav aria-label="Admin tools">
                 <button v-for="name in names" :key="name" type="button" class="nav-item"
                     :class="{ active: selected === name }" :aria-current="selected === name ? 'page' : undefined"
@@ -58,6 +53,7 @@ onUnmounted(() => media?.removeEventListener('change', updateViewport))
     padding: var(--space-xl);
     color: var(--color-text-primary);
 }
+
 .admin-sidebar {
     align-self: start;
     position: sticky;
@@ -68,14 +64,25 @@ onUnmounted(() => media?.removeEventListener('change', updateViewport))
     border-radius: var(--radius-10);
     padding: var(--space-md);
 }
-.sidebar-label, .eyebrow {
+
+.sidebar-label,
+.eyebrow {
     color: var(--color-primary);
     font-size: var(--font-size-12);
     font-weight: var(--font-weight-bold);
     letter-spacing: .1em;
 }
-.sidebar-label { padding: 0 var(--space-sm); }
-nav { display: flex; flex-direction: column; gap: 2px; }
+
+.sidebar-label {
+    padding: 0 var(--space-sm);
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
 .nav-item {
     text-align: left;
     background: transparent;
@@ -86,18 +93,46 @@ nav { display: flex; flex-direction: column; gap: 2px; }
     cursor: pointer;
     font: inherit;
 }
-.nav-item:hover { background: var(--color-gray-dark); }
-.nav-item.active { background: var(--color-primary); color: var(--color-primary-text); font-weight: var(--font-weight-bold); }
-.nav-item:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
-.admin-content { min-width: 0; }
-.page-heading { grid-column: 1 / -1; }
-.page-heading h1 { margin: var(--space-sm) 0; }
-.page-heading p:last-child { color: var(--color-gray-light); margin: 0; }
-.tool { background: var(--color-bg-secondary); border-radius: var(--radius-10); padding: var(--space-xl); min-width: 0; }
+
+.nav-item:hover {
+    background: var(--color-gray-dark);
+}
+
+.nav-item.active {
+    background: var(--color-primary);
+    color: var(--color-primary-text);
+    font-weight: var(--font-weight-bold);
+}
+
+.nav-item:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.admin-content {
+    min-width: 0;
+}
+
+.tool {
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-10);
+    padding: var(--space-xl);
+    min-width: 0;
+}
+
 @media (max-width: 899px) {
-    .admin-layout { display: block; padding: var(--space-md); }
-    .admin-sidebar { display: none; }
-    .page-heading { margin-bottom: var(--space-xl); }
-    .tool { padding: var(--space-md); margin-bottom: var(--space-sm); }
+    .admin-layout {
+        display: block;
+        padding: var(--space-md);
+    }
+
+    .admin-sidebar {
+        display: none;
+    }
+
+    .tool {
+        padding: var(--space-md);
+        margin-bottom: var(--space-sm);
+    }
 }
 </style>

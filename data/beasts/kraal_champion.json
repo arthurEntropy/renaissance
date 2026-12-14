@@ -2,7 +2,7 @@
   "id": "48961818-b5e8-44ea-be5f-0bcb19aa9bdb",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:20:30.656Z",
-  "lastModified": "2026-11-18T13:20:41.478Z",
+  "lastModified": "2026-12-11T15:06:12.681Z",
   "characterType": "beast",
   "name": "Kraal Champion",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,9 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T13:20:41.478Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000002",
+    "b7e57001-0000-4000-a000-00000000000a"
+  ],
+  "updatedAt": "2026-12-11T15:06:12.681Z"
 }

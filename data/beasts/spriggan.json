@@ -2,7 +2,7 @@
   "id": "d50ae92d-1ffa-424f-b937-014d58820199",
   "isDeleted": false,
   "createdAt": "2026-11-18T13:54:03.738Z",
-  "lastModified": "2026-11-18T14:41:29.884Z",
+  "lastModified": "2026-12-11T14:59:46.260Z",
   "characterType": "beast",
   "name": "Spriggan",
   "featuredArtUrls": [
@@ -257,7 +257,7 @@
   "treasure": 0,
   "xp": 0,
   "description": "",
-  "size": 0,
+  "size": 0.5,
   "reach": 0,
   "hasDarkvision": false,
   "hasBlindsight": false,
@@ -269,6 +269,8 @@
   "swimSpeed": 0,
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
-  "beastTypeIds": [],
-  "updatedAt": "2026-11-18T14:41:29.884Z"
+  "beastTypeIds": [
+    "b7e57001-0000-4000-a000-000000000008"
+  ],
+  "updatedAt": "2026-12-11T14:59:46.260Z"
 }

@@ -2,7 +2,7 @@
   "id": "54f77e58-eca4-4e28-ac76-6d55493470cc",
   "isDeleted": false,
   "createdAt": "2026-08-17T14:48:57.453Z",
-  "lastModified": "2026-11-23T20:23:01.252Z",
+  "lastModified": "2026-12-09T16:01:00.796Z",
   "characterType": "playerCharacter",
   "name": "Himo",
   "featuredArtUrls": [
@@ -343,12 +343,11 @@
     "treasureSpent": 208
   },
   "biomeTags": [
-    "forest",
-    "plains",
     "mountain",
+    "water",
     "temperate"
   ],
-  "biomeId": "3a2baff7-4f75-42b8-9174-4194d6636dd9",
+  "biomeId": "f673cbca-b0a0-42da-8921-c8583d287a0a",
   "nimbleStep": 0,
   "swagger": 0,
   "swaggerIconIndex": 0,
@@ -404,5 +403,5 @@
   "treasure": 4,
   "xp": 9,
   "description": "",
-  "updatedAt": "2026-11-23T20:23:01.252Z"
+  "updatedAt": "2026-12-09T16:01:00.796Z"
 }
