@@ -370,7 +370,7 @@ onBeforeUnmount(() => {
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 100%;
+  width: 90%;
   margin: 0 auto;
 }
 
@@ -414,9 +414,9 @@ onBeforeUnmount(() => {
   .concept-cards-container :deep(.concept-card),
   .concept-groups :deep(.concept-card) {
     box-sizing: border-box;
-    width: 100%;
-    margin-left: 0;
-    margin-right: 0;
+    width: calc(100% - 2 * var(--space-lg));
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .concept-cards-container :deep(.concept-card-image),

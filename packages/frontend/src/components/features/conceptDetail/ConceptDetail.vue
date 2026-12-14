@@ -23,16 +23,16 @@
       <!-- Desktop Layout: Grid Rows -->
       <div v-if="isDesktop" class="concept-layout-grid">
 
-        <!-- Row 1: Art (1fr) | Title, description and Novizio (2fr) -->
+        <!-- Row 1: Art and Novizio (1fr) | Title and description (2fr) -->
         <div class="concept-identity-row">
           <div class="concept-art-cell">
             <ConceptImageSection title="Featured Art" :show-title="false" :is-edit-mode="isEditMode"
               :mode="layout.combineFacesWithFeatured ? IMAGE_GALLERY_MODES.COMBINED : IMAGE_GALLERY_MODES.MANUAL" />
+            <NovizioSection v-if="layout.showNovizio" :editable="isEditMode" />
           </div>
           <div class="concept-description-cell">
             <ConceptTitle :is-edit-mode="isEditMode" />
             <ConceptDescription :is-edit-mode="isEditMode" />
-            <NovizioSection v-if="layout.showNovizio" :editable="isEditMode" />
             <PhysiologySection v-if="layout.showPhysiology" :is-edit-mode="isEditMode" />
           </div>
         </div>
@@ -416,7 +416,7 @@ onBeforeUnmount(() => {
   text-align: left;
 }
 
-/* Row 1: Art (1fr) | Title/Description/Novizio (2fr) */
+/* Row 1: Art/Novizio (1fr) | Title/Description (2fr) */
 .concept-identity-row {
   display: grid;
   grid-template-columns: 1fr 2fr;
