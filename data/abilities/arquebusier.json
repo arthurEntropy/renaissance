@@ -1,7 +1,7 @@
 {
   "id": "f5182393-253b-4bd9-b41a-b92e8f91b334",
   "isDeleted": false,
-  "lastModified": "2026-12-11T22:14:55.865Z",
+  "lastModified": "2026-12-14T18:24:41.808Z",
   "name": "Arquebusier",
   "artUrl": "https://cdn.midjourney.com/b91d942e-9baa-4035-b3e2-26a9d45fdb00/0_3.png",
   "description": "<p>You gain martial training in heavy firearms.</p><p><strong>Describe how you wield your firearms.</strong></p>",
@@ -9,14 +9,14 @@
     {
       "name": "Hand Cannoneer",
       "description": "<p>You gain martial training in great firearms.</p>",
-      "xpCost": 5,
+      "xpCost": 15,
       "id": "8282b6fb-4c1f-56a2-8ba3-08bc100a4876"
     }
   ],
   "source": "45ca935d-938b-4974-961c-4171cc388904",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "mpCost": null,
-  "xpCost": 10,
+  "xpCost": 15,
   "canBeActive": false,
   "hasDifficulty": false
 }

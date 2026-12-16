@@ -1,0 +1,23 @@
+{
+  "id": "a1b2b5c8-30ec-4f11-a9cf-d900772aaf34",
+  "isDeleted": false,
+  "createdAt": "2026-12-15T18:06:04.280Z",
+  "lastModified": "2026-12-15T18:14:59.804Z",
+  "name": "Misdirection",
+  "artUrl": "https://cdn.midjourney.com/074fa68d-fc66-4052-a8dc-da12069b2080/0_0.png",
+  "description": "<p><em>Trigger: A creature within medium range that can see you would make an attack roll.</em></p><p>Roll Perform vs Insight against the creature. On a win, the attack roll is ill-favored. On a loss, you cannot use this ability against the creature again for 1 day.</p><p><strong>Describe your misdirection.</strong></p>",
+  "successes": null,
+  "improvements": [],
+  "source": "dab3e414-0118-49be-9779-4e3018cdba71",
+  "school": "7182a00c-40d0-4044-aeaa-6dd75e1afcd5",
+  "isMagical": true,
+  "isBeastAbility": false,
+  "actionCost": "c4df395c-8284-4c4f-bf01-e293ed51c58c",
+  "mpCost": null,
+  "xpCost": null,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

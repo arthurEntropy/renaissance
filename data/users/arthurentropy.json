@@ -5,14 +5,14 @@
   "status": "approved",
   "needsUsername": false,
   "createdAt": "2025-10-24T18:03:45.214Z",
-  "lastLoginAt": "2026-12-03T02:52:40.273Z",
+  "lastLoginAt": "2026-12-15T23:30:46.053Z",
   "isDeleted": false,
   "preferences": {
     "backgroundImageId": "1cf1ac16-e262-4739-823f-70d3352cf74f",
     "showCardArtwork": true
   },
   "characters": [],
-  "lastUpdatedAt": "2026-12-14T15:14:16.691Z",
-  "lastModified": "2026-12-14T15:14:16.691Z",
-  "activeCampaignId": "84b00fc0-eae8-4808-9151-949bf59928ff"
+  "lastUpdatedAt": "2026-12-01T13:50:34.634Z",
+  "lastModified": "2026-12-15T23:30:46.159Z",
+  "activeCampaignId": null
 }
