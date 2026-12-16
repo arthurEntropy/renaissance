@@ -7,5 +7,15 @@
   "type": "places",
   "sources": [
     "68fadf5d-6661-4611-bb38-deaf05f01d45"
-  ]
+  ],
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2483f88c-5ae1-4528-adaf-5344facdff02/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

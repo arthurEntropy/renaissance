@@ -36,5 +36,15 @@
   "defenseBonus": 0,
   "id": "09fd1598-3d0f-4776-be4e-502b67f7030d",
   "createdAt": "2026-10-09T17:31:15.366Z",
-  "lastModified": "2026-11-11T20:55:46.557Z"
+  "lastModified": "2026-11-11T20:55:46.557Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/db9afd72-9412-41d7-b9d3-50540855f8e6/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

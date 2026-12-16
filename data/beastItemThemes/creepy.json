@@ -12,5 +12,20 @@
   "backgroundImage": "",
   "cardBackgroundImage": "https://cdn.midjourney.com/91e1553c-c280-424a-9d4c-c218365056f3/0_3.png",
   "expansion": "",
-  "index": 9
+  "index": 9,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a8a36740-b7d3-4aef-bea3-a95039bec06f/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/91e1553c-c280-424a-9d4c-c218365056f3/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

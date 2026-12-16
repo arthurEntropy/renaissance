@@ -33,5 +33,15 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0bd7239d-d427-4bfe-9942-2c83cd63cad3/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

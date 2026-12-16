@@ -22,5 +22,15 @@
     "desert"
   ],
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/97aa2996-6b08-4454-bb25-7bf1e826d2d7/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

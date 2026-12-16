@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Empty Citadel, The Chasm Mouth, The Broken Gate, The Red Pillar Courtyard, Dealmaker's Corner, The Mudflat Harbor, Cutthroat Alley, The Gunpowder Market",
     "floraFauna": "Dust Lily, Ironroot, Ghost Cactus, Wind Thistle, Red Mallow, Sand Ivy, Wild Dog, Owlbat, Crater Beetle, Rag Cat, Pale Vulture, Chasm Swallow, Lungfish, Tunnel Ferret"
   },
-  "lastModified": "2026-11-05T20:56:22.255Z"
+  "lastModified": "2026-11-05T20:56:22.255Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2c054bfd-b221-46fb-b11a-2174cfee3765/0_0_640_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/23a92b1b-0f93-41dc-a7eb-d0962b1affd9/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/230eb35d-3aaa-4210-87b1-8fd7c1d3b038/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

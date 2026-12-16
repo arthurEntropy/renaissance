@@ -22,5 +22,15 @@
     "cold"
   ],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3f15138e-fbfb-4c2a-9b5f-9b6406b68fd8/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

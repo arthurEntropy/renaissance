@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Great Mountain, The Royal Forges, The Hot Lagoons, The Scale Markets, The Lava Canals, The Fire Jungle, The Black Sands",
     "floraFauna": "Palm, Giant Fern, Bloodvine, Cycad, Cacao, Agave, Ashen Boar, Quetzal, Fire Lizard, Fruit Bat, Jungle Panther, Ember Beetle, Red-Feathered Serpent, Molten Toad, Magma Crab, Black Macaque"
   },
-  "lastModified": "2026-11-05T20:18:46.673Z"
+  "lastModified": "2026-11-05T20:18:46.673Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/719dc876-0061-4353-b0d2-145bd7cecbc9/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/6a9fbbb2-4d32-4eca-9611-2f791acf1d93/0_3_2048_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/c922125b-208d-4788-82d5-f5fc640c48ac/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

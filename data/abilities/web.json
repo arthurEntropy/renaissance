@@ -18,5 +18,15 @@
   ],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": true
+  "hasDifficulty": true,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/824468de-5e1e-4236-9017-6e3e2da4c949/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

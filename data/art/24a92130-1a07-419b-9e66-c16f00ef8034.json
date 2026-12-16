@@ -7,5 +7,15 @@
   "type": "faces",
   "sources": [
     "ba7af7ad-54d2-4b45-86ad-71781d4cdb33"
-  ]
+  ],
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0e5ed0ff-e696-4bda-8c6c-43b62b8d371a/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

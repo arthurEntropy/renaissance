@@ -22,5 +22,15 @@
   ],
   "canBeActive": true,
   "hasDifficulty": false,
-  "successes": "<p>✨: +1d damage.</p><p>🌞: +2d damage.</p>"
+  "successes": "<p>✨: +1d damage.</p><p>🌞: +2d damage.</p>",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6e428b8e-f6e4-4d2b-a64f-53503824b413/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

@@ -46,5 +46,25 @@
     "pointsOfInterest": "The Singing Towers, The Great Cog, The New Lagoon, The Palm Sea, The Sunken Causeway, Neutral Harbor, The Battle Swamp, The Glowing Pools",
     "floraFauna": "Coconut Palm, Breadfruit, Banana, Sugarcane, Mangrove, Hibiscus, Pandanus, Taro, Ginger, Frangipani, Tree Frog, Poison Dart Frog, Saltwater Iguana, Mongoose, Flying Fox, Heron, Frigatebird, Sea Turtle, Monitor Lizard, Reef Shark"
   },
-  "lastModified": "2026-11-06T00:18:04.165Z"
+  "lastModified": "2026-11-06T00:18:04.165Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e270e21a-56a5-43d5-b824-99645450c6cd/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/a9f54e7e-71cd-47e8-bb05-72d8eddc512a/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/144c469b-9011-4088-9771-93f33af2f2c3/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

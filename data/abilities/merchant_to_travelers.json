@@ -7,5 +7,15 @@
   "description": "<p><em>You've seen the merchants of Upham charge high prices to travelers who are happy to pay them.</em></p><p>Whenever you encounter travelers outside of cities and towns, you may attempt to sell some of your provisions to them for profit. Roll Awe, Perform or Persuade against a difficulty equal to 10 plus the travelers' current Keeping. On a pass, you gain 1d4 Treasure.</p><p><strong>Describe how you make the deal.</strong></p>",
   "successes": "<p>✨: On a pass, you gain 1 additional Treasure.</p><p>🌞: They are desperate for provisions. On a pass, you gain 1d10 Treasure. On a failure, you gain 1 Treasure.</p><p>💀: You make a bad deal. Pass or fail, you gain 1 Treasure and lower the Quest's Keeping by 1 tier.</p>",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
-  "artUrl": "https://cdn.midjourney.com/160a2448-1278-4658-9ab8-9af0a4ae60a8/0_1.png"
+  "artUrl": "https://cdn.midjourney.com/160a2448-1278-4658-9ab8-9af0a4ae60a8/0_1.png",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/160a2448-1278-4658-9ab8-9af0a4ae60a8/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

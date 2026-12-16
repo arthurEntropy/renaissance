@@ -7,5 +7,15 @@
   "logoUrl": "https://cdn.midjourney.com/d0fa4406-d044-44a4-b7c5-20bb972d1d01/0_3.png",
   "isAdminVisible": false,
   "isPublic": false,
-  "index": 2
+  "index": 2,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d0fa4406-d044-44a4-b7c5-20bb972d1d01/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

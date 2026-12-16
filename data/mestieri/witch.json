@@ -36,5 +36,45 @@
   },
   "lastModified": "2026-08-11T14:31:34.245Z",
   "hooks": [],
-  "playlists": []
+  "playlists": [],
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/fe0937e2-1487-47ce-a095-ee00d3b72155/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/d9671242-e91a-488a-be73-37e5fbb6a372/0_3.jpeg",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/f7ef74bf-7e3c-4694-956e-e196ee2a09b7/0_0_2048_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/52b359d7-bcda-4c02-87bd-e738321e0416/0_0.jpeg",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/a572700b-8525-47c5-957f-776f6d590c7c/0_1.jpeg",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/c355bb0d-48b4-4ac2-bb91-9772891ffb06/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/d6aed309-4a98-419c-9ff5-53b4e542e919/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

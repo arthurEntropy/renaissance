@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Barrier Wall, The Seamount Crown, The Blackwater Chasms, The Finned Towers, The Coral Citadel, The Kelpway, The Pearl Gardens, The Sunken Court, The Abyssal Gate, The Deep Market",
     "floraFauna": "Giant Kelp, Coral Fan, Sea Lettuce, Seagrass, Red Algae, Black Coral, Sea Grapes, Kelp Moss, Tidal Fern, Blue Anemone, Reef Shark, Sea Turtle, Manta Ray, Humpback Whale, Orca, Giant Clam, Octopus, Moray Eel, Albatross, Dandân"
   },
-  "lastModified": "2026-11-09T19:58:25.551Z"
+  "lastModified": "2026-11-09T19:58:25.551Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/295c82f3-ce0c-4c45-aa20-2e41611959c7/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/8b77bb2c-e165-49a1-9a50-d0d3d0adc797/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/ebfd23bf-feda-496a-9feb-00e45c09f0db/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

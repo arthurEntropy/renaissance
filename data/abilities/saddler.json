@@ -12,5 +12,15 @@
   "hasDifficulty": false,
   "artUrl": "https://cdn.midjourney.com/e5b11cb3-671b-41ba-935f-8a2abb21a47d/0_2.png",
   "successes": "<p>✨: The animal will bear you or an ally for one additional day.</p><p>🌞: The animal will bear you or an ally for as long as you choose.</p><p>💀: The animal becomes hostile and immediately makes an attack against you.</p>",
-  "school": null
+  "school": null,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e5b11cb3-671b-41ba-935f-8a2abb21a47d/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

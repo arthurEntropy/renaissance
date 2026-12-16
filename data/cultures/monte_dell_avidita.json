@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Banking Houses, The Hall of Ledgers, The Rights Exchange, The Black Steps, The Maskmakers' Quarter, The Temple of Greed, The Golden Arcade, The Debt Square, The Old Counting House, The Lakefront Promenade",
     "floraFauna": "Olive, Cypress, Grapevine, Fig, Pomegranate, Laurel, Rosemary, Chestnut, Artichoke, Saffron Crocus, Wild Boar, Red Deer, Wolf, Golden Eagle, Peregrine Falcon, Mullet, Carp, Eel, Otter, Hare"
   },
-  "lastModified": "2026-11-09T21:18:18.252Z"
+  "lastModified": "2026-11-09T21:18:18.252Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2103a7cb-730b-4460-bf52-ca68fd685c11/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/8a7dd994-f9ac-4695-afa4-4e85e75c748d/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/a5593763-5ac2-4ba5-9898-6dd161d7f1f6/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

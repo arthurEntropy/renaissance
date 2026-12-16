@@ -7,5 +7,15 @@
   ],
   "isDeleted": false,
   "createdAt": "2026-06-25T11:34:39.808Z",
-  "lastModified": "2026-06-25T11:34:39.808Z"
+  "lastModified": "2026-06-25T11:34:39.808Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c440cabe-2203-4e23-8677-f71c53673909/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

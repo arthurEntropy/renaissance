@@ -325,5 +325,15 @@
   ],
   "challenge": 40,
   "updatedAt": "2026-08-18T15:21:24.349Z",
-  "templateId": "12c4135e-2dfc-4a2e-bc40-a4524033238a"
+  "templateId": "12c4135e-2dfc-4a2e-bc40-a4524033238a",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f9abdc94-3a4a-4f34-9877-e7748234c084/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

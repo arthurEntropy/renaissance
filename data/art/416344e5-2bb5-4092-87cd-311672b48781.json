@@ -7,5 +7,15 @@
   ],
   "isDeleted": false,
   "createdAt": "2026-06-30T19:03:33.646Z",
-  "lastModified": "2026-06-30T19:03:33.646Z"
+  "lastModified": "2026-06-30T19:03:33.646Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/588d83b3-e96d-43fe-b240-a485a15eefdf/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

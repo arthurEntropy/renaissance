@@ -52,5 +52,25 @@
     "pointsOfInterest": "The Democracy Pits, The Cathedral of Ideas, The Hall of Revisions, Monument to the First Vote, Road of Ten Tolls, Fountain of Equality",
     "floraFauna": "Birch, Oak, Scots Pine, Black Pine, Steppe Sage, Pomegranate, Apricot, Mulberry, Sunflower, Rye, Red Poppy, Gray Wolf, Herding Dog, Brown Bear, Horse, Wild Boar, Red-Tailed Hawk, Saiga Antelope, Lynx, Lemming, White Stork"
   },
-  "lastModified": "2026-11-10T00:19:12.308Z"
+  "lastModified": "2026-11-10T00:19:12.308Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/fa3515eb-27bf-4510-973d-f6a84cdfa3db/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/1af124f1-136c-4f21-87f7-b94f4b5c59e9/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/713ca3be-8022-48d1-8456-cd56ec91f28b/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

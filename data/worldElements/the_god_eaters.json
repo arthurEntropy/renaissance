@@ -11,5 +11,15 @@
   ],
   "backgroundImage": "",
   "cardBackgroundImage": "",
-  "expansion": "e46f4320-a414-4300-95d5-397ba717d982"
+  "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b5e4960c-5279-4c65-99d2-2cfd0b9c893b/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

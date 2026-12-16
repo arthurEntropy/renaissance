@@ -7,5 +7,15 @@
   "description": "<p><em>Your time in Teek has taught you how to get the best gossip.</em></p><p>In towns and cities, you can always find someone who will share gossip about the wealthy and powerful. When you invoke this trait, roll a fate die. The GM interprets the result to determine what information you learn. A higher result means you learn a juicier, more impactful or more truthful secret.</p><p><strong>Describe how you trade gossip.</strong></p>",
   "successes": "<p>🌞: Roll the fate die again and learn another piece of information.</p><p>💀: You must share a true secret of your own before they will share anything with you.</p>",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
-  "artUrl": "https://cdn.midjourney.com/7a826051-ce2c-42c3-8a10-f210f6c56ea3/0_2.png"
+  "artUrl": "https://cdn.midjourney.com/7a826051-ce2c-42c3-8a10-f210f6c56ea3/0_2.png",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/7a826051-ce2c-42c3-8a10-f210f6c56ea3/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

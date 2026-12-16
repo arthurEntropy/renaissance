@@ -337,5 +337,15 @@
   "treasure": 8,
   "xp": 2,
   "description": "",
-  "updatedAt": "2026-08-26T18:13:47.232Z"
+  "updatedAt": "2026-08-26T18:13:47.232Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/cbaeac9c-8720-44f8-b904-bc79ab523e7d/0_3_2048_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

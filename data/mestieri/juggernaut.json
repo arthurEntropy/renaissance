@@ -54,5 +54,25 @@
   },
   "lastModified": "2026-08-05T14:46:55.814Z",
   "hooks": [],
-  "playlists": []
+  "playlists": [],
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/548d3344-a534-4bbf-96e2-09847110ee9e/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/984846b1-cf63-47c0-80c7-29ecdb84da87/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/cc9f465d-8684-468a-8a2f-2f1cc0d76cd4/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

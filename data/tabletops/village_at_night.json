@@ -1863,5 +1863,35 @@
   "pixelsPerMile": 40,
   "characterTokenSize": 40,
   "cultureTokenSize": 60,
-  "cultureTokensLocked": false
+  "cultureTokensLocked": false,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6e7faeb4-c1f1-4842-811a-d0226b69de27/0_1_2048_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/288f124b-86d2-4da9-ac21-16f1a8745363/0_3_640_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

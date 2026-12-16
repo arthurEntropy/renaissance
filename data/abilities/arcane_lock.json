@@ -12,5 +12,15 @@
   "xpCost": 10,
   "canBeActive": false,
   "hasDifficulty": false,
-  "successes": "<p>✨: Increase the object’s Difficulty by 2.</p><p>🌞: The object cannot be forced open.</p>"
+  "successes": "<p>✨: Increase the object’s Difficulty by 2.</p><p>🌞: The object cannot be forced open.</p>",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6f4f9c02-0eeb-494f-b073-125155e0dc6b/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

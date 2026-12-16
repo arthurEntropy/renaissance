@@ -45,5 +45,25 @@
     "pointsOfInterest": "Kep Hall, The Singing Stones, Barleyfold Market, Swinemilker's Ridge, The Hollow Hill, The Nettle Keep, The Stone of Three Paths, Mistbane Grove",
     "floraFauna": "Hawthorn, Elder, Gorse, Rowan, Clover, Wild Leek, Grey Fox, Hare, Badger, Barrow Owl, Hedgehog, Moorhen, Glowfly, Russet Finch, Black Mole"
   },
-  "lastModified": "2026-11-09T19:34:05.121Z"
+  "lastModified": "2026-11-09T19:34:05.121Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/31e7a11a-493a-4281-9355-ba03af84fb26/0_3_640_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/1d6b4085-2a8a-4a26-8293-90dcb4df197a/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/d8d019bc-4bb6-4e82-a0b7-84dae4fd7b73/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

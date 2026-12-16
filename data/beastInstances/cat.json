@@ -290,5 +290,15 @@
     "68d4459c-1c9f-4b98-b3be-d8d795a51372"
   ],
   "templateId": "e5b32942-2470-4758-aa4b-612b2cafd1a5",
-  "updatedAt": "2026-07-24T00:52:42.571Z"
+  "updatedAt": "2026-07-24T00:52:42.571Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

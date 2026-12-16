@@ -10,5 +10,15 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
-  "artUrl": "https://cdn.midjourney.com/dbc67f02-b31b-4fdd-b7ba-23298c0955fa/0_3.png"
+  "artUrl": "https://cdn.midjourney.com/dbc67f02-b31b-4fdd-b7ba-23298c0955fa/0_3.png",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/dbc67f02-b31b-4fdd-b7ba-23298c0955fa/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

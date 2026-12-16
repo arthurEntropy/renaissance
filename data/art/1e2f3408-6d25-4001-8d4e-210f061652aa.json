@@ -8,5 +8,15 @@
   "sources": [
     "5c67bedd-8e73-4add-b46b-9b911bf0fd59",
     "134acec3-0e13-42e1-9d75-7999340d458c"
-  ]
+  ],
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a7f72fd9-e65e-4be3-b966-fe87460230dc/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

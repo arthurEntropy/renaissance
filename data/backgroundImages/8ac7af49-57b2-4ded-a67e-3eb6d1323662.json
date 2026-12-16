@@ -1,0 +1,18 @@
+{
+  "id": "8ac7af49-57b2-4ded-a67e-3eb6d1323662",
+  "isDeleted": false,
+  "imageUrl": "https://cdn.midjourney.com/b380594a-e352-4deb-b7b0-c3fff0095472/0_3.png",
+  "index": 0,
+  "createdAt": "2026-12-16T13:09:20.403Z",
+  "lastModified": "2026-12-16T13:09:24.805Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b380594a-e352-4deb-b7b0-c3fff0095472/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
+}

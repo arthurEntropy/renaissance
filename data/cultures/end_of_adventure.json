@@ -46,5 +46,25 @@
     "pointsOfInterest": "The Dirigible Docks, The Mooring Tower, Leaderboard Square, Ruins of Eanna, The Daredevil's Stair, The Cliffside Aerodrome, The Hundred-Rope Bridge, The Hall of Records, The Last Watchtower, Piazza dell'Avventura",
     "floraFauna": "Cherry Tree, Black Pine, Bamboo, Camellia, Wisteria, Cypress, Olive, Lemon, Lotus, Reed, Macaque, Wild Boar, Mountain Deer, Golden Eagle, Black Kite, Gray Wolf, Serow, Great Egret, Rock Viper, Flying Squirrel"
   },
-  "lastModified": "2026-11-09T22:06:37.559Z"
+  "lastModified": "2026-11-09T22:06:37.559Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6600e48a-a9b5-4901-8630-f771a58abcba/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/ea5c1e83-f937-425d-9481-e1399327b32b/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/571c035a-d12b-4bae-9c95-a246ee9e8cb6/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

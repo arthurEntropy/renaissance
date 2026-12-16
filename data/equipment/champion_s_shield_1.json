@@ -19,5 +19,15 @@
   "keeping": "5e6f7a8b-9c0d-4e1f-2a3b-4c5d6e7f8a9b",
   "hasDifficulty": false,
   "projectile": false,
-  "engagementSuccesses": []
+  "engagementSuccesses": [],
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/5918bb3b-fb73-4c4b-bdde-91d7ea41d090/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

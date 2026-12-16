@@ -330,5 +330,15 @@
   ],
   "updatedAt": "2026-08-26T18:25:13.506Z",
   "challenge": 15,
-  "templateId": "dfd4a7d0-10d5-49c7-8ee2-1de1d1ad4093"
+  "templateId": "dfd4a7d0-10d5-49c7-8ee2-1de1d1ad4093",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/84742b7f-d0e3-4f7b-a76c-7c0472c33b9e/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

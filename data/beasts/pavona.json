@@ -278,5 +278,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-11-12T21:20:10.675Z"
+  "updatedAt": "2026-11-12T21:20:10.675Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a7542f12-4762-4aa8-b9a1-60b2c7d3662a/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

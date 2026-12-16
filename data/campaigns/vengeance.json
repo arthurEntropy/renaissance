@@ -106,5 +106,15 @@
   ],
   "activeTabletopId": "3f52681d-7231-472d-9ce1-305d7db7c791",
   "worldMapTabletopId": "4549d4a8-2a44-48fe-9d9d-96117f6b3b4e",
-  "baneBoonPosition": 0.49066666666666664
+  "baneBoonPosition": 0.49066666666666664,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/579f3b17-4c19-4409-80c6-875df4546d87/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

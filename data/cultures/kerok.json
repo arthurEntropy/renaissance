@@ -45,5 +45,25 @@
     "pointsOfInterest": "Bakaara Market, The Hall of Living Anatomy, The Ancient Observatory, The Brassworks, The Red Mesa, The Physicians' Court, The Prosthetists' Quarter, The Deep Cistern, The Archive of Ancients, The Saddler's Wastes",
     "floraFauna": "Date Palm, Doum Palm, Acacia, Aloe, Frankincense Tree, Myrrh Shrub, Desert Rose, Sorghum, Millet, Red Sand Grass, Dromedary Camel, Fennec Fox, Oryx, Spotted Hyena, Desert Tortoise, Sand Viper, Secretary Bird, Moa, Rock Hyrax, Crocodile"
   },
-  "lastModified": "2026-11-10T15:20:13.126Z"
+  "lastModified": "2026-11-10T15:20:13.126Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c0cb8c78-4e5e-4cd5-94c7-cdeab800812a/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/6062ba24-865b-4f32-a9a6-5db8f900d158/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/f20ee54b-4ea2-4fd7-9e8a-9e1d18c3ca5e/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

@@ -11,5 +11,15 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "successes": "<p>🌞: You gain 6 +1d bonuses and they aren't forfeited after one day.</p><p>💀: Your offering was not well-received. All your skill checks are ill-favored for next day.</p>",
-  "artUrl": "https://cdn.midjourney.com/4f8d5243-a746-4431-9bb9-6e9bb23968e6/0_3.png"
+  "artUrl": "https://cdn.midjourney.com/4f8d5243-a746-4431-9bb9-6e9bb23968e6/0_3.png",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4f8d5243-a746-4431-9bb9-6e9bb23968e6/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

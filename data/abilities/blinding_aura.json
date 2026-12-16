@@ -15,5 +15,15 @@
   "manaCost": "",
   "canBeActive": true,
   "hasDifficulty": false,
-  "school": null
+  "school": null,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/893d784d-0edc-4a08-8c8c-f3832f27e8de/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

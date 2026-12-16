@@ -25,5 +25,15 @@
   "xpCost": 10,
   "canBeActive": false,
   "hasDifficulty": false,
-  "successes": "<p>✨: Choose one additional effect.</p><p>🌞: Choose two additional effects.</p>"
+  "successes": "<p>✨: Choose one additional effect.</p><p>🌞: Choose two additional effects.</p>",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2349ffb5-01f4-448f-a93e-ff1f992c0d72/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

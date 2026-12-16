@@ -46,5 +46,25 @@
     "pointsOfInterest": "The Fey Court, The Hall of Seasons, The Thousand-Root Banyan, Yewshade Grove, Lake Maelur, The Procession Road, The Elephant Yard, The Garland Market, The Old Boundary Stones, The Cove of Unquiet",
     "floraFauna": "Banyan, Neem, Tamarind, Sandalwood, Curry Leaf, Oak, Yew, Rowan, Kurinji, Palmyra Palm, Blue Deer, Wild Boar, Elephant, Peafowl, Nilgai, Otter, Raven, Rock Python, Blackbuck, Hound-of-the-Woods"
   },
-  "lastModified": "2026-11-09T16:47:42.070Z"
+  "lastModified": "2026-11-09T16:47:42.070Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b392c2f0-750f-47fe-ba27-d906e661d74a/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/9ff8cfd6-5d65-4257-96ce-3d9ea4e258c1/0_2_2048_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/ce7aa2b1-a531-4201-acaf-b95e9d99c25c/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

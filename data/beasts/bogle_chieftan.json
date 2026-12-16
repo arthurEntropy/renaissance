@@ -370,5 +370,15 @@
     "b7e57001-0000-4000-a000-000000000002"
   ],
   "updatedAt": "2026-11-30T13:01:51.735Z",
-  "challenge": 27
+  "challenge": 27,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/5d5cfcaf-eb99-44b5-a5c8-cde4cca54439/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

@@ -46,5 +46,25 @@
     "pointsOfInterest": "The Sunken Quarter, The Carnaval Ziggurat, Favela Kizuato, The Singing Bridge, Byoto Ward, Cais do Ichiba Wholesale Market, The Tilting Mansions of Kinjo Chique, The Drowned Alleys, Fim do Trabalho",
     "floraFauna": "Mangrove, Water Hyacinth, River Cress, Kelp, Banana Tree, Cycad, Capybara, Ibis, Marsh Toad, River Dolphin, Painted Frog, Lantern Beetle, Water Snake, Sailfish, Urchin, Golden Kite"
   },
-  "lastModified": "2026-11-09T18:36:00.641Z"
+  "lastModified": "2026-11-09T18:36:00.641Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c39931da-be07-4dde-bf62-4f0f9fec6608/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/5f087c31-cee8-4615-a136-8078649e25e0/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/681c3801-0dbf-4135-aac2-66d1ac3db8fa/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

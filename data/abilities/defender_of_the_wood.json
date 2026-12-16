@@ -6,5 +6,15 @@
   "name": "Defender of the Wood",
   "description": "<p><em>You have learned to respect plants as equals and feel a responsibility to defend them from abuse and exploitation.</em></p><p>If you have seen or received reliable evidence of a creature or group of creatures inflicting serious harm upon a plant or plant creature, your attack rolls against the offending creature(s) become favored, indefinitely.</p><p><strong>Describe your wrath.</strong></p>",
   "artUrl": "https://cdn.midjourney.com/b3cf191c-ed82-4c75-a275-284e94d2cffc/0_0.png",
-  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1"
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b3cf191c-ed82-4c75-a275-284e94d2cffc/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

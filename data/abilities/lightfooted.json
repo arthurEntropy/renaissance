@@ -6,5 +6,15 @@
   "name": "Lightfooted",
   "description": "<p><em>You've learned the hard way that it's best to go unnoticed when on the move in the wild.</em></p><p>Whenever you roll Stealth in natural areas, +1d. If the area is a forest, +2d instead.</p><p><strong>Describe your light tread.</strong></p>",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
-  "artUrl": "https://cdn.midjourney.com/1cda5b95-00a0-4e59-a324-7d7459d46831/0_3.png"
+  "artUrl": "https://cdn.midjourney.com/1cda5b95-00a0-4e59-a324-7d7459d46831/0_3.png",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/1cda5b95-00a0-4e59-a324-7d7459d46831/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

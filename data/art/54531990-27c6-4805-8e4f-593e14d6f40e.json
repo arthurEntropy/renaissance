@@ -8,5 +8,15 @@
   ],
   "isDeleted": false,
   "createdAt": "2026-07-01T12:43:34.224Z",
-  "lastModified": "2026-07-01T12:43:34.224Z"
+  "lastModified": "2026-07-01T12:43:34.224Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0cd34222-fa47-49d1-8ae4-95e03a4ecc29/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

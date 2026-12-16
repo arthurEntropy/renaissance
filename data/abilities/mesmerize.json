@@ -10,5 +10,15 @@
   "school": null,
   "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
   "canBeActive": false,
-  "hasDifficulty": true
+  "hasDifficulty": true,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3db143a9-fa98-4a17-80d8-f24edabe6517/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

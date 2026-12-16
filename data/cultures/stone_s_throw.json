@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Sundered Mines, The Listening Stone, Springhouse Hollow, The Broken Road, The Old Jail, Hollowback Falls, Hardhand's Outpost",
     "floraFauna": "Mountain Laurel, Coal Rose, Red Fern, Gravel Vine, Silverleaf Moss, Hollowcap Mushroom, Dust Hare, Ridgeback Goat, Black Vulture, Granite Toad, Burrowing Beetle, Crimson Stoat, Flying Squirrel, Stonefin Trout, Cave Moth"
   },
-  "lastModified": "2026-08-20T12:49:14.209Z"
+  "lastModified": "2026-08-20T12:49:14.209Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3b379acc-da2e-4d47-8b55-3cd660c3be91/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/a51e7739-dfd4-444a-a479-92570a8cbbba/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/59bf8d98-6a40-4220-b45d-96932f23a497/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

@@ -27,5 +27,15 @@
   "pixelsPerMile": 40,
   "characterTokenSize": 40,
   "cultureTokenSize": 60,
-  "cultureTokensLocked": false
+  "cultureTokensLocked": false,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/32f60497-cf8a-4360-9ad6-6a1c1463940a/0_1_2048_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

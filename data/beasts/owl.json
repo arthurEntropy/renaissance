@@ -306,5 +306,15 @@
   ],
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
-  ]
+  ],
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/23ac3e2d-5e41-466e-b8b5-1d14a7093858/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

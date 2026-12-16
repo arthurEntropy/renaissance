@@ -13,5 +13,15 @@
   "mpCost": 5,
   "xpCost": 25,
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/69bb5fd4-ff78-481f-848c-df41862de1b4/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

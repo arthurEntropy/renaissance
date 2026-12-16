@@ -44,5 +44,25 @@
     "pointsOfInterest": "The Long Harbor, Tenkara Shrine, The Fishermen's Steps, The Tide Hall, The Floating Market, The Merchant Navy Yard, The Salt Pools, The Cave of Seven Winds, The Ropewalk, The Captains' Pavilion",
     "floraFauna": "Camellia, Bamboo, Pine, Persimmon, Ginger, Banana, Plantain, Coconut Palm, Mango, Hibiscus, Sea Turtle, Flying Fish, Mackerel, Barracuda, Reef Shark, Pelican, Frigatebird, Eel, Kingfisher, Green Monkey"
   },
-  "lastModified": "2026-11-07T15:52:43.462Z"
+  "lastModified": "2026-11-07T15:52:43.462Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/23436f37-3598-4eb2-b094-72abcf23e10c/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/9ca6875c-cac1-4440-b0ac-4bf66aeaf1f0/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/c9183387-daf7-4785-8bd4-ae1c6992ca30/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

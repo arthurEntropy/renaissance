@@ -12,5 +12,15 @@
   "manaCost": "1G",
   "canBeActive": false,
   "hasDifficulty": false,
-  "successes": "<p>✨: On each win the creature is pushed an additional 5 ft.</p><p>🌞: Win or lose, each creature is knocked prone.</p>"
+  "successes": "<p>✨: On each win the creature is pushed an additional 5 ft.</p><p>🌞: Win or lose, each creature is knocked prone.</p>",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6ab188ec-bec7-443c-a978-387f82fef278/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

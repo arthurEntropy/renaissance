@@ -270,5 +270,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "beastTypeIds": [],
-  "updatedAt": "2026-12-11T14:59:37.448Z"
+  "updatedAt": "2026-12-11T14:59:37.448Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/79e01599-88ea-4472-bb5d-1c4cc7b6a8b1/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

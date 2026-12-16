@@ -45,5 +45,25 @@
     "pointsOfInterest": "Arena Row, The Whetting Stone, Champion's Academy, The Empty Throne, The Archive of Empire, The Iliyanite Quarter, The Haft Groves",
     "floraFauna": "Acacia, Baobab, Date Palm, Desert Rose, Henna, Myrrh, Scorpion, Dromedary, Monitor Lizard, Sand Cat, Jerboa, Desert Hawk, Horned Viper, Gazelle, Knife Beetle"
   },
-  "lastModified": "2026-11-11T14:30:32.491Z"
+  "lastModified": "2026-11-11T14:30:32.491Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9c3c1165-785a-40c6-8d0d-d191822012d7/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/04756da0-8e51-4701-950c-d80b980ec187/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/0bb7c126-9ca4-42ff-b665-16867a8da1e0/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

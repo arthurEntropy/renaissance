@@ -10,5 +10,15 @@
   "index": 14,
   "id": "cb1dcc26-e6d7-4db7-a449-9affcffa67b8",
   "createdAt": "2026-03-04T13:54:37.411Z",
-  "lastModified": "2026-03-04T14:42:09.605Z"
+  "lastModified": "2026-03-04T14:42:09.605Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/35c95ecc-16ce-4b1c-8f87-61fa60d5b843/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

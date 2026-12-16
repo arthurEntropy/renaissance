@@ -37,5 +37,15 @@
   ],
   "activeTabletopId": null,
   "worldMapTabletopId": null,
-  "baneBoonPosition": 0.5
+  "baneBoonPosition": 0.5,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e483f807-07b7-468e-a582-e03999d0ddbc/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

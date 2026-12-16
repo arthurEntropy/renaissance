@@ -16,5 +16,15 @@
       "xpCost": 30,
       "id": "d3588cca-bb6c-44c1-b6fe-15890413ecb4"
     }
-  ]
+  ],
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d667e060-f2e2-4b4a-bbca-4c5d2e96c710/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

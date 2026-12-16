@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Guild Bridges, Thieves' Guild Tower, Knights' Guild Arena, The Church of the Immaculate Hammer, The First Wizards' Guild, The Second Wizards' Guild, The Third Wizard's Guild, The First Secular Armorer's Guild, Ropeson's Finest Ropes, Congress Of Independent Rangers, Jock Jockson's Fighting School, The Whither Wastes",
     "floraFauna": "Twilight Ivy, Black Rose, Rue, Mandrake, Elder Tree, Saffron Crocus, Sewer Rat, Bridge Owl, Canal Pike, Copper Beetle, Gutter Cat, Grey Heron, Dwarf Wyrmling, Night Toad, Gilded Mouse"
   },
-  "lastModified": "2026-11-09T16:15:38.709Z"
+  "lastModified": "2026-11-09T16:15:38.709Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6fa9ec41-bf94-4cf5-9ff3-57b77f2848a3/0_3_640_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/24698726-168e-40e6-b494-48fae64b6e3a/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/875e7173-2a1f-497d-a914-9f147471fcc5/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

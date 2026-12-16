@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Flametouched Wood, Stone of the Unknown, The Burning Bridge, The Ember Road, The Tithe House, Mission Hall, The Flame Wells, The Broken Pass",
     "floraFauna": "Flameleaf Oak, Red Maple, Mountain Laurel, Rhododendron, Birch, Juniper, Ramp, Goldenrod, Elderberry, Wild Grape, Black Bear, White-tailed Deer, Mountain Goat, Cooper's Hawk, Red Fox, Wild Turkey, Timber Wolf, Marmot, Elk, Copperhead Snake"
   },
-  "lastModified": "2026-11-09T15:39:09.112Z"
+  "lastModified": "2026-11-09T15:39:09.112Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/646c83b8-0d6e-4976-9da3-3905a3178221/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/cca9d9b5-c403-478b-9dde-b462bf5eb231/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/26ebe844-3120-4826-8916-ea58f7f3aab2/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

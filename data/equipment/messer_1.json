@@ -37,5 +37,15 @@
   "defenseBonus": 0,
   "id": "445339ef-36aa-48b5-adb3-4a48381eef65",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b8a31ee2-9218-4987-86e5-1da8cce0eebc/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

@@ -8,5 +8,15 @@
   ],
   "isDeleted": false,
   "createdAt": "2026-07-01T12:56:18.522Z",
-  "lastModified": "2026-07-01T12:56:18.522Z"
+  "lastModified": "2026-07-01T12:56:18.522Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6a0a2036-beba-404a-82db-4fc965b1cce1/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

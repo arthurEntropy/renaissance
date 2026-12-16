@@ -16,5 +16,15 @@
   "artUrl": "https://cdn.midjourney.com/dd0207bf-4bc1-4d0b-8332-3d87becaef69/0_2.png",
   "keeping": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/dd0207bf-4bc1-4d0b-8332-3d87becaef69/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

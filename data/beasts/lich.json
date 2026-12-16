@@ -274,5 +274,15 @@
     "b7e57001-0000-4000-a000-00000000000e",
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-12-11T15:05:46.384Z"
+  "updatedAt": "2026-12-11T15:05:46.384Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4c84e15c-285a-4964-96eb-3e03a26a3d71/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

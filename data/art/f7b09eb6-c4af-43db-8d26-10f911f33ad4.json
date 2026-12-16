@@ -7,5 +7,15 @@
     "cdc93466-8327-4096-a8c2-04cccf3e3835"
   ],
   "isDeleted": false,
-  "lastModified": "2026-07-31T02:53:35.682Z"
+  "lastModified": "2026-07-31T02:53:35.682Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6e8b0cb3-9650-4e49-88a0-8f1d3fcfc88e/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

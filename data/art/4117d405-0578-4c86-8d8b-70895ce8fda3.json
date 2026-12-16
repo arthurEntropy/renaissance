@@ -7,5 +7,15 @@
     "fa6eb60c-0895-4635-8124-ab50b0bac28e"
   ],
   "isDeleted": false,
-  "lastModified": "2026-10-05T17:31:42.255Z"
+  "lastModified": "2026-10-05T17:31:42.255Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/81bce67f-a897-4b1c-aeb3-6bf20d2a626c/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

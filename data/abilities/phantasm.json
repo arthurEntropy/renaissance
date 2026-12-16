@@ -13,5 +13,15 @@
   "xpCost": 25,
   "canBeActive": true,
   "hasDifficulty": true,
-  "successes": "<p>✨: On a win, increase the Difficulty by 2.</p><p>🌞: On a win, the creature cannot clear Conditions while the spell lasts.</p>"
+  "successes": "<p>✨: On a win, increase the Difficulty by 2.</p><p>🌞: On a win, the creature cannot clear Conditions while the spell lasts.</p>",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/24a395c9-e472-4f3c-8047-21f5a0a2b596/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

@@ -12,5 +12,15 @@
   "manaCost": "5G",
   "canBeActive": true,
   "hasDifficulty": false,
-  "successes": ""
+  "successes": "",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/cddde480-2d71-4426-b01d-239d461fd91e/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

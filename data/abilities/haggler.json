@@ -11,5 +11,15 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "school": null,
-  "artUrl": "https://cdn.midjourney.com/804e3ebf-a9f7-4a7e-90bd-d6a631b1d4a4/0_0.png"
+  "artUrl": "https://cdn.midjourney.com/804e3ebf-a9f7-4a7e-90bd-d6a631b1d4a4/0_0.png",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/804e3ebf-a9f7-4a7e-90bd-d6a631b1d4a4/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

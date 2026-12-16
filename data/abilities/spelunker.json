@@ -6,5 +6,15 @@
   "name": "Spelunker",
   "description": "<p><em>Exploring the labyrinth of half-drowned passages beneath Agralao has taught you to keep your bearings.</em></p><p>While traveling underground, you always know which direction is north, and you maintain an accurate memory of the length and orientation of passages you have traversed, without needing to keep a record or draw a map.</p><p><strong>Describe your navigation instincts.</strong></p>",
   "artUrl": "https://cdn.midjourney.com/41551d4d-3851-4ec3-8e44-4f0b98448381/0_0.png",
-  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1"
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/41551d4d-3851-4ec3-8e44-4f0b98448381/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

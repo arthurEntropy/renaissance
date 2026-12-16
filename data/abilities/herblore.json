@@ -6,5 +6,15 @@
   "name": "Herblore",
   "description": "<p><em>Your time in the woods has taught you to keep some healing herbs on hand at all times.</em></p><p>Once per day, you may spend an action to apply an herbal remedy to a creature you touch. The creature regains Endurance equal to your WITS score and may uncheck a Condition.</p><p><strong>Describe your herbal remedy.</strong></p>",
   "artUrl": "https://cdn.midjourney.com/877f8cce-233f-4934-abf8-954365a03c3e/0_0.png",
-  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1"
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/877f8cce-233f-4934-abf8-954365a03c3e/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

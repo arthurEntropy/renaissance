@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Reflecting Court, The Hanging Gardens, The Wind Temple Ruin, The Sulphur Bathhouse, The Dune Haven, The Trysting Reeds, The Gate Market, The Long Beach, The Boat Hangar",
     "floraFauna": "Papyrus, Desert Myrrh, Tamarisk, Date Palm, Giant Lily, Jasmine, Crocodile, Golden Ibis, Sand Beetle, River Jackal, Frilled Lizard, Barbed Tortoise, Scorpion Owl, Flamingo, Glassfish"
   },
-  "lastModified": "2026-11-10T02:54:45.852Z"
+  "lastModified": "2026-11-10T02:54:45.852Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2475c64d-94ce-4713-b5b9-a80833eda76c/0_1_640_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/4626a90e-b344-4fb8-b7c2-d7a0c23bd80f/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/4e0e3570-f3c7-450e-847b-7c1a217c3983/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

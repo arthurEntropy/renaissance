@@ -6,5 +6,15 @@
   "isDeleted": false,
   "isAdminVisible": true,
   "isPublic": false,
-  "lastModified": "2026-12-09T19:46:58.940Z"
+  "lastModified": "2026-12-09T19:46:58.940Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f5fc6edb-7f79-4fa7-a67f-dfe3b863b46c/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

@@ -32,5 +32,25 @@
   },
   "lastModified": "2026-12-14T19:26:33.502Z",
   "hooks": [],
-  "playlists": []
+  "playlists": [],
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/904d577d-3841-48ce-9dc2-c10a8cd9bc6a/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/ba991705-8848-4d7f-82fb-48b76ee2bb67/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/f9573588-5bdf-4488-a5b8-5f4e53f3d643/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

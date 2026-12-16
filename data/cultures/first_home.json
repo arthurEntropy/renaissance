@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Great Spire, The Shrine of the Missing Ones, The Blood Pits, The Warmfoot, The Priest's Stair, The Bone Market, The Black Snowfield, The Hearth Caves, The Unlit Gate",
     "floraFauna": "Frostroot, Black Lichen, Spire Moss, Snow Thistle, Bloodberry, Devil Pine, Ice Grass, Snow Elk, Tusked Hare, Pale Bear, Whitefang Wolf, Horned Mammoth, Iceback Tortoise, Giant Raven, Cave Lynx, Frost Serpent, Six-Legged Marmot"
   },
-  "lastModified": "2026-11-05T21:27:04.541Z"
+  "lastModified": "2026-11-05T21:27:04.541Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3e937aa2-4e14-4c13-a215-8419ffdd8a5d/0_2_640_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/5e83f3cf-b42a-4058-ab0c-ff5c59963980/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/27785f5b-8051-4559-84c3-20abd533297d/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

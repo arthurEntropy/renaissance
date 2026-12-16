@@ -45,5 +45,25 @@
     "pointsOfInterest": "The First Torch, The Storying Grove, The Unlit Forest, The Frozen Road, The Great Furu's Nest, The Ice Narrows, The Hall of Voices, The Birch Circle, The Outsider's Hearth, The Wall of Time",
     "floraFauna": "Birch, Spruce, Larch, Pine, Rowan, Juniper, Lingonberry, Arctic Moss, Snowy Owl, Great Gray Owl, Arctic Fox, Reindeer, Wolverine, Lynx, Snow Hare, Musk Ox, White Eagle, Caribou"
   },
-  "lastModified": "2026-11-10T21:48:22.056Z"
+  "lastModified": "2026-11-10T21:48:22.056Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6f9e1248-9df5-4cb5-a342-dd59bf764aaf/0_3_640_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/0b6a82b1-33e8-4c23-b70c-9a877b84e3fa/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/a310900e-5039-463c-b5c8-097299af7013/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

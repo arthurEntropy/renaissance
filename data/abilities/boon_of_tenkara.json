@@ -18,5 +18,15 @@
       "id": "f36edd15-9812-4c10-b916-c5e57804c4fd"
     }
   ],
-  "artUrl": "https://cdn.midjourney.com/0a4076e2-6f8b-4182-83dc-835b31df7a2b/0_2.png"
+  "artUrl": "https://cdn.midjourney.com/0a4076e2-6f8b-4182-83dc-835b31df7a2b/0_2.png",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0a4076e2-6f8b-4182-83dc-835b31df7a2b/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

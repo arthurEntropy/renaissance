@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Green Stair, Bulge-Eye Falls, Grandfather Hemlock, The Haven Under-Root, The Dead Grove, The Map Cave, The Shrine of the Silver Monkey",
     "floraFauna": "Great Cedar, Hanging Moss, Hemlock, Cinnamon Fern, Waterflower, Redwood, Cress, Raven, Dire Elk, Green Bear, Red Salamander, Owlcat, Pine Viper, Star Beetle, Jade-Eyed Frog, Blink Lynx"
   },
-  "lastModified": "2026-11-07T16:10:15.515Z"
+  "lastModified": "2026-11-07T16:10:15.515Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0e1617a8-1110-4c7e-898f-00beaeddea42/0_2_640_N.webp",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/eb7e50af-9ce2-4c8a-8902-7378886de60d/0_2.jpeg",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/f4e7e92b-e6eb-42b2-9572-aa0ed5dc3582/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

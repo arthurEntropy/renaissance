@@ -10,5 +10,15 @@
   "xpCost": null,
   "canBeActive": false,
   "hasDifficulty": true,
-  "artUrl": "https://cdn.midjourney.com/238fae98-5026-452c-869b-04c012f95fbf/0_3.png"
+  "artUrl": "https://cdn.midjourney.com/238fae98-5026-452c-869b-04c012f95fbf/0_3.png",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/238fae98-5026-452c-869b-04c012f95fbf/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

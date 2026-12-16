@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Royal Palace, The Royal Kitchens, The New Orcish Council, Tower of Ancharia, Tower of Dirue, The East Forge, The West Forge, The Highlake Herald, The Drifting Docks, The Stream of Twelve Stones",
     "floraFauna": "Lotus, Willow Reed, White Orchid, Ironbark Tree, Highland Fern, Cattail, White Egret, Water Monitor, White Elk, Black Carp, Forge Beetle, Singing Frog, Red-Finned Bass, Temple Cat, Steeltongue Lizard"
   },
-  "lastModified": "2026-11-06T14:00:50.034Z"
+  "lastModified": "2026-11-06T14:00:50.034Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/982dbb70-1663-4baf-b365-7f6e9317404c/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/12d87ccb-afc5-4653-80fb-b3cf2ec15754/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/914eed5a-4745-4088-91f1-c8ce2ae50411/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

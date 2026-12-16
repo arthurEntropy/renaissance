@@ -6,5 +6,15 @@
   "name": "Night-Wary",
   "description": "<p><em>The nightly horrors of the Heard Hills have taught you to sleep with one eye open.</em></p><p>While it is night, your Awareness, Stealth and Riddle rolls are favored.</p><p><strong>Describe your wariness.</strong></p>",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
-  "artUrl": "https://cdn.midjourney.com/54f7b721-d8d6-4316-aedb-39defa5f2b91/0_1.png"
+  "artUrl": "https://cdn.midjourney.com/54f7b721-d8d6-4316-aedb-39defa5f2b91/0_1.png",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/54f7b721-d8d6-4316-aedb-39defa5f2b91/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

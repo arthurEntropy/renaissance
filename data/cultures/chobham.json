@@ -43,5 +43,25 @@
     "pointsOfInterest": "The Magic Waxworks, Busker's Corner, The Riverbank, The Roastfruit Orchards, The Terrace Cellars, The Spellcasting Stump, Soothsayer's Row, The Dueling Grounds",
     "floraFauna": "Apple Tree, Pear Tree, Roastfruit Tree, Blackberry Vine, Elderflower, Nightshade, Honeysuckle, Rowan Tree, Chokevine, White Stag, Barn Owl, Red Fox, Luna Moth, Green Woodpecker, Hedge Viper"
   },
-  "lastModified": "2026-11-05T18:52:45.533Z"
+  "lastModified": "2026-11-05T18:52:45.533Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/fd526181-9eae-4259-822a-4301470598c8/0_3.jpeg",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/99e115de-f144-4459-a481-9f0090f2c511/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/9b26f278-964b-4415-bdad-8481a528d9ef/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

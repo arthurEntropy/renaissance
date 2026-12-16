@@ -45,5 +45,25 @@
     "pointsOfInterest": "The University of Karto Graffikos, The Great Archive, The Hall of Relics, The Adjunct Barracks, The Expedition Gate, The Bay Steps, The Old Customs House, The World Gallery, The New Quarter",
     "floraFauna": "Cypress, Olive, Stone Pine, Grapevine, Fig, Pomegranate, Rosemary, Bay Tree, Lemon, Wild Boar, Red Fox, Peregrine Falcon, Moorish Gecko, Wild Goat, Mullet, Swordfish, Octopus, Sea Turtle, Monk Seal"
   },
-  "lastModified": "2026-11-10T02:34:37.500Z"
+  "lastModified": "2026-11-10T02:34:37.500Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3d13bcb8-0a72-4366-b8d6-b0a2f98ba7d6/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/1f611311-2f88-47af-841a-07a76b6ee011/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/87115586-0f4f-4946-8b59-5a20604f72f4/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

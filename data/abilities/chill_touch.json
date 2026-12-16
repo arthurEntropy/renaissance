@@ -13,5 +13,15 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "successes": "<p>✨: +1d damage.</p><p>🌞: The creature does not regain any of the lost Endurance, and it cannot regain Endurance from any other ability for 1 minute.</p>",
-  "school": null
+  "school": null,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8754f9c0-50a6-4b9e-b366-b7b0f51f7846/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

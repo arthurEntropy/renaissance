@@ -5,5 +5,15 @@
   "imageUrl": "https://cdn.midjourney.com/093dd4bc-f31b-4af6-a6ad-69529757dc14/0_1.png",
   "index": 10,
   "isDeleted": false,
-  "lastModified": "2026-12-02T14:54:27.968Z"
+  "lastModified": "2026-12-02T14:54:27.968Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/093dd4bc-f31b-4af6-a6ad-69529757dc14/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

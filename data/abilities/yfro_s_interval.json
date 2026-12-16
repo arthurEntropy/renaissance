@@ -13,5 +13,15 @@
   "xpCost": 50,
   "canBeActive": false,
   "hasDifficulty": false,
-  "successes": "<p>✨: The effect lasts for one additional turn.</p><p>🌞: You may instead stop time for up to 1 minute.</p><p>💀: Time stops only for you for 1 turn.</p>"
+  "successes": "<p>✨: The effect lasts for one additional turn.</p><p>🌞: You may instead stop time for up to 1 minute.</p><p>💀: Time stops only for you for 1 turn.</p>",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/7d79bc5f-a3aa-4ae8-8548-9bbb4d215e52/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

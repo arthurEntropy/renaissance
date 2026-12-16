@@ -5,5 +5,15 @@
   "createdAt": "2025-11-02T14:18:59.093Z",
   "lastModified": "2025-11-02T14:18:59.093Z",
   "type": "maps",
-  "sources": []
+  "sources": [],
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/78674370-e4e4-44ad-94da-b892dbbc9d06/0_1.jpeg",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

@@ -18,5 +18,20 @@
     "weightMax": 700,
     "lifespan": 200,
     "speed": 30
+  },
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/20207a5c-0193-4b5a-84b7-519887005460/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/4306cf43-e21d-4494-a5f4-0d24a3dbcd7f/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
   }
 }

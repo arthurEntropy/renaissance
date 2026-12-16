@@ -9,5 +9,15 @@
     "8221b753-1564-447e-b26a-4c95761d2714",
     "eed942f5-8cc4-446a-8806-b83186098274",
     "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
-  ]
+  ],
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9950d01f-c265-40c9-8f02-4e0c21d12c8c/0_2.jpeg",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Great Geyser, The Scarred Canyon, Spearmaker's Quarter, The Old Orchard, The Boiling Fields, The Valley of Ruins, Dragonbone Ridge, The Dry Wells, The Last Wall",
     "floraFauna": "Prickly Pear, Agave, Mesquite, Creosote Bush, Date Palm, Pomegranate, Desert Willow, Ocotillo, Saltbush, Golden Barrel Cactus, Horned Lizard, Desert Tortoise, Coyote, Jackrabbit, Roadrunner, Rattlesnake, Mountain Lion, Vulture, Scorpion, Desert Fox"
   },
-  "lastModified": "2026-11-05T17:45:30.193Z"
+  "lastModified": "2026-11-05T17:45:30.193Z",
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b64b6e85-0d19-4e8e-a74e-736cf26aefde/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/5f0c1889-04e3-448b-97ed-8b471e3f925c/0_1.png",
+        "migrated": false,
+        "targetUrl": null
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/b5d4cc0d-d93a-4c3e-bd93-e503eb24b89b/0_0.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

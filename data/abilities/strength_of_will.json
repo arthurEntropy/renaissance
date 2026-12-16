@@ -9,5 +9,15 @@
   "isMagical": false,
   "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e431c180-df0d-4c7c-959c-6091c50f0bd2/0_3.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }

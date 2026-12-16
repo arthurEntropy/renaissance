@@ -41,5 +41,15 @@
     "b4c5d6e7-f8a9-40b1-c2d3-e4f5a6b7c8d9",
     "d4e5f6a7-b8c9-40d1-e2f3-a4b5c6d7e8f9"
   ],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": false,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/1130a246-b653-498e-a4d9-94401600ae4f/0_2.png",
+        "migrated": false,
+        "targetUrl": null
+      }
+    ]
+  }
 }
