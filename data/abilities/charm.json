@@ -3,7 +3,7 @@
   "createdAt": "2026-04-04T21:44:30.036Z",
   "lastModified": "2026-12-14T19:57:46.222Z",
   "name": "Charm",
-  "artUrl": "https://cdn.midjourney.com/f085c525-a21a-47f9-9808-af9e0dfcb599/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f085c525-a21a-47f9-9808-af9e0dfcb599/0/49ab17a42b32f11d52badae72b7f543858de72af6f10a16f8e1ff2224683e978/original.png",
   "description": "<p>Roll Persuade vs Riddle against a humanoid creature within short range. If you or your allies are engaged in combat with it, the creature's roll is favored. On a win, the creature is charmed by you for the next hour, after which they know they were charmed by you. On a loss, no effect, and the creature knows you attempted to charm it.</p><p><strong>Describe how you charm them.</strong></p>",
   "successes": "<p>✨: On a win, the effect lasts for 1 additional hour.</p><p>🌞: On a win, the effect instead lasts for 1 day.</p>",
   "improvements": [
@@ -23,12 +23,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f085c525-a21a-47f9-9808-af9e0dfcb599/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f085c525-a21a-47f9-9808-af9e0dfcb599/0/49ab17a42b32f11d52badae72b7f543858de72af6f10a16f8e1ff2224683e978/original.png"
       }
     ]
   }

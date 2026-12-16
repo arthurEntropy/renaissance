@@ -3,7 +3,7 @@
   "createdAt": "2026-04-07T02:12:52.959Z",
   "lastModified": "2026-12-14T21:38:41.620Z",
   "name": "Fear",
-  "artUrl": "https://cdn.midjourney.com/63804942-9748-4b02-a3ba-4a0cb7b1d533/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/63804942-9748-4b02-a3ba-4a0cb7b1d533/2/de9a27623f167a548a8a4d2c8357525e54224424db7b4bc032adaa26393a2a79/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Roll Awe vs Spirit against a creature within short range. On a win, your roll result becomes the Difficulty, and you twist the creature's mind to alter its perception of you so that you resemble the object of its greatest fear. You still appear as normal to all other creatures.</p><p>For the next minute, the affected creature must use all its movement and take the Sprint action to get as far away from you as possible. If at the end of its turn it can no longer see you, it may roll Spirit against the Difficulty to attempt to end the effect.</p><p><strong>Describe how you transform their perception.</strong></p>",
   "successes": "<p>✨: Win or lose, the creature checks a Condition.</p><p>🌞: On a win, the creature drops what it's carrying. On a loss, the creature checks a Condition.</p>",
   "improvements": [
@@ -23,12 +23,12 @@
   "canBeActive": true,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/63804942-9748-4b02-a3ba-4a0cb7b1d533/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/63804942-9748-4b02-a3ba-4a0cb7b1d533/2/de9a27623f167a548a8a4d2c8357525e54224424db7b4bc032adaa26393a2a79/original.png"
       }
     ]
   }

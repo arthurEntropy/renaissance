@@ -3,7 +3,7 @@
   "createdAt": "2026-04-07T20:21:29.042Z",
   "lastModified": "2026-12-14T20:55:01.948Z",
   "name": "Geas",
-  "artUrl": "https://cdn.midjourney.com/715a5caf-6b8e-421b-9c6f-1a459fcd6caa/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/715a5caf-6b8e-421b-9c6f-1a459fcd6caa/1/c17ebb02e982f908c11cc639682ec82ae86b66a38be98dea8b2dd699ba85aa41/original.png",
   "description": "<p><em>Casting time: 1 minute.</em></p><p>Roll Persuade vs Riddle against a creature within medium range that can understand you.</p><p>On a win, you place a magical command on the creature. Choose any command that would not directly cause the creature to die. The command persists for up to 30 days, or until the creature satisfies the requirements of the command. During that time, the creature rolls Injury each time it acts against your instructions.</p><p>On a loss, you fail to place a command upon them, and your attempt to seize control of their mind leaves scars. The creature checks a Condition and rolls Injury.</p><p><strong>Describe how you give the command.</strong></p>",
   "successes": "<p>✨: On a win, while the command persists, you may modify the command or replace it with a new command, one time.</p><p>🌞: On a win, once the spell is cast, the creature has no memory of you giving them the command and believes it to be their own idea. On a loss, they check an additional Condition and roll Injury a second time.</p>",
   "source": "dab3e414-0118-49be-9779-4e3018cdba71",
@@ -15,12 +15,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/715a5caf-6b8e-421b-9c6f-1a459fcd6caa/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/715a5caf-6b8e-421b-9c6f-1a459fcd6caa/1/c17ebb02e982f908c11cc639682ec82ae86b66a38be98dea8b2dd699ba85aa41/original.png"
       }
     ]
   }

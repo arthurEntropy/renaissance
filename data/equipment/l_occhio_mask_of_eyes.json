@@ -4,7 +4,7 @@
   "createdAt": "2026-04-03T14:36:23.341Z",
   "lastModified": "2026-12-15T16:25:44.477Z",
   "name": "L'Occhio, Mask of Eyes",
-  "artUrl": "https://cdn.midjourney.com/bb5261e0-9406-4770-9a0e-63bb61d0cd7d/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/bb5261e0-9406-4770-9a0e-63bb61d0cd7d/1/f8edeee04c5c7b12862fc7b61575d2f57efb665760ac2b3965e34530bc9c1e5a/original.png",
   "description": "<p>Discovery Skill: Awareness</p><p>The domain of this mask is <em>perception</em>. Its techniques include scrying, augury, keen observation, and other methods of uncovering hidden truths, distant events, and unseen patterns.</p><p>While wearing this mask, when you roll Awareness, +1d.</p>",
   "successes": null,
   "improvements": [],
@@ -31,12 +31,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/bb5261e0-9406-4770-9a0e-63bb61d0cd7d/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bb5261e0-9406-4770-9a0e-63bb61d0cd7d/1/f8edeee04c5c7b12862fc7b61575d2f57efb665760ac2b3965e34530bc9c1e5a/original.png"
       }
     ]
   }

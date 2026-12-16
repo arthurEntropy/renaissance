@@ -4,7 +4,7 @@
   "createdAt": "2026-04-03T14:44:19.502Z",
   "lastModified": "2026-12-15T16:25:10.460Z",
   "name": "Il Sogno, Mask of Dreams",
-  "artUrl": "https://cdn.midjourney.com/8c4ef866-75cf-4fd7-a33c-3e596e2989e9/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8c4ef866-75cf-4fd7-a33c-3e596e2989e9/0/aee047da4e81493a32cfe182ca246746bfb728d95393b6694e739a03b03c63ec/original.png",
   "description": "<p>Discovery Skill: Insight</p><p>The domain of this mask is <em>illusion</em>. Its techniques include phantasmagoria, dream interpretation, mesmerism, and other methods of shaping perception, belief, and unreality.</p><p>While wearing this mask, when you roll Insight, +1d.</p>",
   "successes": null,
   "improvements": [],
@@ -31,12 +31,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/8c4ef866-75cf-4fd7-a33c-3e596e2989e9/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8c4ef866-75cf-4fd7-a33c-3e596e2989e9/0/aee047da4e81493a32cfe182ca246746bfb728d95393b6694e739a03b03c63ec/original.png"
       }
     ]
   }

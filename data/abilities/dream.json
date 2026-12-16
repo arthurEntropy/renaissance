@@ -3,7 +3,7 @@
   "createdAt": "2026-04-07T01:07:19.264Z",
   "lastModified": "2026-12-14T21:16:57.664Z",
   "name": "Dream",
-  "artUrl": "https://cdn.midjourney.com/798212a1-ddf7-4f0c-a4f0-051d0cd1aa24/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/798212a1-ddf7-4f0c-a4f0-051d0cd1aa24/0/f5105c198311d15a61f0e6f6c0730e6304ea7a78899cd4e309bbe44913cf4334/original.png",
   "description": "<p><em>Casting time: 1 minute.</em></p><p>Choose a creature whose name you know. You enter a trance, becoming senseless to your actual surroundings. If the chosen creature is asleep, you appear to them in their dreams. For the next hour, you may interact and communicate with them as normal, moving with them as they dream and shaping the environment of the dream as you choose. You may emerge from the trance at any time as a free action.</p><p>If the creature is not asleep when you cast the spell, you learn that information, the spell ends, and you regain half the MP spent to cast it, rounded up.</p><p><strong>Describe the dream.</strong></p>",
   "improvements": [
     {
@@ -34,12 +34,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/798212a1-ddf7-4f0c-a4f0-051d0cd1aa24/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/798212a1-ddf7-4f0c-a4f0-051d0cd1aa24/0/f5105c198311d15a61f0e6f6c0730e6304ea7a78899cd4e309bbe44913cf4334/original.png"
       }
     ]
   }

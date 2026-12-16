@@ -4,7 +4,7 @@
 
 Move the app's Midjourney images to storage under the project's control, incrementally, as exported ZIP batches become available. Keep the existing app on Render.
 
-**Implementation status:** The local JSON metadata has been initialized, the ZIP batch tool and owned-image resolver have been implemented, and the sample ZIP has been rehearsed without uploading. A real R2 upload and production deployment have not yet been tested. The owner confirmed that the local dataset can be the working copy and that production will not be edited during migration; the existing Data Sync tool can be used after backing up production.
+**Implementation status:** The local JSON metadata has been initialized, the ZIP batch tool and owned-image resolver have been implemented, and a first batch migrated 43 images across 42 files to R2. Public delivery and checksums were verified; production deployment and sync have not yet been tested. The owner confirmed that the local dataset can be the working copy and that production will not be edited during migration; the existing Data Sync tool can be used after backing up production.
 
 - Track **Midjourney URLs only**. Leave other image hosts unchanged.
 - Preserve the exact original URL and an individual migrated boolean for each image, plus an overall migrated boolean for each file.
@@ -140,6 +140,8 @@ node packages/backend/scripts/migrateImages.js report --data-dir data --output /
 node packages/backend/scripts/migrateImages.js initialize --data-dir data --offline
 ```
 
+Downloaded ZIPs can remain in the Downloads folder: pass their full path to `--zip`. There is no need to extract them or move them into the repository.
+
 The initial local initialization is already complete: 7,035 files, 7,668 active occurrences, and 7,238 distinct per-file entries. A private pre-initialization backup was made in this session's `files` directory. A full-copy rehearsal verified that no existing JSON values changed and a second initialization changed zero files. Keep separate backups outside the repository and verify production before replacing it.
 
 For uploads, create a **private** Node environment file outside the repository, readable only by the owner (for example with permissions `600`). Populate it locally from the Cloudflare credentials document; do not paste credentials into chat, source code, shell command arguments, or a report:
@@ -174,7 +176,7 @@ tar -czf /private/path/renaissance-local-data.tar.gz -C data .
 
 Confirm its size is under 200 MB, then use Admin > Data Sync to upload it. Verify the import and browser images, and refresh open clients. Do not sync if production has changes that must be retained. Never upload the credentials, reports, image ZIPs, or backups to the public bucket.
 
-**Remaining scope:** The CLI inventories JSON data only. Several Midjourney URLs are hard-coded in frontend components/constants and are not automatically discovered or migrated; they need a separate explicit pass. Real R2 credentials, conditional uploads, public delivery, and the complete production sync have not yet been validated. Verify a small approved pilot before processing large batches.
+**Remaining scope:** The CLI inventories JSON data only. Several Midjourney URLs are hard-coded in frontend components/constants and are not automatically discovered or migrated; they need a separate explicit pass. The complete production sync and browser rendering after deployment have not yet been validated.
 
 ## Implementation sequence and acceptance checks
 

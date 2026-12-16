@@ -3,7 +3,7 @@
   "createdAt": "2026-04-08T14:44:55.049Z",
   "lastModified": "2026-12-15T16:21:21.222Z",
   "name": "Doppelgänger",
-  "artUrl": "https://cdn.midjourney.com/f2f0f915-abdc-4ba2-886b-613255d1a15d/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f2f0f915-abdc-4ba2-886b-613255d1a15d/0/737819df83440522b3f29a14d4eb4840e9f9ebf565e9a6c883617b92b069535a/original.png",
   "description": "<p><em>Concentration, up to 1 hour.</em></p><p>You create an illusory double of yourself, which appears in an adjacent space. You may switch between using its senses and your own by spending a half action. You may spend an action to cause it to move and act as you choose, within the limits of what you could do on a normal turn.</p><p>Physical interaction with the double reveals the nature of the illusion. If the illusion takes any damage or moves beyond far range from you, the spell ends.</p><p><strong>Describe the movement of the doppelgänger.</strong></p>",
   "improvements": [
     {
@@ -28,12 +28,12 @@
   "canBeActive": true,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f2f0f915-abdc-4ba2-886b-613255d1a15d/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f2f0f915-abdc-4ba2-886b-613255d1a15d/0/737819df83440522b3f29a14d4eb4840e9f9ebf565e9a6c883617b92b069535a/original.png"
       }
     ]
   }

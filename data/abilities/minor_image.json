@@ -3,7 +3,7 @@
   "createdAt": "2026-04-08T13:25:46.385Z",
   "lastModified": "2026-12-14T21:09:06.990Z",
   "name": "Minor Image",
-  "artUrl": "https://cdn.midjourney.com/a07903ac-0a09-4d2f-afef-991aa8180d95/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a07903ac-0a09-4d2f-afef-991aa8180d95/1/2d89d3caa52dc879e2bc0a0da4314457cdd3c9b270d9c28ace860239769e119d/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>You create the image of an object, a creature, or another visible phenomenon no larger than 10 ft in any dimension. The image appears at a point within long range. It seems fully real, including appropriate sounds, smells, and temperature, though you can’t create sensory effects that cause harm. Roll Insight to set the Difficulty.</p><p>Physical interaction reveals the illusion, as objects can pass through it. A creature that critically examines the illusion without touching it must roll Awareness against the Difficulty. On a pass, the illusion is revealed to that creature: it can see through the image, and the illusion's other sensory qualities become faint to it.</p><p><strong>Describe the illusion.</strong></p>",
   "successes": "<p>✨: Increase the Difficulty by 2.</p><p>🌞: Any creature that becomes aware of the illusion checks a Condition, as they begin to doubt the reality of other objects around them.</p>",
   "improvements": [
@@ -29,12 +29,12 @@
   "canBeActive": true,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a07903ac-0a09-4d2f-afef-991aa8180d95/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a07903ac-0a09-4d2f-afef-991aa8180d95/1/2d89d3caa52dc879e2bc0a0da4314457cdd3c9b270d9c28ace860239769e119d/original.png"
       }
     ]
   }

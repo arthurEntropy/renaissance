@@ -3,7 +3,7 @@
   "createdAt": "2026-04-03T15:21:31.509Z",
   "lastModified": "2026-12-14T21:54:36.588Z",
   "name": "Disguise Self",
-  "artUrl": "https://cdn.midjourney.com/a7078277-3ad2-4595-946e-1e902fb231d0/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a7078277-3ad2-4595-946e-1e902fb231d0/3/5f4a3255096800b091451bd85c63a55c7f4bf3a7bd3760ae5c1bb9ad0f6e513a/original.png",
   "description": "<p><em>Concentration, up to 1 hour.</em></p><p>You create an illusory disguise, transforming your appearance. You determine every detail of your physical attributes, apparel, equipment and voice. Your appearance must remain humanoid and the changes to your height and weight may be no more than 2 ft and 200 lbs, respectively. Roll Perform to set the Difficulty.</p><p>If a creature interacts with you physically, it may roll Insight against the Difficulty to see through the illusion, which becomes permanently translucent to them on a pass.</p><p><strong>Describe how you transform.</strong></p>",
   "improvements": [
     {
@@ -28,12 +28,12 @@
   "canBeActive": true,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a7078277-3ad2-4595-946e-1e902fb231d0/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a7078277-3ad2-4595-946e-1e902fb231d0/3/5f4a3255096800b091451bd85c63a55c7f4bf3a7bd3760ae5c1bb9ad0f6e513a/original.png"
       }
     ]
   }

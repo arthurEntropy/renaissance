@@ -4,7 +4,7 @@
   "createdAt": "2026-04-03T14:45:51.632Z",
   "lastModified": "2026-12-15T16:24:58.376Z",
   "name": "Il Burattinaio, Mask of Strings",
-  "artUrl": "https://cdn.midjourney.com/2d61e2a2-6031-4528-947a-f2e48f187ba6/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2d61e2a2-6031-4528-947a-f2e48f187ba6/2/8b0e9dbaec95c60c208187d48ea574aac21753021457f03901d58787182cf04e/original.png",
   "description": "<p>Discovery Skill: Persuade</p><p>The domain of this mask is <em>control</em>. Its techniques include hypnotism, magnetic passes, confession, suggestion, and other methods of guiding thought, behavior, and will.</p><p>While wearing this mask, when you roll Persuade, +1d.</p>",
   "successes": null,
   "improvements": [],
@@ -31,12 +31,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/2d61e2a2-6031-4528-947a-f2e48f187ba6/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2d61e2a2-6031-4528-947a-f2e48f187ba6/2/8b0e9dbaec95c60c208187d48ea574aac21753021457f03901d58787182cf04e/original.png"
       }
     ]
   }

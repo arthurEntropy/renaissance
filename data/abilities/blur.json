@@ -3,7 +3,7 @@
   "createdAt": "2026-04-04T21:26:40.774Z",
   "lastModified": "2026-12-14T21:11:29.315Z",
   "name": "Blur",
-  "artUrl": "https://cdn.midjourney.com/0b480b68-38ef-4208-aef0-3c3a7075448b/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0b480b68-38ef-4208-aef0-3c3a7075448b/3/abbe52a39c7e7ad5798d777bf13ab448a9489a4500c3ef464d992a1956504549/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Your movement becomes blurred, confusing those attempting to attack or perceive you. Attack rolls against you are ill-favored and your Stealth rolls are favored.</p><p><strong>Describe the change in your appearance.</strong></p>",
   "source": "dab3e414-0118-49be-9779-4e3018cdba71",
   "school": "7ba974f1-287b-472f-be0d-74bfd62bb761",
@@ -14,12 +14,12 @@
   "canBeActive": true,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/0b480b68-38ef-4208-aef0-3c3a7075448b/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0b480b68-38ef-4208-aef0-3c3a7075448b/3/abbe52a39c7e7ad5798d777bf13ab448a9489a4500c3ef464d992a1956504549/original.png"
       }
     ]
   }

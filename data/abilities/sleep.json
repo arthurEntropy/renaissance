@@ -3,7 +3,7 @@
   "createdAt": "2026-04-08T17:34:48.741Z",
   "lastModified": "2026-12-14T20:49:02.009Z",
   "name": "Sleep",
-  "artUrl": "https://cdn.midjourney.com/6a8ffb22-0e72-46d2-994b-b74f6b9d3e8a/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6a8ffb22-0e72-46d2-994b-b74f6b9d3e8a/0/bde6147f5d434efdfb50a331cf30c2a5a5105e68dadcd0dae317290401ebcaab/original.png",
   "description": "<p>Roll Persuade to set the Difficulty.</p><p>Choose any number of creatures within medium range with a combined Challenge equal to or less than the Difficulty. If a creature does not have a Challenge score, use the sum of its BODY, HEART and WITS scores instead.</p><p>Each chosen creature must roll Riddle against the Difficulty. On each failure, the creature falls into a magical slumber for 1 minute. On each pass, the creature's speed is halved for 1 round.</p><p><strong>Describe how sleep falls upon them.</strong></p>",
   "successes": "<p>✨: Increase the Difficulty by 2.</p><p>🌞: The effect instead lasts for 10 minutes.</p>",
   "improvements": [],
@@ -16,12 +16,12 @@
   "canBeActive": false,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6a8ffb22-0e72-46d2-994b-b74f6b9d3e8a/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6a8ffb22-0e72-46d2-994b-b74f6b9d3e8a/0/bde6147f5d434efdfb50a331cf30c2a5a5105e68dadcd0dae317290401ebcaab/original.png"
       }
     ]
   }

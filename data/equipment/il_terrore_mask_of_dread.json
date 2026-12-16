@@ -4,7 +4,7 @@
   "createdAt": "2026-04-03T14:43:30.161Z",
   "lastModified": "2026-12-15T16:25:19.878Z",
   "name": "Il Terrore, Mask of Dread",
-  "artUrl": "https://cdn.midjourney.com/bc2b0c40-5f82-4d10-8ec1-36979425b82b/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/bc2b0c40-5f82-4d10-8ec1-36979425b82b/1/8d946c739bce7015455ac7a46dd8ca75f1218daf4cefd0bf6e0e1fefe74f8fb1/original.png",
   "description": "<p>Discovery Skill: Awe</p><p>The domain of this mask is <em>fear</em>. Its techniques include memento mori, the evil eye, ominous prophecy, and other methods of instilling dread, unease, and mortal awareness.</p><p>While wearing this mask, when you roll Awe, +1d.</p>",
   "successes": null,
   "improvements": [],
@@ -31,12 +31,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/bc2b0c40-5f82-4d10-8ec1-36979425b82b/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bc2b0c40-5f82-4d10-8ec1-36979425b82b/1/8d946c739bce7015455ac7a46dd8ca75f1218daf4cefd0bf6e0e1fefe74f8fb1/original.png"
       }
     ]
   }
