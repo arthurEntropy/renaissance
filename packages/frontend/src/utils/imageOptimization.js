@@ -3,6 +3,9 @@ import {
   MIDJOURNEY_IMAGE_FORMATS,
   MIDJOURNEY_RESOLUTIONS
 } from '@shared/constants/artConstants.js'
+import { getOwnedImageVariant } from '@shared/utils/ownedImageUrl.js'
+
+const OWNED_IMAGE_BASE_URL = import.meta.env?.VITE_IMAGE_BASE_URL || 'https://images.renaissancegame.com'
 
 export function isMidjourneyUrl(url) {
   if (!url || typeof url !== 'string') {
@@ -63,11 +66,14 @@ const IMAGE_CONTEXT_MAP = {
 }
 
 export function getOptimizedImageUrl(url, context = MIDJOURNEY_IMAGE_CONTEXTS.MEDIUM) {
+  const config = IMAGE_CONTEXT_MAP[context] || IMAGE_CONTEXT_MAP[MIDJOURNEY_IMAGE_CONTEXTS.MEDIUM]
+  const ownedVariant = getOwnedImageVariant(url, config.resolution, OWNED_IMAGE_BASE_URL)
+  if (ownedVariant) return ownedVariant
+
   if (!isMidjourneyUrl(url)) {
     return url
   }
 
-  const config = IMAGE_CONTEXT_MAP[context] || IMAGE_CONTEXT_MAP[MIDJOURNEY_IMAGE_CONTEXTS.MEDIUM]
   return optimizeMidjourneyUrl(url, config.resolution, config.format)
 }
 
@@ -76,6 +82,9 @@ export function getOptimizedImageUrlWithResolution(
   resolution,
   format = MIDJOURNEY_IMAGE_FORMATS.WEBP
 ) {
+  const ownedVariant = getOwnedImageVariant(url, resolution, OWNED_IMAGE_BASE_URL)
+  if (ownedVariant) return ownedVariant
+
   if (!isMidjourneyUrl(url)) {
     return url
   }

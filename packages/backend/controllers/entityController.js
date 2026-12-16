@@ -148,6 +148,7 @@ const updateEntity = (entity) => (req, res) => {
     res.status(200).json(req.body)
   } catch (error) {
     console.error(`Error updating record in ${entity}:`, error)
+    if (error.code === 'IMAGE_MIGRATION_CONFLICT') return res.status(409).json({ error: error.message })
     res.status(500).json({ error: `Failed to update record in ${entity}` })
   }
 }

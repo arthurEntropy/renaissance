@@ -10,6 +10,7 @@ import {
 import { isAbsolute, join, resolve } from 'path'
 import { fileURLToPath } from 'url'
 import { v4 as uuidv4 } from 'uuid'
+import { preserveImageMigration } from './imageMigrationSave.js'
 
 // Base directory for all data entities (cultures, characters, etc.)
 const DEFAULT_DATA_DIR = fileURLToPath(new URL('../../../data', import.meta.url))
@@ -273,6 +274,12 @@ const saveFile = (data, directory, oldName = null, existingId = null, options = 
       }
     }
 
+    const previousPath = oldFilePath || (existsSync(filePath) ? filePath : null)
+    if (previousPath) {
+      const previous = JSON.parse(readFileSync(previousPath, 'utf8'))
+      if (previous.id === data.id) preserveImageMigration(data, previous)
+    }
+
     // Atomic write using temporary file
     const tempPath = join(directory, `.${filename}.tmp-${uuidv4()}`)
     writeFileSync(tempPath, JSON.stringify(data, null, 2), 'utf8')
@@ -295,6 +302,7 @@ const saveFile = (data, directory, oldName = null, existingId = null, options = 
     }
   } catch (error) {
     console.error(`Error saving file: ${error.message}`)
+    if (error.code === 'IMAGE_MIGRATION_CONFLICT') throw error
     throw new Error(`Error saving file: ${error.message}`)
   }
 }
@@ -343,6 +351,9 @@ const saveCharacterFile = (character, options = {}) => {
   const { oldName = null, existingId = null, existingDirectory = null, filenameBase = null } = options
   const targetDirectory = getCharacterDirectoryForType(getCharacterType(character))
 
+  if (existingId && existingDirectory && existingDirectory !== targetDirectory) {
+    preserveImageMigration(character, getAllDataByDirectory(existingDirectory).find(item => item.id === existingId))
+  }
   saveFile(character, targetDirectory, oldName, existingId, { filenameBase })
 
   if (existingId && existingDirectory && existingDirectory !== targetDirectory) {
@@ -412,6 +423,9 @@ const saveConceptFile = (concept, options = {}) => {
   const { oldName = null, existingId = null, existingDirectory = null, filenameBase = null } = options
   const targetDirectory = getConceptDirectoryForType(getConceptType(concept))
 
+  if (existingId && existingDirectory && existingDirectory !== targetDirectory) {
+    preserveImageMigration(concept, getAllDataByDirectory(existingDirectory).find(item => item.id === existingId))
+  }
   saveFile(concept, targetDirectory, oldName, existingId, { filenameBase })
 
   if (existingId && existingDirectory && existingDirectory !== targetDirectory) {
