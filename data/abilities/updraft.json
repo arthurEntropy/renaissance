@@ -4,7 +4,7 @@
   "createdAt": "2026-08-03T23:35:07.403Z",
   "lastModified": "2026-08-04T13:19:18.572Z",
   "name": "Updraft",
-  "artUrl": "https://cdn.midjourney.com/21387629-fe0f-42d6-a2ec-0e3857ebad34/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/21387629-fe0f-42d6-a2ec-0e3857ebad34/2/fdfb196b8d846f8b401155dc43489153b6ab4936e81f8fafb645eec2d3ac9013/original.png",
   "description": "<p>Uncheck a Condition. If you did, you create a blast of air that propels you upward to a height equal to your Speed. If the Condition you unchecked was Troubled, you may either propel any number of adjacent creatures to the same height, or propel yourself twice as high.</p><p><strong>Describe the blast.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/21387629-fe0f-42d6-a2ec-0e3857ebad34/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/21387629-fe0f-42d6-a2ec-0e3857ebad34/2/fdfb196b8d846f8b401155dc43489153b6ab4936e81f8fafb645eec2d3ac9013/original.png"
       }
     ]
   }

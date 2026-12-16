@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-13T20:12:11.191Z",
   "name": "Embrace The Chaos",
-  "artUrl": "https://cdn.midjourney.com/197512d3-8d16-4826-8cc9-5f9c4b663ecf/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/197512d3-8d16-4826-8cc9-5f9c4b663ecf/1/8ddaafae6cc1fefb8728dfecb86d34fc421d6c71015728bc85335f64af7eaa83/original.png",
   "description": "<p>Whenever a creature within short range takes damage, you gain 1 MP. This includes damage you take and deal.</p><p>Your MP may be spent on your abilities as normal, but you may also convert MP, one for one, into +1d bonuses to your skill checks, at any time.</p><p>At the end of each of your turns, your MP is reduced to 0 —unless you hit with an attack and deal damage. If you did, convert all remaining MP, one for one, to +1d skill check bonuses and distribute them among any number of other creatures within short range. Recipients must use these bonuses on their next turn or forfeit them.</p><p><strong>Describe how you turn the chaos of battle to your advantage.</strong></p>",
   "improvements": [
     {
@@ -38,12 +38,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/197512d3-8d16-4826-8cc9-5f9c4b663ecf/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/197512d3-8d16-4826-8cc9-5f9c4b663ecf/1/8ddaafae6cc1fefb8728dfecb86d34fc421d6c71015728bc85335f64af7eaa83/original.png"
       }
     ]
   }

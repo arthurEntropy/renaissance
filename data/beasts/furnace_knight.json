@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Furnace Knight",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/ab16e30f-bb72-4625-aee3-7b3f0e53c204/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/ab16e30f-bb72-4625-aee3-7b3f0e53c204/1/6c6e7a63af1995dbc0bf5229b7a73fcf845b5c729ca6a48f7da9c1148bda84f6/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T15:07:21.677Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/ab16e30f-bb72-4625-aee3-7b3f0e53c204/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ab16e30f-bb72-4625-aee3-7b3f0e53c204/1/6c6e7a63af1995dbc0bf5229b7a73fcf845b5c729ca6a48f7da9c1148bda84f6/original.png"
       }
     ]
   }

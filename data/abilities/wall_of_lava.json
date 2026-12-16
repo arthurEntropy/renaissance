@@ -4,7 +4,7 @@
   "createdAt": "2026-08-03T15:28:35.821Z",
   "lastModified": "2026-08-03T15:41:10.252Z",
   "name": "Wall of Lava",
-  "artUrl": "https://cdn.midjourney.com/aab9453e-b18d-48f5-b278-c28c797f1295/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/aab9453e-b18d-48f5-b278-c28c797f1295/3/9dd82e70db8d57a6aa61468a0fbbd9ea274e7db39d758e0d2ff0852f4ca0b362/original.png",
   "description": "<p><em>Concentration, up to 3 rounds.</em></p><p>You create a wall of lava within medium range that is 10 ft high, 5 ft thick, and up to 30 ft long or a circular wall with a diameter of short range. Uncheck any number of Conditions and roll Spirit to set the Difficulty.</p><p>Each creature that enters the wall, begins its turn within the wall, or is within the wall when it's created must roll Dexterity against the Difficulty. On a failure, the creature takes 1d10 damage, rolls Injury, and is pushed out of the wall in a direction you choose. On a pass, it takes half damage, does not roll Injury, and is pushed out of the wall in a direction it chooses.</p><p>For each Condition you unchecked (twice for Angry and Guilty), choose one:</p><ul><li><p>The wall becomes 10 ft longer or taller, or the diameter increases by 10 ft.</p></li><li><p>+1d damage.</p></li><li><p>Whenever you maintain concentration for this spell, you may move the wall or part of the wall an additional 5 ft in any direction you choose.</p></li></ul><p><strong>Describe how you create the wall.</strong></p>",
   "successes": "<p>✨: Whenever a creature takes damage from the wall, it rolls Injury one additional time.</p><p>🌞: Whenever a creature fails its roll against the Difficulty, it is grappled by the wall. If it attempts to escape the grapple, it rolls against the Difficulty.</p>",
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": true,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/aab9453e-b18d-48f5-b278-c28c797f1295/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/aab9453e-b18d-48f5-b278-c28c797f1295/3/9dd82e70db8d57a6aa61468a0fbbd9ea274e7db39d758e0d2ff0852f4ca0b362/original.png"
       }
     ]
   }

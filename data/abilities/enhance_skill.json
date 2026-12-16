@@ -3,7 +3,7 @@
   "createdAt": "2026-03-11T13:29:13.818Z",
   "lastModified": "2026-03-11T23:24:34.387Z",
   "name": "Enhance Skill",
-  "artUrl": "https://cdn.midjourney.com/7e1977b4-c87f-40df-a431-89e7e5de4df5/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7e1977b4-c87f-40df-a431-89e7e5de4df5/1/62d8efd781bae7d7625574cf6586dfd4aff87b6917dfa51ce345de235e30bf7e/original.png",
   "description": "<p><em>Concentration, up to 1 hour.</em></p><p>You touch a creature and choose a skill. That creature's rolls for that skill are favored.</p><p><strong>Describe how your magic empowers another.</strong></p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
   "isMagical": true,
@@ -13,12 +13,12 @@
   "canBeActive": true,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/7e1977b4-c87f-40df-a431-89e7e5de4df5/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7e1977b4-c87f-40df-a431-89e7e5de4df5/1/62d8efd781bae7d7625574cf6586dfd4aff87b6917dfa51ce345de235e30bf7e/original.png"
       }
     ]
   }

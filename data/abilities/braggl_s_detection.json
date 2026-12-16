@@ -4,7 +4,7 @@
   "createdAt": "2025-12-30T15:34:50.260Z",
   "lastModified": "2026-12-11T18:05:37.882Z",
   "name": "Braggl's Detection",
-  "artUrl": "https://cdn.midjourney.com/6d30df46-0897-4798-86b3-84e804e3cdb5/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6d30df46-0897-4798-86b3-84e804e3cdb5/2/31ba7f72f0aa48fa62e444bdaf855d78172034b99e34f9158f41231e27fb03e6/original.png",
   "description": "<p><em>Concentration, up to 10 minutes.</em></p><p>While this spell is active, you sense the presence of magic around you. Any visible object or creature within short range that is imbued with or currently affected by magic glows with a faint aura. The color of the aura tells you which Mestiere, if any, is the source of the magic, as well as which School within that Mestiere, if any. When you cast this spell, roll Lore to see if you trigger any additional effects.</p><p><strong>Describe how you sense magic around you.</strong></p>",
   "successes": "<p>✨: The range of your sense increases to medium range.</p><p>🌞: You learn which specific spells, if any, are currently affecting each magic-bearing creature or object.</p><p>💀: Your probing senses reach too far. Hostile creatures within long range are alerted to your presence, though not your precise location. Check a Condition.</p>",
   "improvements": [
@@ -24,12 +24,12 @@
   "canBeActive": true,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6d30df46-0897-4798-86b3-84e804e3cdb5/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6d30df46-0897-4798-86b3-84e804e3cdb5/2/31ba7f72f0aa48fa62e444bdaf855d78172034b99e34f9158f41231e27fb03e6/original.png"
       }
     ]
   }

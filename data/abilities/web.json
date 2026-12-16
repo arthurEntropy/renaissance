@@ -3,7 +3,7 @@
   "createdAt": "2026-03-05T16:16:33.471Z",
   "lastModified": "2026-12-10T02:15:48.332Z",
   "name": "Web",
-  "artUrl": "https://cdn.midjourney.com/824468de-5e1e-4236-9017-6e3e2da4c949/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/824468de-5e1e-4236-9017-6e3e2da4c949/1/1c4c67357ea7a4f2ebcb4ec29ea38e8b64979b13940bbe99af478438c94f9eff/original.png",
   "description": "<p>You exude a mass of thick, sticky webbing. The web may cover an area of wall or floor, or stretch between objects or surfaces in any shape you choose, so long as it's no larger than 10 ft in any dimension. Roll Spirit to set the Difficulty.</p><p>The area of webbing is difficult terrain. Any creature that enters or attempts to move within the area must roll Dexterity against the Difficulty or become grappled. A creature grappled in the web may spend an action to roll Strength against the Difficulty to break free.</p><p><strong>Describe your web.</strong></p>",
   "successes": "<p>✨: The web may be up to 5 ft larger in any dimension.</p><p>✨: Increase the Difficulty by 2.</p><p>🌞: If a creature grappled in the web fails its first attempt to break free, its subsequent attempts are ill-favored.</p>",
   "improvements": [],
@@ -20,12 +20,12 @@
   "canBeActive": false,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/824468de-5e1e-4236-9017-6e3e2da4c949/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/824468de-5e1e-4236-9017-6e3e2da4c949/1/1c4c67357ea7a4f2ebcb4ec29ea38e8b64979b13940bbe99af478438c94f9eff/original.png"
       }
     ]
   }

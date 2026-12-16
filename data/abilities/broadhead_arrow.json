@@ -7,7 +7,7 @@
   "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
   "mpCost": 1,
   "description": "<p>The next time you attack with a projectile weapon this turn, if the attack hits a creature, it deals no damage, but the creature rolls Injury.</p><p><strong>Describe the wound.</strong></p>",
-  "artUrl": "https://cdn.midjourney.com/d4289862-124a-4153-9ae8-d7a04af59877/0_3.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d4289862-124a-4153-9ae8-d7a04af59877/3/2f615eba3440b993176cec065d9d78db8130fb05716c1de3832b23a36e97d5df/original.png",
   "improvements": [
     {
       "name": "Barbed Broadhead",
@@ -18,12 +18,12 @@
   ],
   "xpCost": 5,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/d4289862-124a-4153-9ae8-d7a04af59877/0_3.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d4289862-124a-4153-9ae8-d7a04af59877/3/2f615eba3440b993176cec065d9d78db8130fb05716c1de3832b23a36e97d5df/original.png"
       }
     ]
   }

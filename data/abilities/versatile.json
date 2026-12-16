@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-10-01T23:15:55.866Z",
   "name": "Versatile",
-  "artUrl": "https://cdn.midjourney.com/e5448a55-08f4-42c5-972a-300a889a8c46/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e5448a55-08f4-42c5-972a-300a889a8c46/1/a375f2935ec73bbe29e7a7ab57fd3f337ae597892d23ef5bed79b8fde789049a/original.png",
   "description": "<p><em>You are able to rise to the occasion in a variety of circumstances.</em></p><p>Once per Quest, as a free action, you may remove a rank from one skill and add a rank to a different skill under the same core ability. Both changes are permanent.</p><p><strong>Describe how you shift your focus.</strong></p>",
   "source": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e5448a55-08f4-42c5-972a-300a889a8c46/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e5448a55-08f4-42c5-972a-300a889a8c46/1/a375f2935ec73bbe29e7a7ab57fd3f337ae597892d23ef5bed79b8fde789049a/original.png"
       }
     ]
   }

@@ -1,18 +1,18 @@
 {
   "name": "Tough",
-  "cardBackgroundImage": "https://cdn.midjourney.com/10ac7227-e350-440b-84a1-099ecd4b0717/0_1.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/10ac7227-e350-440b-84a1-099ecd4b0717/1/7fc95d7c0c8f38dfe75c096e83370716c662d8e959d088f09f7ee21283034fe6/original.png",
   "index": 6,
   "conceptType": "BEAST_ITEM_THEME",
   "id": "6012a723-b5b9-4b3f-abcb-7c8d268654ab",
   "createdAt": "2026-07-22T02:02:40.777Z",
   "lastModified": "2026-07-22T02:02:51.571Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/10ac7227-e350-440b-84a1-099ecd4b0717/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/10ac7227-e350-440b-84a1-099ecd4b0717/1/7fc95d7c0c8f38dfe75c096e83370716c662d8e959d088f09f7ee21283034fe6/original.png"
       }
     ]
   }

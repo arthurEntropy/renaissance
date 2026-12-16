@@ -1,7 +1,7 @@
 {
   "name": "Deciduous Forest",
   "description": "Woodland dominated by broad-leaved trees that shed their leaves each autumn, thriving in temperate climates with four distinct seasons.",
-  "artUrl": "https://cdn.midjourney.com/52bd6656-9bf5-4e86-9777-f8ad4d86d976/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/52bd6656-9bf5-4e86-9777-f8ad4d86d976/2/9c170bcf9cbb323d94391bc7c42f8a8ab2d5d875ae1541e818a0e1327c758929/original.png",
   "tags": [
     "forest",
     "temperate"
@@ -11,12 +11,12 @@
   "createdAt": "2026-03-04T13:54:37.411Z",
   "lastModified": "2026-03-04T14:12:04.984Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/52bd6656-9bf5-4e86-9777-f8ad4d86d976/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/52bd6656-9bf5-4e86-9777-f8ad4d86d976/2/9c170bcf9cbb323d94391bc7c42f8a8ab2d5d875ae1541e818a0e1327c758929/original.png"
       }
     ]
   }

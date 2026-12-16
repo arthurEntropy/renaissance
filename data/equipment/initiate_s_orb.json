@@ -4,7 +4,7 @@
   "createdAt": "2026-02-27T18:56:34.091Z",
   "lastModified": "2026-03-05T17:23:31.103Z",
   "name": "Initiate’s Orb",
-  "artUrl": "https://cdn.midjourney.com/0f4b40e6-2545-4a57-82b3-d68d9bdf1a24/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0f4b40e6-2545-4a57-82b3-d68d9bdf1a24/3/69741cbf8e49ee1c97677ac492e34d7657626d9b8b586299609b11e2ee98c220/original.png",
   "description": "<p>Difficulty: 10</p>",
   "successes": null,
   "improvements": [],
@@ -33,12 +33,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/0f4b40e6-2545-4a57-82b3-d68d9bdf1a24/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0f4b40e6-2545-4a57-82b3-d68d9bdf1a24/3/69741cbf8e49ee1c97677ac492e34d7657626d9b8b586299609b11e2ee98c220/original.png"
       }
     ]
   }

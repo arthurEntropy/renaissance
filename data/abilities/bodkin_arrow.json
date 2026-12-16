@@ -4,7 +4,7 @@
   "createdAt": "2026-02-03T15:48:11.553Z",
   "lastModified": "2026-09-13T10:19:46.246Z",
   "name": "Bodkin Arrow",
-  "artUrl": "https://cdn.midjourney.com/ac8cffef-6a21-4f9c-a83b-19a737ed45d5/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ac8cffef-6a21-4f9c-a83b-19a737ed45d5/1/21d953495bdfe4464abbf676ad777f68b96316fbf85c4e0c0d64019977e09a70/original.png",
   "description": "<p>The next time you attack with a projectile weapon this turn, +1d on the attack roll.</p><p><strong>Describe how your arrow pierces your foes' defenses.</strong></p>",
   "source": "10f46ecd-e6f5-4d3b-b510-d4035ab24f56",
   "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
@@ -14,12 +14,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/ac8cffef-6a21-4f9c-a83b-19a737ed45d5/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ac8cffef-6a21-4f9c-a83b-19a737ed45d5/1/21d953495bdfe4464abbf676ad777f68b96316fbf85c4e0c0d64019977e09a70/original.png"
       }
     ]
   }

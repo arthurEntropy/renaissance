@@ -3,7 +3,7 @@
   "createdAt": "2026-04-23T13:47:15.133Z",
   "lastModified": "2026-07-14T17:22:06.975Z",
   "name": "Frost",
-  "artUrl": "https://cdn.midjourney.com/ccd66316-0eaf-46f4-9e62-889af61111b8/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ccd66316-0eaf-46f4-9e62-889af61111b8/1/523e0617bd5698517279c196ea812c071ecd4a245246fd219b50ce8c84ef8ae3/original.png",
   "description": "<p>Uncheck a Condition. If you did, roll Spirit vs Strength against a creature within medium range. On a win, the creature takes 1d8 damage and its speed is reduced by 10 ft for 1 round. On a loss, half damage and no speed reduction.</p><p>If the Condition you unchecked was Insecure or Afraid, +1d damage.</p><p><strong>Describe the frost.</strong></p>",
   "successes": "<p>✨: The creature's speed is reduced by an additional 10 ft.</p><p>🌞: The creature's speed is reduced to 0 for 1 round.</p>",
   "improvements": [
@@ -22,12 +22,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/ccd66316-0eaf-46f4-9e62-889af61111b8/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ccd66316-0eaf-46f4-9e62-889af61111b8/1/523e0617bd5698517279c196ea812c071ecd4a245246fd219b50ce8c84ef8ae3/original.png"
       }
     ]
   }

@@ -3,19 +3,19 @@
   "createdAt": "2026-02-26T02:40:08.913Z",
   "lastModified": "2026-05-15T17:21:26.588Z",
   "name": "Iron Constitution",
-  "artUrl": "https://cdn.midjourney.com/49e59dc4-bf09-4a99-b8f2-886234e7ef02/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/49e59dc4-bf09-4a99-b8f2-886234e7ef02/3/3fcdcf3890b42c4b0a5cb81823ac876dfd14693556cf319086f613043f7ee299/original.png",
   "description": "<p><em>Your appetite for withstanding physical hardship is greater than most.</em></p><p>Whenever you roll Fortitude, +1d.</p><p><strong>Describe how you endure.</strong></p>",
   "source": "adc655c1-1d9c-433f-a0eb-41f93cf3ee07",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/49e59dc4-bf09-4a99-b8f2-886234e7ef02/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/49e59dc4-bf09-4a99-b8f2-886234e7ef02/3/3fcdcf3890b42c4b0a5cb81823ac876dfd14693556cf319086f613043f7ee299/original.png"
       }
     ]
   }

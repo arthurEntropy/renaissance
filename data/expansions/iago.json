@@ -1,19 +1,19 @@
 {
   "id": "e46f4320-a414-4300-95d5-397ba717d982",
   "name": "Iago",
-  "logoUrl": "https://cdn.midjourney.com/a74946da-ccb3-4540-89e9-751411b6bb7c/0_1.png",
+  "logoUrl": "https://images.renaissancegame.com/midjourney/v1/a74946da-ccb3-4540-89e9-751411b6bb7c/1/da5086fe2297f245a5cfbf481ef3d982585085549725f0fb92a053526b147b8c/original.png",
   "index": 1,
   "isDeleted": false,
   "isAdminVisible": true,
   "isPublic": false,
   "lastModified": "2026-12-09T19:46:57.507Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a74946da-ccb3-4540-89e9-751411b6bb7c/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a74946da-ccb3-4540-89e9-751411b6bb7c/1/da5086fe2297f245a5cfbf481ef3d982585085549725f0fb92a053526b147b8c/original.png"
       }
     ]
   }

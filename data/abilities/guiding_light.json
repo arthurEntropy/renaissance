@@ -4,7 +4,7 @@
   "createdAt": "2026-01-27T22:10:05.522Z",
   "lastModified": "2026-08-03T22:07:30.471Z",
   "name": "Guiding Light",
-  "artUrl": "https://cdn.midjourney.com/6d445173-66a2-42cb-ae37-3949d72f5f37/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6d445173-66a2-42cb-ae37-3949d72f5f37/0/5ea759e5428d122c12e37db29f068c1beee8335ee9174cc29cda1fa3d6fbf424/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Choose a creature within short range. That creature may ignore the effects of one State of your choice.</p><p>Check a Condition. If the Condition you checked was Troubled, the creature may ignore the effects of a second State of your choice.</p><p><strong>Describe how your light guides them.</strong></p>",
   "source": "49f10189-9634-4083-933b-fa74c2583b87",
   "isMagical": true,
@@ -16,12 +16,12 @@
   "hasDifficulty": false,
   "school": null,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6d445173-66a2-42cb-ae37-3949d72f5f37/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6d445173-66a2-42cb-ae37-3949d72f5f37/0/5ea759e5428d122c12e37db29f068c1beee8335ee9174cc29cda1fa3d6fbf424/original.png"
       }
     ]
   }

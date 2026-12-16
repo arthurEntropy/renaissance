@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T00:48:46.905Z",
   "lastModified": "2026-08-04T01:05:05.651Z",
   "name": "Plague",
-  "artUrl": "https://cdn.midjourney.com/3b689d5c-f7c9-45ae-800f-47774572c19d/0_2.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3b689d5c-f7c9-45ae-800f-47774572c19d/2/68d2415abe13c20cc7e33fe07c3118483e4b4bd6621a1549953c3b5cc218796e/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Uncheck a Condition. If you did, diseased vapors spread outward from you to medium range. Roll Spirit to set the Difficulty.</p><p>Once per round, you may spend a half action to spread plague. Sacrifice any amount of Endurance, then each creature within the area must roll Fortitude against the Difficulty. On each win, the creature loses the amount of Endurance you sacrificed. On each loss, the creature loses half that amount.</p><p>If the condition you unchecked was Afraid, double the Endurance loss on wins and losses.</p><p><strong>Describe the plague.</strong></p>",
   "successes": "<p>✨: On each win or loss, the creature loses an additional 1 Endurance.</p><p>🌞: On each win, the creature also rolls Injury.</p>",
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": true,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/3b689d5c-f7c9-45ae-800f-47774572c19d/0_2.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3b689d5c-f7c9-45ae-800f-47774572c19d/2/68d2415abe13c20cc7e33fe07c3118483e4b4bd6621a1549953c3b5cc218796e/original.png"
       }
     ]
   }

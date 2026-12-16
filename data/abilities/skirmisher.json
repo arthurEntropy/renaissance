@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-12-14T18:24:25.318Z",
   "name": "Skirmisher",
-  "artUrl": "https://cdn.midjourney.com/a9003bef-58d0-44af-9cea-593560a3aa6e/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a9003bef-58d0-44af-9cea-593560a3aa6e/1/ce010c45027f3a393c6b124c86872b92165f42c69a8f560498c2df43024e5bc1/original.png",
   "description": "<p>Once per rest for each level of <em>Swagger</em> you have: You may Evade as a half action instead of an action.</p><p><strong>Describe your swagger.</strong></p>",
   "source": "45ca935d-938b-4974-961c-4171cc388904",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a9003bef-58d0-44af-9cea-593560a3aa6e/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a9003bef-58d0-44af-9cea-593560a3aa6e/1/ce010c45027f3a393c6b124c86872b92165f42c69a8f560498c2df43024e5bc1/original.png"
       }
     ]
   }

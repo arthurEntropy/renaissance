@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-05-15T17:45:19.836Z",
   "name": "Feathered Arms",
-  "artUrl": "https://cdn.midjourney.com/122fa0a8-4c57-4125-a9cd-a573a8fd97a5/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/122fa0a8-4c57-4125-a9cd-a573a8fd97a5/0/7951720004af32d818eb513bb5d2413e5735f31001e0fca430242ae586f386ba/original.png",
   "description": "<p><em>The vestigial wing-like quality of your arms allows you limited movement through the air.</em></p><p>You can use your wing-like arms to glide from any height safely to the ground, moving horizontally up to your Speed, or twice your Speed if you use the Sprint action in conjunction with the glide. Your body makes no sound while gliding, but things you are wearing or carrying may.</p><p>Once per rest, you may spend a half action to flap your arms, propelling yourself to a height up to your Speed. If you don’t perch at that height, you immediately glide back down.</p><p><strong>Describe your movement.</strong></p>",
   "source": "d5e3228b-1d04-4503-8ec6-3210d420c082",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/122fa0a8-4c57-4125-a9cd-a573a8fd97a5/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/122fa0a8-4c57-4125-a9cd-a573a8fd97a5/0/7951720004af32d818eb513bb5d2413e5735f31001e0fca430242ae586f386ba/original.png"
       }
     ]
   }

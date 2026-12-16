@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-12-11T16:30:32.622Z",
   "name": "Quick Draw",
-  "artUrl": "https://cdn.midjourney.com/3981fdcd-d38d-45af-bfe2-20ff626b49d9/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3981fdcd-d38d-45af-bfe2-20ff626b49d9/1/8fd1ee57f128b7fefe3caf9d35cba1d3733eece10a4c8bcdbe73fabbf46ba54f/original.png",
   "description": "<p><em>Trigger: A creature enters engagement with you.</em></p><p>If you have at least one free hand, you draw and make an attack with a light firearm against your opponent before rolling engagement.</p><p><strong>Describe your quick draw.</strong></p>",
   "source": "4eccfe5d-de19-4bc5-8c9c-374d793d67f0",
   "actionCost": "c4df395c-8284-4c4f-bf01-e293ed51c58c",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/3981fdcd-d38d-45af-bfe2-20ff626b49d9/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3981fdcd-d38d-45af-bfe2-20ff626b49d9/1/8fd1ee57f128b7fefe3caf9d35cba1d3733eece10a4c8bcdbe73fabbf46ba54f/original.png"
       }
     ]
   }

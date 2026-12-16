@@ -3,7 +3,7 @@
   "createdAt": "2026-03-03T17:43:01.177Z",
   "lastModified": "2026-12-10T16:37:12.015Z",
   "name": "Vine Growth",
-  "artUrl": "https://cdn.midjourney.com/22c2a68d-2863-44e2-8288-b7581c629d1f/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/22c2a68d-2863-44e2-8288-b7581c629d1f/0/b473851e9d94d224e362f623c07fcafafd9897a724ab9fc0435bb17b6414950c/original.png",
   "description": "<p><em>Concentration, up to 10 minutes.</em></p><p>Thick, thorny vines erupt from the ground in a 5-ft square within short range. Roll Spirit vs. Dexterity against each creature in that space. On each win, the creature is grappled. On each loss, the creature moves to an adjacent space and falls prone. Either way, your roll result becomes the Difficulty.</p><p>Whenever a creature grappled by the vines attempts to escape the grapple, it rolls against the Difficulty. On a failure, it takes 1d6+HEART damage and the Difficulty increases by 2. On a pass, it escapes the vines, moves to an adjacent space, and the Difficulty decreases by 2.</p><p>The vines persist for the duration of your concentration, even if no creature is currently grappled. While the vines remain:</p><ul><li><p>Any creature that enters their space must roll Dexterity against the Difficulty or become grappled.</p></li><li><p>A creature adjacent to the vines may spend an action to hack at them, reducing the Difficulty by 2.</p></li></ul><p>When the spell ends, the vines wither into mundane growth but remain as difficult terrain. A creature that falls prone into the mundane vines takes 1d6 damage from the thorns.</p><p><strong>Describe the vines.</strong></p>",
   "improvements": [
     {
@@ -31,12 +31,12 @@
   "canBeActive": true,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/22c2a68d-2863-44e2-8288-b7581c629d1f/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/22c2a68d-2863-44e2-8288-b7581c629d1f/0/b473851e9d94d224e362f623c07fcafafd9897a724ab9fc0435bb17b6414950c/original.png"
       }
     ]
   }

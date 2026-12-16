@@ -1,19 +1,19 @@
 {
   "id": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "name": "Vengeance",
-  "logoUrl": "https://cdn.midjourney.com/f5fc6edb-7f79-4fa7-a67f-dfe3b863b46c/0_2.png",
+  "logoUrl": "https://images.renaissancegame.com/midjourney/v1/f5fc6edb-7f79-4fa7-a67f-dfe3b863b46c/2/43436c04ae94e210c2f7c299ab6c42eb8ba79384776f036eb95483deecc0a4f6/original.png",
   "index": 0,
   "isDeleted": false,
   "isAdminVisible": true,
   "isPublic": false,
   "lastModified": "2026-12-09T19:46:58.940Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f5fc6edb-7f79-4fa7-a67f-dfe3b863b46c/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f5fc6edb-7f79-4fa7-a67f-dfe3b863b46c/2/43436c04ae94e210c2f7c299ab6c42eb8ba79384776f036eb95483deecc0a4f6/original.png"
       }
     ]
   }

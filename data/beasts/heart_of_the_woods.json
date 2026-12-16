@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Heart of the Woods",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/bcf1cfc4-cc44-46e1-9530-aa6cdd945a34/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/bcf1cfc4-cc44-46e1-9530-aa6cdd945a34/1/d359886063150b091078a40dcb921823afa4c1f857992f6691eeaf73ee67949e/original.png"
   ],
   "speed": {
     "current": 0,
@@ -275,12 +275,12 @@
   ],
   "updatedAt": "2026-11-16T21:39:05.670Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/bcf1cfc4-cc44-46e1-9530-aa6cdd945a34/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bcf1cfc4-cc44-46e1-9530-aa6cdd945a34/1/d359886063150b091078a40dcb921823afa4c1f857992f6691eeaf73ee67949e/original.png"
       }
     ]
   }

@@ -4,7 +4,7 @@
   "createdAt": "2026-08-05T00:00:34.560Z",
   "lastModified": "2026-12-11T18:11:55.424Z",
   "name": "Qwugota's Mote of Flame",
-  "artUrl": "https://cdn.midjourney.com/3b8cc5e4-b26b-4eac-8da1-41b4ac8da699/0_0.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3b8cc5e4-b26b-4eac-8da1-41b4ac8da699/0/fc34f55be09853ea63929b894f6c3370ec4e7ab26e0439c4ebb737602b71e685/original.png",
   "description": "<p>Roll Dexterity vs Defense against a creature within long range. On a pass, the creature takes 2d6 damage.</p>",
   "successes": "<p>✨: +1d damage</p><p>🌞: You may target a second creature within long range, or target the same creature a second time.</p><p>💀: You take 1d4 damage.</p>",
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/3b8cc5e4-b26b-4eac-8da1-41b4ac8da699/0_0.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3b8cc5e4-b26b-4eac-8da1-41b4ac8da699/0/fc34f55be09853ea63929b894f6c3370ec4e7ab26e0439c4ebb737602b71e685/original.png"
       }
     ]
   }

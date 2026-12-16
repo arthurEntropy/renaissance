@@ -4,7 +4,7 @@
   "createdAt": "2026-01-22T16:09:04.055Z",
   "lastModified": "2026-08-03T19:58:33.344Z",
   "name": "Lightning Bolt",
-  "artUrl": "https://cdn.midjourney.com/3e81b6ab-4495-44ec-acc7-64178947158e/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3e81b6ab-4495-44ec-acc7-64178947158e/3/63db7a47ebbb398eea68a0674d0010442f835d7820c0c28155aa4f00e2a3360b/original.png",
   "description": "<p>Uncheck a Condition. If you did, roll Spirit vs Dexterity against a creature within long range. On a win, it takes 2d6+HEART damage. On a loss, half damage.</p><p>If the Condition you unchecked was Angry, +1d damage.</p><p><strong>Describe the lightning.</strong></p>",
   "successes": "<p>✨: +1d damage.</p><p><strong>🌞: </strong>+2d damage.</p>",
   "improvements": [
@@ -30,12 +30,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/3e81b6ab-4495-44ec-acc7-64178947158e/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3e81b6ab-4495-44ec-acc7-64178947158e/3/63db7a47ebbb398eea68a0674d0010442f835d7820c0c28155aa4f00e2a3360b/original.png"
       }
     ]
   }

@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Shadow Thieflord",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/e2ab3088-7861-4459-8b69-2abf5ca99284/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/e2ab3088-7861-4459-8b69-2abf5ca99284/2/44870b67e643a8e82e79977e4ae509bd6a85b3b646a4f8a554fcd84a5f09f74e/original.png"
   ],
   "speed": {
     "current": 0,
@@ -275,12 +275,12 @@
   ],
   "updatedAt": "2026-11-17T22:01:32.667Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e2ab3088-7861-4459-8b69-2abf5ca99284/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e2ab3088-7861-4459-8b69-2abf5ca99284/2/44870b67e643a8e82e79977e4ae509bd6a85b3b646a4f8a554fcd84a5f09f74e/original.png"
       }
     ]
   }

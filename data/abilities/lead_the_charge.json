@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-15T01:36:14.220Z",
   "name": "Lead The Charge",
-  "artUrl": "https://cdn.midjourney.com/801c9a98-35d5-49d0-ae02-590a101b1df2/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/801c9a98-35d5-49d0-ae02-590a101b1df2/2/779d6e746f2428af9cd547ca70b662ebe6c135ad4338794ea0ff1db98aad0aab/original.png",
   "description": "<p>Once per round: For the next round, you take –2 Defense and all allies within medium range get +1d to their attack rolls.</p><p><strong>Describe how you lead the charge.</strong></p>",
   "improvements": [
     {
@@ -20,12 +20,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/801c9a98-35d5-49d0-ae02-590a101b1df2/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/801c9a98-35d5-49d0-ae02-590a101b1df2/2/779d6e746f2428af9cd547ca70b662ebe6c135ad4338794ea0ff1db98aad0aab/original.png"
       }
     ]
   }

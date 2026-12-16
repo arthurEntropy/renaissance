@@ -3,7 +3,7 @@
   "createdAt": "2026-03-09T18:47:55.244Z",
   "lastModified": "2026-12-11T14:43:54.948Z",
   "name": "Sting",
-  "artUrl": "https://cdn.midjourney.com/decbbdd2-c10b-4deb-9985-20888cb05f4d/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/decbbdd2-c10b-4deb-9985-20888cb05f4d/1/36512a9e72b3559853ca0823e3f5fb190be3064bfdbfb916a52e2002d0a097f8/original.png",
   "description": "<p>Your Colony descends upon a creature within short range with stings and bites. The creature takes 1 damage and -1 Defense. Roll Spirit vs Fortitude against the creature. On a win, the creature takes an additional 1 damage and -1 Defense.</p><p><strong>Describe how you command your Colony.</strong></p>",
   "successes": "<p>✨: On a win, deal an additional 1d4 damage.</p><p>🌞: On a win, the creature takes an additional -3 Defense and checks a Condition.</p><p></p>",
   "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
@@ -23,12 +23,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/decbbdd2-c10b-4deb-9985-20888cb05f4d/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/decbbdd2-c10b-4deb-9985-20888cb05f4d/1/36512a9e72b3559853ca0823e3f5fb190be3064bfdbfb916a52e2002d0a097f8/original.png"
       }
     ]
   }

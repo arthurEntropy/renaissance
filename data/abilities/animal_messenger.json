@@ -3,7 +3,7 @@
   "createdAt": "2026-03-04T17:52:03.624Z",
   "lastModified": "2026-12-09T20:54:09.754Z",
   "name": "Animal Messenger",
-  "artUrl": "https://cdn.midjourney.com/9d68e118-51e6-4379-b955-d5bf76573a60/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/9d68e118-51e6-4379-b955-d5bf76573a60/2/2aae96af8bfa1b8ca3a201c51190e258d38ca433eab80b1126164bc66d5e858d/original.png",
   "description": "<p>Choose a small, non-hostile animal within short range. You command that animal to deliver a message by speaking aloud:</p><ul><li><p>A location you have visited.</p></li><li><p>A physical description of the intended recipient.</p></li><li><p>A message of up to 25 words.</p></li></ul><p>For the next day, the animal travels to the best of its ability toward the location you specified, at the rate of 1 mile per hour, or 3 miles per hour if the animal can fly. When the animal arrives at the location, it delivers the message to the first person it encounters who matches the description you gave, delivering the message in your voice.</p><p>If it does not reach its destination within one day, the message is lost and the animal returns to where you cast this spell.</p><p><strong>Describe how you enlist the animal's help.</strong></p>",
   "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
   "isMagical": true,
@@ -15,12 +15,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/9d68e118-51e6-4379-b955-d5bf76573a60/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9d68e118-51e6-4379-b955-d5bf76573a60/2/2aae96af8bfa1b8ca3a201c51190e258d38ca433eab80b1126164bc66d5e858d/original.png"
       }
     ]
   }

@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Meadowmaw",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/7109ca41-9e85-41d8-8f1a-dc989bfe42ca/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/7109ca41-9e85-41d8-8f1a-dc989bfe42ca/0/f2e2365ac3cd23520a35158134177332a56fe2337ac6b626d499332b89b2750d/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T15:05:11.332Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/7109ca41-9e85-41d8-8f1a-dc989bfe42ca/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7109ca41-9e85-41d8-8f1a-dc989bfe42ca/0/f2e2365ac3cd23520a35158134177332a56fe2337ac6b626d499332b89b2750d/original.png"
       }
     ]
   }

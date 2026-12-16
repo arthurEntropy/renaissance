@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-08-26T13:31:38.665Z",
   "name": "Momentum",
-  "artUrl": "https://cdn.midjourney.com/1658269a-a5fa-453a-8a3e-fa1cbf3dd0a5/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1658269a-a5fa-453a-8a3e-fa1cbf3dd0a5/1/2016d16cdb85f0ad3581fdff140d2fd7a2f5195e6fef7642b57a2588ccb46cf8/original.png",
   "description": "<p>Whenever you or an adjacent ally inflict Injury on a creature, you gain 1 Hope. Whenever you or an adjacent ally knock a creature unconscious, you gain 2 Hope.</p><p>At any time, you may convert any amount of Hope, one-for-one, into MP.</p><p>Whenever you finish a rest, if your current Hope is greater than your base Hope, it is reduced to equal your base Hope.</p><p><strong>Describe how success in battle lifts your heart.</strong></p>",
   "source": "d4dce5e2-e767-464d-91f0-c40b47f788b3",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/1658269a-a5fa-453a-8a3e-fa1cbf3dd0a5/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1658269a-a5fa-453a-8a3e-fa1cbf3dd0a5/1/2016d16cdb85f0ad3581fdff140d2fd7a2f5195e6fef7642b57a2588ccb46cf8/original.png"
       }
     ]
   }

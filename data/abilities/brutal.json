@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-09-13T10:24:53.011Z",
   "name": "Brutal",
-  "artUrl": "https://cdn.midjourney.com/f0c5e443-6c8b-4c33-b42f-3e69795eb82a/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f0c5e443-6c8b-4c33-b42f-3e69795eb82a/3/e16268730cc49de7558d12fda939a6de813c224e7f172c7f7fef8c1299913cec/original.png",
   "description": "<p><em>Trigger: Your attack inflicts Injury on a creature.</em></p><p>The creature rolls Injury twice and keeps the worst result.</p><p><strong>Describe your brutality.</strong></p>",
   "source": "1e4131c7-8a6f-422c-998a-5147600c946e",
   "actionCost": "c4df395c-8284-4c4f-bf01-e293ed51c58c",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f0c5e443-6c8b-4c33-b42f-3e69795eb82a/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f0c5e443-6c8b-4c33-b42f-3e69795eb82a/3/e16268730cc49de7558d12fda939a6de813c224e7f172c7f7fef8c1299913cec/original.png"
       }
     ]
   }

@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-14T18:23:16.115Z",
   "name": "Go Down Swinging",
-  "artUrl": "https://cdn.midjourney.com/10e98f64-e032-4dba-a6c8-b61b9a93193a/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/10e98f64-e032-4dba-a6c8-b61b9a93193a/3/5cf417899c545dbd362ec95db654721e135e019b8f3241e04bed8b6c8b1a7e15/original.png",
   "description": "<p>While your current Endurance is less than half your base Endurance:</p><ul><li><p>Your current Defense increases by your BODY score.</p></li><li><p>Each time you attack, you gain +1d to either the attack roll or the damage roll, your choice.</p></li></ul><p><strong>Describe how you become more dangerous.</strong></p>",
   "improvements": [
     {
@@ -20,12 +20,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/10e98f64-e032-4dba-a6c8-b61b9a93193a/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/10e98f64-e032-4dba-a6c8-b61b9a93193a/3/5cf417899c545dbd362ec95db654721e135e019b8f3241e04bed8b6c8b1a7e15/original.png"
       }
     ]
   }

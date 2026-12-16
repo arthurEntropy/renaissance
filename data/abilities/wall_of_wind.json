@@ -4,7 +4,7 @@
   "createdAt": "2026-08-03T13:59:15.167Z",
   "lastModified": "2026-08-03T23:48:29.244Z",
   "name": "Wall of Wind",
-  "artUrl": "https://cdn.midjourney.com/14f11e3c-e05d-464f-ba17-154c7837b368/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/14f11e3c-e05d-464f-ba17-154c7837b368/1/97ca9955b81be8cd39f0e8e212add600ea4aeabbfec7448519c6b6db82d36548/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>You create a wall of wind within medium range that is 30 ft high, 5 ft thick, and up to 30 ft long or circular with a diameter of short range. Uncheck any number of Conditions and roll Spirit to set the Difficulty.</p><p>Each creature that enters the wall, begins its turn within the wall, or is within the wall when it's created must roll Strength against the Difficulty. On a failure, the creature is lifted to the top of the wall and thrown out of it, away from you. On a pass, it is lifted halfway up the wall and thrown out of it in a direction it chooses.</p><p>For each Condition you unchecked (twice for Troubled), choose one:</p><ul><li><p>The wall becomes 10 ft longer or taller, or the diameter increases by 10 ft.</p></li><li><p>Whenever you maintain concentration for this spell, you may move the wall or part of the wall an additional 5 ft in any direction you choose.</p></li></ul><p><strong>Describe how you create the wall.</strong></p>",
   "successes": "<p>✨: Any time a creature is thrown out of the wall, it falls prone.</p><p>🌞: Whenever a creature fails its roll against the Difficulty, a randomly-chosen item the creature is wielding is pulled from its grip and is thrown out of the wall in a random direction.</p>",
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": true,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/14f11e3c-e05d-464f-ba17-154c7837b368/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/14f11e3c-e05d-464f-ba17-154c7837b368/1/97ca9955b81be8cd39f0e8e212add600ea4aeabbfec7448519c6b6db82d36548/original.png"
       }
     ]
   }

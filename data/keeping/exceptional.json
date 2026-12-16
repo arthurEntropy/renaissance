@@ -2,7 +2,7 @@
   "name": "Exceptional",
   "description": "",
   "cost": 50,
-  "imageUrl": "https://cdn.midjourney.com/2718645f-7a56-4c22-a2c1-b6f334d82cef/0_3.png",
+  "imageUrl": "https://images.renaissancegame.com/midjourney/v1/2718645f-7a56-4c22-a2c1-b6f334d82cef/3/44f59bce094ebb8cb3247f30018adeda5a8333f4f400f19c12d1b06c0c82329d/original.png",
   "gratuiti": "",
   "isEquipmentOnly": true,
   "index": 8,
@@ -10,12 +10,12 @@
   "createdAt": "2026-05-19T15:32:39.546Z",
   "lastModified": "2026-05-19T15:39:04.328Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/2718645f-7a56-4c22-a2c1-b6f334d82cef/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2718645f-7a56-4c22-a2c1-b6f334d82cef/3/44f59bce094ebb8cb3247f30018adeda5a8333f4f400f19c12d1b06c0c82329d/original.png"
       }
     ]
   }

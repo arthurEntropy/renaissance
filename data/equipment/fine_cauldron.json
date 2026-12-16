@@ -4,7 +4,7 @@
   "createdAt": "2026-12-04T17:05:43.300Z",
   "lastModified": "2026-12-10T21:38:22.064Z",
   "name": "Fine Cauldron",
-  "artUrl": "https://cdn.midjourney.com/e81655b2-83a2-424b-8589-09d9e1a38719/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e81655b2-83a2-424b-8589-09d9e1a38719/2/e49ac6d0446923e75cf3aecacade3c6026078d0099616448d2c9f1c2652ac372/original.png",
   "description": "<p><strong>Cook 3</strong>: plant, animal</p><p><em>Task time: 1 minute</em></p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e81655b2-83a2-424b-8589-09d9e1a38719/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e81655b2-83a2-424b-8589-09d9e1a38719/2/e49ac6d0446923e75cf3aecacade3c6026078d0099616448d2c9f1c2652ac372/original.png"
       }
     ]
   }

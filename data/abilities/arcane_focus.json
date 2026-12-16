@@ -4,19 +4,19 @@
   "createdAt": "2026-04-10T20:18:46.697Z",
   "lastModified": "2026-12-11T17:13:04.400Z",
   "name": "Arcane Focus",
-  "artUrl": "https://cdn.midjourney.com/d6af89ad-953a-4ae9-87bc-26318bab6a63/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d6af89ad-953a-4ae9-87bc-26318bab6a63/1/5b915fa42a0b02830a2b6f8625f65d2c7d825c3a5ed221d203b3f0b9c7f3216b/original.png",
   "description": "<p>Magic is something external to you, which you have learned to bend to your will through the use of a special tool: your <em>arcane focus</em>. Without it, you are unable to cast Arcanist spells. Your Arcanist archetype (<em>Hedge Mage</em>, <em>Rune Knight</em>, or <em>Wizard of the Tower</em>) determines what type of arcane focus you use.</p><p>Each arcane focus requires attunement. You may only be attuned to one arcane focus at a time. </p><p><strong>Describe your arcane focus.</strong></p>",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/d6af89ad-953a-4ae9-87bc-26318bab6a63/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d6af89ad-953a-4ae9-87bc-26318bab6a63/1/5b915fa42a0b02830a2b6f8625f65d2c7d825c3a5ed221d203b3f0b9c7f3216b/original.png"
       }
     ]
   }

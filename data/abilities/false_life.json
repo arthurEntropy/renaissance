@@ -4,7 +4,7 @@
   "createdAt": "2026-01-28T20:18:06.077Z",
   "lastModified": "2026-08-04T00:21:23.548Z",
   "name": "False Life",
-  "artUrl": "https://cdn.midjourney.com/c68107ef-1847-4f1e-92f1-10e02e410fca/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c68107ef-1847-4f1e-92f1-10e02e410fca/3/bc18aecffcf4788eee84bbe6848f803e526f0f14a874135e09e00a0b246fb300/original.png",
   "description": "<p>Double your current Endurance.</p><p>Check a Condition. If the Condition you checked was Afraid, you gain an additional BODY Endurance.</p><p>For the next minute, at the beginning of each of your turns, you take BODY damage.</p><p><strong>Describe the false vitality you gain.</strong></p>",
   "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
   "isMagical": true,
@@ -15,12 +15,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/c68107ef-1847-4f1e-92f1-10e02e410fca/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c68107ef-1847-4f1e-92f1-10e02e410fca/3/bc18aecffcf4788eee84bbe6848f803e526f0f14a874135e09e00a0b246fb300/original.png"
       }
     ]
   }

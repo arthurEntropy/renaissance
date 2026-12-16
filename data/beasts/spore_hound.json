@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Spore Hound",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/39ad5992-8dc0-48f7-9e24-e9633e4377ae/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/39ad5992-8dc0-48f7-9e24-e9633e4377ae/1/724e88a26b12099f72227a4bc6f8054d46c61af8e8fc401af7a31f65f44aca00/original.png"
   ],
   "speed": {
     "current": 35,
@@ -304,12 +304,12 @@
     "b7e57001-0000-4000-a000-00000000000d"
   ],
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/39ad5992-8dc0-48f7-9e24-e9633e4377ae/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/39ad5992-8dc0-48f7-9e24-e9633e4377ae/1/724e88a26b12099f72227a4bc6f8054d46c61af8e8fc401af7a31f65f44aca00/original.png"
       }
     ]
   }

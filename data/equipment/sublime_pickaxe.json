@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T15:34:44.836Z",
   "lastModified": "2026-12-10T21:30:36.261Z",
   "name": "Sublime Pickaxe",
-  "artUrl": "https://cdn.midjourney.com/4aa274bc-ea9e-44db-9dae-40ad0da5d874/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4aa274bc-ea9e-44db-9dae-40ad0da5d874/1/29136b42218ff6ea49f4ac8d4431156d75850e9c9a548ce9368f01a3ab712405/original.png",
   "description": "<p>When you Gather with this tool, roll 1d10.</p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/4aa274bc-ea9e-44db-9dae-40ad0da5d874/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4aa274bc-ea9e-44db-9dae-40ad0da5d874/1/29136b42218ff6ea49f4ac8d4431156d75850e9c9a548ce9368f01a3ab712405/original.png"
       }
     ]
   }

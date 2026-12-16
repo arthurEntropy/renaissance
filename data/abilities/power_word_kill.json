@@ -3,7 +3,7 @@
   "createdAt": "2026-04-14T01:27:33.892Z",
   "lastModified": "2026-12-11T18:08:56.103Z",
   "name": "Power Word: Kill",
-  "artUrl": "https://cdn.midjourney.com/59334845-3825-48ed-b830-0709c61b054b/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/59334845-3825-48ed-b830-0709c61b054b/1/fe4c13c6ff2bd5acf28a91be4c524565ae25501861724a829132cd1058f5d531/original.png",
   "description": "<p>You utter a word of power that can compel one creature within medium range to die instantly. If the creature you chose has 50 Endurance or less, it dies. Otherwise, the spell has no effect.</p><p>You gain Shadow equal to the creature's HEART score.</p><p><strong>Describe how you take a life.</strong></p>",
   "improvements": [
     {
@@ -22,12 +22,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/59334845-3825-48ed-b830-0709c61b054b/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/59334845-3825-48ed-b830-0709c61b054b/1/fe4c13c6ff2bd5acf28a91be4c524565ae25501861724a829132cd1058f5d531/original.png"
       }
     ]
   }

@@ -4,7 +4,7 @@
   "createdAt": "2026-08-01T22:46:39.925Z",
   "lastModified": "2026-08-02T02:46:26.794Z",
   "name": "Control Weather",
-  "artUrl": "https://cdn.midjourney.com/84b6688b-7a01-4059-ad22-80ac8489d244/0_3.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/84b6688b-7a01-4059-ad22-80ac8489d244/3/24470c9d96db2a1b1d50a4ea6c058266bbacc061ba5dfe43c39be6d9faabf1c5/original.png",
   "description": "<p><em>Concentration, up to 8 hours.</em></p><p>You take control of the weather out to a distance of 5 miles. You may cause conditions that exist anywhere in your world, but the weather changes gradually, with a subtle change taking 10 minutes and a dramatic change taking 1 hour.</p><p>You must maintain an unobstructed path between you and the sky while concentrating. Otherwise, the spell ends.</p><p><strong>Describe the weather.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/84b6688b-7a01-4059-ad22-80ac8489d244/0_3.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/84b6688b-7a01-4059-ad22-80ac8489d244/3/24470c9d96db2a1b1d50a4ea6c058266bbacc061ba5dfe43c39be6d9faabf1c5/original.png"
       }
     ]
   }

@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Tergite",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/6b0c89c5-e44d-4883-963b-f64ccf31a082/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/6b0c89c5-e44d-4883-963b-f64ccf31a082/0/de06a2bacdba996ca0a3fb3d8da8b7d2f3814f00ca33e282e9389d14f2dbd128/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T15:04:02.002Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6b0c89c5-e44d-4883-963b-f64ccf31a082/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6b0c89c5-e44d-4883-963b-f64ccf31a082/0/de06a2bacdba996ca0a3fb3d8da8b7d2f3814f00ca33e282e9389d14f2dbd128/original.png"
       }
     ]
   }

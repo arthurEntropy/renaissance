@@ -1,7 +1,7 @@
 {
   "name": "Farmland",
   "description": "Cultivated agricultural land shaped by centuries of human activity, featuring plowed fields, managed soils, and hedgerow boundaries.",
-  "artUrl": "https://cdn.midjourney.com/6525cbf5-002d-40bd-a91a-c5b27929c4aa/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6525cbf5-002d-40bd-a91a-c5b27929c4aa/1/5ca3264fe946f8c82299afc2a6c0a2420003a33aba2ac5a4ef467dfce1e0e24d/original.png",
   "tags": [
     "plains",
     "temperate",
@@ -12,12 +12,12 @@
   "createdAt": "2026-03-04T13:54:37.411Z",
   "lastModified": "2026-03-04T14:25:03.257Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6525cbf5-002d-40bd-a91a-c5b27929c4aa/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6525cbf5-002d-40bd-a91a-c5b27929c4aa/1/5ca3264fe946f8c82299afc2a6c0a2420003a33aba2ac5a4ef467dfce1e0e24d/original.png"
       }
     ]
   }

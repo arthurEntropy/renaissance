@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Pulslet",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/c0bad205-018a-485b-b951-8129f946f26d/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/c0bad205-018a-485b-b951-8129f946f26d/0/77080decc46e3caaf12cb78839adaf591e9211bb14039bd1116e3e10451dee75/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T15:01:32.224Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/c0bad205-018a-485b-b951-8129f946f26d/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c0bad205-018a-485b-b951-8129f946f26d/0/77080decc46e3caaf12cb78839adaf591e9211bb14039bd1116e3e10451dee75/original.png"
       }
     ]
   }

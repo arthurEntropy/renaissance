@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Cleaver",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/ebc65ab6-8b31-48e0-b537-256151309e64/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/ebc65ab6-8b31-48e0-b537-256151309e64/1/cbf15a0bf53e2c6bb671131373ca849b8959993ee9afe8a4af980af2c634f8ea/original.png"
   ],
   "speed": {
     "current": 30,
@@ -301,12 +301,12 @@
   "updatedAt": "2026-12-11T15:09:20.652Z",
   "challenge": 18,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/ebc65ab6-8b31-48e0-b537-256151309e64/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ebc65ab6-8b31-48e0-b537-256151309e64/1/cbf15a0bf53e2c6bb671131373ca849b8959993ee9afe8a4af980af2c634f8ea/original.png"
       }
     ]
   }

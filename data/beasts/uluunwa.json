@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Uluunwa",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/a2b18534-a2df-4001-b49f-39e171c41e8d/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/a2b18534-a2df-4001-b49f-39e171c41e8d/2/c778868c189bbbd133f116b2d73e6ee181fcb073794290c62491645ab092434a/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T14:56:24.943Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a2b18534-a2df-4001-b49f-39e171c41e8d/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a2b18534-a2df-4001-b49f-39e171c41e8d/2/c778868c189bbbd133f116b2d73e6ee181fcb073794290c62491645ab092434a/original.png"
       }
     ]
   }

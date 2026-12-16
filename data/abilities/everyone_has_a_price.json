@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-12-11T21:56:41.904Z",
   "name": "Everyone Has A Price",
-  "artUrl": "https://cdn.midjourney.com/ec4f8d52-753c-4326-8874-7dbe82a2b403/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ec4f8d52-753c-4326-8874-7dbe82a2b403/3/1b5a7771b750b04623788a2a2ecdfe39a47ebb9cd142bdb9b0f5912786586ee7/original.png",
   "description": "<p>Once per rest for each level of <em>Swagger</em> you have: Choose a humanoid you have spoken with or observed for at least one minute and name a specific action you want them to take. The GM tells you the amount of Treasure it would take to convince them to perform that action, if it is within their capability.</p><p><strong>Describe how you suss out their price.</strong></p>",
   "source": "45ca935d-938b-4974-961c-4171cc388904",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/ec4f8d52-753c-4326-8874-7dbe82a2b403/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ec4f8d52-753c-4326-8874-7dbe82a2b403/3/1b5a7771b750b04623788a2a2ecdfe39a47ebb9cd142bdb9b0f5912786586ee7/original.png"
       }
     ]
   }

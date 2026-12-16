@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Rot Mage",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/f0d11040-d662-41fa-ad5c-1a5159080060/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/f0d11040-d662-41fa-ad5c-1a5159080060/1/7d1b432205d63d2d80d72c130265509b1496b82e017a570f1988aa8d82bc4c15/original.png"
   ],
   "speed": {
     "current": 0,
@@ -275,12 +275,12 @@
   ],
   "updatedAt": "2026-11-18T13:08:43.883Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f0d11040-d662-41fa-ad5c-1a5159080060/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f0d11040-d662-41fa-ad5c-1a5159080060/1/7d1b432205d63d2d80d72c130265509b1496b82e017a570f1988aa8d82bc4c15/original.png"
       }
     ]
   }

@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Grove Weaver",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/beaf923b-4b33-4fcc-8771-5034f605fff6/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/beaf923b-4b33-4fcc-8771-5034f605fff6/1/e55290a357ddb1064ff2e70cbbd750722d012c136be216ad7bd52426c225fba7/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T15:06:56.534Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/beaf923b-4b33-4fcc-8771-5034f605fff6/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/beaf923b-4b33-4fcc-8771-5034f605fff6/1/e55290a357ddb1064ff2e70cbbd750722d012c136be216ad7bd52426c225fba7/original.png"
       }
     ]
   }

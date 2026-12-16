@@ -6,7 +6,7 @@
   "characterType": "beastInstance",
   "name": "Carrion Crawler 🅕",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/48444f34-cffe-4732-ba92-522ed9c62a29/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/48444f34-cffe-4732-ba92-522ed9c62a29/3/cf5c9b44c557f7e59e65e45fa9520a3f8a5104c14ad229add3d61727992af12c/original.png"
   ],
   "speed": {
     "current": 0,
@@ -331,12 +331,12 @@
   "challenge": 19,
   "templateId": "d6c4191f-9236-4cb9-a410-ec1dd1f14186",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/48444f34-cffe-4732-ba92-522ed9c62a29/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/48444f34-cffe-4732-ba92-522ed9c62a29/3/cf5c9b44c557f7e59e65e45fa9520a3f8a5104c14ad229add3d61727992af12c/original.png"
       }
     ]
   }

@@ -4,7 +4,7 @@
   "createdAt": "2026-02-05T21:02:07.513Z",
   "lastModified": "2026-09-13T01:47:47.833Z",
   "name": "Animate Hut",
-  "artUrl": "https://cdn.midjourney.com/d4b2bb97-92ba-4a50-ae39-2da7ed1c4807/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d4b2bb97-92ba-4a50-ae39-2da7ed1c4807/1/13f287a8202880b864c2197220942e3da92e0959f2b0e5bd7590ca04e01a69e1/original.png",
   "description": "<p><em>Casting time: 1 minute.</em></p><p><em>Concentration, up to 8 hours.</em></p><p>Choose building within medium range no larger than short range in any dimension. You must have either some claim to ownership or residency of the building or permission from its owners, or else the spell fails and has no effect.</p><p>The building becomes a creature that follows your verbal commands and acts immediately following your turn. Ten-foot-long legs resembling the legs of a creature of your choice sprout under the building, and it gains a Speed of 40 ft. The building can stand up or sit down using half its movement, and it must sit down to lower its doorways to ground level.</p><p>The building may spend an action to stomp its legs, making a melee attack using your stats. On a hit, it deals 3d10 damage. The building has a 15 Defense and 100 Endurance. It uses your skills for skill checks. If the building is reduced to 0 Endurance, the spell ends and it settles to the ground.</p><p><strong>Describe the transformation.</strong></p>",
   "improvements": [
     {
@@ -23,12 +23,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/d4b2bb97-92ba-4a50-ae39-2da7ed1c4807/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d4b2bb97-92ba-4a50-ae39-2da7ed1c4807/1/13f287a8202880b864c2197220942e3da92e0959f2b0e5bd7590ca04e01a69e1/original.png"
       }
     ]
   }

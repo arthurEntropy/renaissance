@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-12-14T18:25:06.451Z",
   "name": "Guisarmiere",
-  "artUrl": "https://cdn.midjourney.com/a82d85c6-f0b8-445d-9357-7e66501f5fe0/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a82d85c6-f0b8-445d-9357-7e66501f5fe0/1/a1e0da8b99c0e09738d4bd42c4f64f675894d0679911b57e8ea14ca2dbdc2fdc/original.png",
   "description": "<p>You gain martial training in great polearms.</p><p>While wielding any polearm, you have the following abilities:</p><ul><li><p>You may spend a half action to make a melee attack with the butt end. The damage die for this attack is a d4. You may spend 1 MP to upgrade the damage die for one butt attack to a d6.</p></li><li><p>Any time you attack with a polearm - not the butt end - and you roll max damage, you may spend 1 MP to inflict Injury.</p></li></ul><p><strong>Describe how you wield your polearm.</strong></p>",
   "improvements": [
     {
@@ -32,12 +32,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a82d85c6-f0b8-445d-9357-7e66501f5fe0/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a82d85c6-f0b8-445d-9357-7e66501f5fe0/1/a1e0da8b99c0e09738d4bd42c4f64f675894d0679911b57e8ea14ca2dbdc2fdc/original.png"
       }
     ]
   }

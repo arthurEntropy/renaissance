@@ -4,7 +4,7 @@
   "createdAt": "2026-02-04T15:26:15.329Z",
   "lastModified": "2026-10-12T17:41:43.985Z",
   "name": "Imprisonment",
-  "artUrl": "https://cdn.midjourney.com/59db45fd-188b-4030-8331-5ba655e5a450/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/59db45fd-188b-4030-8331-5ba655e5a450/3/c544fb465c76f148df94224832d8e97051d11249ded9c2540c11962268608265/original.png",
   "description": "<p><em>Casting time: 1 minute.</em></p><p>Once per rest: Roll Spirit vs Spirit against a creature within medium range. If you are outside your Sanctum, your roll is ill-favored and the creature's roll is favored.</p><p>On a loss, you cannot target the creature with this spell ever again. On a win, you may magically imprison the creature in one of the following ways:</p><ul><li><p><strong>Torpor.</strong> The creature falls into an unending sleep from which it cannot be awoken.</p></li><li><p><strong>Shrink.</strong> You reduce the creature to a height of 1 inch and place it within a small object of your choosing, which becomes unbreakable and un-openable.</p></li><li><p><strong>Bondage. </strong>You conjure indestructible bonds which hold the creature in place.</p></li><li><p><strong>Interment. </strong>The creature is sealed deep underground in a sphere of force that is warded against magic travel.</p></li><li><p><strong>Confinement. </strong>You send the creature to a harmless demiplane, which has a shape of your choosing.</p></li></ul><p>While the effect lasts, the creature doesn't age and doesn't need to eat, drink or breathe. Spells can't locate or perceive the target. </p><p>When you cast the spell, you must define an achievable condition that will cause the spell to end and release the target.</p><p>You may hold in this way a number of creatures equal to your ranks in Spirit. If you successfully imprison another, the first one you imprisoned is freed.</p><p><strong>Describe the imprisonment.</strong></p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
   "school": "19af0449-55e0-49ee-93c1-58d4daaaf9a5",
@@ -16,12 +16,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/59db45fd-188b-4030-8331-5ba655e5a450/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/59db45fd-188b-4030-8331-5ba655e5a450/3/c544fb465c76f148df94224832d8e97051d11249ded9c2540c11962268608265/original.png"
       }
     ]
   }

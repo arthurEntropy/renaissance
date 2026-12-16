@@ -8,7 +8,7 @@
     "https://cdn.midjourney.com/0333b110-ab2f-4965-ae32-3c67dba0a0f3/0_2.png"
   ],
   "backgroundImage": "",
-  "cardBackgroundImage": "https://cdn.midjourney.com/4e63ff43-ce15-464c-a754-abbf80477916/0_3.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/4e63ff43-ce15-464c-a754-abbf80477916/3/f9d935ccdde659f061a65d74066d7bbbdcd50f674c8772c8268b350a855c4c93/original.png",
   "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "lastModified": "2026-05-15T16:33:41.374Z",
   "physiology": {
@@ -29,8 +29,8 @@
       },
       {
         "originalUrl": "https://cdn.midjourney.com/4e63ff43-ce15-464c-a754-abbf80477916/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4e63ff43-ce15-464c-a754-abbf80477916/3/f9d935ccdde659f061a65d74066d7bbbdcd50f674c8772c8268b350a855c4c93/original.png"
       }
     ]
   }

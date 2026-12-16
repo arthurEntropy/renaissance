@@ -4,7 +4,7 @@
   "createdAt": "2026-08-03T15:46:41.969Z",
   "lastModified": "2026-08-03T15:55:04.058Z",
   "name": "Wall of Dust",
-  "artUrl": "https://cdn.midjourney.com/13d018be-d235-4cb8-83ea-a91d9a82d1cb/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/13d018be-d235-4cb8-83ea-a91d9a82d1cb/0/7fbf3f2828ad0e8b5c54ed1a15ec02931b78f4ab3e6d21a11c62e7c47df67f7c/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>You create a wall of choking dust within long range that is 20 ft high, 5 ft thick, and up to 100 ft long or a circular wall with a diameter of medium range. Uncheck any number of Conditions and roll Spirit to set the Difficulty.</p><p>Each creature that enters the wall, is within the wall when it's created or begins its turn within the wall must roll Fortitude against the Difficulty. On a failure, the creature takes 1d4 damage, and for the next round, it is blinded and cannot breathe. On a pass, it takes half damage.</p><p>For each Condition you unchecked (twice for Troubled and Guilty), choose one:</p><ul><li><p>The wall becomes 20 ft longer or taller, or the diameter increases by 10 ft.</p></li><li><p>+1d damage.</p></li><li><p>Whenever you maintain concentration for this spell, you may move the wall or part of the wall an additional 5 ft in any direction you choose.</p></li></ul><p><strong>Describe how you create the wall.</strong></p>",
   "successes": "<p>✨: On a failure, the creature is blinded and cannot breathe for 1 additional round.</p><p>🌞: On a failure, the creature is blinded and cannot breathe for 1 minute.</p>",
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": true,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/13d018be-d235-4cb8-83ea-a91d9a82d1cb/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/13d018be-d235-4cb8-83ea-a91d9a82d1cb/0/7fbf3f2828ad0e8b5c54ed1a15ec02931b78f4ab3e6d21a11c62e7c47df67f7c/original.png"
       }
     ]
   }

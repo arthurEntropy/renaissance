@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Threnody",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/6c2230c3-42f9-4aca-a15b-cd8316f7b855/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/6c2230c3-42f9-4aca-a15b-cd8316f7b855/3/d67f08b731b05f118a98fe0914e7279a8c71cea3b09578ba94888bcb6c49ff47/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T14:56:39.469Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6c2230c3-42f9-4aca-a15b-cd8316f7b855/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6c2230c3-42f9-4aca-a15b-cd8316f7b855/3/d67f08b731b05f118a98fe0914e7279a8c71cea3b09578ba94888bcb6c49ff47/original.png"
       }
     ]
   }

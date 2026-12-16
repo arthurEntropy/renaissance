@@ -4,7 +4,7 @@
   "createdAt": "2026-01-23T15:59:07.738Z",
   "lastModified": "2026-08-03T22:08:26.996Z",
   "name": "Pacifism",
-  "artUrl": "https://cdn.midjourney.com/4b787bdc-7770-4932-8d2f-3aaf75b3effa/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4b787bdc-7770-4932-8d2f-3aaf75b3effa/3/4b0678cc221151cb12e0fe6745c907c0178b9ccc66938555aafa11f41c44e69c/original.png",
   "description": "<p>Uncheck any number of Conditions. For each Condition unchecked (twice for Troubled), choose one creature within medium range. Roll Spirit vs Spirit against each chosen creature. On each win, the creature clears all Conditions and cannot attack or be targeted by attacks for 1 round. On each loss, it only clears all Conditions.</p><p><strong>Describe the calm on the battlefield.</strong></p>",
   "successes": "<p><strong>✨:</strong> On each win, the creature’s speed is reduced to 0 for 1 round.</p><p><strong>🌞:</strong> On each win, the creature cannot attack or be targeted by attacks for 1 minute.</p>",
   "source": "49f10189-9634-4083-933b-fa74c2583b87",
@@ -17,12 +17,12 @@
   "hasDifficulty": false,
   "school": null,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/4b787bdc-7770-4932-8d2f-3aaf75b3effa/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4b787bdc-7770-4932-8d2f-3aaf75b3effa/3/4b0678cc221151cb12e0fe6745c907c0178b9ccc66938555aafa11f41c44e69c/original.png"
       }
     ]
   }

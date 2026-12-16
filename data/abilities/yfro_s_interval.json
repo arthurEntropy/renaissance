@@ -3,7 +3,7 @@
   "createdAt": "2026-04-14T17:55:47.868Z",
   "lastModified": "2026-12-11T18:37:48.044Z",
   "name": "Yfro's Interval",
-  "artUrl": "https://cdn.midjourney.com/7d79bc5f-a3aa-4ae8-8548-9bbb4d215e52/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7d79bc5f-a3aa-4ae8-8548-9bbb4d215e52/2/7acc6ce026a7e98c1fbe6d30c064929dd7b517f70948ddeb0b55b76dcaac89bf/original.png",
   "description": "<p>You cause time to stop for everyone except you. Roll Lore. The result, divided by 5, is the number of turns you may take before time resumes for everyone else. While taking these turns, you may spend actions and move as normal. </p><p>If you touch or target a creature or object worn or carried by another creature with an attack or ability, the effect immediately ends and time resumes its course.</p><p><strong>Describe how you stop time.</strong></p>",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
   "school": "c4a153b2-8906-4b95-be65-d8e5a5cc73ff",
@@ -15,12 +15,12 @@
   "hasDifficulty": false,
   "successes": "<p>✨: The effect lasts for one additional turn.</p><p>🌞: You may instead stop time for up to 1 minute.</p><p>💀: Time stops only for you for 1 turn.</p>",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/7d79bc5f-a3aa-4ae8-8548-9bbb4d215e52/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7d79bc5f-a3aa-4ae8-8548-9bbb4d215e52/2/7acc6ce026a7e98c1fbe6d30c064929dd7b517f70948ddeb0b55b76dcaac89bf/original.png"
       }
     ]
   }

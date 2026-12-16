@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T15:34:44.836Z",
   "lastModified": "2026-12-10T21:27:59.964Z",
   "name": "Sublime Knife",
-  "artUrl": "https://cdn.midjourney.com/d8155de9-9294-49eb-be07-f26cf7f6275c/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d8155de9-9294-49eb-be07-f26cf7f6275c/3/55e152c2550c55242c6e7aef2ec63845ba41787f272d06da9cc21d5c349bf2ea/original.png",
   "description": "<p>When you Gather with this tool, roll 1d10.</p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/d8155de9-9294-49eb-be07-f26cf7f6275c/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d8155de9-9294-49eb-be07-f26cf7f6275c/3/55e152c2550c55242c6e7aef2ec63845ba41787f272d06da9cc21d5c349bf2ea/original.png"
       }
     ]
   }

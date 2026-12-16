@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Ember Cultist",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/be6a03fa-40bd-4229-8c6f-d85a053744ec/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/be6a03fa-40bd-4229-8c6f-d85a053744ec/3/e3c6269092aee55a85f2417f30b02514b4864a681999cb9c999cb24512e1ab41/original.png"
   ],
   "speed": {
     "current": 0,
@@ -276,12 +276,12 @@
   ],
   "updatedAt": "2026-12-11T15:08:25.963Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/be6a03fa-40bd-4229-8c6f-d85a053744ec/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/be6a03fa-40bd-4229-8c6f-d85a053744ec/3/e3c6269092aee55a85f2417f30b02514b4864a681999cb9c999cb24512e1ab41/original.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "name": "Caverns",
   "description": "A network of underground chambers, often hosting unique subterranean ecosystems in permanent darkness.",
-  "artUrl": "https://cdn.midjourney.com/d8ce16eb-127a-4ff3-8033-497ecebbcb3b/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d8ce16eb-127a-4ff3-8033-497ecebbcb3b/0/6906a729310013d67bdd79f198b3ca2091aca17deff50c3233dd91d6f0878a2f/original.png",
   "tags": [
     "underground",
     "temperate"
@@ -11,12 +11,12 @@
   "createdAt": "2026-03-04T13:54:37.411Z",
   "lastModified": "2026-03-04T14:10:40.643Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/d8ce16eb-127a-4ff3-8033-497ecebbcb3b/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d8ce16eb-127a-4ff3-8033-497ecebbcb3b/0/6906a729310013d67bdd79f198b3ca2091aca17deff50c3233dd91d6f0878a2f/original.png"
       }
     ]
   }

@@ -3,7 +3,7 @@
   "createdAt": "2026-03-05T15:55:04.209Z",
   "lastModified": "2026-12-11T16:01:04.708Z",
   "name": "Spider Climb",
-  "artUrl": "https://cdn.midjourney.com/b84b1b18-1895-41ce-a103-6bc4793a1f54/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b84b1b18-1895-41ce-a103-6bc4793a1f54/0/07f4d982718d9f919602b232fe881853bf02b7ab0612309c0ffc876a03144d03/original.png",
   "description": "<p><em>Concentration, up to 1 hour.</em></p><p>One willing creature you touch grows spider legs from its torso. The legs are proportionate to the creature and allow it to move on vertical surfaces and ceilings in any direction without using its arms or legs.</p><p><strong>Describe the transformation.</strong></p>",
   "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
   "school": "6e98ce47-8b88-47ce-b348-a443d89bac83",
@@ -16,12 +16,12 @@
   "canBeActive": true,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/b84b1b18-1895-41ce-a103-6bc4793a1f54/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b84b1b18-1895-41ce-a103-6bc4793a1f54/0/07f4d982718d9f919602b232fe881853bf02b7ab0612309c0ffc876a03144d03/original.png"
       }
     ]
   }

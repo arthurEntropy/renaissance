@@ -4,7 +4,7 @@
   "createdAt": "2026-02-03T15:33:25.423Z",
   "lastModified": "2026-07-11T19:15:54.848Z",
   "name": "Poison Tip",
-  "artUrl": "https://cdn.midjourney.com/fccc54a9-1153-4e1f-891d-576fcb14daea/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/fccc54a9-1153-4e1f-891d-576fcb14daea/0/5a420687bd5aaaeb2a4f38c6e3831ea64e1eb16ddb3552b86d6521253a39481d/original.png",
   "description": "<p><em>Preparation time: 10 minutes.</em></p><p>Once per day: You prepare and apply a poison to a number of projectiles equal to your ranks in Craft. Roll Craft to set the Difficulty.</p><p>For the next day, whenever you hit a creature with a poisoned projectile, the creature rolls Fortitude against the Difficulty. On a failure, the creature takes -1 Defense.</p><p><strong>Describe how you apply the poison.</strong></p>",
   "successes": "<p>✨: Each time a creature takes -1 Defense from a poisoned projectile, it also takes 1d4 damage.</p><p>🌞: Each time a creature takes -1 Defense from a poisoned projectile, it also rolls Injury.</p>",
   "source": "10f46ecd-e6f5-4d3b-b510-d4035ab24f56",
@@ -15,12 +15,12 @@
   "canBeActive": false,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/fccc54a9-1153-4e1f-891d-576fcb14daea/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fccc54a9-1153-4e1f-891d-576fcb14daea/0/5a420687bd5aaaeb2a4f38c6e3831ea64e1eb16ddb3552b86d6521253a39481d/original.png"
       }
     ]
   }

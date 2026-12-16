@@ -4,7 +4,7 @@
   "createdAt": "2025-12-31T15:12:37.444Z",
   "lastModified": "2026-12-11T18:26:31.513Z",
   "name": "Poiro's Mending",
-  "artUrl": "https://cdn.midjourney.com/bde80867-6289-462b-b753-a14d9f0cd4b0/0_0.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/bde80867-6289-462b-b753-a14d9f0cd4b0/0/c9cb958cbff6af38e1293c2fdf282dd11a70477b93cd4c9ee97a8660f3d3a5bd/original.png",
   "description": "<p><em>Casting time: 1 minute.</em></p><p>You touch an object and repair a break in it no larger than 1 ft in any dimension, leaving no evidence of the repair.</p><p><strong>Describe how you make the repair.</strong></p>",
   "successes": "",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
@@ -16,12 +16,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/bde80867-6289-462b-b753-a14d9f0cd4b0/0_0.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bde80867-6289-462b-b753-a14d9f0cd4b0/0/c9cb958cbff6af38e1293c2fdf282dd11a70477b93cd4c9ee97a8660f3d3a5bd/original.png"
       }
     ]
   }

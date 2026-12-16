@@ -3,7 +3,7 @@
   "createdAt": "2026-03-11T21:19:10.097Z",
   "lastModified": "2026-07-16T18:37:06.897Z",
   "name": "Witch's Broom",
-  "artUrl": "https://cdn.midjourney.com/7d82e2c5-0a9d-48c1-8955-545563fe1e98/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7d82e2c5-0a9d-48c1-8955-545563fe1e98/0/42c50ec4723c0a2a5b7223676368fd52ce3be6f17d41d85e7631a8c22cb2a147/original.png",
   "description": "<p>You have learned the art of crafting a Witch’s broom. You may spend 1 hour crafting and enchanting a broom from raw materials. At the end of the hour, the broom becomes magical and attuned to you.</p><p>While you are astride the broom, you may fly. Additionally:</p><ul><li><p>You may spend 1 MP to double your speed for one turn as a free action.</p></li><li><p>If the broom is within medium range, you may spend 1 MP and a half action to call it to you.</p></li><li><p>You may spend 1 MP to allow the broom to bear a second rider for 1 hour.</p></li></ul><p>You may have only one Witch’s broom attuned to you at a time. If you craft and attune to another broom, your previous broom loses its magic and becomes mundane.</p><p><strong>Describe your broom.</strong></p>",
   "improvements": [
     {
@@ -19,12 +19,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/7d82e2c5-0a9d-48c1-8955-545563fe1e98/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7d82e2c5-0a9d-48c1-8955-545563fe1e98/0/42c50ec4723c0a2a5b7223676368fd52ce3be6f17d41d85e7631a8c22cb2a147/original.png"
       }
     ]
   }

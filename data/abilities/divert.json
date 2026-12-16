@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T12:27:27.920Z",
   "lastModified": "2026-08-04T12:33:26.472Z",
   "name": "Divert",
-  "artUrl": "https://cdn.midjourney.com/40c9c544-00a7-4517-89c3-6a163f43be3b/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/40c9c544-00a7-4517-89c3-6a163f43be3b/2/4a8f488682cadc0aa0f3ef51efbb364037d1250c2fc2714162daabbe31f96878/original.png",
   "description": "<p><em>Trigger: A creature within medium range would make a melee attack.</em></p><p>The creature must spend a half action to continue with the attack.</p><p>Check a Condition. If the Condition you checked was Insecure, the creature must also spend a reaction to continue with the attack.</p><p><strong>Describe how you interfere.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/40c9c544-00a7-4517-89c3-6a163f43be3b/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/40c9c544-00a7-4517-89c3-6a163f43be3b/2/4a8f488682cadc0aa0f3ef51efbb364037d1250c2fc2714162daabbe31f96878/original.png"
       }
     ]
   }

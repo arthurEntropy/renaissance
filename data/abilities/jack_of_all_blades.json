@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-03-17T13:17:55.084Z",
   "name": "Jack Of All Blades",
-  "artUrl": "https://cdn.midjourney.com/ff461dde-aa41-493f-b9d1-0566139666bf/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ff461dde-aa41-493f-b9d1-0566139666bf/0/39a39e3e94029a38c093424d15ab2d9123e99f365f92b21e811cf33e2a361273/original.png",
   "description": "<p>For each engagement die provided by equipment you’re wearing or wielding, add one additional die of the same type to your pool of engagement dice.</p><p>Additionally, once per round, you may switch one wielded weapon or shield for another as a free action instead of a half action.</p><p><strong>Describe your expertise.</strong></p>",
   "improvements": [
     {
@@ -20,12 +20,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/ff461dde-aa41-493f-b9d1-0566139666bf/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ff461dde-aa41-493f-b9d1-0566139666bf/0/39a39e3e94029a38c093424d15ab2d9123e99f365f92b21e811cf33e2a361273/original.png"
       }
     ]
   }

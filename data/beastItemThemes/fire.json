@@ -5,19 +5,19 @@
   "description": "",
   "featuredArtUrls": [],
   "backgroundImage": "",
-  "cardBackgroundImage": "https://cdn.midjourney.com/d305e4df-1e21-4fd1-a693-bc7debdf0561/0_0.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/d305e4df-1e21-4fd1-a693-bc7debdf0561/0/106e1e0bedadd96be575eff9325073f3cfa47d6b67d29c763c556aa4d37813f4/original.png",
   "expansion": "",
   "isDeleted": false,
   "index": 0,
   "createdAt": "2026-07-21T00:00:00.000Z",
   "lastModified": "2026-07-22T01:50:24.271Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/d305e4df-1e21-4fd1-a693-bc7debdf0561/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d305e4df-1e21-4fd1-a693-bc7debdf0561/0/106e1e0bedadd96be575eff9325073f3cfa47d6b67d29c763c556aa4d37813f4/original.png"
       }
     ]
   }

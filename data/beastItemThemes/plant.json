@@ -7,24 +7,24 @@
   "name": "Plant",
   "description": "",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/a8a36740-b7d3-4aef-bea3-a95039bec06f/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/a8a36740-b7d3-4aef-bea3-a95039bec06f/2/aa4c0ad919650096bb2c17d4cdd3da0b9961204a27ee237d088f583adc199ba2/original.png"
   ],
   "backgroundImage": "",
-  "cardBackgroundImage": "https://cdn.midjourney.com/40b62040-9c6c-46a3-a4d4-0a609c493150/0_0.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/40b62040-9c6c-46a3-a4d4-0a609c493150/0/8a10823a452f9d0558a5a3202bea1fe24d16ca7ab638c71b255da82390f5eac9/original.png",
   "expansion": "",
   "index": 7,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a8a36740-b7d3-4aef-bea3-a95039bec06f/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a8a36740-b7d3-4aef-bea3-a95039bec06f/2/aa4c0ad919650096bb2c17d4cdd3da0b9961204a27ee237d088f583adc199ba2/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/40b62040-9c6c-46a3-a4d4-0a609c493150/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/40b62040-9c6c-46a3-a4d4-0a609c493150/0/8a10823a452f9d0558a5a3202bea1fe24d16ca7ab638c71b255da82390f5eac9/original.png"
       }
     ]
   }

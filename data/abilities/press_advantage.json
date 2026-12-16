@@ -4,7 +4,7 @@
   "createdAt": "2026-01-30T13:41:36.413Z",
   "lastModified": "2026-12-11T16:18:14.366Z",
   "name": "Press Advantage",
-  "artUrl": "https://cdn.midjourney.com/6b84044e-4d98-4a5c-a9bb-a667f5e514b5/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6b84044e-4d98-4a5c-a9bb-a667f5e514b5/0/04047b8e2489e2a662404edb08d3b05b5aa450add7dc757a42270dba4df266fd/original.png",
   "description": "<p><em>Trigger: You win an engagement.</em></p><p>Your opponent takes –2 Defense.</p><p><strong>Describe how you bear down on your opponent.</strong></p>",
   "successes": "",
   "source": "4eccfe5d-de19-4bc5-8c9c-374d793d67f0",
@@ -15,12 +15,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6b84044e-4d98-4a5c-a9bb-a667f5e514b5/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6b84044e-4d98-4a5c-a9bb-a667f5e514b5/0/04047b8e2489e2a662404edb08d3b05b5aa450add7dc757a42270dba4df266fd/original.png"
       }
     ]
   }

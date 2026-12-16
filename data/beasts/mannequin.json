@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Mannequin",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/97f115e8-8866-4720-a82a-93f3827ea746/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/97f115e8-8866-4720-a82a-93f3827ea746/3/a7ff6e62f29f686ac58e0b0ec5a419fbf48063ab225204bd83003fc31536fcff/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-11-17T22:02:16.779Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/97f115e8-8866-4720-a82a-93f3827ea746/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/97f115e8-8866-4720-a82a-93f3827ea746/3/a7ff6e62f29f686ac58e0b0ec5a419fbf48063ab225204bd83003fc31536fcff/original.png"
       }
     ]
   }

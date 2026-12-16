@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Warden",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/9169a1bb-8789-481f-a787-882836296551/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/9169a1bb-8789-481f-a787-882836296551/2/2a28b40c65476cad68dd02f91df5b9f942e6976d6a7be4aeff679c20970b08ff/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T14:55:55.462Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/9169a1bb-8789-481f-a787-882836296551/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9169a1bb-8789-481f-a787-882836296551/2/2a28b40c65476cad68dd02f91df5b9f942e6976d6a7be4aeff679c20970b08ff/original.png"
       }
     ]
   }

@@ -3,7 +3,7 @@
   "createdAt": "2026-03-05T15:23:18.629Z",
   "lastModified": "2026-07-16T13:48:39.349Z",
   "name": "Speak With Animals",
-  "artUrl": "https://cdn.midjourney.com/2c64d437-46b8-4ae9-b6b7-2aa865a5fdf1/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2c64d437-46b8-4ae9-b6b7-2aa865a5fdf1/0/0bc4a39a48fea4824db6e28b0db1b5ff48b9a358d3824702a7d26c1ef2ac5307/original.png",
   "description": "<p>For the next 10 minutes, you can communicate with and understand animals, using sounds and movements they naturally use to communicate.</p><p>Their knowledge and ability to understand complex ideas may be limited by their intelligence, but in general they can share information about things they have perceived within the last day or patterns they have observed over their lifetime.</p><p><strong>Describe how you communicate.</strong></p>",
   "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
   "isMagical": true,
@@ -15,12 +15,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/2c64d437-46b8-4ae9-b6b7-2aa865a5fdf1/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2c64d437-46b8-4ae9-b6b7-2aa865a5fdf1/0/0bc4a39a48fea4824db6e28b0db1b5ff48b9a358d3824702a7d26c1ef2ac5307/original.png"
       }
     ]
   }

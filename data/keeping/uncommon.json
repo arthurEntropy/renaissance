@@ -3,19 +3,19 @@
   "name": "Uncommon",
   "description": "",
   "cost": 5,
-  "imageUrl": "https://cdn.midjourney.com/04f3aa5c-783d-4223-b9cf-38c7414a19e9/0_0.png",
+  "imageUrl": "https://images.renaissancegame.com/midjourney/v1/04f3aa5c-783d-4223-b9cf-38c7414a19e9/0/3ff35bf35511721b21b703d32b5a335ef6186dada452e8cd40551d05ac71cc80/original.png",
   "gratuiti": "",
   "isEquipmentOnly": true,
   "isDeleted": false,
   "lastModified": "2026-05-19T15:35:10.894Z",
   "index": 5,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/04f3aa5c-783d-4223-b9cf-38c7414a19e9/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/04f3aa5c-783d-4223-b9cf-38c7414a19e9/0/3ff35bf35511721b21b703d32b5a335ef6186dada452e8cd40551d05ac71cc80/original.png"
       }
     ]
   }

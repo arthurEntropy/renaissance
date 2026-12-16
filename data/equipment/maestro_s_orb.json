@@ -4,7 +4,7 @@
   "createdAt": "2026-03-03T01:27:57.664Z",
   "lastModified": "2026-03-05T17:19:39.754Z",
   "name": "Maestro's Orb",
-  "artUrl": "https://cdn.midjourney.com/6d8d2120-0271-4040-861b-bf0386e7152f/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6d8d2120-0271-4040-861b-bf0386e7152f/1/738f9ee5fb8423d447ef1722a41274a7e0ab77534d30de28c4901508cbd31082/original.png",
   "description": "<p>Difficulty: 20</p>",
   "successes": null,
   "improvements": [],
@@ -33,12 +33,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6d8d2120-0271-4040-861b-bf0386e7152f/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6d8d2120-0271-4040-861b-bf0386e7152f/1/738f9ee5fb8423d447ef1722a41274a7e0ab77534d30de28c4901508cbd31082/original.png"
       }
     ]
   }

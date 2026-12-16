@@ -1,7 +1,7 @@
 {
   "name": "Salt Marsh",
   "description": "A coastal wetland regularly inundated by tidal saltwater, dominated by salt-tolerant grasses and sedges at the land-sea boundary.",
-  "artUrl": "https://cdn.midjourney.com/29cb32de-159e-4b26-9e9e-7703cb263df5/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/29cb32de-159e-4b26-9e9e-7703cb263df5/3/208789110db2dd9dc4498fc3c550241ab03bc018e22830216118929cdbfdcc44/original.png",
   "tags": [
     "wetland",
     "water",
@@ -12,12 +12,12 @@
   "createdAt": "2026-03-04T13:54:37.411Z",
   "lastModified": "2026-03-04T15:07:46.147Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/29cb32de-159e-4b26-9e9e-7703cb263df5/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/29cb32de-159e-4b26-9e9e-7703cb263df5/3/208789110db2dd9dc4498fc3c550241ab03bc018e22830216118929cdbfdcc44/original.png"
       }
     ]
   }

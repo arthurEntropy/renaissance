@@ -3,7 +3,7 @@
   "createdAt": "2026-04-10T15:34:46.905Z",
   "lastModified": "2026-12-11T17:27:28.831Z",
   "name": "Rune Knight",
-  "artUrl": "https://cdn.midjourney.com/da802e63-5afa-4d5e-aa54-5c805a069cd1/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/da802e63-5afa-4d5e-aa54-5c805a069cd1/0/5a9a072de55f79f7ab13113e0131768cb54219b85abf504999edd2269b4b2522/original.png",
   "description": "<p><em>Arcane Focus: The equipment you choose to inscribe with runes. Inscribing them causes you to be attuned to them, and all the runed equipment you're wearing or wielding is collectively considered one arcane focus.</em></p><p>You belong to an order whose training combines the martial and arcane arts. You are trained in martial melee weapons, martial polearms, and martial armor and shields, and you are initiated in the practice of imbuing your equipment with the supernatural power of runes.</p><p>For each Arcanist school, choose abilities from that school with a combined XP cost of up to 15 — you gain them for free. You may purchase additional abilities at normal XP cost, to a maximum of 3 abilities per school.</p><p>Once per rest, you may draw runes on any number of weapons, shields, or pieces of armor you have. This ritual takes 1 minute per item; each rune stores a charge of one of your spells, and you pay the MP cost for all spells at the ritual's end. Runed items are considered magical, and their charges last indefinitely.</p><p>You may cast stored charges from worn and wielded items, paying each spell's action cost. Once cast, the charge is spent and the rune vanishes; if the item was not already magical, it becomes mundane again.</p><p>Each item holds only one rune at a time — drawing a new rune replaces the old, losing its charge. Only you can cast the stored spells.</p><p><strong>Describe your runic tradition.</strong></p>",
   "improvements": [
     {
@@ -18,12 +18,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/da802e63-5afa-4d5e-aa54-5c805a069cd1/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/da802e63-5afa-4d5e-aa54-5c805a069cd1/0/5a9a072de55f79f7ab13113e0131768cb54219b85abf504999edd2269b4b2522/original.png"
       }
     ]
   }

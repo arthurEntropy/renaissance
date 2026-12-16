@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Pyregeist",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/7ca522b3-a985-40b7-a2fe-17ae2f05350d/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/7ca522b3-a985-40b7-a2fe-17ae2f05350d/3/419f942030d7202602f161a0452f5a3f1135ccfec06c9541836b07999e675918/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-11-16T21:24:29.867Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/7ca522b3-a985-40b7-a2fe-17ae2f05350d/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7ca522b3-a985-40b7-a2fe-17ae2f05350d/3/419f942030d7202602f161a0452f5a3f1135ccfec06c9541836b07999e675918/original.png"
       }
     ]
   }

@@ -4,7 +4,7 @@
   "createdAt": "2026-01-02T22:32:59.702Z",
   "lastModified": "2026-08-03T17:26:35.969Z",
   "name": "Fury",
-  "artUrl": "https://cdn.midjourney.com/fd11d9e9-ac82-48e8-b01b-220f68d02407/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/fd11d9e9-ac82-48e8-b01b-220f68d02407/0/7795481d16a1c89211b791c69805a285482fe924021207468908bfac2fd400ba/original.png",
   "description": "<p>Once per round: Choose a creature within short range. For the next round, that creature gains +1 action, it cannot use reactions, and attack rolls against the creature are favored.</p><p>Check a Condition. If the Condition you checked was Angry, for the next round, the creature also takes +1d to its next skill check.</p><p><strong>Describe the fury.</strong></p>",
   "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
   "isMagical": true,
@@ -15,12 +15,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/fd11d9e9-ac82-48e8-b01b-220f68d02407/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fd11d9e9-ac82-48e8-b01b-220f68d02407/0/7795481d16a1c89211b791c69805a285482fe924021207468908bfac2fd400ba/original.png"
       }
     ]
   }

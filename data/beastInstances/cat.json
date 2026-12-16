@@ -6,7 +6,7 @@
   "characterType": "beastInstance",
   "name": "Cat",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/3/31b492e096b95112bd7d5c849d88170ece41dca880d134938fd79cfd15bcb6b1/original.png"
   ],
   "speed": {
     "current": 30,
@@ -292,12 +292,12 @@
   "templateId": "e5b32942-2470-4758-aa4b-612b2cafd1a5",
   "updatedAt": "2026-07-24T00:52:42.571Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e12fdd37-68ee-4d06-9bd7-dec01ae9a5b6/3/31b492e096b95112bd7d5c849d88170ece41dca880d134938fd79cfd15bcb6b1/original.png"
       }
     ]
   }

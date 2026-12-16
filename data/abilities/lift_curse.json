@@ -3,7 +3,7 @@
   "createdAt": "2026-03-11T14:07:54.135Z",
   "lastModified": "2026-10-12T02:44:35.107Z",
   "name": "Lift Curse",
-  "artUrl": "https://cdn.midjourney.com/a11c6c54-467e-44eb-8059-93772348a24b/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a11c6c54-467e-44eb-8059-93772348a24b/3/64fea21b7555fadace3df1b02c18afa2479fb8834ca6e40462fe91b95cd7fae8/original.png",
   "description": "<p>You immediately end one curse spell currently affecting a creature or object you touch. If the target is affected by more than one curse, the GM chooses one at random.</p><p><strong>Describe how your remove the curse.</strong></p>",
   "improvements": [
     {
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a11c6c54-467e-44eb-8059-93772348a24b/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a11c6c54-467e-44eb-8059-93772348a24b/3/64fea21b7555fadace3df1b02c18afa2479fb8834ca6e40462fe91b95cd7fae8/original.png"
       }
     ]
   }

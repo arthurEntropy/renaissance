@@ -7,8 +7,8 @@
   "featuredArtUrls": [
     "https://cdn.midjourney.com/548d3344-a534-4bbf-96e2-09847110ee9e/0_0.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/984846b1-cf63-47c0-80c7-29ecdb84da87/0_3.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/cc9f465d-8684-468a-8a2f-2f1cc0d76cd4/0_2.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/984846b1-cf63-47c0-80c7-29ecdb84da87/3/a378911ca1812bd0c0c30eacd2795d0a6a27a545f7912c922e7973c7295d7b6c/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/cc9f465d-8684-468a-8a2f-2f1cc0d76cd4/2/e802959287a35da085c98649becc4102730a3e3944b967cc14d7e0c988b3eae9/original.png",
   "expansion": "",
   "novizio": {
     "description": "<p>You have extensive experience in combat with heavy armor and implements of war. You've learned how to land killing blows, and how to stomach the results.</p>",
@@ -65,13 +65,13 @@
       },
       {
         "originalUrl": "https://cdn.midjourney.com/984846b1-cf63-47c0-80c7-29ecdb84da87/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/984846b1-cf63-47c0-80c7-29ecdb84da87/3/a378911ca1812bd0c0c30eacd2795d0a6a27a545f7912c922e7973c7295d7b6c/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/cc9f465d-8684-468a-8a2f-2f1cc0d76cd4/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cc9f465d-8684-468a-8a2f-2f1cc0d76cd4/2/e802959287a35da085c98649becc4102730a3e3944b967cc14d7e0c988b3eae9/original.png"
       }
     ]
   }

@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T16:36:37.465Z",
   "lastModified": "2026-12-10T21:55:41.849Z",
   "name": "Sublime Furnace",
-  "artUrl": "https://cdn.midjourney.com/5e0710b0-52f0-4848-8fd4-0ebc8a47ab13/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5e0710b0-52f0-4848-8fd4-0ebc8a47ab13/1/a11bfd620e5656f389d60d4bb909c40b0ce03209be1738b7963b1eab00845e0f/original.png",
   "description": "<p><strong>Cook 4</strong>: metal, stone</p><p><strong>Scrap 4</strong>: metal</p><p><em>Task time: 1 action</em></p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/5e0710b0-52f0-4848-8fd4-0ebc8a47ab13/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5e0710b0-52f0-4848-8fd4-0ebc8a47ab13/1/a11bfd620e5656f389d60d4bb909c40b0ce03209be1738b7963b1eab00845e0f/original.png"
       }
     ]
   }

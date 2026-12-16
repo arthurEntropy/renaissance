@@ -5,10 +5,10 @@
   "description": "<p>Halflings are compact and nimble, with quick reflexes and an uncanny knack for passing through danger unscathed. They possess remarkable hand-eye coordination when throwing, and their small frames belie a stubborn resilience that allows them to keep going when others might falter.</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/033e30ef-e853-44db-971b-ba105fd8a590/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/033e30ef-e853-44db-971b-ba105fd8a590/3/d684d2ca16480b02dbfc6f45767d66dce059745ceacadbdb55f698a409e5ca7b/original.png"
   ],
   "backgroundImage": "",
-  "cardBackgroundImage": "https://cdn.midjourney.com/12e9b421-4ba7-445a-babd-354b5e673fd3/0_2.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/12e9b421-4ba7-445a-babd-354b5e673fd3/2/5dcff5e31f16f15a2604ba1d31346be856f3f601afc7b6755efc893ac79aff17/original.png",
   "expansion": "",
   "lastModified": "2026-08-11T19:24:48.579Z",
   "physiology": {
@@ -20,17 +20,17 @@
     "speed": 25
   },
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/033e30ef-e853-44db-971b-ba105fd8a590/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/033e30ef-e853-44db-971b-ba105fd8a590/3/d684d2ca16480b02dbfc6f45767d66dce059745ceacadbdb55f698a409e5ca7b/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/12e9b421-4ba7-445a-babd-354b5e673fd3/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/12e9b421-4ba7-445a-babd-354b5e673fd3/2/5dcff5e31f16f15a2604ba1d31346be856f3f601afc7b6755efc893ac79aff17/original.png"
       }
     ]
   }

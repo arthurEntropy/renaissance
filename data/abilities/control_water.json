@@ -3,7 +3,7 @@
   "createdAt": "2026-04-23T19:59:35.193Z",
   "lastModified": "2026-08-04T13:11:53.731Z",
   "name": "Control Water",
-  "artUrl": "https://cdn.midjourney.com/b975c2cd-659e-4a89-9415-f7d96c666f13/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b975c2cd-659e-4a89-9415-f7d96c666f13/0/5b6bf2637518e5bd151cc7880b18655f96ca48de658869326348bd10bc32e7c5/original.png",
   "description": "<p><em>Concentration, up to 10 minutes.</em></p><p>You take control of all freestanding water within medium range. Uncheck any number of Conditions and roll Spirit to set the Difficulty.</p><p>Choose one of the following effects when you cast this spell. Once per turn, you may spend an action to choose a new effect, ending the previous effect:</p><ul><li><p><strong>Flood.</strong> The level of all water within medium range rises 5 ft for each Condition you unchecked (10 ft for Insecure).</p></li><li><p><strong>Part Water. </strong>You create a trench out to medium range through a body of water, up to 5 ft wide for each Condition you unchecked (10 ft for Insecure).</p></li><li><p><strong>Redirect Flow. </strong>You change the direction of flowing water within medium range. The water will flow uphill and over obstacles, if necessary.</p></li></ul><p>The GM may choose to limit or enhance the effects as appropriate for the quantity of water and the terrain it moves across.</p><p><strong>Describe your control over water.</strong></p>",
   "successes": "<p>✨: Increase the potency of each chosen effect as if you had unchecked an additional Condition.</p><p>🌞: +Range, and may choose and sustain one additional effect at a time.</p>",
   "improvements": [],
@@ -15,12 +15,12 @@
   "canBeActive": true,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/b975c2cd-659e-4a89-9415-f7d96c666f13/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b975c2cd-659e-4a89-9415-f7d96c666f13/0/5b6bf2637518e5bd151cc7880b18655f96ca48de658869326348bd10bc32e7c5/original.png"
       }
     ]
   }

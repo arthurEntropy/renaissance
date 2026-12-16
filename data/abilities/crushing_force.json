@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-03-17T00:43:07.406Z",
   "name": "Crushing Force",
-  "artUrl": "https://cdn.midjourney.com/52ec4413-1bd6-41fc-98ec-2adb9d77f2dc/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/52ec4413-1bd6-41fc-98ec-2adb9d77f2dc/0/9e7cb6126fe46b568c694892b6603376223b86f87e0b4aece4dea9300d1a4e03/original.png",
   "description": "<p><em>Trigger: You roll the maximum on one or more damage dice for a melee attack.</em></p><p>The target of the attack rolls Injury for each maximum damage die result.</p><p><strong>Describe the power of your impact.</strong></p>",
   "improvements": [],
   "source": "1e4131c7-8a6f-422c-998a-5147600c946e",
@@ -13,12 +13,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/52ec4413-1bd6-41fc-98ec-2adb9d77f2dc/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/52ec4413-1bd6-41fc-98ec-2adb9d77f2dc/0/9e7cb6126fe46b568c694892b6603376223b86f87e0b4aece4dea9300d1a4e03/original.png"
       }
     ]
   }

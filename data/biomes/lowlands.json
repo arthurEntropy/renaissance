@@ -1,7 +1,7 @@
 {
   "name": "Lowlands",
   "description": "Low-lying flat terrain bordering rivers or coasts, prone to seasonal flooding and the gradual formation of wetlands.",
-  "artUrl": "https://cdn.midjourney.com/a7b2ab61-2ee6-4763-9aec-a51397cee700/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a7b2ab61-2ee6-4763-9aec-a51397cee700/3/32928c447132ed16e8d28e52c1b2220fa37ee42856cbb6a0d9eb785b476bd51e/original.png",
   "tags": [
     "plains",
     "wetland",
@@ -13,12 +13,12 @@
   "createdAt": "2026-03-04T13:54:37.411Z",
   "lastModified": "2026-03-04T14:46:36.322Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a7b2ab61-2ee6-4763-9aec-a51397cee700/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a7b2ab61-2ee6-4763-9aec-a51397cee700/3/32928c447132ed16e8d28e52c1b2220fa37ee42856cbb6a0d9eb785b476bd51e/original.png"
       }
     ]
   }

@@ -4,7 +4,7 @@
   "createdAt": "2025-12-30T03:09:09.178Z",
   "lastModified": "2026-12-11T17:51:41.102Z",
   "name": "Mlatu's Counterspell",
-  "artUrl": "https://cdn.midjourney.com/edb41c6a-1155-438d-bede-1a38b267f0b1/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/edb41c6a-1155-438d-bede-1a38b267f0b1/0/1b3f2798305a06a78a3654dbea514979a1344a74822a0c1da658395e186e4fb3/original.png",
   "description": "<p><em>Trigger: A creature within medium range casts a spell.</em></p><p>You attempt to counter the spell. If the spell includes a skill check as part of its initial effect, roll Lore vs that skill. Otherwise, roll Lore vs Awareness.</p><p>Either way, on a win, the casting fails and any resources required for the spell are consumed. On a loss, the spell is cast as normal.</p><p><strong>Describe how you counter the spell.</strong></p>",
   "successes": "<p>✨: On a loss, you may to attempt the contest a second time (but not a third time), ill-favored.</p><p>🌞: On a win, you may allow the spell to be cast, but with the caster as the target of the spell.</p><p>💀: If you're not already the target of the spell, you become the target. Check a Condition.</p>",
   "improvements": [],
@@ -17,12 +17,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/edb41c6a-1155-438d-bede-1a38b267f0b1/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/edb41c6a-1155-438d-bede-1a38b267f0b1/0/1b3f2798305a06a78a3654dbea514979a1344a74822a0c1da658395e186e4fb3/original.png"
       }
     ]
   }

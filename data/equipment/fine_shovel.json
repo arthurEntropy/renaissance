@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T15:34:44.836Z",
   "lastModified": "2026-12-10T21:34:01.880Z",
   "name": "Fine Shovel",
-  "artUrl": "https://cdn.midjourney.com/62803a91-81dc-4baf-a6ef-0ecb0947f16e/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/62803a91-81dc-4baf-a6ef-0ecb0947f16e/3/cb960c3154b125bf9bb36f4ef31e0d4247dee2b8e332233c3c53567132fdfd9b/original.png",
   "description": "<p>When you Gather with this tool, roll 1d8.</p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/62803a91-81dc-4baf-a6ef-0ecb0947f16e/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/62803a91-81dc-4baf-a6ef-0ecb0947f16e/3/cb960c3154b125bf9bb36f4ef31e0d4247dee2b8e332233c3c53567132fdfd9b/original.png"
       }
     ]
   }

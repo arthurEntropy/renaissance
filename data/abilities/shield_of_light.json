@@ -4,7 +4,7 @@
   "createdAt": "2026-01-27T21:27:47.446Z",
   "lastModified": "2026-08-03T22:12:08.682Z",
   "name": "Shield of Light",
-  "artUrl": "https://cdn.midjourney.com/6da726b0-67aa-4d7a-bc28-053d905d2ed2/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6da726b0-67aa-4d7a-bc28-053d905d2ed2/1/2063b98b04818fcdb8f709ec29598dce3fc1e2863896a052f18bc15ce82ccf6f/original.png",
   "description": "<p><em>Concentration, up to one minute.</em></p><p>Choose a creature within short range. That creature gains +3 Defense while the spell lasts.</p><p>Check a Condition.</p><p><strong>Describe the shield.</strong></p>",
   "source": "49f10189-9634-4083-933b-fa74c2583b87",
   "isMagical": true,
@@ -16,12 +16,12 @@
   "hasDifficulty": false,
   "school": null,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6da726b0-67aa-4d7a-bc28-053d905d2ed2/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6da726b0-67aa-4d7a-bc28-053d905d2ed2/1/2063b98b04818fcdb8f709ec29598dce3fc1e2863896a052f18bc15ce82ccf6f/original.png"
       }
     ]
   }

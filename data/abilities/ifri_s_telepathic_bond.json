@@ -4,7 +4,7 @@
   "createdAt": "2026-08-05T00:12:07.080Z",
   "lastModified": "2026-12-11T18:06:28.729Z",
   "name": "Ifri's Telepathic Bond",
-  "artUrl": "https://cdn.midjourney.com/7a67f8d2-e838-4f46-9e52-6df1dfe8dc5b/0_2.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7a67f8d2-e838-4f46-9e52-6df1dfe8dc5b/2/200e9070341e7a7a47ecf7b826da853ac5343693e6715f528acde874cd34f9b7/original.png",
   "description": "<p>You form a telepathic link between you and up to eight willing creatures within short range. For the next hour, you can all communicate telepathically, regardless of distance, and can understand one another even if you don't share a language.</p><p><strong>Describe the telepathy.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": true,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/7a67f8d2-e838-4f46-9e52-6df1dfe8dc5b/0_2.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7a67f8d2-e838-4f46-9e52-6df1dfe8dc5b/2/200e9070341e7a7a47ecf7b826da853ac5343693e6715f528acde874cd34f9b7/original.png"
       }
     ]
   }

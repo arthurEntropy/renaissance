@@ -3,7 +3,7 @@
   "createdAt": "2026-04-14T12:42:59.487Z",
   "lastModified": "2026-12-11T18:10:25.988Z",
   "name": "Worlaru's Stinging Arrow",
-  "artUrl": "https://cdn.midjourney.com/5be5cd08-afd7-48ed-953b-91666f9a6aff/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5be5cd08-afd7-48ed-953b-91666f9a6aff/0/30a79be30ff3aef2bba8f06e3974a01306b0463008c405074d43068d87c382f6/original.png",
   "description": "<p>Roll Lore vs Defense against a creature within long range. On a hit, it takes 4d4 damage immediately and 2d4 damage at the end of its next turn. On a miss, halve the immediate damage and it takes no further damage.</p><p><strong>Describe the arrow.</strong></p>",
   "successes": "<p>✨: +1d to the initial damage roll.</p><p>🌞: Hit or miss, the creature takes an additional 1d4 damage at the end of each of its turns for the next minute.</p><p>💀: The acid explodes in your face. You become the target of the spell and the spell automatically hits. Check a Condition.</p>",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
@@ -15,12 +15,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/5be5cd08-afd7-48ed-953b-91666f9a6aff/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5be5cd08-afd7-48ed-953b-91666f9a6aff/0/30a79be30ff3aef2bba8f06e3974a01306b0463008c405074d43068d87c382f6/original.png"
       }
     ]
   }

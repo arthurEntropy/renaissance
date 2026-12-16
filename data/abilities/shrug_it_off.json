@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-12-14T19:03:34.622Z",
   "name": "Shrug It Off",
-  "artUrl": "https://cdn.midjourney.com/a43523f1-1297-4200-9fa5-d51ea2ad69cf/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a43523f1-1297-4200-9fa5-d51ea2ad69cf/3/7d474e4b154d2ee220e83f5ba79ed17bc18a9746ac31d898fa90cce02c026e85/original.png",
   "description": "<p><em>Trigger: You would lose a contest.</em></p><p>You may re-roll before resolving the contest.</p><p>You may use this ability once per rest for each level of <em>Swagger</em> you have.</p><p><strong>Describe your swagger.</strong></p>",
   "source": "45ca935d-938b-4974-961c-4171cc388904",
   "actionCost": "c4df395c-8284-4c4f-bf01-e293ed51c58c",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a43523f1-1297-4200-9fa5-d51ea2ad69cf/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a43523f1-1297-4200-9fa5-d51ea2ad69cf/3/7d474e4b154d2ee220e83f5ba79ed17bc18a9746ac31d898fa90cce02c026e85/original.png"
       }
     ]
   }

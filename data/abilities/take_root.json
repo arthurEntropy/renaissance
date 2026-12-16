@@ -3,7 +3,7 @@
   "createdAt": "2026-03-06T19:41:59.870Z",
   "lastModified": "2026-12-11T14:40:27.573Z",
   "name": "Take Root",
-  "artUrl": "https://cdn.midjourney.com/6e428b8e-f6e4-4d2b-a64f-53503824b413/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6e428b8e-f6e4-4d2b-a64f-53503824b413/2/2b6690d8da637df2b790beb99068f8369b2626fd9267d4bf4be9c4376b18b8e7/original.png",
   "description": "<p><em>Concentration, up to 1 hour.</em></p><p>Your Ward Plant spreads along your limbs, extending roots from your hands and feet that cling to surfaces, objects, and creatures. You may spend a half action to attach or release these roots to or from an adjacent object or creature. To attach to an unwilling creature, roll Spirit vs Dexterity. On a win, the roots take hold.</p><p>While attached, you remain firmly adhered. You may spend an action to constrict a creature or object you're attached to, dealing 1d8 damage. If a creature attempts to detach the roots, roll Spirit vs Strength. On a win, you remain attached. On a loss, you are detached.</p><p><strong>Describe the root growth.</strong></p>",
   "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
   "school": "f8572abf-975d-4007-b007-4cbe9bfdec01",
@@ -24,12 +24,12 @@
   "hasDifficulty": false,
   "successes": "<p>✨: +1d damage.</p><p>🌞: +2d damage.</p>",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6e428b8e-f6e4-4d2b-a64f-53503824b413/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6e428b8e-f6e4-4d2b-a64f-53503824b413/2/2b6690d8da637df2b790beb99068f8369b2626fd9267d4bf4be9c4376b18b8e7/original.png"
       }
     ]
   }

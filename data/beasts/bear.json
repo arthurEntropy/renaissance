@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Bear",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/87114579-7306-4017-a2fd-b61f0938c0ad/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/87114579-7306-4017-a2fd-b61f0938c0ad/1/851f158b5f693a80a08ffa89386ee12a7f3427f341dd5057fccaedaf80b013f9/original.png"
   ],
   "speed": {
     "current": 30,
@@ -305,12 +305,12 @@
   "challenge": 10,
   "updatedAt": "2026-12-11T15:20:50.447Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/87114579-7306-4017-a2fd-b61f0938c0ad/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/87114579-7306-4017-a2fd-b61f0938c0ad/1/851f158b5f693a80a08ffa89386ee12a7f3427f341dd5057fccaedaf80b013f9/original.png"
       }
     ]
   }

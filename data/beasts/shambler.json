@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Shambler",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/cc16deb0-feec-4a5f-bf52-d89656e87808/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/cc16deb0-feec-4a5f-bf52-d89656e87808/1/7b5722c6f099e3ff514da893263d31b6728e2a44fe56114b5afeda2f04620817/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T15:00:40.332Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/cc16deb0-feec-4a5f-bf52-d89656e87808/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cc16deb0-feec-4a5f-bf52-d89656e87808/1/7b5722c6f099e3ff514da893263d31b6728e2a44fe56114b5afeda2f04620817/original.png"
       }
     ]
   }

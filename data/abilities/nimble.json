@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-12-15T19:15:51.375Z",
   "name": "Nimble",
-  "artUrl": "https://cdn.midjourney.com/50c1cfc5-07c3-4455-84fd-d6d7dc6149cb/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/50c1cfc5-07c3-4455-84fd-d6d7dc6149cb/2/40bf622cc6f974fcac8f6937121e8c2f739079812e9ef52d01bddb406510b07f/original.png",
   "description": "<p>Your base Speed is permanently doubled, but you start each of your turns with no actions. You may convert movement into actions at a rate of one half action per 10 ft, spending as much movement as you like in this way each turn.</p><p>Additionally:</p><ul><li><p>Your jump distance and height are doubled.</p></li><li><p>You can run up vertical surfaces up to ¼ your Speed as if it were flat ground.</p></li><li><p>You take no damage from falling up to ¼ your Speed if all your limbs are unrestrained.</p></li><li><p>Getting up from prone only costs you movement equal to ¼ your Speed.</p></li></ul><p>All the effects of this ability are suspended while you are wearing any armor.</p><p><strong>Describe your agility.</strong></p>",
   "improvements": [
     {
@@ -32,12 +32,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/50c1cfc5-07c3-4455-84fd-d6d7dc6149cb/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/50c1cfc5-07c3-4455-84fd-d6d7dc6149cb/2/40bf622cc6f974fcac8f6937121e8c2f739079812e9ef52d01bddb406510b07f/original.png"
       }
     ]
   }

@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-21T17:43:51.891Z",
   "name": "Shieldwork",
-  "artUrl": "https://cdn.midjourney.com/a34032cc-b61c-4901-bd9e-61c791d7c5af/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a34032cc-b61c-4901-bd9e-61c791d7c5af/3/5765619967f473497a0cbffabe3a7e665db9f00087e5957d95a61bf5b762b9bf/original.png",
   "description": "<p>While you are wielding a shield, you gain +2 Defense, and the Knockback engagement success effect is available to you.</p><p><strong>Describe how you wield your shield.</strong></p>",
   "source": "d4dce5e2-e767-464d-91f0-c40b47f788b3",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a34032cc-b61c-4901-bd9e-61c791d7c5af/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a34032cc-b61c-4901-bd9e-61c791d7c5af/3/5765619967f473497a0cbffabe3a7e665db9f00087e5957d95a61bf5b762b9bf/original.png"
       }
     ]
   }

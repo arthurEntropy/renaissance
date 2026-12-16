@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-12-14T18:24:41.808Z",
   "name": "Arquebusier",
-  "artUrl": "https://cdn.midjourney.com/b91d942e-9baa-4035-b3e2-26a9d45fdb00/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b91d942e-9baa-4035-b3e2-26a9d45fdb00/3/fb6d859c4b2eb5998b03ca79a1537ef946ddbf8032827c61b06b64ba81b15958/original.png",
   "description": "<p>You gain martial training in heavy firearms.</p><p><strong>Describe how you wield your firearms.</strong></p>",
   "improvements": [
     {
@@ -20,12 +20,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/b91d942e-9baa-4035-b3e2-26a9d45fdb00/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b91d942e-9baa-4035-b3e2-26a9d45fdb00/3/fb6d859c4b2eb5998b03ca79a1537ef946ddbf8032827c61b06b64ba81b15958/original.png"
       }
     ]
   }

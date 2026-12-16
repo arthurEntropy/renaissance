@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T12:19:27.033Z",
   "lastModified": "2026-08-04T12:33:10.461Z",
   "name": "Siphon",
-  "artUrl": "https://cdn.midjourney.com/d1076121-2e2f-42eb-93b3-6c41dc6c72cd/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d1076121-2e2f-42eb-93b3-6c41dc6c72cd/0/8e35954e88b06a911ae46da74c89955b535d350d31be094a48d58eecee9cc0c5/original.png",
   "description": "<p><em>Trigger: A creature within medium range casts a spell.</em></p><p>Counter the spell unless the creature spends 2 MP. Check a Condition. If the Condition you checked was Insecure, the creature must spend an additional 2 MP.</p><p><strong>Describe how you weaken their magic.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/d1076121-2e2f-42eb-93b3-6c41dc6c72cd/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d1076121-2e2f-42eb-93b3-6c41dc6c72cd/0/8e35954e88b06a911ae46da74c89955b535d350d31be094a48d58eecee9cc0c5/original.png"
       }
     ]
   }

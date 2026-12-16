@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Lithoid",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/a7ea1bac-39f0-47a8-a9b6-a3d35456f6c1/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/a7ea1bac-39f0-47a8-a9b6-a3d35456f6c1/0/aa14daf18618d2fad88913294100d5ee818eb966308eab5123b5796e163c7db4/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T15:05:36.033Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a7ea1bac-39f0-47a8-a9b6-a3d35456f6c1/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a7ea1bac-39f0-47a8-a9b6-a3d35456f6c1/0/aa14daf18618d2fad88913294100d5ee818eb966308eab5123b5796e163c7db4/original.png"
       }
     ]
   }

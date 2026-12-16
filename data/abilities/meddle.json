@@ -4,7 +4,7 @@
   "createdAt": "2026-01-02T22:18:37.668Z",
   "lastModified": "2026-08-04T12:18:36.623Z",
   "name": "Meddle",
-  "artUrl": "https://cdn.midjourney.com/72983ff7-c572-446a-bcae-28cb7a4c0e08/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/72983ff7-c572-446a-bcae-28cb7a4c0e08/1/ff979ae9cc92af9a0581007e2d0201688fc26ceaee65423002f21bbff4bfddf5/original.png",
   "description": "<p><em>Trigger: a creature within medium range would make a skill check or damage roll.</em></p><p>If the trigger is a skill check, it becomes favored or ill-favored (your choice).</p><p>If the trigger is a damage roll, upgrade or downgrade each die in the roll by one die type. The creature still adds any modifiers to the total.</p><p>Either way, check a Condition. In the Condition was Insecure, the creature takes -1d to the roll.</p><p><strong>Describe how you intervene.</strong></p>",
   "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
   "isMagical": true,
@@ -15,12 +15,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/72983ff7-c572-446a-bcae-28cb7a4c0e08/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/72983ff7-c572-446a-bcae-28cb7a4c0e08/1/ff979ae9cc92af9a0581007e2d0201688fc26ceaee65423002f21bbff4bfddf5/original.png"
       }
     ]
   }

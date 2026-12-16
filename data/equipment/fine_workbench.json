@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T16:36:37.465Z",
   "lastModified": "2026-12-10T22:05:17.123Z",
   "name": "Fine Workbench",
-  "artUrl": "https://cdn.midjourney.com/089efbbf-6688-4231-bee1-6bbc3ca351a5/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/089efbbf-6688-4231-bee1-6bbc3ca351a5/3/b730503b84ab7d0ce7797d1285ffeb5b287e2881b68f90d92083ed4720a906e6/original.png",
   "description": "<p><strong>Craft 4</strong>: Tinker's Tools, Workbenches. Light and common melee, polearm and ranged weapons. Light and common armor/shields.</p><p><strong>Repair 3</strong></p><p><em>Task time: 1 minute</em></p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/089efbbf-6688-4231-bee1-6bbc3ca351a5/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/089efbbf-6688-4231-bee1-6bbc3ca351a5/3/b730503b84ab7d0ce7797d1285ffeb5b287e2881b68f90d92083ed4720a906e6/original.png"
       }
     ]
   }

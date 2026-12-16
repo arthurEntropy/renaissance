@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Gargoyle",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/14581942-d4da-4794-872a-d0c07de9472c/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/14581942-d4da-4794-872a-d0c07de9472c/2/b1871169c0cd21852a92076f14ebe9226c7daca21921b2c3cb54ed3726e51066/original.png"
   ],
   "speed": {
     "current": 0,
@@ -275,12 +275,12 @@
   ],
   "updatedAt": "2026-11-17T21:58:54.418Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/14581942-d4da-4794-872a-d0c07de9472c/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/14581942-d4da-4794-872a-d0c07de9472c/2/b1871169c0cd21852a92076f14ebe9226c7daca21921b2c3cb54ed3726e51066/original.png"
       }
     ]
   }

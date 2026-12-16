@@ -1,7 +1,7 @@
 {
   "name": "Taiga",
   "description": "The vast boreal forest belt stretching across subarctic latitudes, dominated by cold-hardy conifers and laced with lakes and rivers.",
-  "artUrl": "https://cdn.midjourney.com/5f7e948c-f312-403d-90e3-a7ac2c0eaaa2/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5f7e948c-f312-403d-90e3-a7ac2c0eaaa2/3/4794ab9df7a29d155a86427fa07d30f35bc70009e2b898da0cd038e0b2550d4e/original.png",
   "tags": [
     "forest",
     "water",
@@ -12,12 +12,12 @@
   "createdAt": "2026-03-04T13:54:37.411Z",
   "lastModified": "2026-03-04T15:19:08.463Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/5f7e948c-f312-403d-90e3-a7ac2c0eaaa2/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5f7e948c-f312-403d-90e3-a7ac2c0eaaa2/3/4794ab9df7a29d155a86427fa07d30f35bc70009e2b898da0cd038e0b2550d4e/original.png"
       }
     ]
   }

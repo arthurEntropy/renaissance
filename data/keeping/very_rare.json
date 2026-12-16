@@ -3,19 +3,19 @@
   "name": "Very Rare",
   "description": "",
   "cost": 25,
-  "imageUrl": "https://cdn.midjourney.com/8d4dfe13-3c36-4819-add8-c90e4bffa055/0_3.png",
+  "imageUrl": "https://images.renaissancegame.com/midjourney/v1/8d4dfe13-3c36-4819-add8-c90e4bffa055/3/78dc945654db0616db2781bcadee02c043ae7f4326356c4a90ab4f291e9bb4f6/original.png",
   "gratuiti": "",
   "isEquipmentOnly": true,
   "isDeleted": false,
   "lastModified": "2026-05-19T15:34:59.891Z",
   "index": 7,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/8d4dfe13-3c36-4819-add8-c90e4bffa055/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8d4dfe13-3c36-4819-add8-c90e4bffa055/3/78dc945654db0616db2781bcadee02c043ae7f4326356c4a90ab4f291e9bb4f6/original.png"
       }
     ]
   }

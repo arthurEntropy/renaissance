@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-13T20:02:46.944Z",
   "name": "Easy To Mend",
-  "artUrl": "https://cdn.midjourney.com/0b24fecf-ec2e-4b51-9545-78d14caf9735/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0b24fecf-ec2e-4b51-9545-78d14caf9735/2/a830271e9b3d7858677af30cf09d57fa233b2b032fe8737ae1580b4d71576089/original.png",
   "description": "<p><em>Being made of rope, your injuries are easier than most to repair. The quality of the repair depends on the quality of the rope you carry.</em></p><p>On each short rest, reduce your Injury score by the cost, in Treasure, of the Quest's Keeping. Double this effect on a long rest.</p><p><strong>Describe how you repair your wounds.</strong></p>",
   "source": "15bb5476-5cca-48ee-a6a0-95b0ea6cc803",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/0b24fecf-ec2e-4b51-9545-78d14caf9735/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0b24fecf-ec2e-4b51-9545-78d14caf9735/2/a830271e9b3d7858677af30cf09d57fa233b2b032fe8737ae1580b4d71576089/original.png"
       }
     ]
   }

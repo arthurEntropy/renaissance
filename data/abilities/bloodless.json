@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-12-14T18:24:46.028Z",
   "name": "Bloodless",
-  "artUrl": "https://cdn.midjourney.com/d0685b2e-1024-4ed7-9d93-877bc589103c/0_0_384_N.webp",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d0685b2e-1024-4ed7-9d93-877bc589103c/0/3dd0480c4c0173c75c32ab360b3288f8da6dbece0ab4f1cd1eae4586bb9e10e7/original.png",
   "description": "<p><em>Trigger: You take damage.</em></p><p>Halve the damage dealt to you.</p><p>You may use this ability once per rest for each level of <em>Swagger</em> you have.</p><p><strong>Describe your swagger.</strong></p>",
   "improvements": [],
   "source": "45ca935d-938b-4974-961c-4171cc388904",
@@ -13,12 +13,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/d0685b2e-1024-4ed7-9d93-877bc589103c/0_0_384_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d0685b2e-1024-4ed7-9d93-877bc589103c/0/3dd0480c4c0173c75c32ab360b3288f8da6dbece0ab4f1cd1eae4586bb9e10e7/original.png"
       }
     ]
   }

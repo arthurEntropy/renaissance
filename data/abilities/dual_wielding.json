@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-12-11T16:40:02.655Z",
   "name": "Dual Wielding",
-  "artUrl": "https://cdn.midjourney.com/0cb0d2db-0e05-44b2-ae69-ec45913d8bc9/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0cb0d2db-0e05-44b2-ae69-ec45913d8bc9/0/14212f55f6e4328b99785a38e94dc28214c6737bec1cfbf1cd8ca1ff46ef96b4/original.png",
   "description": "<p>You gain +2 Defense while wielding a separate melee weapon in each hand.</p><p>When you make an attack with one of these weapons and miss, you may immediately make a follow-up attack as a free action with the other weapon if it is of light grade, using the engagement result from the first attack.</p><p><strong>Describe your technique.</strong></p>",
   "improvements": [
     {
@@ -26,12 +26,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/0cb0d2db-0e05-44b2-ae69-ec45913d8bc9/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0cb0d2db-0e05-44b2-ae69-ec45913d8bc9/0/14212f55f6e4328b99785a38e94dc28214c6737bec1cfbf1cd8ca1ff46ef96b4/original.png"
       }
     ]
   }

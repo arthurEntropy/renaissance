@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Bogle Chieftan",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/5d5cfcaf-eb99-44b5-a5c8-cde4cca54439/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/5d5cfcaf-eb99-44b5-a5c8-cde4cca54439/2/da30332e91bfa495cc344edd0fdfce4b792b38cceb31c6c60ecbd32fc664b312/original.png"
   ],
   "speed": {
     "current": 30,
@@ -372,12 +372,12 @@
   "updatedAt": "2026-11-30T13:01:51.735Z",
   "challenge": 27,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/5d5cfcaf-eb99-44b5-a5c8-cde4cca54439/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5d5cfcaf-eb99-44b5-a5c8-cde4cca54439/2/da30332e91bfa495cc344edd0fdfce4b792b38cceb31c6c60ecbd32fc664b312/original.png"
       }
     ]
   }

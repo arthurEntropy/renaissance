@@ -3,7 +3,7 @@
   "createdAt": "2026-04-14T15:19:41.535Z",
   "lastModified": "2026-12-11T18:17:23.075Z",
   "name": "Menriali's Silence",
-  "artUrl": "https://cdn.midjourney.com/ae6be55b-a3cb-41c7-8997-f1b5dd665d8c/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ae6be55b-a3cb-41c7-8997-f1b5dd665d8c/2/5872ccd9b298a6f269cd561f6d6e916d87ef0024c238f0f5595ba51927ae58e8/original.png",
   "description": "<p><em>Concentration, up to 10 minutes.</em></p><p>Choose a point within long range. An invisible sphere with a radius of short range appears, centered on that point. No sound can be created within or pass through the sphere, and spells with effects that rely on vibration have no effect within the sphere.</p><p><strong>Describe how silence falls.</strong></p>",
   "successes": "<p>✨: You may extend the radius by 5 ft.</p><p>🌞: You may sustain the spell for up to 1 hour.</p><p>💀: The effect of the spell inverts. All sound emitted within the sphere is doubled in volume and any spell effects that rely on vibration are doubled as they pass within the sphere. Check a Condition.</p>",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
@@ -15,12 +15,12 @@
   "canBeActive": true,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/ae6be55b-a3cb-41c7-8997-f1b5dd665d8c/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ae6be55b-a3cb-41c7-8997-f1b5dd665d8c/2/5872ccd9b298a6f269cd561f6d6e916d87ef0024c238f0f5595ba51927ae58e8/original.png"
       }
     ]
   }

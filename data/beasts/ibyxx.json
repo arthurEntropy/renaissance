@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Ibyxx",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/475e8c96-9284-4abd-8063-5cc03233da63/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/475e8c96-9284-4abd-8063-5cc03233da63/1/044d25677a4958d6c314d3ac3d8f849f25b0c173613ffa37911981a04d906e0a/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T15:06:49.026Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/475e8c96-9284-4abd-8063-5cc03233da63/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/475e8c96-9284-4abd-8063-5cc03233da63/1/044d25677a4958d6c314d3ac3d8f849f25b0c173613ffa37911981a04d906e0a/original.png"
       }
     ]
   }

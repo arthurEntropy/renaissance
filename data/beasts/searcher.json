@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Searcher",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/8b1035c3-bc7c-47cd-9c88-67758f8daed9/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/8b1035c3-bc7c-47cd-9c88-67758f8daed9/1/b2511721826010fe92433005d0f9216bedf980933d824029516faa0ea0e3f054/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T15:00:49.204Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/8b1035c3-bc7c-47cd-9c88-67758f8daed9/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8b1035c3-bc7c-47cd-9c88-67758f8daed9/1/b2511721826010fe92433005d0f9216bedf980933d824029516faa0ea0e3f054/original.png"
       }
     ]
   }

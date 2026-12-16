@@ -4,7 +4,7 @@
   "createdAt": "2026-12-04T17:05:43.300Z",
   "lastModified": "2026-12-10T21:37:57.650Z",
   "name": "Crude Cauldron",
-  "artUrl": "https://cdn.midjourney.com/25538cef-0659-4ade-ad72-9c70adace951/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/25538cef-0659-4ade-ad72-9c70adace951/2/415e9f8f2339e709e3d79216fa241c5051a444169b72f0d6fc4c0d43a2d99fcd/original.png",
   "description": "<p><strong>Cook 1</strong>: plant, animal</p><p><em>Task time: 1 hour</em></p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/25538cef-0659-4ade-ad72-9c70adace951/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/25538cef-0659-4ade-ad72-9c70adace951/2/415e9f8f2339e709e3d79216fa241c5051a444169b72f0d6fc4c0d43a2d99fcd/original.png"
       }
     ]
   }

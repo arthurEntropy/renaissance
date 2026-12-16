@@ -3,19 +3,19 @@
   "createdAt": "2026-02-26T19:21:01.992Z",
   "lastModified": "2026-07-16T14:47:20.752Z",
   "name": "Sun Sickness",
-  "artUrl": "https://cdn.midjourney.com/c91cb890-424e-4e49-a6c7-d451761d1288/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c91cb890-424e-4e49-a6c7-d451761d1288/0/044c585f8d3a076480115d59c37312d3c7ea45029d45c9cd3a1a055f1458f6b8/original.png",
   "description": "<p><em>Your ancestors' weakness to sunlight still persists in you.</em></p><p>When you are in direct sunlight, your Strength rolls are ill-favored.</p><p><strong>Describe how sunlight affects you.</strong></p>",
   "source": "eed942f5-8cc4-446a-8806-b83186098274",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/c91cb890-424e-4e49-a6c7-d451761d1288/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c91cb890-424e-4e49-a6c7-d451761d1288/0/044c585f8d3a076480115d59c37312d3c7ea45029d45c9cd3a1a055f1458f6b8/original.png"
       }
     ]
   }

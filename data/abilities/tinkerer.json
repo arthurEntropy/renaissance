@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T16:30:04.183Z",
   "lastModified": "2026-12-08T14:50:22.373Z",
   "name": "Tinkerer",
-  "artUrl": "https://cdn.midjourney.com/daf6d722-6c9b-4c20-a51e-e7d13681da3a/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/daf6d722-6c9b-4c20-a51e-e7d13681da3a/3/62761f5ddb65fc4dd77bc3ab36833e02df33c9c4f20900ff1e74c02f815e72ec/original.png",
   "description": "<p>You are trained in performing the following tasks on Workbenches:</p><ul><li><p><strong>Craft.</strong> You expend Materials to create a new equipment item of one of the indicated types, using a Form. The number indicated is the highest-possible Keeping tier the Workbench can produce.</p></li><li><p><strong>Cook. </strong>You convert Materials to the next-highest keeping tier at a ratio of 2:1. The workbench indicates the types and highest Keeping of Materials it can intake and process.</p></li><li><p><strong>Enchant.</strong> You apply a magical enchantment to an item of any type. Roll on the Enchantment table using the indicated die to determine the enchantment applied.</p></li><li><p><strong>Repair. </strong>You expend Materials to repair an item you created. Subtract the item's current Difficulty from its Keeping: the result is the number of units of Materials you must expend to repair it, using only Materials called for by its Form.</p></li><li><p><strong>Scrap.</strong> You destroy an existing item but salvage Materials from it. The Workbench indicates which the types of Materials it can salvage and the highest-possible Keeping tier it can salvage for each type.</p></li></ul><p>Each Workbench also indicates the amount of time each task takes.</p><p></p><p><strong>Describe how you work.</strong></p>",
   "successes": "<p>✨: Lower the Workbench's Difficulty by 1.</p><p>🌞: Reset the Workbench's Difficulty to 0.</p>",
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/daf6d722-6c9b-4c20-a51e-e7d13681da3a/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/daf6d722-6c9b-4c20-a51e-e7d13681da3a/3/62761f5ddb65fc4dd77bc3ab36833e02df33c9c4f20900ff1e74c02f815e72ec/original.png"
       }
     ]
   }

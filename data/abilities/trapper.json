@@ -4,7 +4,7 @@
   "createdAt": "2026-02-03T17:41:38.381Z",
   "lastModified": "2026-08-17T15:08:15.275Z",
   "name": "Trapper",
-  "artUrl": "https://cdn.midjourney.com/cbd5ecf2-01db-4418-9d64-505c58264a0d/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/cbd5ecf2-01db-4418-9d64-505c58264a0d/2/41fbb8834fb422463cb75c6ec38f133f6b6caaa747f955d2fc1c8a06da139d26/original.png",
   "description": "<p>You are skilled in crafting, setting and concealing a variety of traps. You have 3 traps, which you can set using the <em>Set Trap</em> ability. Each trap can inflict the following effects on a trapped creature:</p><ul><li><p><strong>Maul: </strong>The trap deals 3d4 damage to the trapped creature.</p></li><li><p><strong>Pierce: </strong>The creature rolls Injury.</p></li><li><p><strong>Clamp: </strong>The trapped creature's Speed is halved. It may spend an action on its turn to roll Strength against the trap's Difficulty, ending the effect on a pass.</p></li><li><p><strong>Trip: </strong>The trapped creature is knocked prone.</p></li><li><p><strong>Foil: </strong>The trapped creature checks a Condition.</p></li></ul><p><strong>Describe how you make and use your traps.</strong></p>",
   "successes": "",
   "improvements": [
@@ -35,12 +35,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/cbd5ecf2-01db-4418-9d64-505c58264a0d/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cbd5ecf2-01db-4418-9d64-505c58264a0d/2/41fbb8834fb422463cb75c6ec38f133f6b6caaa747f955d2fc1c8a06da139d26/original.png"
       }
     ]
   }

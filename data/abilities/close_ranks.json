@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-21T17:54:10.517Z",
   "name": "Close Ranks",
-  "artUrl": "https://cdn.midjourney.com/f3626633-06df-4300-b720-341aae5dce08/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f3626633-06df-4300-b720-341aae5dce08/2/210da7c8428cc7c467035e517518602d52f735d4f0d35419eaa780af4ec2e232/original.png",
   "description": "<p>While you and at least one ally are adjacent to one another, you and all adjacent allies gain +5 Defense.</p><p>Once per round, you may spend a half action or 1 MP to give an adjacent ally +1d on their next attack roll.</p><p><strong>Describe how you form up.</strong></p>",
   "improvements": [
     {
@@ -26,12 +26,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f3626633-06df-4300-b720-341aae5dce08/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f3626633-06df-4300-b720-341aae5dce08/2/210da7c8428cc7c467035e517518602d52f735d4f0d35419eaa780af4ec2e232/original.png"
       }
     ]
   }

@@ -7,24 +7,24 @@
   "name": "Creepy",
   "description": "",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/a8a36740-b7d3-4aef-bea3-a95039bec06f/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/a8a36740-b7d3-4aef-bea3-a95039bec06f/2/aa4c0ad919650096bb2c17d4cdd3da0b9961204a27ee237d088f583adc199ba2/original.png"
   ],
   "backgroundImage": "",
-  "cardBackgroundImage": "https://cdn.midjourney.com/91e1553c-c280-424a-9d4c-c218365056f3/0_3.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/91e1553c-c280-424a-9d4c-c218365056f3/3/e711aff7772b9c58b7f695ddbe52599e880ca0e32da9e20dba2462face9008ea/original.png",
   "expansion": "",
   "index": 9,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a8a36740-b7d3-4aef-bea3-a95039bec06f/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a8a36740-b7d3-4aef-bea3-a95039bec06f/2/aa4c0ad919650096bb2c17d4cdd3da0b9961204a27ee237d088f583adc199ba2/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/91e1553c-c280-424a-9d4c-c218365056f3/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/91e1553c-c280-424a-9d4c-c218365056f3/3/e711aff7772b9c58b7f695ddbe52599e880ca0e32da9e20dba2462face9008ea/original.png"
       }
     ]
   }

@@ -4,7 +4,7 @@
   "createdAt": "2026-01-22T15:55:24.304Z",
   "lastModified": "2026-08-03T19:28:12.159Z",
   "name": "Haste",
-  "artUrl": "https://cdn.midjourney.com/96c00886-633b-4063-addc-2247aa5f61f0/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/96c00886-633b-4063-addc-2247aa5f61f0/3/9fa4a3cfcca4146a1b002cbdb14acabd1de5300aa9b428b4ea1659a5a2a1a72d/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Choose a creature within short range. That creature's Speed temporarily increases by 20 ft and their Dexterity rolls are favored.</p><p>Check a Condition. If the Condition you checked was Angry, the creature's Speed increases by another 10 ft.</p><p><strong>Describe how they speed up.</strong></p>",
   "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
   "isMagical": true,
@@ -15,12 +15,12 @@
   "canBeActive": true,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/96c00886-633b-4063-addc-2247aa5f61f0/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/96c00886-633b-4063-addc-2247aa5f61f0/3/9fa4a3cfcca4146a1b002cbdb14acabd1de5300aa9b428b4ea1659a5a2a1a72d/original.png"
       }
     ]
   }

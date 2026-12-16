@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-16T19:31:06.432Z",
   "name": "Free Throw",
-  "artUrl": "https://cdn.midjourney.com/65ca68eb-56a8-4ff7-a7ec-a28989deab28/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/65ca68eb-56a8-4ff7-a7ec-a28989deab28/2/7c04435ea2bb11cafb0737515f3d63340f8c8fc876fe8486d5e314bd339bb83b/original.png",
   "description": "<p><em>Trigger: A creature within your orb's range deals damage to you with an attack.</em></p><p>Make an attack against that creature with your orb.</p><p><strong>Describe how you retaliate.</strong></p>",
   "source": "a07490af-2d77-4968-9adc-0a2a7c84ef70",
   "actionCost": "c4df395c-8284-4c4f-bf01-e293ed51c58c",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/65ca68eb-56a8-4ff7-a7ec-a28989deab28/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/65ca68eb-56a8-4ff7-a7ec-a28989deab28/2/7c04435ea2bb11cafb0737515f3d63340f8c8fc876fe8486d5e314bd339bb83b/original.png"
       }
     ]
   }

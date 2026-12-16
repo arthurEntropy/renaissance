@@ -4,7 +4,7 @@
   "createdAt": "2026-01-01T14:22:07.185Z",
   "lastModified": "2026-12-11T18:36:09.639Z",
   "name": "Nurn's Passage",
-  "artUrl": "https://cdn.midjourney.com/c3118299-946c-482d-a457-149a8958b1b7/0_0.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c3118299-946c-482d-a457-149a8958b1b7/0/0715914a3850b7b2f5f910ddaa72875fa8c7122f51842fad9a5a38eb24e597ae/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>You create a temporary passage through a flat surface within short range. Roll Lore. The result is the maximum number of feet that the passage may be in any dimension. If the object is made of metal, halve the roll result. The object remains structurally stable while the passage is in place.</p><p>Any objects or creatures that are within the passage when the spell ends are pushed violently out of the nearest end of the passage, taking 1d6 damage for every 5 ft pushed.</p><p><strong>Describe the passage you create.</strong></p>",
   "successes": "<p>✨: Double the result of the Lore roll.</p><p>🌞: You may choose to have the passage remain in place indefinitely, without concentration, until dispelled.</p><p>💀: The passage is unstable. Check a Condition. Every time a creature enters the passage, roll 1d8. On a 1, the spell ends.</p>",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
@@ -16,12 +16,12 @@
   "canBeActive": true,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/c3118299-946c-482d-a457-149a8958b1b7/0_0.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c3118299-946c-482d-a457-149a8958b1b7/0/0715914a3850b7b2f5f910ddaa72875fa8c7122f51842fad9a5a38eb24e597ae/original.png"
       }
     ]
   }

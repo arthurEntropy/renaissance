@@ -3,7 +3,7 @@
   "createdAt": "2026-04-23T11:57:51.023Z",
   "lastModified": "2026-08-04T01:19:05.505Z",
   "name": "Stoneshape",
-  "artUrl": "https://cdn.midjourney.com/6f085459-cb2d-4861-b2b0-b6f9aad193a4/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6f085459-cb2d-4861-b2b0-b6f9aad193a4/2/4b48089fd236ab6e89d1f6365342f2fd21f709cc5156ed830b124573981fe7b9/original.png",
   "description": "<p>You touch a stone object or section of a stone object no more than 5 feet in any dimension. Choose one:</p><ul><li><p>You form the stone into any shape you choose. The form may be functional - like a simple door or a bridge - but fine mechanical or artistic detail isn’t possible. The change is permanent.</p></li><li><p>You cause the stone to crumble into small chunks.</p></li></ul><p>Check a Condition. If the Condition you checked was Guilty, double the size of object or section you can target.</p><p><strong>Describe how you shape the stone.</strong></p>",
   "improvements": [
     {
@@ -28,12 +28,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6f085459-cb2d-4861-b2b0-b6f9aad193a4/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6f085459-cb2d-4861-b2b0-b6f9aad193a4/2/4b48089fd236ab6e89d1f6365342f2fd21f709cc5156ed830b124573981fe7b9/original.png"
       }
     ]
   }

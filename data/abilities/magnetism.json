@@ -3,7 +3,7 @@
   "createdAt": "2026-03-10T13:24:29.722Z",
   "lastModified": "2026-07-15T02:19:20.501Z",
   "name": "Magnetism",
-  "artUrl": "https://cdn.midjourney.com/9bb17a22-9138-4997-9ee4-51508225755b/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/9bb17a22-9138-4997-9ee4-51508225755b/3/a0b99722d1493581a132affe31992399178bd675c332d6fec4d49ca704261714/original.png",
   "description": "<p><em>Casting time: 1 hour.</em></p><p>You enchant a creature, object, or an area no larger than 200 ft in any dimension. Choose Attraction or Repulsion, choose a type of creature, and roll Spirit to set the spell's Difficulty.</p><p>For the next 10 days, creatures of the chosen type that come within long range of the target must roll Spirit against the Difficulty. On a pass, the creature is unaffected. On a failure, the effect depends on the choice you made:</p><ul><li><p><strong>Attraction</strong>: The creature cannot willingly move away from the target and will move toward it if possible.</p></li><li><p><strong>Repulsion</strong>: The creature cannot willingly approach the target and will move away from it if possible.</p></li></ul><p>The effect lasts while the creature remains within long range of the target.</p><p>Instead of choosing a creature type, you may choose a particular person or group of people.</p><p><strong>Describe the effects of the spell.</strong></p>",
   "successes": "<p>✨: The spell's effects extend out to far range.</p><p>🌞: The spell's effects last indefinitely, until you spend an action to end it.</p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
@@ -14,12 +14,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/9bb17a22-9138-4997-9ee4-51508225755b/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9bb17a22-9138-4997-9ee4-51508225755b/3/a0b99722d1493581a132affe31992399178bd675c332d6fec4d49ca704261714/original.png"
       }
     ]
   }

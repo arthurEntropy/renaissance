@@ -3,7 +3,7 @@
   "createdAt": "2026-03-11T14:47:00.764Z",
   "lastModified": "2026-07-21T18:50:41.541Z",
   "name": "Inflict Wounds",
-  "artUrl": "https://cdn.midjourney.com/6ff8c862-d67a-40e9-8eee-25c986cd68f5/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6ff8c862-d67a-40e9-8eee-25c986cd68f5/3/6f7ed5768ed6c07f21f4089701b208d6dc887743ebed635a7f61fcb7bafea509/original.png",
   "description": "<p>Roll Spirit vs Defense against an adjacent creature. On a pass, you touch the creature and it takes 2d10+HEART damage.</p><p><strong>Describe the wounds you inflict.</strong></p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
   "isMagical": true,
@@ -13,12 +13,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6ff8c862-d67a-40e9-8eee-25c986cd68f5/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6ff8c862-d67a-40e9-8eee-25c986cd68f5/3/6f7ed5768ed6c07f21f4089701b208d6dc887743ebed635a7f61fcb7bafea509/original.png"
       }
     ]
   }

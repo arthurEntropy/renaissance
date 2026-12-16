@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-12-11T16:17:37.629Z",
   "name": "Good Form",
-  "artUrl": "https://cdn.midjourney.com/6e339ed7-3dca-44dc-89b2-bebeabfbfd6e/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6e339ed7-3dca-44dc-89b2-bebeabfbfd6e/0/54cde0a31d93e71675c3c239ac48269801c66ff968d6956b97db3407f0864130/original.png",
   "description": "<p>When you roll for engagement, you may always re-roll one of your engagement dice before any success effects or dice pairs are resolved.</p><p>Whenever you win an engagement, you gain 1 MP. Whenever you lose an engagement, you gain 1 XP.</p><p><strong>Describe your form.</strong></p>",
   "improvements": [
     {
@@ -20,12 +20,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6e339ed7-3dca-44dc-89b2-bebeabfbfd6e/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6e339ed7-3dca-44dc-89b2-bebeabfbfd6e/0/54cde0a31d93e71675c3c239ac48269801c66ff968d6956b97db3407f0864130/original.png"
       }
     ]
   }

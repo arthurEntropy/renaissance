@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T15:34:44.836Z",
   "lastModified": "2026-12-10T21:26:28.356Z",
   "name": "Crude Knife",
-  "artUrl": "https://cdn.midjourney.com/7d094eed-c6bf-46ae-a4a5-8844b141fb2c/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7d094eed-c6bf-46ae-a4a5-8844b141fb2c/2/d69dc09b9be57868b415e429de82da3f6030761b6fdc12ed29cf18d6b051ccca/original.png",
   "description": "<p>When you Gather with this tool, roll 1d4.</p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/7d094eed-c6bf-46ae-a4a5-8844b141fb2c/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7d094eed-c6bf-46ae-a4a5-8844b141fb2c/2/d69dc09b9be57868b415e429de82da3f6030761b6fdc12ed29cf18d6b051ccca/original.png"
       }
     ]
   }

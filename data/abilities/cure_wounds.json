@@ -3,7 +3,7 @@
   "createdAt": "2026-03-11T12:47:56.660Z",
   "lastModified": "2026-07-13T12:37:10.506Z",
   "name": "Cure Wounds",
-  "artUrl": "https://cdn.midjourney.com/033a216a-f256-42a8-876e-9880539ddf7b/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/033a216a-f256-42a8-876e-9880539ddf7b/3/5259b1842f59c228b858c6c8a0adabfb43ed98966147de53496c3dcd119907bf/original.png",
   "description": "<p>A creature you touch regains 1d8+HEART Endurance.</p><p><strong>Describe your cure.</strong></p>",
   "improvements": [
     {
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/033a216a-f256-42a8-876e-9880539ddf7b/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/033a216a-f256-42a8-876e-9880539ddf7b/3/5259b1842f59c228b858c6c8a0adabfb43ed98966147de53496c3dcd119907bf/original.png"
       }
     ]
   }

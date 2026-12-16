@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Ferrophage",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/a7609286-865f-4a0c-81c2-cd1c765cbb3b/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/a7609286-865f-4a0c-81c2-cd1c765cbb3b/2/427b3e55aa1003a353269726db30dd422818a948cd21e96cd97cca746c2cbbe1/original.png"
   ],
   "speed": {
     "current": 40,
@@ -309,12 +309,12 @@
   "challenge": 13,
   "updatedAt": "2026-12-11T15:07:56.449Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a7609286-865f-4a0c-81c2-cd1c765cbb3b/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a7609286-865f-4a0c-81c2-cd1c765cbb3b/2/427b3e55aa1003a353269726db30dd422818a948cd21e96cd97cca746c2cbbe1/original.png"
       }
     ]
   }

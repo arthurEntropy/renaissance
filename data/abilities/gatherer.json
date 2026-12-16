@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T15:36:59.126Z",
   "lastModified": "2026-12-08T14:56:53.676Z",
   "name": "Gatherer",
-  "artUrl": "https://cdn.midjourney.com/3b52da81-c511-4118-97bf-42b37383c90d/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3b52da81-c511-4118-97bf-42b37383c90d/2/0568fda2ec73ea20a59582828e81879abf8862a75beee4d4e13716696958ffd6/original.png",
   "description": "<p>Once per rest, you may spend time gathering Materials - a special item type - from the surrounding environment, using your Tinker's Tools:</p><ul><li><p>If you spend 10 minutes, choose 1 Tool.</p></li><li><p>If you spend 1 hour, choose 2 Tools.</p></li><li><p>If you spend 3 hours, choose 3 Tools.</p></li></ul><p>At the end of the time spent, use the die provided by each Tinker's Tool to roll on the Materials table for the current biome and gain the indicated items. If the indicated items are of a keeping higher than the tool, re-roll.</p><p><strong>Describe how you find and gather materials.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/3b52da81-c511-4118-97bf-42b37383c90d/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3b52da81-c511-4118-97bf-42b37383c90d/2/0568fda2ec73ea20a59582828e81879abf8862a75beee4d4e13716696958ffd6/original.png"
       }
     ]
   }

@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-09-25T15:05:23.144Z",
   "name": "Denizen of the Deep",
-  "artUrl": "https://cdn.midjourney.com/22ac6703-ef61-4d17-9ba8-2394c4bedf4d/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/22ac6703-ef61-4d17-9ba8-2394c4bedf4d/0/fbb063fb4046992492ea2c3e8eaaa4dbf47f2c9b1733e8d9fccaa90bb4ba5288/original.png",
   "description": "<p><em>Your body is adapted to life beneath the waves but is less graceful out of water.</em></p><p>You can breathe underwater and on land. While underwater, all your skills under BODY are favored and your Speed is doubled. While on land, all your skills under BODY are ill-favored and your Speed is reduced by 10 ft.</p><p>Additionally, your base Endurance is halved while on land. Applying fresh mammalian blood to your gills once per day removes this penalty.</p><p><strong>Describe how your movement changes while in and out of water.</strong></p>",
   "source": "e40c3cff-9f6b-4940-ae41-cef878821a75",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/22ac6703-ef61-4d17-9ba8-2394c4bedf4d/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/22ac6703-ef61-4d17-9ba8-2394c4bedf4d/0/fbb063fb4046992492ea2c3e8eaaa4dbf47f2c9b1733e8d9fccaa90bb4ba5288/original.png"
       }
     ]
   }

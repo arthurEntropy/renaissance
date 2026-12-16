@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Salamander",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/8fcde8e2-aa7e-4a9c-b998-d07a746c3a45/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/8fcde8e2-aa7e-4a9c-b998-d07a746c3a45/3/65261e355564b65364b43bc3aaa0e90d6a5156b113b7015cf8fa1a911a29acac/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T15:01:04.253Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/8fcde8e2-aa7e-4a9c-b998-d07a746c3a45/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8fcde8e2-aa7e-4a9c-b998-d07a746c3a45/3/65261e355564b65364b43bc3aaa0e90d6a5156b113b7015cf8fa1a911a29acac/original.png"
       }
     ]
   }

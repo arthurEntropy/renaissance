@@ -4,7 +4,7 @@
   "createdAt": "2025-12-31T04:25:14.257Z",
   "lastModified": "2026-12-11T18:15:20.238Z",
   "name": "Arp's Force Cube",
-  "artUrl": "https://cdn.midjourney.com/f51616b9-ca90-4b4f-b41f-94dbd17aedec/0_0.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f51616b9-ca90-4b4f-b41f-94dbd17aedec/0/ad6866eedfd95ca0b7d2c8efc4aecc21a1cfdc23af826fc6d9ccd5fc4defa1c9/original.png",
   "description": "<p><em>Concentration, up to 1 hour.</em></p><p>You conjure a cube of magical force in a space within long range. Roll Lore. The result becomes the Difficulty and also determines the maximum length of each side of the cube, in feet.</p><p>Any creature or object fully enclosed by the cube when it appears is trapped inside and cannot leave it by non-magical means.</p><p>Any creature partially within the cube when it forms must roll Dexterity against the Difficulty. On a pass, the creature is pushed to the nearest space outside the cube. On a failure, the creature is forced fully inside the cube.</p><p>The cube may be opaque or translucent (your choice). Sound and spells cannot pass through it.</p><p><strong>Describe how you conjure the cube.</strong></p>",
   "successes": "<p>✨: Dexterity rolls made to avoid being trapped when the cube appears are ill-favored.</p><p>✨: Increase the maximum length of each side of the cube by 5 ft.</p><p>🌞: The cube also blocks magical and phased-out movement.</p><p>💀: The spell misfires around you. Check a Condition and roll Dexterity against the Difficulty. On a pass, you evade the effect. On a failure, you are encased in a membrane of force, unable to move or take actions until the membrane is broken by at least 1 damage.</p>",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
@@ -16,12 +16,12 @@
   "canBeActive": true,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f51616b9-ca90-4b4f-b41f-94dbd17aedec/0_0.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f51616b9-ca90-4b4f-b41f-94dbd17aedec/0/ad6866eedfd95ca0b7d2c8efc4aecc21a1cfdc23af826fc6d9ccd5fc4defa1c9/original.png"
       }
     ]
   }

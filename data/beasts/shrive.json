@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Shrive",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/884fbd36-a438-4dcb-95bf-82c9a86e9bb5/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/884fbd36-a438-4dcb-95bf-82c9a86e9bb5/0/53f0a441037afaeb4d58816bc76e6fa979f8abd6c37346ca65ac6e8ee1166a01/original.png"
   ],
   "speed": {
     "current": 0,
@@ -275,12 +275,12 @@
   ],
   "updatedAt": "2026-12-11T15:00:34.034Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/884fbd36-a438-4dcb-95bf-82c9a86e9bb5/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/884fbd36-a438-4dcb-95bf-82c9a86e9bb5/0/53f0a441037afaeb4d58816bc76e6fa979f8abd6c37346ca65ac6e8ee1166a01/original.png"
       }
     ]
   }

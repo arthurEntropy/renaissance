@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-03-17T01:40:11.642Z",
   "name": "Juke",
-  "artUrl": "https://cdn.midjourney.com/3ba85cf2-5101-49b8-84c7-c7bcddf65aaf/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3ba85cf2-5101-49b8-84c7-c7bcddf65aaf/3/6fa47b3afba8aa17a73b319957ca70f1105c4fbe7dfc59bebb77d8e44049fc43/original.png",
   "description": "<p>Roll Dexterity vs Dexterity against an adjacent creature. On a win, that creature cannot make opportunity attacks against you this turn and you regain a half action.</p><p><strong>Describe your movement.</strong></p>",
   "successes": "<p>✨: On a win, the creature cannot make opportunity attacks against any creature for 1 round.</p><p>🌞: On a win, the creature falls prone.</p>",
   "source": "a07490af-2d77-4968-9adc-0a2a7c84ef70",
@@ -13,12 +13,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/3ba85cf2-5101-49b8-84c7-c7bcddf65aaf/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3ba85cf2-5101-49b8-84c7-c7bcddf65aaf/3/6fa47b3afba8aa17a73b319957ca70f1105c4fbe7dfc59bebb77d8e44049fc43/original.png"
       }
     ]
   }

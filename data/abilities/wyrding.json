@@ -4,7 +4,7 @@
   "createdAt": "2026-02-05T20:45:08.373Z",
   "lastModified": "2026-07-16T19:18:30.701Z",
   "name": "Wyrding",
-  "artUrl": "https://cdn.midjourney.com/815561e8-a658-46f3-a640-da197c5bd3a2/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/815561e8-a658-46f3-a640-da197c5bd3a2/0/1b78b06e396f1d44b244e23e02bb36b52c439a2e8d30b3735a2b18cbcc22fdc2/original.png",
   "description": "<p>In a fit of shakes and spasms, you take on a monstrous semi-humanoid shape unique to you and your magic. Describe your new form and choose one of the following benefits:</p><ul><li><p>You gain huge, molting feathers and the ability to fly.</p></li><li><p>You gain squamous skin, the ability to breathe underwater, and your speed is doubled when swimming.</p></li><li><p>You gain a shaggy fur hide and your Defense becomes 13 + HEART.</p></li></ul><p>Additionally, you gain 20 temporary Endurance, your Strength and Dexterity rolls are favored, and unarmed melee attacks you make deal 2d10 damage on a hit.</p><p>These effects last for 1 minute. You may end the Wyrding early by spending an action. If the spell doesn't end early, at the end of the minute, you become trapped in your Wyrding form and lose the ability to speak, read, write, understand language, or cast spells that require speech until this lingering effect is ended by magic.</p><p><strong>Describe your transformation.</strong></p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
   "school": "19af0449-55e0-49ee-93c1-58d4daaaf9a5",
@@ -16,12 +16,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/815561e8-a658-46f3-a640-da197c5bd3a2/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/815561e8-a658-46f3-a640-da197c5bd3a2/0/1b78b06e396f1d44b244e23e02bb36b52c439a2e8d30b3735a2b18cbcc22fdc2/original.png"
       }
     ]
   }

@@ -4,7 +4,7 @@
   "createdAt": "2026-12-04T17:05:43.300Z",
   "lastModified": "2026-12-10T21:38:34.193Z",
   "name": "Sublime Cauldron",
-  "artUrl": "https://cdn.midjourney.com/e722dba1-3db5-4358-b8bc-71a7bcf896d7/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e722dba1-3db5-4358-b8bc-71a7bcf896d7/1/7285e76ea402819362fcbbf1eb00a7143eb0d662ec2cdd8ce962c6e3922a445b/original.png",
   "description": "<p><strong>Cook 4</strong>: plant, animal</p><p><em>Task time: 1 minute</em></p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e722dba1-3db5-4358-b8bc-71a7bcf896d7/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e722dba1-3db5-4358-b8bc-71a7bcf896d7/1/7285e76ea402819362fcbbf1eb00a7143eb0d662ec2cdd8ce962c6e3922a445b/original.png"
       }
     ]
   }

@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-05-15T18:00:28.206Z",
   "name": "Of The Earth",
-  "artUrl": "https://cdn.midjourney.com/ab5f501d-8eb5-413c-899e-63e04139a6f8/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ab5f501d-8eb5-413c-899e-63e04139a6f8/2/d6ad34859cd3c1ffb2eff8e5e7112d638e1d46e78dc5dfca55540e0ac59719c5/original.png",
   "description": "<p><em>You have a strong connection with the earth. You can draw strength from it and tap into its memory.</em></p><p>Whenever you spend a short rest on the ground, you regain double the amount of Endurance you normally would.</p><p>Additionally, once per rest, you may spend one minute communing with the earth to get a vague sense of what has happened in the immediate area within the last day. This sense is limited to what the earth itself would have experienced: footfalls, impacts, digging, a muffled sense of sound, etc. Once per Quest, you may further exert this sense to get a deeper but similarly vague sense of major events in the immediate area in the past century.</p><p><strong>Describe your connection with the earth.</strong></p>",
   "source": "134acec3-0e13-42e1-9d75-7999340d458c",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/ab5f501d-8eb5-413c-899e-63e04139a6f8/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ab5f501d-8eb5-413c-899e-63e04139a6f8/2/d6ad34859cd3c1ffb2eff8e5e7112d638e1d46e78dc5dfca55540e0ac59719c5/original.png"
       }
     ]
   }

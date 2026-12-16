@@ -5,10 +5,10 @@
   "description": "<p>The Tritoni are descended from creatures that chose the water but never surrendered the lung. Bipedal and broadly humanoid, they are built for the ocean in ways that become apparent on land. Their gills require daily attention above the waterline, and their movements are slower on dry ground than in open water.</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/10cd953d-17f2-4495-bf14-f6c9fe24a8b0/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/10cd953d-17f2-4495-bf14-f6c9fe24a8b0/3/67f0784eaa8058b84465a92e65dcd474425780bcfbb1aec7d5f6158ba0237a10/original.png"
   ],
   "backgroundImage": "",
-  "cardBackgroundImage": "https://cdn.midjourney.com/de08ab47-3e7d-487f-b9cf-7a09d52e5e99/0_0.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/de08ab47-3e7d-487f-b9cf-7a09d52e5e99/0/a5d87245ba9ebeb9e560513056e89af18783d3c178f6dffdb0999dc98dc1f3ea/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "lastModified": "2026-08-28T18:36:09.969Z",
   "physiology": {
@@ -20,17 +20,17 @@
     "speed": 30
   },
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/10cd953d-17f2-4495-bf14-f6c9fe24a8b0/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/10cd953d-17f2-4495-bf14-f6c9fe24a8b0/3/67f0784eaa8058b84465a92e65dcd474425780bcfbb1aec7d5f6158ba0237a10/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/de08ab47-3e7d-487f-b9cf-7a09d52e5e99/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/de08ab47-3e7d-487f-b9cf-7a09d52e5e99/0/a5d87245ba9ebeb9e560513056e89af18783d3c178f6dffdb0999dc98dc1f3ea/original.png"
       }
     ]
   }

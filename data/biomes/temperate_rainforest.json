@@ -1,7 +1,7 @@
 {
   "name": "Temperate Rainforest",
   "description": "A lush, fog-drenched forest along cool temperate coasts that receives exceptionally high annual rainfall, mossy and densely layered.",
-  "artUrl": "https://cdn.midjourney.com/7ff82094-bad1-4375-a036-2b8b359f1599/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7ff82094-bad1-4375-a036-2b8b359f1599/2/a99bafdc575ecf307af5afa48fcd300ff79491b7949340b0c00ef258f1fd1838/original.png",
   "tags": [
     "forest",
     "water",
@@ -12,12 +12,12 @@
   "createdAt": "2026-03-04T13:54:37.411Z",
   "lastModified": "2026-03-04T15:23:35.179Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/7ff82094-bad1-4375-a036-2b8b359f1599/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7ff82094-bad1-4375-a036-2b8b359f1599/2/a99bafdc575ecf307af5afa48fcd300ff79491b7949340b0c00ef258f1fd1838/original.png"
       }
     ]
   }

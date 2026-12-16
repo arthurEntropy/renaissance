@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-08-17T14:07:38.381Z",
   "name": "Rope & Chain Weapon Training",
-  "artUrl": "https://cdn.midjourney.com/e7f1e258-f3b0-4468-9123-0d7b19eae1f8/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e7f1e258-f3b0-4468-9123-0d7b19eae1f8/1/b43243a46adb1ab8baea832074be013f1cc869640d02c39b92dd7c646463d493/original.png",
   "description": "<p>You are trained in the use of Rope &amp; Chain weapons, a special weapon type.</p><p>Whenever you make an attack with a Rope &amp; Chain weapon, you may spend any number of additional half actions before making the attack roll, spinning the weapon in preparation for a strike. On a hit, +1d damage for each half action you spent in this way.</p><p><strong>Describe your technique.</strong></p>",
   "improvements": [
     {
@@ -26,12 +26,12 @@
   "canBeActive": false,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e7f1e258-f3b0-4468-9123-0d7b19eae1f8/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e7f1e258-f3b0-4468-9123-0d7b19eae1f8/1/b43243a46adb1ab8baea832074be013f1cc869640d02c39b92dd7c646463d493/original.png"
       }
     ]
   }

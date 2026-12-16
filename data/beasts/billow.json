@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Billow",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/b3e11bb3-43f5-4c36-a2ec-2610a0fb18b9/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/b3e11bb3-43f5-4c36-a2ec-2610a0fb18b9/1/b1c66b7c1d91f79f7436d47946bac877af1dcc9bdfa3375dc04ebcf7671210e3/original.png"
   ],
   "speed": {
     "current": 30,
@@ -300,12 +300,12 @@
   "updatedAt": "2026-12-01T17:01:32.103Z",
   "challenge": 17,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/b3e11bb3-43f5-4c36-a2ec-2610a0fb18b9/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b3e11bb3-43f5-4c36-a2ec-2610a0fb18b9/1/b1c66b7c1d91f79f7436d47946bac877af1dcc9bdfa3375dc04ebcf7671210e3/original.png"
       }
     ]
   }

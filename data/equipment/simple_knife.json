@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T15:34:44.836Z",
   "lastModified": "2026-12-10T21:27:01.269Z",
   "name": "Simple Knife",
-  "artUrl": "https://cdn.midjourney.com/e821623c-2a4d-4466-b40b-d201c4f809a7/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e821623c-2a4d-4466-b40b-d201c4f809a7/2/9b066af2e083072b4f39ebae6f552150f1d3152077d007734f88cc48591cb8ef/original.png",
   "description": "<p>When you Gather with this tool, roll 1d6.</p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e821623c-2a4d-4466-b40b-d201c4f809a7/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e821623c-2a4d-4466-b40b-d201c4f809a7/2/9b066af2e083072b4f39ebae6f552150f1d3152077d007734f88cc48591cb8ef/original.png"
       }
     ]
   }

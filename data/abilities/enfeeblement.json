@@ -3,7 +3,7 @@
   "createdAt": "2026-03-11T15:10:41.661Z",
   "lastModified": "2026-07-13T23:52:26.430Z",
   "name": "Enfeeblement",
-  "artUrl": "https://cdn.midjourney.com/d15327c5-47a8-43e5-bec9-df48fd176410/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d15327c5-47a8-43e5-bec9-df48fd176410/0/c13fd6beb3afb46630c1aeac171911e78c4df0e4965b8182554facf1717b939f/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Choose a creature within medium range and roll Spirit vs. Spirit. On a win, any time the creature rolls Strength, halve the result, and any time they deal damage with an attack made by rolling Strength, halve the damage. On a loss, they take -1d to Strength rolls.</p><p><strong>Describe the effects of the curse.</strong></p>",
   "successes": "<p>✨: You may sustain the spell for 1 additional minute.</p><p>🌞: On a win, repeat the halving a second time in both cases. On a loss, same effect as a normal win.</p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
@@ -15,12 +15,12 @@
   "canBeActive": true,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/d15327c5-47a8-43e5-bec9-df48fd176410/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d15327c5-47a8-43e5-bec9-df48fd176410/0/c13fd6beb3afb46630c1aeac171911e78c4df0e4965b8182554facf1717b939f/original.png"
       }
     ]
   }

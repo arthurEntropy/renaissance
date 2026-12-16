@@ -6,7 +6,7 @@
   "characterType": "beastInstance",
   "name": "Bugbear B",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/1402c1f5-f529-40e7-9999-fb156e622698/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/1402c1f5-f529-40e7-9999-fb156e622698/1/d54bc174e3795ec4e2f8e88352ca150c81d754b16358ba25b1c17e57210ca23a/original.png"
   ],
   "speed": {
     "current": 30,
@@ -347,12 +347,12 @@
   "challenge": 11,
   "templateId": "e5ccf49a-de26-4459-9e67-0be307c23db1",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/1402c1f5-f529-40e7-9999-fb156e622698/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1402c1f5-f529-40e7-9999-fb156e622698/1/d54bc174e3795ec4e2f8e88352ca150c81d754b16358ba25b1c17e57210ca23a/original.png"
       }
     ]
   }

@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Bogmaw",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/4aff8f8a-a304-4751-95f7-dd68cf6b0dd6/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/4aff8f8a-a304-4751-95f7-dd68cf6b0dd6/0/86bf2e29ce7a7227697d4851c0390d3aff1a2084c1dd3d0366c32d42fb76c4d6/original.png"
   ],
   "speed": {
     "current": 25,
@@ -324,12 +324,12 @@
   "updatedAt": "2026-12-01T17:01:38.980Z",
   "challenge": 30,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/4aff8f8a-a304-4751-95f7-dd68cf6b0dd6/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4aff8f8a-a304-4751-95f7-dd68cf6b0dd6/0/86bf2e29ce7a7227697d4851c0390d3aff1a2084c1dd3d0366c32d42fb76c4d6/original.png"
       }
     ]
   }

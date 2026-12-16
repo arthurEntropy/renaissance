@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T16:36:37.465Z",
   "lastModified": "2026-12-10T21:54:18.352Z",
   "name": "Fine Furnace",
-  "artUrl": "https://cdn.midjourney.com/efec8528-27ed-45ab-92ee-db3853b65d6f/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/efec8528-27ed-45ab-92ee-db3853b65d6f/3/e0399154eb834fdbe6d190ae1e84b3a7f65abc178f675c2f583010f30735b521/original.png",
   "description": "<p><strong>Cook 4</strong>: metal, stone</p><p><strong>Scrap 3</strong>: metal, precious</p><p><em>Task time: 1 minute</em></p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/efec8528-27ed-45ab-92ee-db3853b65d6f/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/efec8528-27ed-45ab-92ee-db3853b65d6f/3/e0399154eb834fdbe6d190ae1e84b3a7f65abc178f675c2f583010f30735b521/original.png"
       }
     ]
   }

@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-12-15T21:22:08.595Z",
   "name": "Pole Training",
-  "artUrl": "https://cdn.midjourney.com/1f75eb74-4472-430d-8a27-9fff352bbed3/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1f75eb74-4472-430d-8a27-9fff352bbed3/3/87c17e71445cce8b2660a8bb5786f192a5f4e0c9ac216a8de00fe05eb6701687/original.png",
   "description": "<p>You gain martial training in all grades of the Acrobat's Pole, a special weapon type.</p><p>Whenever you make an attack with an Acrobat's Pole, you may either make one attack against one creature or two attacks against two different creatures.</p><p><strong>Describe your technique.</strong></p>",
   "improvements": [
     {
@@ -32,12 +32,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/1f75eb74-4472-430d-8a27-9fff352bbed3/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1f75eb74-4472-430d-8a27-9fff352bbed3/3/87c17e71445cce8b2660a8bb5786f192a5f4e0c9ac216a8de00fe05eb6701687/original.png"
       }
     ]
   }

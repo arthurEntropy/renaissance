@@ -4,7 +4,7 @@
   "createdAt": "2026-01-03T23:02:36.802Z",
   "lastModified": "2026-08-04T00:47:20.644Z",
   "name": "Darkness",
-  "artUrl": "https://cdn.midjourney.com/bb212dff-0976-43b1-ae2f-8fc25c861935/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/bb212dff-0976-43b1-ae2f-8fc25c861935/2/c0ed965c9a35d61ec76bc8a15511c1cc4c671ebf61a7586afb1390124b0f62ae/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Choose a point or small object within short range. Magical darkness emanates out from it to short range. If you chose an object, the darkness moves with the object.</p><p>Mundane light and natural vision do not pierce the darkness. Only light or sight granted by a spell with a greater XP cost than this one can penetrate the darkness.</p><p>Uncheck any number of Conditions. For each Condition you unchecked (twice for Afraid), choose one:</p><ul><li><p>+Range to the darkness' radius.</p></li><li><p>The darkness is also deathly cold. Creatures other than you that enter or begin their turn in the darkness take 1d4+HEART damage.</p></li><li><p>You can see through the darkness.</p></li><li><p>You may sustain the effect for up to 10 minutes.</p></li></ul><p>Choose each effect only once.</p><p><strong>Describe the darkness.</strong></p>",
   "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
   "isMagical": true,
@@ -15,12 +15,12 @@
   "canBeActive": true,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/bb212dff-0976-43b1-ae2f-8fc25c861935/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bb212dff-0976-43b1-ae2f-8fc25c861935/2/c0ed965c9a35d61ec76bc8a15511c1cc4c671ebf61a7586afb1390124b0f62ae/original.png"
       }
     ]
   }

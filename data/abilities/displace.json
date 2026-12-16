@@ -4,7 +4,7 @@
   "createdAt": "2026-08-03T22:14:33.701Z",
   "lastModified": "2026-08-04T00:10:12.777Z",
   "name": "Displace",
-  "artUrl": "https://cdn.midjourney.com/1ca00016-555f-4c8c-8f3c-070044d06775/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1ca00016-555f-4c8c-8f3c-070044d06775/0/2c9b8618ee7fc107cd601049001d999f15f4b166f4e94f0db3c75729ebb8de1e/original.png",
   "description": "<p><em>Trigger: A creature within short range would make a melee attack.</em></p><p>You push the attacking creature 15 feet in a direction you choose.</p><p>Check a Condition. If the Condition you checked was Troubled, you push the creature an additional 15 ft.</p><p><strong>Describe how you push them.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/1ca00016-555f-4c8c-8f3c-070044d06775/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1ca00016-555f-4c8c-8f3c-070044d06775/0/2c9b8618ee7fc107cd601049001d999f15f4b166f4e94f0db3c75729ebb8de1e/original.png"
       }
     ]
   }

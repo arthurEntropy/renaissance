@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T19:56:44.367Z",
   "lastModified": "2026-12-11T18:16:13.725Z",
   "name": "Imriaen's False Aura",
-  "artUrl": "https://cdn.midjourney.com/016d1ab8-8727-4a45-84f7-681348e4ea3d/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/016d1ab8-8727-4a45-84f7-681348e4ea3d/1/bfde0dd11a1b0051bd44428e6717446611dcd54a63c43934a06bc18ba09573e6/original.png",
   "description": "<p>You touch an object or creature and place an illusion upon it that gives false information to spells that identify, locate, or observe. </p><p>You may make a magical object appear mundane or vice versa. You may give an object or creature an aura that makes it appear to be from a particular mestiere (and school within that mestiere, if you choose). For a creature, you may give it a false profile, including its creature type, size and/or native biome.</p><p>The illusion only provides false information to spells. It does not disguise the object or creature from ordinary observation.</p><p>This effect lasts for 1 day. If you cast this spell on the same creature or object with an identical illusion for 7 consecutive days, the illusion persists indefinitely.</p><p><strong>Describe the illusion.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/016d1ab8-8727-4a45-84f7-681348e4ea3d/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/016d1ab8-8727-4a45-84f7-681348e4ea3d/1/bfde0dd11a1b0051bd44428e6717446611dcd54a63c43934a06bc18ba09573e6/original.png"
       }
     ]
   }

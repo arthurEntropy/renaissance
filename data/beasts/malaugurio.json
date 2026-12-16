@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Malaugurio",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/47b26dd2-050f-4864-87e5-d0eb5af6a0c0/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/47b26dd2-050f-4864-87e5-d0eb5af6a0c0/1/c3b0267569e4c12ab997b099527c9b4b53dcc229006af40241b2551438ce1811/original.png"
   ],
   "speed": {
     "current": 0,
@@ -285,12 +285,12 @@
   ],
   "updatedAt": "2026-11-18T19:54:27.564Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/47b26dd2-050f-4864-87e5-d0eb5af6a0c0/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/47b26dd2-050f-4864-87e5-d0eb5af6a0c0/1/c3b0267569e4c12ab997b099527c9b4b53dcc229006af40241b2551438ce1811/original.png"
       }
     ]
   }

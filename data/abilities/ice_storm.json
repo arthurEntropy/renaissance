@@ -4,7 +4,7 @@
   "createdAt": "2026-08-02T02:02:32.589Z",
   "lastModified": "2026-08-02T02:46:40.014Z",
   "name": "Ice Storm",
-  "artUrl": "https://cdn.midjourney.com/afcd567c-b234-42af-a8c6-4a3ba38a2c16/0_1.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/afcd567c-b234-42af-a8c6-4a3ba38a2c16/1/5d4906071b599da8f09e3da3c9590c475d62c708abb9621f76ddf30d72bdaceb/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Choose a point within far range. You create a swirling cloud of ice shards extending out to medium range from the chosen point. Uncheck any number of Conditions and roll Spirit to set the Difficulty.</p><p>When the cloud appears around a creature and each time a creature starts its turn in the cloud, it must roll Fortitude against the Difficulty. On each failure, for each Condition you unchecked (twice for Troubled, Insecure and Afraid), the creature takes 1 Injury. On each pass, half as much Injury (minimum 1 Injury).</p><p><strong>Describe the storm.</strong></p>",
   "successes": "<p>✨: You may extend the cloud's radius by an additional 5 ft.</p><p>🌞: Pass or fail, double the amount of Injury.</p>",
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/afcd567c-b234-42af-a8c6-4a3ba38a2c16/0_1.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/afcd567c-b234-42af-a8c6-4a3ba38a2c16/1/5d4906071b599da8f09e3da3c9590c475d62c708abb9621f76ddf30d72bdaceb/original.png"
       }
     ]
   }

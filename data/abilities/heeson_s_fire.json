@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-15T00:54:04.728Z",
   "name": "Heeson's Fire",
-  "artUrl": "https://cdn.midjourney.com/970e407f-7f3e-437b-b809-8b2e3dbb41c5/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/970e407f-7f3e-437b-b809-8b2e3dbb41c5/1/ce54806e36412cdc69d8d7ef8e2c216326c3a6f44f3d234396b581c7e5435fb5/original.png",
   "description": "<p>If you attack and hit with your orb three consecutive times in one combat, your orb erupts in magical flame, doubling all damage dealt by it.</p><p>This effect persists until you attack and miss with the orb, or the combat ends. The flame does no harm to you or your allies.</p><p><strong>Describe your flaming orb.</strong></p>",
   "source": "a07490af-2d77-4968-9adc-0a2a7c84ef70",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/970e407f-7f3e-437b-b809-8b2e3dbb41c5/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/970e407f-7f3e-437b-b809-8b2e3dbb41c5/1/ce54806e36412cdc69d8d7ef8e2c216326c3a6f44f3d234396b581c7e5435fb5/original.png"
       }
     ]
   }

@@ -4,7 +4,7 @@
   "createdAt": "2026-01-02T21:12:11.548Z",
   "lastModified": "2026-08-03T19:56:58.590Z",
   "name": "Burning Hands",
-  "artUrl": "https://cdn.midjourney.com/a389d0bb-2d2e-428e-9816-cd84b72f136c/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a389d0bb-2d2e-428e-9816-cd84b72f136c/0/661d52ead9a32675701ec49649c6fcc3a753a678afb11a1281d1a800c8987326/original.png",
   "description": "<p>Uncheck a Condition. If you did, roll Spirit vs Dexterity against a creature within short range. On a win, it takes 1d6+HEART damage. On a loss, half damage.</p><p>If the Condition you unchecked was Anger, +1d damage.</p><p><strong>Describe how your hands erupt in flame.</strong></p>",
   "successes": "<p>✨: +1d damage.</p><p>🌞: You may target one additional creature within short range.</p>",
   "improvements": [],
@@ -17,12 +17,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a389d0bb-2d2e-428e-9816-cd84b72f136c/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a389d0bb-2d2e-428e-9816-cd84b72f136c/0/661d52ead9a32675701ec49649c6fcc3a753a678afb11a1281d1a800c8987326/original.png"
       }
     ]
   }

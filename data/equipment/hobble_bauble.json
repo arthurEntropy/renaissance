@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T18:14:20.106Z",
   "lastModified": "2026-08-28T15:40:20.272Z",
   "name": "Hobble Bauble",
-  "artUrl": "https://cdn.midjourney.com/03250b07-582e-4afe-a06c-2e624c688fe5/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/03250b07-582e-4afe-a06c-2e624c688fe5/0/57172d6964ae40ef54ba685f1deed5f0c3fd7c8eb9cbb65f0ee05f337f9c61f4/original.png",
   "description": "<p>Once per day, you may speak the bauble's command word as a free action. For the next minute, if it comes into contact with any creature other than the one that activated it, it attaches to it, expands to one foot in diameter and becomes 50 times heavier.</p><p>It remains attached for one hour, or until a creature passes a Strength roll against Difficulty 18 to remove the bauble. Either way, when the bauble detaches, it returns to its normal size and weight.</p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/03250b07-582e-4afe-a06c-2e624c688fe5/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/03250b07-582e-4afe-a06c-2e624c688fe5/0/57172d6964ae40ef54ba685f1deed5f0c3fd7c8eb9cbb65f0ee05f337f9c61f4/original.png"
       }
     ]
   }

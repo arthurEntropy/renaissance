@@ -3,7 +3,7 @@
   "createdAt": "2026-04-23T14:46:58.852Z",
   "lastModified": "2026-10-13T00:25:00.388Z",
   "name": "Flaming Sphere",
-  "artUrl": "https://cdn.midjourney.com/de9ed6ea-1321-4a3e-b5c8-f07ebd3ea28b/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/de9ed6ea-1321-4a3e-b5c8-f07ebd3ea28b/3/8c25595ebfe4e7a1da651ccb93c133e942950718711b72c539eb3305a811ee79/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Uncheck a Condition. If you did, choose an unoccupied space within medium range. A 5-foot-diameter sphere of fire appears there. Roll Spirit to set the Difficulty.</p><p>You may spend a half action to move the sphere up to your Speed. It can move over obstacles no higher than its radius and gaps no wider than twice its radius. If the sphere strikes a creature, the sphere stops and cannot move further this turn. Any creature that comes into contact with the sphere or ends its turn adjacent to it must roll Dexterity against the Difficulty. On a failure, the creature takes 1d6+HEART damage. On a pass, half damage.</p><p>The sphere emits light out to medium range, and anything flammable that touches the sphere is ignited.</p><p>If the Condition you unchecked was Angry, +1d damage.</p><p><strong>Describe the sphere.</strong></p>",
   "successes": "<p>✨: The first time the sphere deals damage each round, +1d.</p><p>🌞: The sphere increases to 10 ft in diameter, it gets +1d damage, and when you move it, you may move it an additional 10 ft.</p>",
   "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
@@ -14,12 +14,12 @@
   "canBeActive": true,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/de9ed6ea-1321-4a3e-b5c8-f07ebd3ea28b/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/de9ed6ea-1321-4a3e-b5c8-f07ebd3ea28b/3/8c25595ebfe4e7a1da651ccb93c133e942950718711b72c539eb3305a811ee79/original.png"
       }
     ]
   }

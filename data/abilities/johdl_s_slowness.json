@@ -3,7 +3,7 @@
   "createdAt": "2026-04-14T15:04:05.568Z",
   "lastModified": "2026-12-11T18:32:28.165Z",
   "name": "Johdl's Slowness",
-  "artUrl": "https://cdn.midjourney.com/9759231b-c831-4c3a-ab89-c34e252bc4dd/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/9759231b-c831-4c3a-ab89-c34e252bc4dd/1/dc4cb50abbeed824518132a3891bb596bb8f371b026d3ed0e17a5a3d7027a2aa/original.png",
   "description": "<p>Choose a point within long range. Roll Lore vs Spirit against each creature within short range of that point. Your roll result becomes the Difficulty. On each win:</p><ul><li><p>The creature's speed is halved, it takes -2 Defense, and -2d to Dexterity rolls, and it can't use reactions.</p></li><li><p>The action cost or casting time of each of its abilities is doubled. It may pay these costs across multiple turns, with the ability's effects beginning when they have paid the full cost.</p></li><li><p>Regardless of any abilities or equipment, the creature cannot make more than one melee or ranged attack per turn.</p></li></ul><p>Each affected creature may roll Spirit against the Difficulty at the end of each of its turns to end the effects.</p><p><strong>Describe how your magic slows them.</strong></p>",
   "successes": "<p>✨: On each win, the creature's speed is reduced by an additional 5 ft.</p><p>🌞: On each win, the creature becomes Weary while the spell lasts.</p><p>💀: The spell instead targets each creature within short range of you, including you.</p>",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
@@ -15,12 +15,12 @@
   "canBeActive": false,
   "hasDifficulty": true,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/9759231b-c831-4c3a-ab89-c34e252bc4dd/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9759231b-c831-4c3a-ab89-c34e252bc4dd/1/dc4cb50abbeed824518132a3891bb596bb8f371b026d3ed0e17a5a3d7027a2aa/original.png"
       }
     ]
   }

@@ -3,7 +3,7 @@
   "createdAt": "2026-04-23T15:57:38.462Z",
   "lastModified": "2026-08-03T22:13:12.040Z",
   "name": "Blade Ward",
-  "artUrl": "https://cdn.midjourney.com/5d0809ed-63f2-4260-8f06-9e91ceff564d/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5d0809ed-63f2-4260-8f06-9e91ceff564d/3/fec8fc98303acd7668e311373623addd4aa2c49be50f1645484bc02aab9576ca/original.png",
   "description": "<p>You touch a creature. For the next minute, halve all damage dealt to it by melee weapons.</p><p>Check a Condition. If the condition you checked was Troubled, the creature also gains a temporary d4 engagement die for the next minute.</p><p><strong>Describe the ward.</strong></p>",
   "source": "49f10189-9634-4083-933b-fa74c2583b87",
   "isMagical": true,
@@ -14,12 +14,12 @@
   "hasDifficulty": false,
   "school": null,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/5d0809ed-63f2-4260-8f06-9e91ceff564d/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5d0809ed-63f2-4260-8f06-9e91ceff564d/3/fec8fc98303acd7668e311373623addd4aa2c49be50f1645484bc02aab9576ca/original.png"
       }
     ]
   }

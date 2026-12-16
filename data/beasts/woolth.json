@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Woolth",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/a3e543be-fc77-4c89-8011-b060532e1d16/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/a3e543be-fc77-4c89-8011-b060532e1d16/0/3b6a336c572ccfcb2f6f69cf17157aee14cf87d27023bfd60d23b0678a9e5e1f/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T14:55:32.151Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a3e543be-fc77-4c89-8011-b060532e1d16/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a3e543be-fc77-4c89-8011-b060532e1d16/0/3b6a336c572ccfcb2f6f69cf17157aee14cf87d27023bfd60d23b0678a9e5e1f/original.png"
       }
     ]
   }

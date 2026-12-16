@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T19:45:41.983Z",
   "lastModified": "2026-12-11T17:50:37.497Z",
   "name": "Talumet's Ward",
-  "artUrl": "https://cdn.midjourney.com/7fc471e8-5325-4308-8810-4fd80d8a3134/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7fc471e8-5325-4308-8810-4fd80d8a3134/3/707b6bba31abad54f0e9cc60ae1b5a99a7eb7ca8557b3402275389c0a2e28e5b/original.png",
   "description": "<p>Choose an enclosed area within long range that is no larger than 20 ft in any dimension. The area becomes warded against magical and spiritual intrusion.</p><p>Sound cannot cross its boundary, and the boundary appears dark, fog-shrouded, or otherwise obscured, preventing sight through it. Magical sensors cannot appear within the Sanctum or pass through its perimeter, creatures inside cannot be targeted by effects that read or influence their minds or senses, and nothing may magically travel into or out of the area, or pass into or out of it while phased out.</p><p><strong>Describe the warding.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": true,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/7fc471e8-5325-4308-8810-4fd80d8a3134/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7fc471e8-5325-4308-8810-4fd80d8a3134/3/707b6bba31abad54f0e9cc60ae1b5a99a7eb7ca8557b3402275389c0a2e28e5b/original.png"
       }
     ]
   }

@@ -4,7 +4,7 @@
   "createdAt": "2025-12-30T18:21:30.310Z",
   "lastModified": "2026-12-11T18:00:46.801Z",
   "name": "Tulundu's Walk",
-  "artUrl": "https://cdn.midjourney.com/d4f5e659-79c8-456b-89f6-7162bfc3c0ef/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d4f5e659-79c8-456b-89f6-7162bfc3c0ef/2/5ef0787eb19f5363ca8a1ae25533fdfbef961489dec20f1ed2d2a99faab953e0/original.png",
   "description": "<p>You phase out and remain phased out while the spell lasts. Roll Lore. The result is the duration of the spell, in minutes.</p><p><strong>Describe how you phase out.</strong></p>",
   "successes": "<p>✨: Double the spell's duration and you may end it at any time.</p><p>🌞: The spell lasts for up to one day and you may end it at any time.</p><p>💀: Roll 1d8 at the end of each minute while the spell lasts. On a 1, you immediately phase in, the spell ends, and you check a Condition.</p>",
   "improvements": [],
@@ -17,12 +17,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/d4f5e659-79c8-456b-89f6-7162bfc3c0ef/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d4f5e659-79c8-456b-89f6-7162bfc3c0ef/2/5ef0787eb19f5363ca8a1ae25533fdfbef961489dec20f1ed2d2a99faab953e0/original.png"
       }
     ]
   }

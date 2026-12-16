@@ -3,7 +3,7 @@
   "createdAt": "2026-03-10T00:03:08.126Z",
   "lastModified": "2026-12-10T16:07:39.433Z",
   "name": "Greater Wild Shape",
-  "artUrl": "https://cdn.midjourney.com/5e353aa2-9817-42a9-ac11-485a0963335f/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5e353aa2-9817-42a9-ac11-485a0963335f/1/71025f1bdcea896dbbb68b09ef062f54cc4cd90a4dd295575edbe364c3aa6f2f/original.png",
   "description": "<p>You must have <em>Wild Shape </em>to gain this ability.</p><p>When you use <em>Wild Shape</em>, you may transform into any non-humanoid creature of up to Challenge 20 that you have seen.</p><p><strong>Describe your transformation.</strong></p>",
   "improvements": [
     {
@@ -34,12 +34,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/5e353aa2-9817-42a9-ac11-485a0963335f/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5e353aa2-9817-42a9-ac11-485a0963335f/1/71025f1bdcea896dbbb68b09ef062f54cc4cd90a4dd295575edbe364c3aa6f2f/original.png"
       }
     ]
   }

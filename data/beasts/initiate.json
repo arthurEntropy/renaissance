@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Initiate",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/5f6e8e90-c73d-4d0d-a41b-86d85e1ed540/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/5f6e8e90-c73d-4d0d-a41b-86d85e1ed540/0/5808007302e05f0c6d045a65d98eb45df6522fa19cfad48823dbc79485979a22/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,12 +274,12 @@
   ],
   "updatedAt": "2026-12-11T15:06:40.953Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/5f6e8e90-c73d-4d0d-a41b-86d85e1ed540/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5f6e8e90-c73d-4d0d-a41b-86d85e1ed540/0/5808007302e05f0c6d045a65d98eb45df6522fa19cfad48823dbc79485979a22/original.png"
       }
     ]
   }

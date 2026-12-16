@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-16T12:55:54.408Z",
   "name": "Rout",
-  "artUrl": "https://cdn.midjourney.com/8e96861c-81c9-4b4f-bf0e-0e9b36ef17ea/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8e96861c-81c9-4b4f-bf0e-0e9b36ef17ea/0/a8c95caa4b26977b29e2a1becb562a503e500fae03ee6cc3142fe026d707254c/original.png",
   "description": "<p><em>Trigger: You knock a creature unconscious.</em></p><p>You and all allies within medium range get +1d to all attack rolls as an ongoing bonus. At the end of each round, if you or an ally knocked another creature unconscious this round, the bonus increases by an additional +1d. Otherwise, this effects ends.</p><p><strong>Describe how you tip the battle in your favor.</strong></p>",
   "source": "d4dce5e2-e767-464d-91f0-c40b47f788b3",
   "actionCost": "c4df395c-8284-4c4f-bf01-e293ed51c58c",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/8e96861c-81c9-4b4f-bf0e-0e9b36ef17ea/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8e96861c-81c9-4b4f-bf0e-0e9b36ef17ea/0/a8c95caa4b26977b29e2a1becb562a503e500fae03ee6cc3142fe026d707254c/original.png"
       }
     ]
   }

@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-12-11T16:18:57.813Z",
   "name": "Lunge",
-  "artUrl": "https://cdn.midjourney.com/175c01f0-b882-4d60-837c-fb799f829b67/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/175c01f0-b882-4d60-837c-fb799f829b67/0/80e4c98f69432fbda2e310aafb263f12d86a861fe65ca4e3a17289cea1769c0b/original.png",
   "description": "<p>Expend 4 engagement dice. If you did, make a melee attack, skipping engagement.</p><p><strong>Describe your lunge.</strong></p>",
   "source": "4eccfe5d-de19-4bc5-8c9c-374d793d67f0",
   "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
@@ -12,12 +12,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/175c01f0-b882-4d60-837c-fb799f829b67/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/175c01f0-b882-4d60-837c-fb799f829b67/0/80e4c98f69432fbda2e310aafb263f12d86a861fe65ca4e3a17289cea1769c0b/original.png"
       }
     ]
   }
