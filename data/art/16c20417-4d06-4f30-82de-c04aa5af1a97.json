@@ -1,6 +1,6 @@
 {
   "id": "16c20417-4d06-4f30-82de-c04aa5af1a97",
-  "url": "https://cdn.midjourney.com/3f587639-64c5-487f-bdb5-9128ae8d93a1/0_0.png",
+  "url": "https://images.renaissancegame.com/midjourney/v1/3f587639-64c5-487f-bdb5-9128ae8d93a1/0/0799d74f6c8b83dce815f4cb454b92041001cfbfbd3bf8faaf9d8e6345cca2f0/original.png",
   "type": "faces",
   "sources": [
     "be62ac3d-7168-4779-8274-e60574a2fd27",
@@ -10,12 +10,12 @@
   "createdAt": "2026-07-01T12:57:26.900Z",
   "lastModified": "2026-07-01T12:57:26.900Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/3f587639-64c5-487f-bdb5-9128ae8d93a1/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3f587639-64c5-487f-bdb5-9128ae8d93a1/0/0799d74f6c8b83dce815f4cb454b92041001cfbfbd3bf8faaf9d8e6345cca2f0/original.png"
       }
     ]
   }

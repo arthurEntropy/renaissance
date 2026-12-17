@@ -6,14 +6,14 @@
   "description": "<p><em>Your memories of home inspire you to press on in your questing.</em></p><p>When starting a Quest, you contribute an additional 2 Compagnia to the party's starting amount.</p><p><strong>Describe how the memory of home inspires you.</strong></p>",
   "name": "For The Homeland",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
-  "artUrl": "https://cdn.midjourney.com/9a57dbd8-24c4-4179-9256-2520f9afe7ea/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/9a57dbd8-24c4-4179-9256-2520f9afe7ea/1/7bda68d004475bf9bcf638dde531c59f362fc74145f511bf18c9436f6fd3a1b9/original.png",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/9a57dbd8-24c4-4179-9256-2520f9afe7ea/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9a57dbd8-24c4-4179-9256-2520f9afe7ea/1/7bda68d004475bf9bcf638dde531c59f362fc74145f511bf18c9436f6fd3a1b9/original.png"
       }
     ]
   }

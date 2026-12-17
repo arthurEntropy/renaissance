@@ -5,10 +5,10 @@
   "description": "<p>You hear it before you see it. At first like a distant heartbeat, then a haze of commotion at the edge of your hearing. Finally you round the last bend in the river or arm of the coast and the sounds resolve into the pulse of the surdo, the patter of pandeiro, the plucking of bandolim, and voices from the throats of hundreds of revelers. Day or night, the city is in a constant state of carnaval, here where the river meets the sea.</p><p>Long ago, the dwarves, having been driven from their homeland in defeat, built great works of stone on the banks of the estuary. But the weight of the buildings was too much for the marshy ground and the city slowly sank into the mire. Ashamed of their twice-lost honor, the dwarves built no more. They took to living on the beaches and loathing the tools and works of their forebears, which still cluttered their rude huts.</p><p>Time passed. Other parts of the world flourished. Passing traders gave the sad ruins a wide berth at first, but as they tilted and sank they seemed less imposing, and soon goods changed hands at sea level atop the once-high summits of the dwarves' great ziggurats. Then some fool decided to use the ruins as a foundation, and when that first house sank and flooded, they built a second floor to keep living in, then a third. Soon other fools followed suit, and as trade continued they became rich fools, and then all the fools of the world rushed in.</p><p>Agralao today is a city that revels in impermanence. Just as today's mansions will be the wet basements of tomorrow's hawker market, the cares of today will be the hazy memories of tomorrow's hangover. By luck of geography, prosperity flows into the city without effort. Fortunes are made one day and spent the next. It is an ever-changing, ever-dying, ever-new chaos of celebration, mourning and commerce.</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/c39931da-be07-4dde-bf62-4f0f9fec6608/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/c39931da-be07-4dde-bf62-4f0f9fec6608/0/577b5a18c65d4d84bc229146af47bf001901d061097d1da141f42f8f378a0e2b/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/5f087c31-cee8-4615-a136-8078649e25e0/0_0.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/681c3801-0dbf-4135-aac2-66d1ac3db8fa/0_0.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/5f087c31-cee8-4615-a136-8078649e25e0/0/270b4113e571749744efcecbb15f52c0b232317ec56ebacae3ff364ecdd202e6/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/681c3801-0dbf-4135-aac2-66d1ac3db8fa/0/69aa72e0fd8a1ada52ac14ba69f35e871f0ff1b3d53c6dae9dd7c39a77b0b1a4/original.png",
   "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/agralaur-city-vibes/pl.u-MDAWmDGTqD7Gmp?theme=dark\"></iframe>",
@@ -48,22 +48,22 @@
   },
   "lastModified": "2026-11-09T18:36:00.641Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/c39931da-be07-4dde-bf62-4f0f9fec6608/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c39931da-be07-4dde-bf62-4f0f9fec6608/0/577b5a18c65d4d84bc229146af47bf001901d061097d1da141f42f8f378a0e2b/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/5f087c31-cee8-4615-a136-8078649e25e0/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5f087c31-cee8-4615-a136-8078649e25e0/0/270b4113e571749744efcecbb15f52c0b232317ec56ebacae3ff364ecdd202e6/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/681c3801-0dbf-4135-aac2-66d1ac3db8fa/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/681c3801-0dbf-4135-aac2-66d1ac3db8fa/0/69aa72e0fd8a1ada52ac14ba69f35e871f0ff1b3d53c6dae9dd7c39a77b0b1a4/original.png"
       }
     ]
   }

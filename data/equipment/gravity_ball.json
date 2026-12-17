@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T17:47:51.377Z",
   "lastModified": "2026-08-28T15:40:49.002Z",
   "name": "Gravity Ball",
-  "artUrl": "https://cdn.midjourney.com/7149d552-de71-4c36-a37c-015a26745143/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7149d552-de71-4c36-a37c-015a26745143/3/e417c03d4b210505b6e4caea757b5ec37533b5b951f1e72af43109db18279cb7/original.png",
   "description": "<p>This small metal ball is not subject to gravity. It can hover in the air, remaining in its exact position, or when pushed or thrown in a given direction, it will continue in that direction until it meets an obstacle.</p><p>When thrown to the ground with force, the ball disintegrates and creates a sphere out to medium range in which there is no gravity for one minute.</p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/7149d552-de71-4c36-a37c-015a26745143/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7149d552-de71-4c36-a37c-015a26745143/3/e417c03d4b210505b6e4caea757b5ec37533b5b951f1e72af43109db18279cb7/original.png"
       }
     ]
   }

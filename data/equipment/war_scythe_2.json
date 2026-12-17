@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:27:12.269Z",
   "name": "War Scythe",
-  "artUrl": "https://cdn.midjourney.com/4eb487b4-77db-4cbc-8a4f-15313eb3ad5a/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4eb487b4-77db-4cbc-8a4f-15313eb3ad5a/2/fcbc2f06ff35073cfdc6f6403d7aaea7c59b0da94edf74a631c791c0fabcfa4e/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,12 +39,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/4eb487b4-77db-4cbc-8a4f-15313eb3ad5a/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4eb487b4-77db-4cbc-8a4f-15313eb3ad5a/2/fcbc2f06ff35073cfdc6f6403d7aaea7c59b0da94edf74a631c791c0fabcfa4e/original.png"
       }
     ]
   }

@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:08:37.231Z",
   "name": "Pistol",
-  "artUrl": "https://cdn.midjourney.com/8d4a4dab-4c78-46fd-af87-9023ff3a3613/0_1.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8d4a4dab-4c78-46fd-af87-9023ff3a3613/1/f76e8afe964727e8ada4f52e4988e5ba6aa2bf55f242eb1017baa42f7cfc81f1/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -33,12 +33,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/8d4a4dab-4c78-46fd-af87-9023ff3a3613/0_1.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8d4a4dab-4c78-46fd-af87-9023ff3a3613/1/f76e8afe964727e8ada4f52e4988e5ba6aa2bf55f242eb1017baa42f7cfc81f1/original.png"
       }
     ]
   }

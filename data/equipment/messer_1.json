@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:20:14.698Z",
   "name": "Messer",
-  "artUrl": "https://cdn.midjourney.com/b8a31ee2-9218-4987-86e5-1da8cce0eebc/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b8a31ee2-9218-4987-86e5-1da8cce0eebc/0/ab37ef633db54468bdf2262ab0af1fd54817d560db1e48c4e0708fc1bf4aadeb/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,12 +39,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/b8a31ee2-9218-4987-86e5-1da8cce0eebc/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b8a31ee2-9218-4987-86e5-1da8cce0eebc/0/ab37ef633db54468bdf2262ab0af1fd54817d560db1e48c4e0708fc1bf4aadeb/original.png"
       }
     ]
   }

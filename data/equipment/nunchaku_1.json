@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-07-30T13:03:07.748Z",
   "name": "Nunchaku",
-  "artUrl": "https://cdn.midjourney.com/a87d147f-f18b-409f-a169-e153138c0382/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a87d147f-f18b-409f-a169-e153138c0382/1/e889add01a7f79a2d5be47675e81e98d33f16f5d8cbaa6a215d1ab5736b19478/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,12 +38,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a87d147f-f18b-409f-a169-e153138c0382/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a87d147f-f18b-409f-a169-e153138c0382/1/e889add01a7f79a2d5be47675e81e98d33f16f5d8cbaa6a215d1ab5736b19478/original.png"
       }
     ]
   }

@@ -5,10 +5,10 @@
   "description": "<p>The Elves are vague on why they left their ancestral forests. Some say that deceit and betrayal poisoned the roots of their happiness there. Others say that the wilds became too wild under some dark influence. What is certain is that they wandered long and, in time, came to a clear, glassy lake, high in the mountains, and there ceased to wander.</p><p>Here they wrought halls and spires in imitation of the great trees that had been the cradles of their ancestors. Their King opened his coffers and the lake soon reflected many flourishes of gold on its placid waters. They built walls also: some would say to frame their artful city, others would say to keep out the world. Regardless of their intent, the world soon came knocking.</p><p>Fleeing enslavement by a cruel Djinn-Lord in the mountains, great numbers of Orcs gathered outside the walls. They were as loathe to seek help from the Elves as the Elves were to give it at first - their ancestors having been sworn enemies long ago - but in time each found the other gentler than their old tales would have them believe. When the Djinn-Lord brought a great host against the city, the Orcs swore an oath of alliance with the Elves, and together they routed the invaders, though the Djinn-Lord struck the Elf King dead in the battle.</p><p>In the aftermath, under the wise leadership of the King's twin daughters, the Elves opened their gates. Soon many red Orcish yurts complimented the green and gold spires of the Elves, and the great artwork of the city was complete. As their peoples mixed, they found their skills in smithing to be highly complimentary. The Queens erected public forges and delved mines into the surrounding mountains to feed them.</p><p>So Highlake has become a great center of smithcraft, and commerce pours in from every quarter. But even as the city prospers, a darkness lingers on the royal house, and it is said that the Queens spend long hours in their high towers sharpening their minds and magics, their thoughts bent on revenge against the Djinn-Lord. While their thrones go unattended, corruption and ambition have begun to take root around them...</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/982dbb70-1663-4baf-b365-7f6e9317404c/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/982dbb70-1663-4baf-b365-7f6e9317404c/2/aa20d721419fa6adcb2edc752a034df5be521272ec6072dba44feef289107bdb/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/12d87ccb-afc5-4653-80fb-b3cf2ec15754/0_1.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/914eed5a-4745-4088-91f1-c8ce2ae50411/0_1.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/12d87ccb-afc5-4653-80fb-b3cf2ec15754/1/b530502aa549671bd8ab2ef1f9c7382c229e81ba4e84dba699046f6af675c04f/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/914eed5a-4745-4088-91f1-c8ce2ae50411/1/4d409881a07904a5c16460adc314e2c91d1d371a7ef881e57b7edf4e713620e9/original.png",
   "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/highlake-city/pl.u-pMyljaaHK7P3g1?theme=dark\"></iframe>",
@@ -47,22 +47,22 @@
   },
   "lastModified": "2026-11-06T14:00:50.034Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/982dbb70-1663-4baf-b365-7f6e9317404c/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/982dbb70-1663-4baf-b365-7f6e9317404c/2/aa20d721419fa6adcb2edc752a034df5be521272ec6072dba44feef289107bdb/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/12d87ccb-afc5-4653-80fb-b3cf2ec15754/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/12d87ccb-afc5-4653-80fb-b3cf2ec15754/1/b530502aa549671bd8ab2ef1f9c7382c229e81ba4e84dba699046f6af675c04f/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/914eed5a-4745-4088-91f1-c8ce2ae50411/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/914eed5a-4745-4088-91f1-c8ce2ae50411/1/4d409881a07904a5c16460adc314e2c91d1d371a7ef881e57b7edf4e713620e9/original.png"
       }
     ]
   }

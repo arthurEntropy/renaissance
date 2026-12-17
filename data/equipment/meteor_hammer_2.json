@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-07-31T13:50:31.110Z",
   "name": "Meteor Hammer",
-  "artUrl": "https://cdn.midjourney.com/0b70492f-5403-4f2d-bbcf-3608ec35cb72/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0b70492f-5403-4f2d-bbcf-3608ec35cb72/0/9ca9cf13b51b94e4576516785e6e3f2f81c82d552c6563c6e2033507771c2e65/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -42,12 +42,12 @@
   "hasDifficulty": true,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/0b70492f-5403-4f2d-bbcf-3608ec35cb72/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0b70492f-5403-4f2d-bbcf-3608ec35cb72/0/9ca9cf13b51b94e4576516785e6e3f2f81c82d552c6563c6e2033507771c2e65/original.png"
       }
     ]
   }

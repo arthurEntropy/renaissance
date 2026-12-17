@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:19:41.152Z",
   "name": "Flail",
-  "artUrl": "https://cdn.midjourney.com/f3599239-f48c-4b05-aff5-b5fdbe9581c4/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f3599239-f48c-4b05-aff5-b5fdbe9581c4/3/fc8356d456a7054c5656072a72b63e0a4492d29c7b673fe8da1536e0213c7e9c/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -40,12 +40,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f3599239-f48c-4b05-aff5-b5fdbe9581c4/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f3599239-f48c-4b05-aff5-b5fdbe9581c4/3/fc8356d456a7054c5656072a72b63e0a4492d29c7b673fe8da1536e0213c7e9c/original.png"
       }
     ]
   }

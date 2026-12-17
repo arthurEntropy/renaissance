@@ -5,10 +5,10 @@
   "description": "<p>Guildford cut its teeth on keeping secrets.</p><p>In days when magic was outlawed, you would have taken it for a perfectly mundane city. But say the right word to a baker or wink just so at a greengrocer and they would take you through a hidden doorway and into the real city: a veritable hive of sword and sorcery. Hundreds of secret factions permeated the city: conjurers, abjurers, acolytes of newfound deities, wielders of enchanted steel - all diligently exploring, forging new arcane traditions behind false walls and under rug-covered trapdoors.</p><p>Those days are long gone and magic is now as everyday as mealtime, but the factions - now legitimate, openly-operating Guilds - retain their old fronts: the Thieves' Guild's tower has a bank at its base, the Congress of Independent Rangers meets in a converted stables, the Third Wizards' Guild is accessed through a pastry shop. Indeed, the guilds of Guildford are so numerous that practically every mundane business cohabitates with one or more of them, though many are humble and exasperating in their pedantic specificity: \"The Ninth New Reformed Paladin's Guild,\" etc. As you might imagine, the order of the day is fierce competition between all these Guilds. As magic traditions diverge, merge and re-branch, power shifts, Guilds rise and fall, and of course there are the bridges.</p><p>Nobody remembers which Guild built the first bridge across the course of the River Fleet, but many others followed, until the river was barely visible among the innumerable spans, each uniquely adorned and constructed from increasingly unusual materials. These days, if a Guild has a poor reputation, it is said that they \"do not have a bridge.\" These bridges, representing pride, status, and significant capital investment, now serve as meeting places and venues for public display of new arcane achievements.</p><p>But even as the Guilds bring their magical traditions into the light of day, their tightening grip on the city breeds discontent, and while they busy themselves with their bridge-building, others construct new hidden chambers and secret doors...</p><p>Which guilds will rise and which will fall? Who will benefit? Who will rebel? What secrets does the city now keep?</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/6fa9ec41-bf94-4cf5-9ff3-57b77f2848a3/0_3_640_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/6fa9ec41-bf94-4cf5-9ff3-57b77f2848a3/3/7d08eb7d296189d9308f31c7ae98c0034898a2aa720d0cef2f25e545476e2785/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/24698726-168e-40e6-b494-48fae64b6e3a/0_3.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/875e7173-2a1f-497d-a914-9f147471fcc5/0_0.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/24698726-168e-40e6-b494-48fae64b6e3a/3/7c191073241044b22eb9af582e4146037a687522daf8485f05a34f73543c8645/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/875e7173-2a1f-497d-a914-9f147471fcc5/0/bbe18c4651458da43ee0da403e2b20fa71e86346996a6b09ba33e9408aeae0a9/original.png",
   "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/guildford-grand/pl.u-qxylJoasGkb7Kv?theme=dark\"></iframe>",
@@ -47,22 +47,22 @@
   },
   "lastModified": "2026-11-09T16:15:38.709Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6fa9ec41-bf94-4cf5-9ff3-57b77f2848a3/0_3_640_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6fa9ec41-bf94-4cf5-9ff3-57b77f2848a3/3/7d08eb7d296189d9308f31c7ae98c0034898a2aa720d0cef2f25e545476e2785/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/24698726-168e-40e6-b494-48fae64b6e3a/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/24698726-168e-40e6-b494-48fae64b6e3a/3/7c191073241044b22eb9af582e4146037a687522daf8485f05a34f73543c8645/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/875e7173-2a1f-497d-a914-9f147471fcc5/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/875e7173-2a1f-497d-a914-9f147471fcc5/0/bbe18c4651458da43ee0da403e2b20fa71e86346996a6b09ba33e9408aeae0a9/original.png"
       }
     ]
   }

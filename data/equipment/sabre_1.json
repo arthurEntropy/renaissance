@@ -4,7 +4,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2025-12-26T19:31:51.875Z",
   "name": "Sabre",
-  "artUrl": "https://cdn.midjourney.com/63b4c00a-d086-4521-a6fc-be95b6df887b/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/63b4c00a-d086-4521-a6fc-be95b6df887b/1/4752bb1f5d9bb6e7f4daf727317421e71da4fa0ea3f5cb2d127ee665a3b393b0/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,12 +39,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/63b4c00a-d086-4521-a6fc-be95b6df887b/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/63b4c00a-d086-4521-a6fc-be95b6df887b/1/4752bb1f5d9bb6e7f4daf727317421e71da4fa0ea3f5cb2d127ee665a3b393b0/original.png"
       }
     ]
   }

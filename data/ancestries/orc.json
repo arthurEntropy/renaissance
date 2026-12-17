@@ -5,7 +5,7 @@
   "description": "<p>Orcs are large, broad, and built for endurance — their skin ranging from gray to green, some bearing tusks, others not. Old stories cast them as creatures of destruction and ruin, but an Orc will tell you that those stories were not told by them. What is undisputed is that Orcs almost universally exhibit exceptional strength.</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/8d595be7-bd0e-44c1-ba84-8a49dc8b357a/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/8d595be7-bd0e-44c1-ba84-8a49dc8b357a/2/b46852d8e65acf2b75c7e913ab7cf9cbe5e582d06bbea8fdbce02d1d46726fa6/original.png"
   ],
   "backgroundImage": "",
   "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/7128c765-227e-4450-9c40-2f1dc055b8f6/3/e7e35314fa18e141aaed3a9eb2455177b1cf1214b28509a162b35b695f06e6bb/original.png",
@@ -20,12 +20,12 @@
     "speed": 30
   },
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/8d595be7-bd0e-44c1-ba84-8a49dc8b357a/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8d595be7-bd0e-44c1-ba84-8a49dc8b357a/2/b46852d8e65acf2b75c7e913ab7cf9cbe5e582d06bbea8fdbce02d1d46726fa6/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/7128c765-227e-4450-9c40-2f1dc055b8f6/0_3.png",

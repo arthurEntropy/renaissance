@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:23:55.646Z",
   "name": "Spadone",
-  "artUrl": "https://cdn.midjourney.com/720c81a7-1de1-4c3a-9daf-3a732ddca726/0_2.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/720c81a7-1de1-4c3a-9daf-3a732ddca726/2/661ccc86f74d1f235387686805c3d2e72e304f7b1af500648ef4c89f841f2b08/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -41,12 +41,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/720c81a7-1de1-4c3a-9daf-3a732ddca726/0_2.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/720c81a7-1de1-4c3a-9daf-3a732ddca726/2/661ccc86f74d1f235387686805c3d2e72e304f7b1af500648ef4c89f841f2b08/original.png"
       }
     ]
   }

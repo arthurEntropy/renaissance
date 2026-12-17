@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T11:47:41.290Z",
   "name": "Acacia Pole",
-  "artUrl": "https://cdn.midjourney.com/fc9c141a-eef5-4382-9900-fc4213576b93/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/fc9c141a-eef5-4382-9900-fc4213576b93/2/252f0fc35c5c689648b42404817b5dfb47565c3df36490a34612dc3ccdc1668a/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,12 +38,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/fc9c141a-eef5-4382-9900-fc4213576b93/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fc9c141a-eef5-4382-9900-fc4213576b93/2/252f0fc35c5c689648b42404817b5dfb47565c3df36490a34612dc3ccdc1668a/original.png"
       }
     ]
   }

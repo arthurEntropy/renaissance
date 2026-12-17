@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:25:59.916Z",
   "name": "Glaive",
-  "artUrl": "https://cdn.midjourney.com/d18b836c-649d-498a-aeb4-81bb5d485491/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d18b836c-649d-498a-aeb4-81bb5d485491/0/5ae252d26e021f13f767ee891f6fb2e19829838313322d78e56883027ddaf3e4/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,12 +39,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/d18b836c-649d-498a-aeb4-81bb5d485491/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d18b836c-649d-498a-aeb4-81bb5d485491/0/5ae252d26e021f13f767ee891f6fb2e19829838313322d78e56883027ddaf3e4/original.png"
       }
     ]
   }

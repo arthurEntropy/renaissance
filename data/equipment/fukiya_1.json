@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:28:39.730Z",
   "name": "Fukiya",
-  "artUrl": "https://cdn.midjourney.com/a4b1da6f-a805-4a30-89f7-07a628ef0aa3/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a4b1da6f-a805-4a30-89f7-07a628ef0aa3/1/7cc2528e5ad4f155ea6843efc10d0a415c15fac2af3775e6803d4aeb63258753/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -33,12 +33,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a4b1da6f-a805-4a30-89f7-07a628ef0aa3/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a4b1da6f-a805-4a30-89f7-07a628ef0aa3/1/7cc2528e5ad4f155ea6843efc10d0a415c15fac2af3775e6803d4aeb63258753/original.png"
       }
     ]
   }

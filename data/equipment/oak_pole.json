@@ -4,7 +4,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-05-20T13:51:08.587Z",
   "name": "Oak Pole",
-  "artUrl": "https://cdn.midjourney.com/17ac6408-64cc-4241-bd5e-cb6d680062b3/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/17ac6408-64cc-4241-bd5e-cb6d680062b3/0/1ce84c4a32baf55abf68dac9efb2a495309fe0bf64459a8da0be233ece544cc8/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,12 +38,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/17ac6408-64cc-4241-bd5e-cb6d680062b3/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/17ac6408-64cc-4241-bd5e-cb6d680062b3/0/1ce84c4a32baf55abf68dac9efb2a495309fe0bf64459a8da0be233ece544cc8/original.png"
       }
     ]
   }

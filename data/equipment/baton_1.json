@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:18:59.100Z",
   "name": "Baton",
-  "artUrl": "https://cdn.midjourney.com/e857fefd-7af2-4a75-bd3f-1ffa902702e5/0_1.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e857fefd-7af2-4a75-bd3f-1ffa902702e5/1/04925a970cc323c3d72ab97b12afc5791a28bdc1d6e8aab7c4d7ef75a1ea452d/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -37,12 +37,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e857fefd-7af2-4a75-bd3f-1ffa902702e5/0_1.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e857fefd-7af2-4a75-bd3f-1ffa902702e5/1/04925a970cc323c3d72ab97b12afc5791a28bdc1d6e8aab7c4d7ef75a1ea452d/original.png"
       }
     ]
   }

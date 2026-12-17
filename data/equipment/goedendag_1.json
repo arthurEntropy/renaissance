@@ -4,7 +4,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2025-12-26T19:27:01.989Z",
   "name": "Goedendag",
-  "artUrl": "https://cdn.midjourney.com/9f4d7b86-9798-4dc2-ad6f-c01c858c7113/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/9f4d7b86-9798-4dc2-ad6f-c01c858c7113/0/294c4873f56915ddabb59c2b3364c9b95d71f32296e1871fb02aaad22af52a03/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -37,12 +37,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/9f4d7b86-9798-4dc2-ad6f-c01c858c7113/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9f4d7b86-9798-4dc2-ad6f-c01c858c7113/0/294c4873f56915ddabb59c2b3364c9b95d71f32296e1871fb02aaad22af52a03/original.png"
       }
     ]
   }

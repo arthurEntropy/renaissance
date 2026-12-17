@@ -6,7 +6,7 @@
   "characterType": "playerCharacter",
   "name": "Sukha",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/95c9a8b1-d0a7-4b44-9c87-91a500f4db7d/0_1_2048_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/95c9a8b1-d0a7-4b44-9c87-91a500f4db7d/1/44c6ad7e5181c3dfcee0db9576760cae6998fffa5afc6d1af8723881e568e3a1/original.png"
   ],
   "speed": {
     "current": 30,
@@ -348,12 +348,12 @@
   "description": "",
   "updatedAt": "2026-11-23T20:23:18.743Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/95c9a8b1-d0a7-4b44-9c87-91a500f4db7d/0_1_2048_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/95c9a8b1-d0a7-4b44-9c87-91a500f4db7d/1/44c6ad7e5181c3dfcee0db9576760cae6998fffa5afc6d1af8723881e568e3a1/original.png"
       }
     ]
   }

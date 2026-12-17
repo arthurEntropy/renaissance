@@ -6,7 +6,7 @@
   "characterType": "playerCharacter",
   "name": "Magnuss",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/9d007aef-e372-4e42-9581-a2703cfe7018/0_2_2048_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/9d007aef-e372-4e42-9581-a2703cfe7018/2/410d69d2f5def165e7e4d6b044a761d0b4ad565664e1e7d852486222ca0f01b3/original.png"
   ],
   "speed": {
     "current": 30,
@@ -414,12 +414,12 @@
   "description": "",
   "updatedAt": "2026-11-23T20:24:18.488Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/9d007aef-e372-4e42-9581-a2703cfe7018/0_2_2048_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9d007aef-e372-4e42-9581-a2703cfe7018/2/410d69d2f5def165e7e4d6b044a761d0b4ad565664e1e7d852486222ca0f01b3/original.png"
       }
     ]
   }

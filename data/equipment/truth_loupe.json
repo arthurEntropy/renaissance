@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T17:35:17.814Z",
   "lastModified": "2026-08-28T15:42:20.474Z",
   "name": "Truth Loupe",
-  "artUrl": "https://cdn.midjourney.com/216eef9a-d89f-49e0-a858-23e976b61212/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/216eef9a-d89f-49e0-a858-23e976b61212/1/8819e467bd43c9eaeff30d9c19fc30a664b3ab12d2885b5683f6877490687977/original.png",
   "description": "<p>A functioning jeweler's loupe, imbued with magic. Once per day, you may spend an action to activate the magical properties of the loupe. When you do, for the next minute, you can see through magical light and darkness as if it weren't there. You see through illusions and see the true nature of creatures and objects that are invisible, magically altered or phased out.</p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/216eef9a-d89f-49e0-a858-23e976b61212/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/216eef9a-d89f-49e0-a858-23e976b61212/1/8819e467bd43c9eaeff30d9c19fc30a664b3ab12d2885b5683f6877490687977/original.png"
       }
     ]
   }

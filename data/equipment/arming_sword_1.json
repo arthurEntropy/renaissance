@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:18:35.234Z",
   "name": "Arming Sword",
-  "artUrl": "https://cdn.midjourney.com/404f9c67-5299-4a24-8721-4d26396f30ff/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/404f9c67-5299-4a24-8721-4d26396f30ff/2/f7861666407f94e66775ac0ef2c6ca45ca2414255bf87d64ba2b52cbd10b2b66/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,12 +39,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/404f9c67-5299-4a24-8721-4d26396f30ff/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/404f9c67-5299-4a24-8721-4d26396f30ff/2/f7861666407f94e66775ac0ef2c6ca45ca2414255bf87d64ba2b52cbd10b2b66/original.png"
       }
     ]
   }

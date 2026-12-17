@@ -6,7 +6,7 @@
   "campaignId": "84b00fc0-eae8-4808-9151-949bf59928ff",
   "name": "Jungle Stream",
   "backgroundImage": {
-    "url": "https://cdn.midjourney.com/6d632e24-9e01-49aa-83ac-1736c8aa6056/0_3.png",
+    "url": "https://images.renaissancegame.com/midjourney/v1/6d632e24-9e01-49aa-83ac-1736c8aa6056/3/a330ecf9fff37bd87805e66a4eb60d3f14e5442e1cc54c68b1543a477db475cd/original.png",
     "naturalWidth": 1456,
     "naturalHeight": 816
   },
@@ -17,7 +17,7 @@
       "isBeast": false,
       "isNpc": false,
       "name": "Himo",
-      "portraitUrl": "https://cdn.midjourney.com/8ca5d116-21d5-4a5f-bb7c-7ceaf793a311/0_3_2048_N.webp",
+      "portraitUrl": "https://images.renaissancegame.com/midjourney/v1/8ca5d116-21d5-4a5f-bb7c-7ceaf793a311/3/f59925e181a6682cf9efdc7de447ae73af73f37205da57f0e7b5ea1c05ca7fb0/original.png",
       "size": 1,
       "x": 400,
       "y": 120,
@@ -29,7 +29,7 @@
       "isBeast": false,
       "isNpc": false,
       "name": "Pimlan",
-      "portraitUrl": "https://cdn.midjourney.com/cbaeac9c-8720-44f8-b904-bc79ab523e7d/0_3_2048_N.webp",
+      "portraitUrl": "https://images.renaissancegame.com/midjourney/v1/cbaeac9c-8720-44f8-b904-bc79ab523e7d/3/e3aa3e123ab571a74344ca0ade68b44a9be4c0b1847d2a2f843a6f4180dba6c6/original.png",
       "size": 1,
       "x": 440,
       "y": 120,
@@ -53,7 +53,7 @@
       "isBeast": false,
       "isNpc": false,
       "name": "Sukha",
-      "portraitUrl": "https://cdn.midjourney.com/95c9a8b1-d0a7-4b44-9c87-91a500f4db7d/0_1_2048_N.webp",
+      "portraitUrl": "https://images.renaissancegame.com/midjourney/v1/95c9a8b1-d0a7-4b44-9c87-91a500f4db7d/1/44c6ad7e5181c3dfcee0db9576760cae6998fffa5afc6d1af8723881e568e3a1/original.png",
       "size": 1,
       "x": 440,
       "y": 160,
@@ -166,18 +166,18 @@
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6d632e24-9e01-49aa-83ac-1736c8aa6056/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6d632e24-9e01-49aa-83ac-1736c8aa6056/3/a330ecf9fff37bd87805e66a4eb60d3f14e5442e1cc54c68b1543a477db475cd/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/8ca5d116-21d5-4a5f-bb7c-7ceaf793a311/0_3_2048_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8ca5d116-21d5-4a5f-bb7c-7ceaf793a311/3/f59925e181a6682cf9efdc7de447ae73af73f37205da57f0e7b5ea1c05ca7fb0/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/cbaeac9c-8720-44f8-b904-bc79ab523e7d/0_3_2048_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cbaeac9c-8720-44f8-b904-bc79ab523e7d/3/e3aa3e123ab571a74344ca0ade68b44a9be4c0b1847d2a2f843a6f4180dba6c6/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/c845873a-6dc7-47cc-89e1-1903a4dc622d/0_0_2048_N.webp",
@@ -186,8 +186,8 @@
       },
       {
         "originalUrl": "https://cdn.midjourney.com/95c9a8b1-d0a7-4b44-9c87-91a500f4db7d/0_1_2048_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/95c9a8b1-d0a7-4b44-9c87-91a500f4db7d/1/44c6ad7e5181c3dfcee0db9576760cae6998fffa5afc6d1af8723881e568e3a1/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/f9abdc94-3a4a-4f34-9877-e7748234c084/0_1.png",

@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:19:08.523Z",
   "name": "Club",
-  "artUrl": "https://cdn.midjourney.com/bf26b218-8a54-4330-a4e4-ec7166aa2ed9/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/bf26b218-8a54-4330-a4e4-ec7166aa2ed9/1/4f13bea3450f7740e288d480e3695b07a05de7da6ae650d38129f66ea8983d98/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -37,12 +37,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/bf26b218-8a54-4330-a4e4-ec7166aa2ed9/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bf26b218-8a54-4330-a4e4-ec7166aa2ed9/1/4f13bea3450f7740e288d480e3695b07a05de7da6ae650d38129f66ea8983d98/original.png"
       }
     ]
   }

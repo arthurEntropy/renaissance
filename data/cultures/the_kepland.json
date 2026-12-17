@@ -5,10 +5,10 @@
   "description": "<p>By day, a quiet farmland of vills and hamlets. Homesteads nestled into gently rolling hills, brooks babbling peacefully under the shade of willows, small gossip and simple goods traded alongside one another.</p><p>But look closely and you'll notice strange details - hedges and walls taller and thicker than peacetime should require, weapons with signs of recent use kept by the door alongside coats and hats, moats and defenses erected around humble cottages. These might seem like relics of some bygone time of fear, but their utility becomes obvious when the sun goes down.</p><p>The last slanting rays fall upon the Heard Hills, with their imposing, eerie symmetry. As darkness falls, they send a mist across the land, cutting each house off from all others and - the folk say - transporting foul spirits across hill and dale to pluck up anyone careless or unfortunate enough to be caught out of doors. If this first harvest of fools is lacking, the spirits become bolder, creeping through any chink in defenses to besiege houses, pounding on doors, scraping claws across windowpanes, and twisting fear into temptation with their comely wailing.</p><p>Some Keplanders have accepted the nightly horrors as one might accept the regularity of rainstorms - they are content to carry on their business during the day and leave the night to its strange habits. Others see the rich soil of the Heard Hills and dream of rich fields. Yet others wonder what power might lie in the Hills, and whether that power might be unseated.</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/31e7a11a-493a-4281-9355-ba03af84fb26/0_3_640_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/31e7a11a-493a-4281-9355-ba03af84fb26/3/829d202ec411711da29337432bb3f6fcc8e9c793a9bb9ec96f6fbc3c48e0153a/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/1d6b4085-2a8a-4a26-8293-90dcb4df197a/0_0.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/d8d019bc-4bb6-4e82-a0b7-84dae4fd7b73/0_0.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/1d6b4085-2a8a-4a26-8293-90dcb4df197a/0/5bf75578b1ea361855572e5b676ccc435ad16a58fb7d9782e964123740d364b9/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/d8d019bc-4bb6-4e82-a0b7-84dae4fd7b73/0/5d17ef981d56ece390351bba17f703796615f26a051f66c95950304981b49fe9/original.png",
   "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/kepland-daytime/pl.u-06ox4WzTo16LeR?theme=dark\"></iframe>",
@@ -47,22 +47,22 @@
   },
   "lastModified": "2026-11-09T19:34:05.121Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/31e7a11a-493a-4281-9355-ba03af84fb26/0_3_640_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/31e7a11a-493a-4281-9355-ba03af84fb26/3/829d202ec411711da29337432bb3f6fcc8e9c793a9bb9ec96f6fbc3c48e0153a/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/1d6b4085-2a8a-4a26-8293-90dcb4df197a/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1d6b4085-2a8a-4a26-8293-90dcb4df197a/0/5bf75578b1ea361855572e5b676ccc435ad16a58fb7d9782e964123740d364b9/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/d8d019bc-4bb6-4e82-a0b7-84dae4fd7b73/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d8d019bc-4bb6-4e82-a0b7-84dae4fd7b73/0/5d17ef981d56ece390351bba17f703796615f26a051f66c95950304981b49fe9/original.png"
       }
     ]
   }

@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T11:48:57.353Z",
   "name": "Ash Pole",
-  "artUrl": "https://cdn.midjourney.com/965f7414-f503-46ac-bef3-c1d810e61229/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/965f7414-f503-46ac-bef3-c1d810e61229/3/d159ad03b8b42269957ad23ca6238177a6ef9d83889b7d16e6683c2d5001d4d1/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,12 +38,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/965f7414-f503-46ac-bef3-c1d810e61229/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/965f7414-f503-46ac-bef3-c1d810e61229/3/d159ad03b8b42269957ad23ca6238177a6ef9d83889b7d16e6683c2d5001d4d1/original.png"
       }
     ]
   }

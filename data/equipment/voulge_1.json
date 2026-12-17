@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:27:04.296Z",
   "name": "Voulge",
-  "artUrl": "https://cdn.midjourney.com/1b5e9f3a-8d42-42e5-b861-a96f467bb0f4/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1b5e9f3a-8d42-42e5-b861-a96f467bb0f4/3/a1bd370bbd28aa546ff717f4ca29b3428d6d24675e8a5fe7781fc21988a4f5b5/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,12 +39,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/1b5e9f3a-8d42-42e5-b861-a96f467bb0f4/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1b5e9f3a-8d42-42e5-b861-a96f467bb0f4/3/a1bd370bbd28aa546ff717f4ca29b3428d6d24675e8a5fe7781fc21988a4f5b5/original.png"
       }
     ]
   }

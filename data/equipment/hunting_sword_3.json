@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:19:50.035Z",
   "name": "Hunting Sword",
-  "artUrl": "https://cdn.midjourney.com/f7c4ab82-4834-4d13-a37b-97b1afb22376/0_2.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f7c4ab82-4834-4d13-a37b-97b1afb22376/2/54bebf6e93a619609efb6ac2afbe1b11bf2b7bbad65ed11383ee8c51e103137c/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -37,12 +37,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f7c4ab82-4834-4d13-a37b-97b1afb22376/0_2.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f7c4ab82-4834-4d13-a37b-97b1afb22376/2/54bebf6e93a619609efb6ac2afbe1b11bf2b7bbad65ed11383ee8c51e103137c/original.png"
       }
     ]
   }

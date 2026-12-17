@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-08T19:58:12.583Z",
   "name": "Javelin",
-  "artUrl": "https://cdn.midjourney.com/97e1e5bd-fdb4-4d98-8b6a-baf1178d9d67/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/97e1e5bd-fdb4-4d98-8b6a-baf1178d9d67/3/e8a8efee7f34184b84ebd1ffa24824bcaaac994e4847c5f3bf07f41c2597e247/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -33,12 +33,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/97e1e5bd-fdb4-4d98-8b6a-baf1178d9d67/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/97e1e5bd-fdb4-4d98-8b6a-baf1178d9d67/3/e8a8efee7f34184b84ebd1ffa24824bcaaac994e4847c5f3bf07f41c2597e247/original.png"
       }
     ]
   }

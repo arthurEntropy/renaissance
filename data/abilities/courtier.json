@@ -5,15 +5,15 @@
   "lastModified": "2026-11-06T14:04:31.004Z",
   "name": "Courtier",
   "description": "<p><em>Your time in and around the palace of Highlake has taught you how to comport yourself in the presence of power.</em></p><p>Whenever you roll Courtesy or Persuade to interact with a person of authority, your rolls are favored.</p><p><strong>Describe your manners.</strong></p>",
-  "artUrl": "https://cdn.midjourney.com/821cbc22-7d7c-49a1-b2ae-12e0ec89eeb3/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/821cbc22-7d7c-49a1-b2ae-12e0ec89eeb3/1/7ccaaeee87b94e3ad449b79dd07e7506713a2c4122ac4bf0abf936adcfe3bdbc/original.png",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/821cbc22-7d7c-49a1-b2ae-12e0ec89eeb3/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/821cbc22-7d7c-49a1-b2ae-12e0ec89eeb3/1/7ccaaeee87b94e3ad449b79dd07e7506713a2c4122ac4bf0abf936adcfe3bdbc/original.png"
       }
     ]
   }

@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T13:55:06.806Z",
   "lastModified": "2026-08-16T00:00:00.000Z",
   "name": "Talisman of Overreach",
-  "artUrl": "https://cdn.midjourney.com/7cc83aac-415c-4361-8184-69e528712074/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7cc83aac-415c-4361-8184-69e528712074/2/ba58b765f27905dd4c08716abdf87436cfeedc1d51d48ef65746723932801ff6/original.png",
   "description": "<p>Clay talisman inscribed with magic runes. While wearing the talisman, you may spend a half action to break the talisman. If you do, the next time you cast an Arcanist spell this turn, reduce its MP cost by 5. If you do, you become Twice Weary for the next day, regardless of your Load and Endurance.</p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/7cc83aac-415c-4361-8184-69e528712074/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7cc83aac-415c-4361-8184-69e528712074/2/ba58b765f27905dd4c08716abdf87436cfeedc1d51d48ef65746723932801ff6/original.png"
       }
     ]
   }

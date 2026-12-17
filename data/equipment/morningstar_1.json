@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:20:24.029Z",
   "name": "Morningstar",
-  "artUrl": "https://cdn.midjourney.com/86f3b6e3-3d69-4d83-8b66-c374b18c2aac/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/86f3b6e3-3d69-4d83-8b66-c374b18c2aac/0/dc43fd0ed16196e875a3afef02b471be8ae1608879fc75b1428e5dcfba8823ca/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -40,12 +40,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/86f3b6e3-3d69-4d83-8b66-c374b18c2aac/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/86f3b6e3-3d69-4d83-8b66-c374b18c2aac/0/dc43fd0ed16196e875a3afef02b471be8ae1608879fc75b1428e5dcfba8823ca/original.png"
       }
     ]
   }

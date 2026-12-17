@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:27:50.494Z",
   "name": "Awl-Pike",
-  "artUrl": "https://cdn.midjourney.com/035e3f9c-7570-4271-a5b0-cf3061a9bb86/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/035e3f9c-7570-4271-a5b0-cf3061a9bb86/2/e10a6e7c50697c1fec0534be6739a3d7829e61b52655eef970355bf30957384e/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,12 +38,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/035e3f9c-7570-4271-a5b0-cf3061a9bb86/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/035e3f9c-7570-4271-a5b0-cf3061a9bb86/2/e10a6e7c50697c1fec0534be6739a3d7829e61b52655eef970355bf30957384e/original.png"
       }
     ]
   }

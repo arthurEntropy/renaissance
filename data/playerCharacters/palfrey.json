@@ -6,7 +6,7 @@
   "characterType": "playerCharacter",
   "name": "Palfrey",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/5a6c9787-cedb-4eb6-8de1-17f837a10b99/0_1_2048_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/5a6c9787-cedb-4eb6-8de1-17f837a10b99/1/29acaee8b209fefd9d1f8070a32563969be5650397e6eab456abed0c8f53e487/original.png"
   ],
   "speed": {
     "current": 30,
@@ -385,12 +385,12 @@
   "description": "",
   "updatedAt": "2026-11-23T20:23:30.508Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/5a6c9787-cedb-4eb6-8de1-17f837a10b99/0_1_2048_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5a6c9787-cedb-4eb6-8de1-17f837a10b99/1/29acaee8b209fefd9d1f8070a32563969be5650397e6eab456abed0c8f53e487/original.png"
       }
     ]
   }

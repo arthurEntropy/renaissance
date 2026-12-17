@@ -5,15 +5,15 @@
   "lastModified": "2026-07-30T19:42:38.316Z",
   "name": "Defender of the Wood",
   "description": "<p><em>You have learned to respect plants as equals and feel a responsibility to defend them from abuse and exploitation.</em></p><p>If you have seen or received reliable evidence of a creature or group of creatures inflicting serious harm upon a plant or plant creature, your attack rolls against the offending creature(s) become favored, indefinitely.</p><p><strong>Describe your wrath.</strong></p>",
-  "artUrl": "https://cdn.midjourney.com/b3cf191c-ed82-4c75-a275-284e94d2cffc/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b3cf191c-ed82-4c75-a275-284e94d2cffc/0/6f582eca19291384d5b6e24d9eef63593f0288b6bcac98fe88d52a032a3f279a/original.png",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/b3cf191c-ed82-4c75-a275-284e94d2cffc/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b3cf191c-ed82-4c75-a275-284e94d2cffc/0/6f582eca19291384d5b6e24d9eef63593f0288b6bcac98fe88d52a032a3f279a/original.png"
       }
     ]
   }

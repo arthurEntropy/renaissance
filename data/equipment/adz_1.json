@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-11-05T18:57:49.585Z",
   "name": "Adz",
-  "artUrl": "https://cdn.midjourney.com/efa98550-b624-4f31-9090-69c2853e4aaf/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/efa98550-b624-4f31-9090-69c2853e4aaf/1/0b156eed3c1a8ad43a0f3b3d48a8d64b3c6323f6bbfd8933115e39117e723d1b/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -35,12 +35,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/efa98550-b624-4f31-9090-69c2853e4aaf/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/efa98550-b624-4f31-9090-69c2853e4aaf/1/0b156eed3c1a8ad43a0f3b3d48a8d64b3c6323f6bbfd8933115e39117e723d1b/original.png"
       }
     ]
   }

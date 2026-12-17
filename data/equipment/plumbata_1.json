@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:28:56.707Z",
   "name": "Plumbata",
-  "artUrl": "https://cdn.midjourney.com/f1d73b7a-52c0-40cb-b5f2-704cc6c4cc10/0_1.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f1d73b7a-52c0-40cb-b5f2-704cc6c4cc10/1/b0bce3aaeb87557c0d351d47eaeed930319575a3f36dde17fcad0d11954ee161/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -33,12 +33,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f1d73b7a-52c0-40cb-b5f2-704cc6c4cc10/0_1.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f1d73b7a-52c0-40cb-b5f2-704cc6c4cc10/1/b0bce3aaeb87557c0d351d47eaeed930319575a3f36dde17fcad0d11954ee161/original.png"
       }
     ]
   }

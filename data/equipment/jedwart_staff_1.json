@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:26:09.264Z",
   "name": "Jedwart Staff",
-  "artUrl": "https://cdn.midjourney.com/c9f42b27-3eeb-499b-8b79-d3599cd54b0f/0_2.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c9f42b27-3eeb-499b-8b79-d3599cd54b0f/2/cd0d7121f0bd4e1bb88e8772c13cc32f094c2d9864d7c046b46109cc845d8393/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,12 +39,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/c9f42b27-3eeb-499b-8b79-d3599cd54b0f/0_2.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c9f42b27-3eeb-499b-8b79-d3599cd54b0f/2/cd0d7121f0bd4e1bb88e8772c13cc32f094c2d9864d7c046b46109cc845d8393/original.png"
       }
     ]
   }

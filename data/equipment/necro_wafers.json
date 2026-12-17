@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T13:45:23.193Z",
   "lastModified": "2026-08-28T15:41:02.990Z",
   "name": "Necro Wafers",
-  "artUrl": "https://cdn.midjourney.com/c1a14512-154b-4b95-95b8-f663cb55bbae/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c1a14512-154b-4b95-95b8-f663cb55bbae/2/5fecc688ab311965603f6fc8601a7ba0519641fcf25808998c837da574f2d821/original.png",
   "description": "<p>Pack of five wafers. When you consume a wafer, you gain 25 Endurance and your base Endurance is permanently reduced by 5.</p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/c1a14512-154b-4b95-95b8-f663cb55bbae/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c1a14512-154b-4b95-95b8-f663cb55bbae/2/5fecc688ab311965603f6fc8601a7ba0519641fcf25808998c837da574f2d821/original.png"
       }
     ]
   }

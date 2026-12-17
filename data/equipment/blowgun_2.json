@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:28:12.446Z",
   "name": "Blowgun",
-  "artUrl": "https://cdn.midjourney.com/103eb193-c186-4b2d-9ab6-1054657b9614/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/103eb193-c186-4b2d-9ab6-1054657b9614/2/e566c12fa0d495db1a4f542e91280982a72641cf82f7e1784bddb338da6859a8/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -33,12 +33,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/103eb193-c186-4b2d-9ab6-1054657b9614/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/103eb193-c186-4b2d-9ab6-1054657b9614/2/e566c12fa0d495db1a4f542e91280982a72641cf82f7e1784bddb338da6859a8/original.png"
       }
     ]
   }

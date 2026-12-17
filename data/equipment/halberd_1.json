@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:27:23.771Z",
   "name": "Halberd",
-  "artUrl": "https://cdn.midjourney.com/dfd72c93-792d-478d-9188-715bc583cd74/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/dfd72c93-792d-478d-9188-715bc583cd74/2/9fd816eeab786e9c50bb6439fb5f511353beb3e78571f00c8d7443a48e8d3309/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -42,12 +42,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/dfd72c93-792d-478d-9188-715bc583cd74/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/dfd72c93-792d-478d-9188-715bc583cd74/2/9fd816eeab786e9c50bb6439fb5f511353beb3e78571f00c8d7443a48e8d3309/original.png"
       }
     ]
   }

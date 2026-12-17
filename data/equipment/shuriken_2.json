@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-07-31T13:46:16.360Z",
   "name": "Shuriken",
-  "artUrl": "https://cdn.midjourney.com/42538e10-468c-4f2d-b935-432431d7174e/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/42538e10-468c-4f2d-b935-432431d7174e/0/3ecd0ea011249903d78ea2e2a34b1282975edd49491a368b8cc82d303b84c9fc/original.png",
   "description": "<p>Attacks made with Shuriken only cost one half action.</p>",
   "successes": null,
   "improvements": [],
@@ -33,12 +33,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/42538e10-468c-4f2d-b935-432431d7174e/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/42538e10-468c-4f2d-b935-432431d7174e/0/3ecd0ea011249903d78ea2e2a34b1282975edd49491a368b8cc82d303b84c9fc/original.png"
       }
     ]
   }

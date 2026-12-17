@@ -6,14 +6,14 @@
   "name": "Hardy",
   "description": "<p><em>You've learned to knuckle under in challenging circumstances.</em></p><p>Your base Endurance permanently increases by an amount equal to your HEART score. This increase changes as your HEART score changes.</p><p><strong>Describe your hardiness.</strong></p>",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
-  "artUrl": "https://cdn.midjourney.com/31443e05-27ea-4786-b9f6-25457bc72941/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/31443e05-27ea-4786-b9f6-25457bc72941/2/63d681abd02ca234d6d10273afcab4ab5cc245fb2ee0ece67f71b3b7793ec151/original.png",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/31443e05-27ea-4786-b9f6-25457bc72941/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/31443e05-27ea-4786-b9f6-25457bc72941/2/63d681abd02ca234d6d10273afcab4ab5cc245fb2ee0ece67f71b3b7793ec151/original.png"
       }
     ]
   }

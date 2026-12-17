@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T17:54:12.492Z",
   "lastModified": "2026-08-28T15:41:20.023Z",
   "name": "Potion of Monster Energy",
-  "artUrl": "https://cdn.midjourney.com/8c09dfcc-ca8e-4739-81f6-f793cac5d124/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8c09dfcc-ca8e-4739-81f6-f793cac5d124/1/c45c3a0791a3b685d4ee6b3ee6fd338c40ee747d4f9f91877d2e679f4de0e7a6/original.png",
   "description": "<p>A creature may spend a half action to drink the contents of the vial. If they do, for the next hour, they take +3d to each of their Strength, Dexterity and Fortitude rolls, and -3d to all other skill checks. During the hour, if the creature goes one minute without significant physical exertion, roll a d4:</p><ul><li><p><strong>1 </strong>- It makes a melee attack against the nearest creature.</p></li><li><p><strong>2 </strong>- It take the Sprint action, running in a random direction.</p></li><li><p><strong>3 </strong>- It makes a melee attack against itself.</p></li><li><p><strong>4</strong> - It screams as loud as it possibly can.</p></li></ul><p>At the end of the hour, the creature's Endurance is halved, it takes 1 Shadow, and it checks 3 Conditions.</p>",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/8c09dfcc-ca8e-4739-81f6-f793cac5d124/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8c09dfcc-ca8e-4739-81f6-f793cac5d124/1/c45c3a0791a3b685d4ee6b3ee6fd338c40ee747d4f9f91877d2e679f4de0e7a6/original.png"
       }
     ]
   }

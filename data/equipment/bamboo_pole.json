@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T11:48:21.546Z",
   "name": "Bamboo Pole",
-  "artUrl": "https://cdn.midjourney.com/02b85cb0-d080-49f0-8e0b-bb4556df48f9/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/02b85cb0-d080-49f0-8e0b-bb4556df48f9/3/9a525d6e74f84dd2c55730e94c488a4d5266f74b320d62dc9a0b1d4b24fa6e29/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,12 +38,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/02b85cb0-d080-49f0-8e0b-bb4556df48f9/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/02b85cb0-d080-49f0-8e0b-bb4556df48f9/3/9a525d6e74f84dd2c55730e94c488a4d5266f74b320d62dc9a0b1d4b24fa6e29/original.png"
       }
     ]
   }

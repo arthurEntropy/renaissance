@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:28:35.750Z",
   "name": "Bolas",
-  "artUrl": "https://cdn.midjourney.com/09bdd692-cbc5-498d-b03a-91f7d4fc925e/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/09bdd692-cbc5-498d-b03a-91f7d4fc925e/2/7ccc2d5ba9cb03cf750246aecdf53b095dbf33cdc163c66c38f1842d344371bd/original.png",
   "description": "<p>(Ensnare mechanic)</p>",
   "successes": null,
   "improvements": [],
@@ -33,12 +33,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/09bdd692-cbc5-498d-b03a-91f7d4fc925e/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/09bdd692-cbc5-498d-b03a-91f7d4fc925e/2/7ccc2d5ba9cb03cf750246aecdf53b095dbf33cdc163c66c38f1842d344371bd/original.png"
       }
     ]
   }

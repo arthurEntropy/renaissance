@@ -5,15 +5,15 @@
   "lastModified": "2026-11-07T15:36:52.671Z",
   "name": "Panner",
   "description": "<p><em>The ever-shifting mineral deposits around Mount Ardis have taught you that every stream offers a chance to get rich quick.</em></p><p>Whenever you take a long rest near a watercourse, you may spend one hour panning for gold and other valuable minerals. At the end of the hour, roll a d8. On an 8, you find minerals worth 1d4 Treasure.</p><p><strong>Describe your technique and what you find.</strong></p>",
-  "artUrl": "https://cdn.midjourney.com/1370cfa1-6788-4b66-a997-8c186353e928/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1370cfa1-6788-4b66-a997-8c186353e928/3/7cd26229de6ae84bb10f7546fa4be7e366d144993954abfcc202d668a0471a55/original.png",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/1370cfa1-6788-4b66-a997-8c186353e928/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1370cfa1-6788-4b66-a997-8c186353e928/3/7cd26229de6ae84bb10f7546fa4be7e366d144993954abfcc202d668a0471a55/original.png"
       }
     ]
   }
