@@ -9,7 +9,7 @@
 import { ref, computed, onUnmounted } from 'vue'
 import { useCampaignStore } from '@/stores/campaignStore'
 
-const BG_IMAGE_URL = 'https://cdn.midjourney.com/620642b1-2018-4893-8891-865056e5478c/0_0.png'
+const BG_IMAGE_URL = 'https://images.renaissancegame.com/midjourney/v1/620642b1-2018-4893-8891-865056e5478c/0/7b2222f05f55acbb3ac17891d07a439772bb818d3b4022e4964b92121deede71/original.png'
 
 const campaignStore = useCampaignStore()
 

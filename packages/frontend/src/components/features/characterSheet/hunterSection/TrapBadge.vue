@@ -178,7 +178,7 @@ async function handleRemove() {
     position: relative;
     min-height: 32px;
     overflow: visible;
-    background-image: url('https://cdn.midjourney.com/25a3ebcf-bf80-4100-abb6-257d30e3538b/0_0.png');
+    background-image: url('https://images.renaissancegame.com/midjourney/v1/25a3ebcf-bf80-4100-abb6-257d30e3538b/0/07aad44624ace79c622e115832060a51e3b803c30312b42fc50adbf7f1702946/original.png');
     background-size: cover;
     background-position: center;
 }

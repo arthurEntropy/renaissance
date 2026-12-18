@@ -1,10 +1,8 @@
-# Pending Midjourney images
+# Historical pending Midjourney images
 
-Generated 2026-12-17 after the Downloads batch.
-The data has **173 distinct original URLs** across **185 pending file entries**.
-Links open the original Midjourney CDN image. The same image may appear in multiple groups if it is used in different parts of the app.
+**Completed:** All entries in this historical list were migrated. The local dataset now has zero pending Midjourney image entries; the hard-coded image URLs below were also replaced.
 
-For the migration tool to match individual downloads, keep Midjourney's exported filenames or rename each file to end in `<job-uuid>_<index>.<extension>`, then put the files in a ZIP. Prefer full-resolution originals: some links below point to smaller variants. Source-code-only URLs require a separate migration step.
+This list was generated on 2026-12-17 after the Downloads batch, when 173 distinct original URLs across 185 file entries remained. Links are retained for reference and may appear in multiple groups.
 
 ## Abilities (12)
 
@@ -217,9 +215,9 @@ For the migration tool to match individual downloads, keep Midjourney's exported
 - <https://cdn.midjourney.com/c845873a-6dc7-47cc-89e1-1903a4dc622d/0_0_2048_N.webp>
 - <https://cdn.midjourney.com/fcdc6f1d-ba3c-4c6f-9c27-cd9043440f26/0_2.jpeg>
 
-## Hard-coded source URLs without a known R2 copy
+## Formerly hard-coded URLs without an R2 copy at the time
 
-These URLs are in app source code, outside the JSON migration tracker. They may already be present in a downloaded ZIP; check before downloading again.
+These images were subsequently uploaded to R2 and their source-code references replaced.
 
 - <https://cdn.midjourney.com/07481332-c0d4-4486-986a-cb2e3af39493/0_2.png>
 - <https://cdn.midjourney.com/4237a317-3992-4143-8f42-e14f1e6f31a3/0_1.png>
@@ -231,9 +229,9 @@ These URLs are in app source code, outside the JSON migration tracker. They may 
 - <https://cdn.midjourney.com/c729224d-bdb9-4b98-917b-532559f0ff8d/0_2.png>
 - <https://cdn.midjourney.com/ef9d4393-a021-41bb-a0ae-2707e2f27311/0_3.png>
 
-## Hard-coded source URLs with an R2 copy
+## Formerly hard-coded URLs with an existing R2 copy
 
-These images have a migrated data entry, but the app source still references Midjourney. They need a separate source-code update, not another download.
+These source-code references were subsequently replaced with their existing R2 URLs.
 
 - <https://cdn.midjourney.com/25a3ebcf-bf80-4100-abb6-257d30e3538b/0_0.png>
 - <https://cdn.midjourney.com/a8a36740-b7d3-4aef-bea3-a95039bec06f/0_2.png>

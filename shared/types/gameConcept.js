@@ -42,7 +42,7 @@ export function createDefaultGameConcept(conceptType) {
     conceptType, // TODO: This should be obviated by using the individual concept types once we're ready to enforce types in the FE/BE.
     name: `New ${label}`,
     description: '',
-    featuredArtUrls: ['https://cdn.midjourney.com/a8a36740-b7d3-4aef-bea3-a95039bec06f/0_2.png'],
+    featuredArtUrls: ['https://images.renaissancegame.com/midjourney/v1/a8a36740-b7d3-4aef-bea3-a95039bec06f/2/aa4c0ad919650096bb2c17d4cdd3da0b9961204a27ee237d088f583adc199ba2/original.png'],
     backgroundImage: '',
     cardBackgroundImage: '',
     expansion: '',

@@ -4,7 +4,7 @@
 
 Move the app's Midjourney images to storage under the project's control, incrementally, as exported ZIP batches become available. Keep the existing app on Render.
 
-**Implementation status:** The local JSON metadata has been initialized, the ZIP batch tool and owned-image resolver have been implemented, and four batches have migrated 6,862 images to R2. The latest batch migrated 3,390 images and 3,439 references in 3,378 files; the final local scan found 185 pending entries and no conflicts. The [pending image list](PENDING-MIDJOURNEY-IMAGES.md) also identifies hard-coded source URLs outside the JSON migration. Public delivery and checksums were verified; production deployment and sync have not yet been tested. The owner confirmed that the local dataset can be the working copy and that production will not be edited during migration; the existing Data Sync tool can be used after backing up production.
+**Implementation status:** Five batches migrated 7,033 tracked images to R2, including 171 in the final batch. Nine additional source-only images were uploaded and all hard-coded application image URLs were replaced. The final local scan found zero active Midjourney references, pending entries, or conflicts. The [former pending image list](PENDING-MIDJOURNEY-IMAGES.md) is retained for reference, as are original URLs in migration metadata. Public delivery and checksums were verified; production deployment and sync have not yet been tested. The owner confirmed that the local dataset can be the working copy and that production will not be edited during migration; the existing Data Sync tool can be used after backing up production.
 
 - Track **Midjourney URLs only**. Leave other image hosts unchanged.
 - Preserve the exact original URL and an individual migrated boolean for each image, plus an overall migrated boolean for each file.
@@ -176,7 +176,7 @@ tar -czf /private/path/renaissance-local-data.tar.gz -C data .
 
 Confirm its size is under 200 MB, then use Admin > Data Sync to upload it. Verify the import and browser images, and refresh open clients. Do not sync if production has changes that must be retained. Never upload the credentials, reports, image ZIPs, or backups to the public bucket.
 
-**Remaining scope:** The CLI inventories JSON data only. Several Midjourney URLs are hard-coded in frontend components/constants and are not automatically discovered or migrated; they need a separate explicit pass. The complete production sync and browser rendering after deployment have not yet been validated.
+**Remaining scope:** The CLI inventories JSON data only; the hard-coded application image URLs were migrated separately. The complete production sync and browser rendering after deployment have not yet been validated.
 
 ## Implementation sequence and acceptance checks
 
