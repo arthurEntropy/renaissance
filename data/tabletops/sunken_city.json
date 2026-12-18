@@ -17,7 +17,7 @@
       "isBeast": false,
       "isNpc": false,
       "name": "Sergio",
-      "portraitUrl": "https://cdn.midjourney.com/c845873a-6dc7-47cc-89e1-1903a4dc622d/0_0_2048_N.webp",
+      "portraitUrl": "https://images.renaissancegame.com/midjourney/v1/c845873a-6dc7-47cc-89e1-1903a4dc622d/0/9925ec01fe7f79d14542200a70afc8ca4a38a8d7d7b7ef8acccfe77b9e160c17/original.png",
       "size": 1,
       "x": 1480,
       "y": 440,
@@ -162,7 +162,7 @@
   "cultureTokenSize": 60,
   "cultureTokensLocked": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/efec0703-4df9-48cc-b8c5-6942667b94ac/0_3.png",
@@ -171,8 +171,8 @@
       },
       {
         "originalUrl": "https://cdn.midjourney.com/c845873a-6dc7-47cc-89e1-1903a4dc622d/0_0_2048_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c845873a-6dc7-47cc-89e1-1903a4dc622d/0/9925ec01fe7f79d14542200a70afc8ca4a38a8d7d7b7ef8acccfe77b9e160c17/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/9d007aef-e372-4e42-9581-a2703cfe7018/0_2_2048_N.webp",

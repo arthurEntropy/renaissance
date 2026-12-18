@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:11:16.181Z",
   "name": "Arm Knife",
-  "artUrl": "https://cdn.midjourney.com/2f58fa55-8a10-4e96-a732-9109621d82df/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2f58fa55-8a10-4e96-a732-9109621d82df/2/91aa8aa4cc00acd1e6de916024e8df24dd03f87b513c6c7d673d1ef084cbdb66/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -35,12 +35,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/2f58fa55-8a10-4e96-a732-9109621d82df/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2f58fa55-8a10-4e96-a732-9109621d82df/2/91aa8aa4cc00acd1e6de916024e8df24dd03f87b513c6c7d673d1ef084cbdb66/original.png"
       }
     ]
   }

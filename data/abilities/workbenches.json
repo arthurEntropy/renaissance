@@ -4,7 +4,7 @@
   "createdAt": "2026-12-04T15:31:31.710Z",
   "lastModified": "2026-12-09T14:34:17.262Z",
   "name": "Workbenches",
-  "artUrl": "https://cdn.midjourney.com/f406f839-dca4-41e4-9b36-f9de379d57fc/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f406f839-dca4-41e4-9b36-f9de379d57fc/2/7cc7f0aec8440e4d1139e63abc05c78f610d7766dd3571a3e0d489a63d337954/original.png",
   "description": "<p style=\"text-align: left;\">You are trained in the use of <em>workbenches</em>, a special item type. Workbenches allow you to perform various tasks, represented by the <em>Craft, Cook, Enchant, Repair</em> and <em>Scrap</em> abilities. Each workbench indicates which tasks you can use it for and the time it takes to perform a task with it. To perform a task on a workbench, it must be set up on a sturdy surface, which costs an action.</p><p style=\"text-align: left;\">Whenever you gain or create a workbench, set its Difficulty to 0. All workbenches can fit through the opening of your Bag of Hoarding. When you gain this ability, choose and gain two workbenches of Keeping 1.</p><p style=\"text-align: left;\">Whenever you attempt to perform a task with a workbench, roll <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"roll-link\" href=\"https://www.renaissancegame.com/mestieri/tinker#\">Craft</a> against the its Difficulty. On a pass, you perform the task successfully. On a failure, you do not perform the task, and any materials or items used for the task are lost. Either way, increase the workbench's Difficulty by 2.</p><p style=\"text-align: left;\"><strong>Describe how you work.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f406f839-dca4-41e4-9b36-f9de379d57fc/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f406f839-dca4-41e4-9b36-f9de379d57fc/2/7cc7f0aec8440e4d1139e63abc05c78f610d7766dd3571a3e0d489a63d337954/original.png"
       }
     ]
   }

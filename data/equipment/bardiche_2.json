@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:25:55.894Z",
   "name": "Bardiche",
-  "artUrl": "https://cdn.midjourney.com/b765a4ae-d07a-4807-8c57-f27917f97b47/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b765a4ae-d07a-4807-8c57-f27917f97b47/1/38ef98f190492660bdc38adb555d784cb8caf1a25d645a22f7ae5368c342f8cf/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,12 +39,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/b765a4ae-d07a-4807-8c57-f27917f97b47/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b765a4ae-d07a-4807-8c57-f27917f97b47/1/38ef98f190492660bdc38adb555d784cb8caf1a25d645a22f7ae5368c342f8cf/original.png"
       }
     ]
   }

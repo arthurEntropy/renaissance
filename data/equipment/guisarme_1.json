@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:26:03.829Z",
   "name": "Guisarme",
-  "artUrl": "https://cdn.midjourney.com/b9d84087-f4f4-4e04-b977-3dfe21c672ae/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b9d84087-f4f4-4e04-b977-3dfe21c672ae/3/2c468e2dbaf7bc5d90f7c8aee1994be1c94a3b2289ff3b744443c91fccf64a84/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,12 +39,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/b9d84087-f4f4-4e04-b977-3dfe21c672ae/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b9d84087-f4f4-4e04-b977-3dfe21c672ae/3/2c468e2dbaf7bc5d90f7c8aee1994be1c94a3b2289ff3b744443c91fccf64a84/original.png"
       }
     ]
   }

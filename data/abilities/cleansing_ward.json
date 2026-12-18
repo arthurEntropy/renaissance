@@ -4,7 +4,7 @@
   "createdAt": "2026-02-05T00:21:28.638Z",
   "lastModified": "2026-03-11T23:21:14.388Z",
   "name": "Cleansing Ward",
-  "artUrl": "https://cdn.midjourney.com/50c600d6-fa65-40de-883b-fa517ecc9a68/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/50c600d6-fa65-40de-883b-fa517ecc9a68/2/636b2d7b7b76d7695976c1ade72b1af524540415ca6ba6c75ecabb9c3e5dad11/original.png",
   "description": "<p>You touch a creature. For the next hour, any time a spell would impose effects upon the creature which last 1 round or longer, all of the spell's effects instead end at the start of the creature's next turn.</p><p><strong>Describe how you cast the ward.</strong></p>",
   "improvements": [
     {
@@ -23,12 +23,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/50c600d6-fa65-40de-883b-fa517ecc9a68/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/50c600d6-fa65-40de-883b-fa517ecc9a68/2/636b2d7b7b76d7695976c1ade72b1af524540415ca6ba6c75ecabb9c3e5dad11/original.png"
       }
     ]
   }

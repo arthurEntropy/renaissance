@@ -6,7 +6,7 @@
   "slug": "solo-playtest",
   "name": "Solo Playtest",
   "description": "",
-  "coverImageUrl": "https://cdn.midjourney.com/e483f807-07b7-468e-a582-e03999d0ddbc/0_1.png",
+  "coverImageUrl": "https://images.renaissancegame.com/midjourney/v1/e483f807-07b7-468e-a582-e03999d0ddbc/1/5b4ff7bb61bb48ef1f098f2b7d02e705cb91f7ce0413f2776da49dc71511c46c/original.png",
   "foundingGmUserId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
   "members": [
     {
@@ -39,12 +39,12 @@
   "worldMapTabletopId": null,
   "baneBoonPosition": 0.5,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e483f807-07b7-468e-a582-e03999d0ddbc/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e483f807-07b7-468e-a582-e03999d0ddbc/1/5b4ff7bb61bb48ef1f098f2b7d02e705cb91f7ce0413f2776da49dc71511c46c/original.png"
       }
     ]
   }

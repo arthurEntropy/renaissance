@@ -7,7 +7,7 @@
   "featuredArtUrls": [
     "https://images.renaissancegame.com/midjourney/v1/977aa60a-1bd9-4c67-b654-aceb6249248f/3/f3b2bed8d7db147a41edc4ef88b5b6ac173b886d86b8afcce62358e2b7f12605/original.png",
     "https://images.renaissancegame.com/midjourney/v1/4c33efed-1edd-4c83-a90b-9ad9e7628062/2/4d4bb21bb094f929462153daa942a1402ce738fe3239cdf988fea85850d0585e/original.png",
-    "https://cdn.midjourney.com/e76783a7-96d0-492f-89de-cc303bb10385/0_0.jpeg",
+    "https://images.renaissancegame.com/midjourney/v1/e76783a7-96d0-492f-89de-cc303bb10385/0/a1f97ebb28d011888fd036115789d25d2fc879150744044bd803a2796b611758/original.jpg",
     "https://images.renaissancegame.com/midjourney/v1/975d0c02-345e-449f-bd67-f733795ad61a/0/48ea7e791a2946229fbad10241e71627251c8f9e1f796c877d53184bd28027e6/original.png",
     "https://images.renaissancegame.com/midjourney/v1/222b3e07-3e80-4a9f-a183-4d74c3a8ab87/3/f3a8b8b1e383a469d08cfc58264d397709636343bca8d48082d304e9dec7335e/original.png"
   ],
@@ -37,7 +37,7 @@
   "hooks": [],
   "playlists": [],
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/977aa60a-1bd9-4c67-b654-aceb6249248f/0_3.png",
@@ -51,8 +51,8 @@
       },
       {
         "originalUrl": "https://cdn.midjourney.com/e76783a7-96d0-492f-89de-cc303bb10385/0_0.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e76783a7-96d0-492f-89de-cc303bb10385/0/a1f97ebb28d011888fd036115789d25d2fc879150744044bd803a2796b611758/original.jpg"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/975d0c02-345e-449f-bd67-f733795ad61a/0_0.jpeg",
