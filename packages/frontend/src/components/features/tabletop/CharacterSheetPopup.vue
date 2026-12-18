@@ -7,6 +7,9 @@
         <div class="cs-popup-outer">
             <!-- Popup card -->
             <div class="cs-popup" ref="popupEl" @click.stop>
+                <div v-if="saveError" role="alert">
+                    {{ saveError }} <button type="button" @click="retrySave">Retry save</button>
+                </div>
 
                 <!-- Character token -->
                 <div class="cs-popup-token">
@@ -165,9 +168,8 @@ watch(() => props.character, (newChar) => {
 
 // Wire up auto-save watchers (same as CharacterSheet)
 const selectedCharacter = computed(() => charactersStore.selectedCharacter)
-useCharacterStatWatchers(selectedCharacter, computed(() => equipmentStore.equipment || []), {
+const { saveError, retrySave } = useCharacterStatWatchers(selectedCharacter, computed(() => equipmentStore.equipment || []), {
     onSaved: (char) => emit('character-saved', char),
-    onChanged: (char) => emit('character-saved', char),
 })
 
 const canEdit = computed(() => charactersStore.canEditSelectedCharacter)

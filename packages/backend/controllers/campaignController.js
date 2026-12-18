@@ -15,6 +15,9 @@ import { createDefaultTabletop, createDefaultWorldMap } from '../../../shared/ty
 import { pickNextCircledSuffix } from '../../../shared/utils/letterSuffix.js'
 import { v4 as uuidv4 } from 'uuid'
 import { getAllActiveCampaigns, getCampaignById, getCampaignMembership } from '../utils/campaignUtils.js'
+import { isValidTabletopUpdate } from '../utils/tabletopValidation.js'
+import { isValidCharacterRecord } from '../utils/recordValidation.js'
+import { ROLL_LOG_CONFLICT } from '../../../shared/constants/rollLog.js'
 
 const CAMPAIGNS_DIRECTORY = getDirectory('campaigns')
 const TABLETOPS_DIRECTORY = getDirectory('tabletops')
@@ -182,7 +185,7 @@ export const deleteCampaign = (req, res) => {
     const allCharacters = getAllCharacterData().filter((c) => !c.isDeleted)
     const campaignCharacters = allCharacters.filter((c) => c.campaignId === campaign.id)
     for (const char of campaignCharacters) {
-      const deletedChar = { ...char, isDeleted: true }
+      const deletedChar = { ...char, isDeleted: true, revision: (char.revision ?? 0) + 1 }
       const existing = getCharacterRecordById(char.id)
       saveCharacterFile(deletedChar, {
         oldName: char.name,
@@ -428,6 +431,7 @@ export const getCampaignCharacters = (req, res) => {
 // POST /campaigns/:id/characters — creates an NPC or beast instance for the campaign
 export const createCampaignCharacter = (req, res) => {
   try {
+    if (!isValidCharacterRecord(req.body)) return res.status(400).json({ error: 'Invalid character record' })
     const campaign = getCampaignById(req.params.id)
     if (!campaign) {
       return res.status(404).json({ error: 'Campaign not found' })
@@ -438,6 +442,7 @@ export const createCampaignCharacter = (req, res) => {
       campaignId: campaign.id,
       ownerId: req.user.uid,
       createdAt: new Date().toISOString(),
+      revision: 0,
     }
 
     const characterType = getCharacterType(character)
@@ -1006,18 +1011,56 @@ export const updateCampaignTabletop = (req, res) => {
       return res.status(403).json({ error: 'Tabletop does not belong to this campaign' })
     }
 
-    const allowedFields = ['name', 'backgroundImage', 'items', 'transform', 'gridSize', 'gridColor', 'gridOpacity', 'mapScale', 'showPaths', 'radiusAreas', 'rollLog', 'combatGroups', 'pixelsPerMile', 'characterTokenSize', 'cultureTokenSize', 'cultureTokensLocked', 'isWorldMap']
+    if (!req.body || typeof req.body !== 'object' || Array.isArray(req.body) ||
+        !Number.isSafeInteger(req.body.revision) || req.body.revision < 0 ||
+        Object.hasOwn(req.body, 'rollLog') || Object.hasOwn(req.body, 'rollLogVersion')) {
+      return res.status(400).json({ error: 'A valid revision is required; roll history is managed separately' })
+    }
+    const revision = tabletop.revision ?? 0
+    if (req.body.revision !== revision) {
+      return res.status(409).json({ error: 'Tabletop changed; reload the latest version' })
+    }
+    if (revision === Number.MAX_SAFE_INTEGER || !isValidTabletopUpdate(req.body)) {
+      return res.status(400).json({ error: 'Invalid tabletop update' })
+    }
+    const allowedFields = ['name', 'backgroundImage', 'items', 'transform', 'gridSize', 'gridColor', 'gridOpacity', 'mapScale', 'showPaths', 'radiusAreas', 'combatGroups', 'isInitiativeActive', 'rollLogExpanded', 'pixelsPerMile', 'characterTokenSize', 'cultureTokenSize', 'cultureTokensLocked', 'isWorldMap']
     const updates = {}
     for (const field of allowedFields) {
       if (req.body[field] !== undefined) updates[field] = req.body[field]
     }
 
-    const updated = { ...tabletop, ...updates }
+    const updated = { ...tabletop, ...updates, revision: revision + 1 }
     saveFile(updated, TABLETOPS_DIRECTORY, tabletop.name, tabletop.id)
     res.json(updated)
   } catch (err) {
     console.error('Error updating tabletop:', err)
     res.status(500).json({ error: 'Failed to update tabletop' })
+  }
+}
+
+export const clearTabletopRollLog = (req, res) => {
+  try {
+    const tabletop = getTabletopById(req.params.tabletopId)
+    if (!tabletop) return res.status(404).json({ error: 'Tabletop not found' })
+    if (tabletop.campaignId !== req.params.id) {
+      return res.status(403).json({ error: 'Tabletop does not belong to this campaign' })
+    }
+    const rollLogVersion = tabletop.rollLogVersion ?? 0
+    if (!Number.isSafeInteger(rollLogVersion) || rollLogVersion < 0 || rollLogVersion >= Number.MAX_SAFE_INTEGER) {
+      return res.status(409).json({ error: 'Roll history version is invalid' })
+    }
+    if (!Number.isSafeInteger(req.body?.rollLogVersion) || req.body.rollLogVersion < 0) {
+      return res.status(400).json({ error: 'A valid roll history version is required' })
+    }
+    if (req.body.rollLogVersion !== rollLogVersion) {
+      return res.status(409).json({ code: ROLL_LOG_CONFLICT, error: 'Roll history changed; reload the tabletop' })
+    }
+    const updated = { ...tabletop, rollLog: [], rollLogVersion: rollLogVersion + 1 }
+    saveFile(updated, TABLETOPS_DIRECTORY, tabletop.name, tabletop.id)
+    res.json(updated)
+  } catch (error) {
+    console.error('Error clearing tabletop roll history:', error)
+    res.status(500).json({ error: 'Failed to clear roll history' })
   }
 }
 

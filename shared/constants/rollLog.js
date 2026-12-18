@@ -1,0 +1,1 @@
+export const ROLL_LOG_CONFLICT = 'ROLL_LOG_CONFLICT'

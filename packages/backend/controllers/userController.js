@@ -13,7 +13,7 @@ import { CAMPAIGN_MEMBER_STATUS } from '../../../shared/constants/campaignConsta
 const USERS_DIRECTORY = getDirectory('users')
 
 // Get user profile by Firebase UID
-export const getUserProfile = async (uid) => {
+export const getUserProfile = (uid) => {
   try {
     const users = getAllDataByDirectory(USERS_DIRECTORY)
     return users.find(user => user.id === uid && !user.isDeleted)

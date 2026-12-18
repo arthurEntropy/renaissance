@@ -15,6 +15,7 @@
     "build": "yarn workspace @renaissance/frontend build",
     "start": "yarn workspace @renaissance/backend start",
     "lint": "yarn workspace @renaissance/frontend lint && yarn workspace @renaissance/backend lint",
+    "test": "node --test",
     "install:all": "yarn install"
   },
   "devDependencies": {

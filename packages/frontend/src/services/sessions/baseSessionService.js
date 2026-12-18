@@ -2,6 +2,8 @@ import { io } from 'socket.io-client'
 import AuthService from '../auth/authService'
 import { SOCKET_CONFIG } from '@shared/constants/socketConfig.js'
 import { SESSION_EVENTS } from '@shared/constants/sessionEvents.js'
+import { DATA_GENERATION_CHANGED, DATA_GENERATION_STALE } from '@shared/constants/dataGeneration.js'
+import { assertDataCurrent, getDataGeneration, requireDataReload } from '../api/dataGeneration'
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000'
 
@@ -34,8 +36,10 @@ class BaseSessionService {
     this.connectionInProgress = true
     
     try {
+      assertDataCurrent()
       // Get authentication token
       const token = await AuthService.getIdToken()
+      const dataGeneration = await getDataGeneration()
       
       if (!token) {
         throw new Error('Authentication required for multiplayer sessions')
@@ -44,7 +48,8 @@ class BaseSessionService {
       this.socket = io(`${API_BASE_URL}/${this.namespace}`, {
         ...this.config,
         auth: {
-          token: token
+          token: token,
+          dataGeneration,
         }
       })
 
@@ -60,8 +65,10 @@ class BaseSessionService {
 
       this.socket.on(SESSION_EVENTS.CONNECT_ERROR, (error) => {
         this.connectionInProgress = false
+        if (error.data?.code === DATA_GENERATION_STALE) requireDataReload()
         console.error(`${this.constructor.name}: Connection error:`, error)
       })
+      this.socket.on(DATA_GENERATION_CHANGED, requireDataReload)
 
       this.socket.on(SESSION_EVENTS.ERROR, (error) => {
         console.error(`${this.constructor.name}: WebSocket error:`, error)

@@ -11,6 +11,8 @@ import { isAbsolute, join, resolve } from 'path'
 import { fileURLToPath } from 'url'
 import { v4 as uuidv4 } from 'uuid'
 import { preserveImageMigration } from './imageMigrationSave.js'
+import { createFileTransaction } from './fileTransaction.js'
+import { createDataRestore, isInternalDataPath } from './dataRestore.js'
 
 // Base directory for all data entities (cultures, characters, etc.)
 const DEFAULT_DATA_DIR = fileURLToPath(new URL('../../../data', import.meta.url))
@@ -19,6 +21,10 @@ const DATA_DIR = process.env.DATA_DIR
       ? process.env.DATA_DIR
       : resolve(process.cwd(), process.env.DATA_DIR))
   : DEFAULT_DATA_DIR
+const fileTransaction = createFileTransaction(DATA_DIR)
+fileTransaction.recover()
+const dataRestore = createDataRestore(DATA_DIR)
+dataRestore.recover()
 const LEGACY_CHARACTERS_ENTITY = 'characters'
 const CHARACTER_SPLIT_ENTITIES = Object.freeze([
   'playerCharacters',
@@ -148,7 +154,7 @@ const getCharacterRecordById = (id) => {
 const getEntityNames = () => {
   try {
     return readdirSync(DATA_DIR, { withFileTypes: true })
-      .filter((directoryEntry) => directoryEntry.isDirectory())
+      .filter((directoryEntry) => directoryEntry.isDirectory() && !isInternalDataPath(directoryEntry.name))
       .map((directoryEntry) => directoryEntry.name)
   } catch (err) {
     console.error('Error reading entity names from data directory:', err)
@@ -158,6 +164,8 @@ const getEntityNames = () => {
 
 const getAllDataByDirectory = (directory) => {
   try {
+    fileTransaction.assertAvailable()
+    dataRestore.assertAvailable()
     if (!existsSync(directory)) return []
     const files = readdirSync(directory)
     return files
@@ -174,6 +182,8 @@ const getAllDataByDirectory = (directory) => {
 
 const saveFile = (data, directory, oldName = null, existingId = null, options = {}) => {
   try {
+    fileTransaction.assertAvailable()
+    dataRestore.assertAvailable()
     const { filenameBase = null } = options
 
     ensureDirectoryExists(directory)
@@ -309,6 +319,8 @@ const saveFile = (data, directory, oldName = null, existingId = null, options = 
 
 const deleteFile = (name, directory) => {
   try {
+    fileTransaction.assertAvailable()
+    dataRestore.assertAvailable()
     const filename = sanitizeFilename(name) + '.json'
     const filePath = join(directory, filename)
     unlinkSync(filePath)
@@ -320,6 +332,8 @@ const deleteFile = (name, directory) => {
 
 const deleteFileById = (id, directory) => {
   try {
+    fileTransaction.assertAvailable()
+    dataRestore.assertAvailable()
     const files = readdirSync(directory).filter((file) => file.endsWith('.json'))
     let targetPath = null
 
@@ -345,6 +359,20 @@ const deleteFileById = (id, directory) => {
     console.error(`Error deleting file by id: ${error.message}`)
     throw new Error(`Error deleting file by id: ${error.message}`)
   }
+}
+
+const transferCharacterFiles = (source, sourceDirectory, recipient, recipientDirectory) => {
+  const findPath = (directory, id) => {
+    const matches = readdirSync(directory)
+      .filter((file) => file.endsWith('.json'))
+      .filter((file) => JSON.parse(readFileSync(join(directory, file), 'utf8')).id === id)
+    if (matches.length !== 1) throw new Error(`Expected exactly one character record for ID ${id}`)
+    return join(directory, matches[0])
+  }
+  fileTransaction.commit([
+    { path: findPath(sourceDirectory, source.id), data: source },
+    { path: findPath(recipientDirectory, recipient.id), data: recipient },
+  ])
 }
 
 const saveCharacterFile = (character, options = {}) => {
@@ -466,4 +494,7 @@ export {
   deleteFileById,
   deleteCharacterById,
   deleteConceptById,
+  transferCharacterFiles,
+  fileTransaction,
+  dataRestore,
 }

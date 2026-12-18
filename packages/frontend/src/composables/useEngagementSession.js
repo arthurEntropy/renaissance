@@ -195,9 +195,9 @@ export function useEngagementSession() {
       if (!newSessionId) return
       // Save to the character object and persist
       character.engagementSessionId = newSessionId
-      charactersStore.update(character).catch(() => {})
-      // Notify other tabletop clients so they can show the spikes indicator
-      tabletopSocketService.broadcastCharacterUpdate(tabletopSocketService.currentTabletopId, character)
+      charactersStore.update(character)
+        .then((saved) => tabletopSocketService.broadcastCharacterUpdate(tabletopSocketService.currentTabletopId, saved))
+        .catch((error) => console.error('Failed to save engagement presence:', error))
       // Update module-level set so the current client sees spikes immediately
       const ids = new Set(engagedCharacterIds.value)
       ids.add(character.id)
@@ -336,10 +336,9 @@ export function useEngagementSession() {
       const char = currentCharacter.value
       if (char.engagementSessionId) {
         delete char.engagementSessionId
-        // Best-effort update; ignore errors so disconnect always completes
-        charactersStore.update(char).catch(() => {})
-        // Notify other tabletop clients so they stop showing the spikes indicator
-        tabletopSocketService.broadcastCharacterUpdate(tabletopSocketService.currentTabletopId, char)
+        charactersStore.update(char)
+          .then((saved) => tabletopSocketService.broadcastCharacterUpdate(tabletopSocketService.currentTabletopId, saved))
+          .catch((error) => console.error('Failed to clear engagement presence:', error))
       }
     }
 

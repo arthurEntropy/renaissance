@@ -1,7 +1,16 @@
 import { getAuth } from '../config/firebase.js'
+import { getUserProfile } from '../controllers/userController.js'
+import { USER_STATUS } from '../../../shared/constants/userConstants.js'
+
+export const isApprovedSocket = (socket) =>
+  Boolean(socket.user?.uid && getUserProfile(socket.user.uid)?.status === USER_STATUS.APPROVED)
 
 export const validateSocketPayloads = (socket, errorEvent, noPayloadEvents = []) => {
   socket.use(([event, payload], next) => {
+    if (!isApprovedSocket(socket)) {
+      socket.emit(errorEvent, { error: 'Account access denied', message: 'Account access denied' })
+      return
+    }
     if (payload === undefined && noPayloadEvents.includes(event)) return next()
     if (!payload || typeof payload !== 'object' || Array.isArray(payload)) {
       socket.emit(errorEvent, { error: 'Invalid event payload', message: 'Invalid event payload' })
@@ -51,7 +60,6 @@ export const socketRequireApproved = async (socket, next) => {
     }
     
     // Import user controller to check status
-    const { getUserProfile } = await import('../controllers/userController.js')
     const userProfile = await getUserProfile(socket.user.uid)
     
     if (!userProfile) {

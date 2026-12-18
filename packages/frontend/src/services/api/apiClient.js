@@ -1,7 +1,8 @@
 import axios from 'axios'
 import AuthService from '../auth/authService'
-import apiCache from './cache'
 import { transformError } from './errors'
+import { assertDataCurrent, getDataGeneration, requireDataReload } from './dataGeneration'
+import { DATA_GENERATION_HEADER, DATA_GENERATION_STALE } from '@shared/constants/dataGeneration.js'
 
 const apiClient = axios.create({
   baseURL: import.meta.env.VITE_API_URL || 'http://localhost:3000',
@@ -13,57 +14,48 @@ const apiClient = axios.create({
 
 // Track active requests for cancellation
 const activeRequests = new Map()
+let authGeneration = 0
 
 function getCancelToken(config) {
-  // Generate request ID from method + url
   const requestId = `${config.method}:${config.url}`
-  
-  // Only auto-cancel if explicitly requested via config.cancelDuplicates
-  if (config.cancelDuplicates && activeRequests.has(requestId)) {
-    const existingController = activeRequests.get(requestId)
-    existingController.abort()
-  }
-  
-  // Create new AbortController
+  if (config.cancelDuplicates) cancelRequest(config.method, config.url)
   const controller = new AbortController()
-  activeRequests.set(requestId, controller)
-  
+  if (!activeRequests.has(requestId)) activeRequests.set(requestId, new Set())
+  activeRequests.get(requestId).add(controller)
+  config.requestController = controller
   return controller
 }
 
-// Request interceptor: Add auth token, handle caching, request cancellation
+function cleanupRequest(config) {
+  if (!config?.requestController) return
+  const requestId = `${config.method}:${config.url}`
+  const controllers = activeRequests.get(requestId)
+  controllers?.delete(config.requestController)
+  if (controllers?.size === 0) activeRequests.delete(requestId)
+}
+
 apiClient.interceptors.request.use(
   async (config) => {
     try {
-      // Add authentication token
+      if (!['get', 'head', 'options'].includes(config.method)) assertDataCurrent()
+      const generation = authGeneration
+      const controller = getCancelToken(config)
+      config.signal = config.signal
+        ? AbortSignal.any([config.signal, controller.signal])
+        : controller.signal
       const token = await AuthService.getIdToken()
+      const dataGeneration = await getDataGeneration()
+      if (generation !== authGeneration || config.signal.aborted) {
+        throw new axios.CanceledError('Request was cancelled', config)
+      }
       if (token) {
         config.headers.Authorization = `Bearer ${token}`
       }
-
-      // Check cache for GET requests (unless explicitly disabled)
-      if (config.method === 'get' && config.cache !== false) {
-        const cached = apiCache.get('get', config.url, config.params)
-        if (cached) {
-          // Return cached response (throw to skip actual request)
-          return Promise.reject({
-            __cached: true,
-            data: cached,
-            config
-          })
-        }
-      }
-
-      // Add cancellation support (unless explicitly disabled)
-      if (config.cancellable !== false) {
-        const controller = getCancelToken(config)
-        config.signal = controller.signal
-      }
-
+      config.headers[DATA_GENERATION_HEADER] = dataGeneration
       return config
     } catch (error) {
-      console.error('Error in request interceptor:', error)
-      return config
+      cleanupRequest(config)
+      throw error
     }
   },
   (error) => {
@@ -71,42 +63,14 @@ apiClient.interceptors.request.use(
   }
 )
 
-// Response interceptor: Cache responses, transform errors, cleanup
 apiClient.interceptors.response.use(
   (response) => {
-    const { config, data } = response
-
-    // Cache GET responses (unless explicitly disabled)
-    if (config.method === 'get' && config.cache !== false) {
-      const ttl = config.cacheTTL || undefined // Use default if not specified
-      apiCache.set('get', config.url, data, config.params, ttl)
-    }
-
-    // Invalidate cache for mutation operations
-    if (['post', 'put', 'patch', 'delete'].includes(config.method)) {
-      // Invalidate related GET requests
-      const baseUrl = config.url.split('?')[0].replace(/\/[^/]+$/, '') // Remove ID from URL
-      apiCache.invalidatePattern(baseUrl)
-    }
-
-    // Remove from active requests
-    const requestId = `${config.method}:${config.url}`
-    activeRequests.delete(requestId)
-
+    cleanupRequest(response.config)
     return response
   },
   (error) => {
-    // Handle cached responses
-    if (error.__cached) {
-      return Promise.resolve({ data: error.data, config: error.config, fromCache: true })
-    }
-
-    // Clean up active request tracking
-    if (error.config) {
-      const requestId = `${error.config.method}:${error.config.url}`
-      activeRequests.delete(requestId)
-    }
-
+    cleanupRequest(error.config)
+    if (error.response?.data?.code === DATA_GENERATION_STALE) requireDataReload()
     // Transform error into typed error class
     const transformedError = transformError(error)
 
@@ -125,19 +89,17 @@ apiClient.interceptors.response.use(
 )
 
 export function cancelAllRequests() {
-  for (const [requestId, controller] of activeRequests.entries()) {
-    controller.abort()
-    activeRequests.delete(requestId)
+  authGeneration++
+  for (const controllers of activeRequests.values()) {
+    for (const controller of controllers) controller.abort()
   }
+  activeRequests.clear()
 }
 
 export function cancelRequest(method, url) {
   const requestId = `${method}:${url}`
-  const controller = activeRequests.get(requestId)
-  if (controller) {
-    controller.abort()
-    activeRequests.delete(requestId)
-  }
+  for (const controller of activeRequests.get(requestId) || []) controller.abort()
+  activeRequests.delete(requestId)
 }
 
 export default apiClient

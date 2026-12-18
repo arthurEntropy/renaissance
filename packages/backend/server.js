@@ -22,7 +22,6 @@ import { scanUnusedImages, deleteUnusedImages } from './controllers/adminImageCl
 import { sendDiscordMessage } from './controllers/discordController.js'
 import { setupEngagementHandlers } from './controllers/sessionController.js'
 import { setupTabletopSocketHandlers } from './controllers/tabletopSocketController.js'
-import { getEntityNames } from './utils/fileService.js'
 import { verifyToken, requireAuth, requireAdmin, requireApproved, optionalVerifyToken } from './middleware/auth.js'
 import { socketAuthMiddleware, socketRequireApproved } from './middleware/socketAuth.js'
 import {
@@ -63,6 +62,7 @@ import {
   getCampaignTabletops,
   createCampaignTabletop,
   updateCampaignTabletop,
+  clearTabletopRollLog,
   deleteCampaignTabletop,
   reorderCampaignTabletops,
   setActiveTabletop,
@@ -73,6 +73,9 @@ import {
   requireCampaignFoundingGM,
 } from './middleware/campaignAuth.js'
 import { getAuth } from './config/firebase.js'
+import { fileTransaction, dataRestore } from './utils/fileService.js'
+import { trackRequests, requireCurrentDataGeneration, getDataGeneration, socketRequireCurrentDataGeneration } from './utils/maintenance.js'
+import { DATA_GENERATION_CHANGED } from '../../shared/constants/dataGeneration.js'
 // Initialize Firebase Admin
 const auth = getAuth()
 if (!auth) {
@@ -106,12 +109,30 @@ const io = new Server(server, {
 // Apply authentication middleware to all socket connections
 io.use(socketAuthMiddleware)
 io.use(socketRequireApproved)
+io.use(socketRequireCurrentDataGeneration)
 const PORT = process.env.PORT || 3000
 
+app.use(trackRequests)
 app.use('/admin/files', express.json({ limit: '20mb' }))
 app.use('/admin/cleanup/images', express.json({ limit: '2mb' }))
 app.use(express.json())
 app.use(cors(corsOptions))
+app.get('/data-generation', (req, res) => {
+  res.set('Cache-Control', 'no-store')
+  res.json({ generation: getDataGeneration() })
+})
+app.use(requireCurrentDataGeneration)
+
+app.use((req, res, next) => {
+  try {
+    fileTransaction.assertAvailable()
+    dataRestore.assertAvailable()
+    next()
+  } catch (error) {
+    console.error('Data store unavailable:', error)
+    res.status(503).json({ error: 'Data store requires recovery; restart the server or contact an administrator' })
+  }
+})
 
 app.use((req, res, next) => {
   // Protected routes that require authentication
@@ -145,7 +166,13 @@ app.delete('/users/admin/:userId', requireAuth, requireAdmin, deleteUser)
 
 // Admin data sync routes
 app.get('/admin/data/export', verifyToken, requireAuth, requireAdmin, exportData)
-app.post('/admin/data/import', express.raw({ limit: '200mb', type: 'application/octet-stream' }), verifyToken, requireAuth, requireAdmin, importData)
+app.post('/admin/data/import', express.raw({ limit: '200mb', type: 'application/octet-stream' }), verifyToken, requireAuth, requireAdmin,
+  (req, res) => importData(req, res, () => {
+    for (const namespace of ['/', '/engagement', '/tabletop']) {
+      io.of(namespace).emit(DATA_GENERATION_CHANGED)
+      io.of(namespace).disconnectSockets(true)
+    }
+  }))
 app.get('/admin/files', verifyToken, requireAuth, requireAdmin, listFiles)
 app.get('/admin/files/content', verifyToken, requireAuth, requireAdmin, readFile)
 app.post('/admin/files', verifyToken, requireAuth, requireAdmin, createFile)
@@ -161,6 +188,7 @@ app.get('/admin/cleanup/images', verifyToken, requireAuth, requireAdmin, scanUnu
 app.post('/admin/cleanup/images/delete', verifyToken, requireAuth, requireAdmin, deleteUnusedImages)
 
 // Campaign routes (all require auth + approval)
+app.use('/campaigns', requireAuth, requireApproved)
 app.get('/campaigns/invites/pending', requireAuth, requireApproved, getPendingInvites)
 app.get('/campaigns/by-slug/:slug', requireAuth, requireApproved, getCampaignBySlug)
 app.get('/campaigns', requireAuth, requireApproved, getUserCampaigns)
@@ -195,6 +223,7 @@ app.get('/campaigns/:id/tabletops', requireAuth, requireCampaignMember, getCampa
 app.post('/campaigns/:id/tabletops', requireAuth, requireCampaignGM, createCampaignTabletop)
 app.put('/campaigns/:id/tabletops/order', requireAuth, requireCampaignGM, reorderCampaignTabletops)
 app.put('/campaigns/:id/tabletops/:tabletopId', requireAuth, requireCampaignMember, updateCampaignTabletop)
+app.delete('/campaigns/:id/tabletops/:tabletopId/roll-log', requireAuth, requireCampaignMember, clearTabletopRollLog)
 app.delete('/campaigns/:id/tabletops/:tabletopId', requireAuth, requireCampaignGM, deleteCampaignTabletop)
 app.put('/campaigns/:id/active-tabletop', requireAuth, requireCampaignGM, setActiveTabletop)
 
@@ -221,64 +250,19 @@ app.post('/concepts', verifyToken, requireAuth, requireAdmin, createEntity('conc
 app.put('/concepts/:id', verifyToken, requireAuth, requireAdmin, updateEntity('concepts'))
 app.delete('/concepts/:id', verifyToken, requireAuth, requireAdmin, deleteEntity('concepts'))
 
-// These collections may not have a directory yet on a new installation.
-for (const entity of ['backgroundImages', 'skillCheckSuccesses']) {
+// Public reference data is explicitly listed; new data directories remain private.
+const publicEntities = [
+  'abilities', 'abilitySchools', 'actionCosts', 'actionTypes', 'art', 'artPlaceholders',
+  'backgroundImages', 'beastTypes', 'biomes', 'engagementSuccesses', 'equipment',
+  'equipmentGrades', 'equipmentRanges', 'equipmentSubtypes', 'equipmentTypes',
+  'expansions', 'keeping', 'rules', 'skillCheckSuccesses',
+]
+for (const entity of publicEntities) {
   app.get(`/${entity}`, getAllEntities(entity))
   app.post(`/${entity}`, verifyToken, requireAuth, requireAdmin, createEntity(entity))
   app.put(`/${entity}/:id`, verifyToken, requireAuth, requireAdmin, updateEntity(entity))
   app.delete(`/${entity}/:id`, verifyToken, requireAuth, requireAdmin, deleteEntity(entity))
 }
-
-// Dynamically retrieve entity names from the "data" directory
-const entities = getEntityNames()
-
-// Dynamically create CRUD routes for each data entity
-entities.forEach((entity) => {
-  // Characters have their own routes above (non-admin write access)
-  // Campaigns have their own routes above
-  // Concept subdirectories are aggregated behind /concepts above
-  if (
-    entity === 'backgroundImages' ||
-    entity === 'skillCheckSuccesses' ||
-    entity === 'characters' ||
-    entity === 'campaigns' ||
-    entity === 'tabletops' ||
-    entity === 'playerCharacters' ||
-    entity === 'npcs' ||
-    entity === 'beasts' ||
-    entity === 'beastInstances' ||
-    entity === 'ancestries' ||
-    entity === 'cultures' ||
-    entity === 'mestieri' ||
-    entity === 'worldElements' ||
-    entity === 'beastItemThemes'
-  ) {
-    return
-  }
-
-  // User and invite datasets should never be publicly readable.
-  if (entity === 'users') {
-    app.get(`/${entity}`, verifyToken, requireAuth, requireAdmin, getAllEntities(entity))
-    app.post(`/${entity}`, verifyToken, requireAuth, requireAdmin, createEntity(entity))
-    app.put(`/${entity}/:id`, verifyToken, requireAuth, requireAdmin, updateEntity(entity))
-    app.delete(`/${entity}/:id`, verifyToken, requireAuth, requireAdmin, deleteEntity(entity))
-    return
-  }
-
-  if (entity === 'invites') {
-    app.get(`/${entity}`, verifyToken, requireAuth, requireAdmin, getAllEntities(entity))
-    app.post(`/${entity}`, verifyToken, requireAuth, requireAdmin, createEntity(entity))
-    app.put(`/${entity}/:id`, verifyToken, requireAuth, requireAdmin, updateEntity(entity))
-    app.delete(`/${entity}/:id`, verifyToken, requireAuth, requireAdmin, deleteEntity(entity))
-    return
-  }
-
-  // All other data entities are public for reading, admin-only for writing
-  app.get(`/${entity}`, getAllEntities(entity))
-  app.post(`/${entity}`, verifyToken, requireAuth, requireAdmin, createEntity(entity))
-  app.put(`/${entity}/:id`, verifyToken, requireAuth, requireAdmin, updateEntity(entity))
-  app.delete(`/${entity}/:id`, verifyToken, requireAuth, requireAdmin, deleteEntity(entity))
-})
 
 // Discord route
 app.post('/send-discord-message', verifyToken, requireAuth, requireApproved, sendDiscordMessage)

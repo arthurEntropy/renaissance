@@ -3,6 +3,7 @@ import { constants } from 'fs'
 import { resolve, relative, sep, basename } from 'path'
 import { createHash } from 'crypto'
 import { TextDecoder } from 'util'
+import { isInternalDataPath } from './dataRestore.js'
 
 const decoder = new TextDecoder('utf-8', { fatal: true })
 
@@ -18,7 +19,7 @@ export function createAdminFileService(root) {
   const base = resolve(root)
 
   async function safePath(path, allowMissingFile = false) {
-    if (typeof path !== 'string' || !path || path.includes('\\') || path.includes('\0') ||
+    if (typeof path !== 'string' || !path || isInternalDataPath(path) || path.includes('\\') || path.includes('\0') ||
         path.split('/').some(part => !part || part === '.' || part === '..')) {
       throw error('Invalid file path')
     }
@@ -66,6 +67,7 @@ export function createAdminFileService(root) {
       const entries = await readdir(directory, { withFileTypes: true })
       for (const entry of entries) {
         const path = prefix ? `${prefix}/${entry.name}` : entry.name
+        if (isInternalDataPath(path)) continue
         if (entry.isDirectory()) await walk(resolve(directory, entry.name), path)
         else if (entry.isFile() && basename(path).toLowerCase().includes(filename)) {
           if (keyword) {

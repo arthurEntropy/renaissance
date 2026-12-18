@@ -10,10 +10,20 @@ import {
   saveConceptFile,
   deleteConceptById,
   saveFile,
-  deleteFile,
+  deleteFileById,
+  transferCharacterFiles,
 } from '../utils/fileService.js'
 import { USER_ROLE } from '../../../shared/constants/userConstants.js'
 import { CAMPAIGN_MEMBER_STATUS } from '../../../shared/constants/campaignConstants.js'
+import { CHARACTER_REVISION_CONFLICT } from '../../../shared/constants/characterRevision.js'
+import { isValidCharacterRecord } from '../utils/recordValidation.js'
+
+const characterRevision = (character) => character.revision ?? 0
+const validRevision = (revision) => Number.isSafeInteger(revision) && revision >= 0 && revision < Number.MAX_SAFE_INTEGER
+const rejectStaleCharacter = (res) => res.status(409).json({
+  code: CHARACTER_REVISION_CONFLICT,
+  error: 'Character changed; reload the latest version',
+})
 
 // These are generic CRUD operations for all data entities.
 // They are designed to be used with the routes defined in server.js.
@@ -74,12 +84,17 @@ const getAllEntities = (entity) => (req, res) => {
 
 const createEntity = (entity) => (req, res) => {
   try {
+    if (!req.body || typeof req.body !== 'object' || Array.isArray(req.body) ||
+        (entity === 'characters' && !isValidCharacterRecord(req.body))) {
+      return res.status(400).json({ error: 'Invalid record' })
+    }
     const directory = entity === 'characters' || entity === 'concepts' ? null : getDirectory(entity)
 
     // For characters, add owner information
     if (entity === 'characters' && req.user) {
       req.body.ownerId = req.user.uid
       req.body.createdAt = new Date().toISOString()
+      req.body.revision = 0
     }
 
     if (entity === 'characters') {
@@ -100,6 +115,13 @@ const createEntity = (entity) => (req, res) => {
 
 const updateEntity = (entity) => (req, res) => {
   try {
+    if (!req.body || typeof req.body !== 'object' || Array.isArray(req.body) ||
+        req.body.id == null || String(req.body.id) !== req.params.id) {
+      return res.status(400).json({ error: 'Body ID must match the URL ID' })
+    }
+    if (entity === 'characters' && !isValidCharacterRecord(req.body)) {
+      return res.status(400).json({ error: 'Invalid character record' })
+    }
     const directory = entity === 'characters' || entity === 'concepts' ? null : getDirectory(entity)
     let existingEntity
     if (entity === 'characters') {
@@ -124,8 +146,11 @@ const updateEntity = (entity) => (req, res) => {
     
     // Preserve ownership information
     if (entity === 'characters') {
+      if (!validRevision(req.body.revision)) return res.status(400).json({ error: 'A valid character revision is required' })
+      if (req.body.revision !== characterRevision(existingEntity.character)) return rejectStaleCharacter(res)
       req.body.ownerId = existingEntity.character.ownerId
       req.body.updatedAt = new Date().toISOString()
+      req.body.revision++
     }
 
     if (entity === 'characters') {
@@ -181,7 +206,7 @@ const deleteEntity = (entity) => (req, res) => {
     } else if (entity === 'concepts') {
       deleteConceptById(entityToDelete.id)
     } else {
-      deleteFile(entityToDelete.name, directory)
+      deleteFileById(entityToDelete.id, directory)
     }
     res.status(200).json({ message: `Record deleted successfully in ${entity}` })
   } catch (error) {
@@ -195,7 +220,7 @@ const transferCharacterOwnership = (req, res) => {
     const rawId = req.params.id
     // Character ids may be numeric; coerce to match how they are stored in JSON
     const id = isNaN(Number(rawId)) ? rawId : Number(rawId)
-    const { newOwnerId } = req.body
+    const { newOwnerId, revision } = req.body
 
     if (!newOwnerId) {
       return res.status(400).json({ error: 'newOwnerId is required' })
@@ -209,6 +234,8 @@ const transferCharacterOwnership = (req, res) => {
     if (req.user.role !== USER_ROLE.ADMIN && record.character.ownerId !== req.user.uid) {
       return res.status(403).json({ error: 'You can only transfer ownership of your own characters' })
     }
+    if (!validRevision(revision)) return res.status(400).json({ error: 'A valid character revision is required' })
+    if (revision !== characterRevision(record.character)) return rejectStaleCharacter(res)
 
     if (record.character.ownerId === newOwnerId) {
       return res.status(400).json({ error: 'Character is already owned by this user' })
@@ -218,6 +245,7 @@ const transferCharacterOwnership = (req, res) => {
       ...record.character,
       ownerId: newOwnerId,
       updatedAt: new Date().toISOString(),
+      revision: revision + 1,
     }
 
     saveCharacterFile(updatedCharacter, {
@@ -237,10 +265,13 @@ const transferEquipment = (req, res) => {
   try {
     const rawId = req.params.id
     const sourceId = isNaN(Number(rawId)) ? rawId : Number(rawId)
-    const { equipmentId, recipientCharacterId, quantity } = req.body
+    const { equipmentId, recipientCharacterId, quantity, sourceRevision } = req.body
 
-    if (!equipmentId || !recipientCharacterId || !quantity || quantity < 1) {
-      return res.status(400).json({ error: 'equipmentId, recipientCharacterId, and quantity are required' })
+    if (!equipmentId || !recipientCharacterId || !Number.isSafeInteger(quantity) || quantity < 1) {
+      return res.status(400).json({ error: 'equipmentId, recipientCharacterId, and a positive integer quantity are required' })
+    }
+    if (String(sourceId) === String(recipientCharacterId)) {
+      return res.status(400).json({ error: 'Cannot transfer equipment to the same character' })
     }
 
     // Load source character
@@ -256,11 +287,14 @@ const transferEquipment = (req, res) => {
     const canEditSource =
       req.user.role === USER_ROLE.ADMIN ||
       source.ownerId === req.user.uid ||
-      (source.campaignId && userCampaignIds.includes(source.campaignId) && source.characterType !== 'playerCharacter')
+      (source.campaignId && userCampaignIds.includes(source.campaignId) &&
+        !['player', 'playerCharacter'].includes(source.characterType || 'playerCharacter'))
 
     if (!canEditSource) {
       return res.status(403).json({ error: 'You do not have permission to transfer equipment from this character' })
     }
+    if (!validRevision(sourceRevision)) return res.status(400).json({ error: 'A valid source character revision is required' })
+    if (sourceRevision !== characterRevision(source)) return rejectStaleCharacter(res)
 
     // Find the equipment entry on the source character
     const sourceEquipment = source.equipment || []
@@ -272,6 +306,9 @@ const transferEquipment = (req, res) => {
     const sourceEntry = sourceEquipment[sourceEntryIndex]
     const sourceQuantity = sourceEntry.quantity ?? 1
 
+    if (!Number.isSafeInteger(sourceQuantity) || sourceQuantity < 1) {
+      return res.status(400).json({ error: 'Source equipment quantity is invalid' })
+    }
     if (quantity > sourceQuantity) {
       return res.status(400).json({ error: 'Transfer quantity exceeds available quantity' })
     }
@@ -283,6 +320,9 @@ const transferEquipment = (req, res) => {
     }
 
     const recipient = recipientRecord.character
+    if (!validRevision(characterRevision(recipient))) {
+      return res.status(409).json({ error: 'Recipient character revision is invalid' })
+    }
 
     // Check that recipient is accessible: user owns it or it's in a shared campaign
     const canAccessRecipient =
@@ -312,6 +352,9 @@ const transferEquipment = (req, res) => {
     let updatedRecipientEquipment
     if (existingRecipientIndex !== -1) {
       const existingQty = recipientEquipment[existingRecipientIndex].quantity ?? 1
+      if (!Number.isSafeInteger(existingQty) || existingQty < 1 || !Number.isSafeInteger(existingQty + quantity)) {
+        return res.status(400).json({ error: 'Recipient equipment quantity is invalid' })
+      }
       updatedRecipientEquipment = recipientEquipment.map((e, i) =>
         i === existingRecipientIndex ? { ...e, quantity: existingQty + quantity } : e
       )
@@ -327,20 +370,10 @@ const transferEquipment = (req, res) => {
 
     const now = new Date().toISOString()
 
-    const updatedSource = { ...source, equipment: updatedSourceEquipment, lastModified: now }
-    const updatedRecipient = { ...recipient, equipment: updatedRecipientEquipment, lastModified: now }
+    const updatedSource = { ...source, equipment: updatedSourceEquipment, lastModified: now, revision: sourceRevision + 1 }
+    const updatedRecipient = { ...recipient, equipment: updatedRecipientEquipment, lastModified: now, revision: characterRevision(recipient) + 1 }
 
-    saveCharacterFile(updatedSource, {
-      oldName: source.name,
-      existingId: source.id,
-      existingDirectory: sourceRecord.directory,
-    })
-
-    saveCharacterFile(updatedRecipient, {
-      oldName: recipient.name,
-      existingId: recipient.id,
-      existingDirectory: recipientRecord.directory,
-    })
+    transferCharacterFiles(updatedSource, sourceRecord.directory, updatedRecipient, recipientRecord.directory)
 
     res.status(200).json({ source: updatedSource, recipient: updatedRecipient })
   } catch (error) {

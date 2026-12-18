@@ -17,6 +17,7 @@ export const optionalVerifyToken = async (req, res, next) => {
     const decodedToken = await auth.verifyIdToken(token, true)
     const { getUserProfile } = await import('../controllers/userController.js')
     const profile = await getUserProfile(decodedToken.uid)
+    if (!profile || profile.status !== USER_STATUS.APPROVED) return next()
     req.user = {
       ...decodedToken,
       role: profile?.role === USER_ROLE.ADMIN && profile.status === USER_STATUS.APPROVED

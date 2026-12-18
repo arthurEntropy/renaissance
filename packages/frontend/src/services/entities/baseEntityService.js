@@ -38,8 +38,7 @@ class BaseEntityService {
   }
 
   async delete(entity) {
-    entity.isDeleted = true // Soft delete
-    return this.update(entity)
+    return this.update({ ...entity, isDeleted: true })
   }
 
   getDefaultEntity() {

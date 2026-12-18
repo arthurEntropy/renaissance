@@ -1,5 +1,8 @@
 <template>
     <div class="character-sheet">
+        <div v-if="saveError" role="alert">
+            {{ saveError }} <button type="button" @click="retrySave">Retry save</button>
+        </div>
         <div class="character-sheet-content">
 
             <!-- Top Row -->
@@ -71,7 +74,7 @@ const equipmentStore = useEquipmentStore()
 
 const selectedCharacter = computed(() => charactersStore.selectedCharacter)
 
-useCharacterStatWatchers(selectedCharacter, computed(() => equipmentStore.equipment || []))
+const { saveError, retrySave } = useCharacterStatWatchers(selectedCharacter, computed(() => equipmentStore.equipment || []))
 
 const canEdit = computed(() => charactersStore.canEditSelectedCharacter)
 

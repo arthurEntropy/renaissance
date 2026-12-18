@@ -114,6 +114,7 @@ import { createBaseEntity } from './baseEntity.js'
  * @typedef {Object} TabletopFields
  * @property {string} campaignId - ID of the owning campaign
  * @property {string} name - Tabletop display name
+ * @property {number} revision - Shared state revision for conflict detection
  * @property {boolean} [isWorldMap] - Whether this tabletop is a campaign world map
  * @property {TabletopBackgroundImage|null} backgroundImage - Background map image, or null for an unbounded canvas
  * @property {TabletopCanvasItem[]} items - Token instances placed on the canvas
@@ -125,6 +126,7 @@ import { createBaseEntity } from './baseEntity.js'
  * @property {boolean} showPaths - Whether to show measurement paths while dragging tokens
  * @property {RadiusArea[]} radiusAreas - Persistent radius measurement areas placed on the canvas
  * @property {RollLogEntry[]} rollLog - Persistent roll history for this tabletop, capped at 100 entries
+ * @property {number} rollLogVersion - Changes whenever the history is cleared
  * @property {boolean} [rollLogExpanded] - Whether the roll log panel is expanded (per-user, not synced)
  * @property {CombatGroup[]} combatGroups - Combat groups (token groupings) for this tabletop
  * @property {boolean} [isInitiativeActive] - Whether initiative order is currently active (first group is highlighted)
@@ -150,6 +152,7 @@ export function createDefaultTabletop(campaignId, name = 'New Tabletop') {
     ...base,
     campaignId,
     name,
+    revision: 0,
     backgroundImage: null,
     items: [],
     transform: { x: 0, y: 0, scale: 1 },
@@ -160,6 +163,7 @@ export function createDefaultTabletop(campaignId, name = 'New Tabletop') {
     showPaths: true,
     radiusAreas: [],
     rollLog: [],
+    rollLogVersion: 0,
     combatGroups: [],
   }
 }

@@ -1,5 +1,8 @@
 <template>
     <div class="token-info-area" @mousedown.stop @click.stop @dblclick.stop>
+        <div v-if="saveError" role="alert">
+            {{ saveError }} <button type="button" @click="performSave">Retry</button>
+        </div>
         <div class="info-stat">
             <HeartIcon class="info-icon" />
             <input type="number" class="info-input" :value="character?.endurance?.current ?? 0" :disabled="!canEdit"
@@ -26,7 +29,7 @@
 </template>
 
 <script setup>
-import { onUnmounted } from 'vue'
+import { onUnmounted, ref } from 'vue'
 import FloatingActionButton from '@/components/ui/buttons/FloatingActionButton.vue'
 import { FAB_TYPES, FAB_SIZES, FAB_VISIBILITIES } from '@/constants/fab'
 import { useCharactersStore } from '@/stores/charactersStore'
@@ -54,14 +57,30 @@ const charactersStore = useCharactersStore()
 
 // Debounced save — avoids a backend call on every keystroke
 let saveTimer = null
+let isSaving = false
+let pendingSave = false
+const saveError = ref('')
+async function performSave() {
+    if (isSaving) { pendingSave = true; return }
+    if (!props.character) return
+    isSaving = true
+    try {
+        const saved = await charactersStore.update(props.character)
+        saveError.value = ''
+        emit('character-saved', saved)
+    } catch (error) {
+        console.error('Failed to save character stats:', error)
+        saveError.value = `Character changes are not saved: ${error.message}`
+    } finally {
+        isSaving = false
+        if (pendingSave) { pendingSave = false; performSave() }
+    }
+}
 function scheduleSave() {
     if (saveTimer) clearTimeout(saveTimer)
-    saveTimer = setTimeout(async () => {
+    saveTimer = setTimeout(() => {
         saveTimer = null
-        if (props.character) {
-            await charactersStore.update(props.character)
-            emit('character-saved', props.character)
-        }
+        performSave()
     }, 1500)
 }
 
@@ -69,6 +88,7 @@ onUnmounted(() => {
     if (saveTimer) {
         clearTimeout(saveTimer)
         saveTimer = null
+        performSave()
     }
 })
 
@@ -79,7 +99,6 @@ function onEnduranceChange(e) {
     Object.assign(char.states, calculateWearyStates(char))
     updateDiceMods(char)
     updateFavoredStatus(char)
-    emit('character-saved', props.character)
     scheduleSave()
 }
 
@@ -90,7 +109,6 @@ function onDefenseChange(e) {
     Object.assign(char.states, calculateHelplessStates(char))
     updateDiceMods(char)
     updateFavoredStatus(char)
-    emit('character-saved', props.character)
     scheduleSave()
 }
 </script>

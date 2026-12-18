@@ -4,6 +4,8 @@ import { useCrudEntityStore } from './composables/useBaseEntityStore'
 import CharacterService from '@/services/entities/characterService'
 import { useAuthStore } from './authStore'
 import { useCampaignStore } from './campaignStore'
+import { reloadForCharacterConflict } from '@/utils/tabletopConflict'
+import { mergeCharacterAcknowledgement } from './composables/characterAcknowledgement'
 import {
   isPlayerCharacter,
   isBeastTemplate,
@@ -17,6 +19,23 @@ export const useCharactersStore = defineStore('characters', () => {
 
   // The last-viewed character (player, NPC, or beast). Drives the badge rail and CharacterSheet.
   const selectedCharacter = ref(null)
+  const confirmedCharacters = new Map()
+  let generation = 0
+  const serialize = (character) => JSON.stringify(character)
+
+  const fetch = async () => {
+    const requestGeneration = generation
+    await base.fetch()
+    if (requestGeneration !== generation) return
+    confirmedCharacters.clear()
+    for (const character of base.allItems.value) confirmedCharacters.set(character.id, serialize(character))
+  }
+  const create = async (entity) => {
+    const requestGeneration = generation
+    const created = await base.create(entity)
+    if (requestGeneration === generation) confirmedCharacters.set(created.id, serialize(created))
+    return created
+  }
 
   const SELECTED_CHAR_KEY = 'characters:selectedId'
 
@@ -49,6 +68,15 @@ export const useCharactersStore = defineStore('characters', () => {
 
   const deselectCharacter = () => {
     selectedCharacter.value = null
+  }
+
+  const reset = () => {
+    generation++
+    confirmedCharacters.clear()
+    base.reset()
+    selectedCharacter.value = null
+    rehydrated = false
+    forceReadonly.value = false
   }
 
   // Computed properties
@@ -110,28 +138,38 @@ export const useCharactersStore = defineStore('characters', () => {
     return selectedCharacter.value.ownerId === authStore.user?.uid
   })
 
-  // Wrap update to persist the entity.
-  // base.update replaces allItems[i] with the server response (a new object), which
-  // disconnects selectedCharacter.value from the store array.  Any subsequent
-  // auto-save would then operate on the disconnected reference and could overwrite
-  // correct server data with stale local state.
-  //
-  // After the server round-trip we re-point allItems[i] back to selectedCharacter.value
-  // so the two are always the same object.  Local mutations made during the request
-  // are preserved because we never replace selectedCharacter.value itself.
   const update = async (entity) => {
-    const updatedEntity = await base.update(entity)
-    if (selectedCharacter.value?.id === entity?.id) {
-      const idx = base.allItems.value.findIndex((c) => c.id === entity.id)
-      if (idx !== -1 && base.allItems.value[idx] !== selectedCharacter.value) {
-        base.allItems.value[idx] = selectedCharacter.value
-      }
+    const requestGeneration = generation
+    const snapshot = JSON.parse(serialize(entity))
+    const local = selectedCharacter.value?.id === entity.id ? selectedCharacter.value : base.getById(entity.id)
+    const localBefore = local && serialize(local)
+    const updatedEntity = await CharacterService.update(snapshot)
+    if (requestGeneration !== generation) return updatedEntity
+    const current = selectedCharacter.value?.id === entity.id ? selectedCharacter.value : base.getById(entity.id)
+    if (current && current !== entity && (current !== local || serialize(current) !== localBefore)) {
+      reloadForCharacterConflict()
+      return updatedEntity
+    }
+    confirmedCharacters.set(entity.id, serialize(updatedEntity))
+    if (current === entity) {
+      mergeCharacterAcknowledgement(current, snapshot, updatedEntity)
+    } else if (current) {
+      markSocketUpdate(entity.id)
+      Object.assign(current, updatedEntity)
+    }
+    const idx = base.allItems.value.findIndex((c) => c.id === entity.id)
+    if (idx !== -1 && current) {
+      base.allItems.value[idx] = current
+    } else if (idx !== -1) {
+      base.allItems.value[idx] = updatedEntity
     }
     return updatedEntity
   }
 
   const transferOwnership = async (characterId, newOwnerId) => {
-    const updated = await CharacterService.transferOwnership(characterId, newOwnerId)
+    const character = base.getById(characterId)
+    if (!character) throw new Error('Character must be loaded before transferring ownership')
+    const updated = await CharacterService.transferOwnership(characterId, newOwnerId, character.revision ?? 0)
     // Remove from store since current user no longer owns it
     base.allItems.value = base.allItems.value.filter((c) => c.id !== characterId)
     if (selectedCharacter.value?.id === characterId) {
@@ -159,26 +197,38 @@ export const useCharactersStore = defineStore('characters', () => {
   // Cleared after a macrotask so that Vue's post-flush watchers can read the flag
   // and skip echo-saving the just-received data.
   const _socketUpdateSet = new Set()
+  const markSocketUpdate = (characterId) => {
+    _socketUpdateSet.add(characterId)
+    setTimeout(() => _socketUpdateSet.delete(characterId), 0)
+  }
 
   const isSocketUpdatePending = (characterId) => _socketUpdateSet.has(characterId)
 
   const updateFromSocket = (character) => {
     if (!character?.id) return
-    _socketUpdateSet.add(character.id)
     const idx = base.allItems.value.findIndex((c) => c.id === character.id)
     if (idx !== -1) {
-      if (selectedCharacter.value?.id === character.id) {
-        // Merge in-place so selectedCharacter.value reference stays valid,
-        // keeping the receiving client's view up to date and preventing stale
-        // local data from being saved over the broadcast change.
-        Object.assign(selectedCharacter.value, character)
-      } else {
-        base.allItems.value.splice(idx, 1, character)
-      }
+      const current = selectedCharacter.value?.id === character.id ? selectedCharacter.value : base.allItems.value[idx]
+      if ((character.revision ?? 0) <= (current.revision ?? 0)) return
+      if (confirmedCharacters.get(character.id) !== serialize(current)) return reloadForCharacterConflict()
+      markSocketUpdate(character.id)
+      Object.assign(current, character)
+      base.allItems.value[idx] = current
+      confirmedCharacters.set(character.id, serialize(character))
     }
-    // Clear the flag after all microtask-scheduled Vue watchers have had a chance
-    // to fire (setTimeout is a macrotask, guaranteed to run after Vue's flush).
-    setTimeout(() => _socketUpdateSet.delete(character.id), 0)
+  }
+
+  const applyEquipmentTransfer = (character) => {
+    const current = selectedCharacter.value?.id === character.id ? selectedCharacter.value : base.getById(character.id)
+    if (!current) return
+    const confirmed = confirmedCharacters.get(character.id)
+    if (!confirmed || serialize(current.equipment) !== serialize(JSON.parse(confirmed).equipment)) {
+      reloadForCharacterConflict()
+      return
+    }
+    confirmedCharacters.set(character.id, serialize(character))
+    current.equipment = character.equipment
+    current.revision = character.revision
   }
 
   return {
@@ -186,8 +236,9 @@ export const useCharactersStore = defineStore('characters', () => {
     selectedCharacter,
     isLoading: base.isLoading,
     error: base.error,
-    fetch: base.fetch,
-    create: base.create,
+    fetch,
+    reset,
+    create,
     update,
     remove: base.remove,
     transferOwnership,
@@ -204,5 +255,6 @@ export const useCharactersStore = defineStore('characters', () => {
     forceReadonly,
     updateFromSocket,
     isSocketUpdatePending,
+    applyEquipmentTransfer,
   }
 })

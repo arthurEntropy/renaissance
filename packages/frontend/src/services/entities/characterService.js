@@ -1,6 +1,8 @@
 import BaseEntityService from './baseEntityService'
 import { createDefaultCharacter } from '@shared/types'
 import apiClient from '../api/apiClient'
+import { CHARACTER_REVISION_CONFLICT } from '@shared/constants/characterRevision.js'
+import { reloadForCharacterConflict } from '@/utils/tabletopConflict'
 
 class CharacterService extends BaseEntityService {
   constructor() {
@@ -11,6 +13,14 @@ class CharacterService extends BaseEntityService {
     return createDefaultCharacter()
   }
 
+  async update(character) {
+    try {
+      return await super.update({ ...character, revision: character.revision ?? 0 })
+    } catch (error) {
+      if (error.originalError?.response?.data?.code === CHARACTER_REVISION_CONFLICT) reloadForCharacterConflict()
+      throw error
+    }
+  }
   addItem(character, itemsProperty, item) {
     if (!character || !item) return null
     if (!Array.isArray(character[itemsProperty])) character[itemsProperty] = []
@@ -78,25 +88,28 @@ class CharacterService extends BaseEntityService {
     }
   }
 
-  async transferOwnership(characterId, newOwnerId) {
+  async transferOwnership(characterId, newOwnerId, revision) {
     try {
-      const response = await apiClient.post(`/characters/${characterId}/transfer-ownership`, { newOwnerId })
+      const response = await apiClient.post(`/characters/${characterId}/transfer-ownership`, { newOwnerId, revision })
       return response.data
     } catch (error) {
+      if (error.originalError?.response?.data?.code === CHARACTER_REVISION_CONFLICT) reloadForCharacterConflict()
       console.error('Error transferring character ownership:', error)
       throw error
     }
   }
 
-  async transferEquipment(sourceCharacterId, equipmentId, recipientCharacterId, quantity) {
+  async transferEquipment(sourceCharacterId, equipmentId, recipientCharacterId, quantity, sourceRevision) {
     try {
       const response = await apiClient.post(`/characters/${sourceCharacterId}/transfer-equipment`, {
         equipmentId,
         recipientCharacterId,
         quantity,
+        sourceRevision,
       })
       return response.data
     } catch (error) {
+      if (error.originalError?.response?.data?.code === CHARACTER_REVISION_CONFLICT) reloadForCharacterConflict()
       console.error('Error transferring equipment:', error)
       throw error
     }

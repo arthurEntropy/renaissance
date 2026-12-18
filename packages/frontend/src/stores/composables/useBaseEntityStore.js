@@ -8,6 +8,15 @@ export function useBaseEntityStore(service, entityName) {
   
   // Selection state (shared across all entity stores)
   const selectedItem = ref(null)
+  let generation = 0
+
+  const reset = () => {
+    generation++
+    allItems.value = []
+    selectedItem.value = null
+    isLoading.value = false
+    error.value = null
+  }
   
   // Computed property to filter out deleted items
   const items = computed(() => {
@@ -34,16 +43,18 @@ export function useBaseEntityStore(service, entityName) {
   
   // Actions
   const fetch = async () => {
+    const requestGeneration = generation
     isLoading.value = true
     error.value = null // Clear error on new request
     try {
-      allItems.value = await service.getAll()
+      const result = await service.getAll()
+      if (requestGeneration === generation) allItems.value = result
     } catch (err) {
       console.error(`Error fetching ${entityName}:`, err)
-      error.value = err.message
+      if (requestGeneration === generation) error.value = err.message
       throw err
     } finally {
-      isLoading.value = false
+      if (requestGeneration === generation) isLoading.value = false
     }
   }
   
@@ -59,6 +70,7 @@ export function useBaseEntityStore(service, entityName) {
     error,
     selectedItem,
     fetch,
+    reset,
     getById,
     clearError,
     selectItem,

@@ -3,22 +3,22 @@ import { useAuthStore } from '@/stores/authStore'
 import { watch } from 'vue'
 import AuthService from '@/services/auth/authService'
 import TitlePage from '@/pages/TitlePage.vue'
-import CharactersPage from '@/pages/CharactersPage.vue'
-import BestiaryPage from '@/pages/BestiaryPage.vue'
-import AncestriesPage from '@/pages/AncestriesPage.vue'
-import CulturesPage from '@/pages/CulturesPage.vue'
-import MestieriPage from '@/pages/MestieriPage.vue'
-import AbilitiesPage from '@/pages/AbilitiesPage.vue'
-import WorldElementsPage from '@/pages/WorldElementsPage.vue'
-import EquipmentPage from '@/pages/EquipmentPage.vue'
-import RulesPage from '@/pages/RulesPage.vue'
-import AdminPage from '@/pages/AdminPage.vue'
-import ArtPage from '@/pages/ArtPage.vue'
-import VirtualTabletopPage from '@/pages/VirtualTabletopPage.vue'
-import CampaignWorldMapPage from '@/pages/CampaignWorldMapPage.vue'
-import DesignLabPage from '@/pages/DesignLabPage.vue'
-import ModalLabPage from '@/pages/ModalLabPage.vue'
-import CampaignLobbyPage from '@/pages/CampaignLobbyPage.vue'
+const CharactersPage = () => import('@/pages/CharactersPage.vue')
+const BestiaryPage = () => import('@/pages/BestiaryPage.vue')
+const AncestriesPage = () => import('@/pages/AncestriesPage.vue')
+const CulturesPage = () => import('@/pages/CulturesPage.vue')
+const MestieriPage = () => import('@/pages/MestieriPage.vue')
+const AbilitiesPage = () => import('@/pages/AbilitiesPage.vue')
+const WorldElementsPage = () => import('@/pages/WorldElementsPage.vue')
+const EquipmentPage = () => import('@/pages/EquipmentPage.vue')
+const RulesPage = () => import('@/pages/RulesPage.vue')
+const AdminPage = () => import('@/pages/AdminPage.vue')
+const ArtPage = () => import('@/pages/ArtPage.vue')
+const VirtualTabletopPage = () => import('@/pages/VirtualTabletopPage.vue')
+const CampaignWorldMapPage = () => import('@/pages/CampaignWorldMapPage.vue')
+const DesignLabPage = () => import('@/pages/DesignLabPage.vue')
+const ModalLabPage = () => import('@/pages/ModalLabPage.vue')
+const CampaignLobbyPage = () => import('@/pages/CampaignLobbyPage.vue')
 
 const routes = [
   { path: '/', component: TitlePage },

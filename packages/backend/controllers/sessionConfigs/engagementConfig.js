@@ -1,5 +1,6 @@
 import { SESSION_STATUS } from '../../../../shared/constants/sessionStatus.js'
 import { SESSION_EVENTS } from '../../../../shared/constants/sessionEvents.js'
+import { STANDARD_DIE_SIZES } from '../../../../shared/constants/dice.js'
 
 export const engagementConfig = {
   namespace: '/engagement',
@@ -28,15 +29,22 @@ export const engagementConfig = {
         const access = getParticipant(socket, sessionId, characterId)
         if (access) {
           const { session, participant: user } = access
-          if (!Array.isArray(rollResults?.diceResults) || !rollResults.diceResults.every(
-            (die) => die && Number.isFinite(die.dieRollValue) && Number.isFinite(die.die?.dieSize)
+          if (!Array.isArray(rollResults?.diceResults) ||
+              rollResults.diceResults.length !== user.selectedDice.length || !rollResults.diceResults.every(
+            (die, index) => die && Number.isSafeInteger(die.dieRollValue) &&
+              STANDARD_DIE_SIZES.includes(die.die?.dieSize) &&
+              die.die.dieSize === user.selectedDice[index].dieSize &&
+              die.dieRollValue >= 1 && die.dieRollValue <= die.die.dieSize
           )) {
             return socket.emit(SESSION_EVENTS.ERROR, { error: 'Invalid roll results' })
           }
 
           // Store roll results in session state
           // rollResults.diceResults is an array of DieResult objects from DiceRoller
-          user.rollResults = rollResults.diceResults
+          user.rollResults = rollResults.diceResults.map((die) => ({
+            ...die,
+            rolledMaxValue: die.dieRollValue === die.die.dieSize,
+          }))
           user.rollTotal = rollResults.diceResults.reduce((sum, die) => sum + die.dieRollValue, 0)
 
           // Emit session update so both players see the new session state
