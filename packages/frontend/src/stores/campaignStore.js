@@ -6,6 +6,7 @@ import { useAuthStore } from './authStore'
 import { useUserStore } from './userStore'
 import { CAMPAIGN_ROLE, CAMPAIGN_MEMBER_STATUS } from '@shared/constants/campaignConstants'
 import { isNPC, isBeastInstance } from '@/utils/characterTypeGuards'
+import { reloadForTabletopConflict } from '@/utils/tabletopConflict'
 
 export const useCampaignStore = defineStore('campaigns', () => {
   const authStore = useAuthStore()
@@ -28,6 +29,7 @@ export const useCampaignStore = defineStore('campaigns', () => {
 
   // Tabletops for the active campaign
   const tabletops = ref([])
+  let generation = 0
 
   // The currently active campaign (user entered it)
   const activeCampaign = computed(() => {
@@ -83,6 +85,7 @@ export const useCampaignStore = defineStore('campaigns', () => {
   // Actions
 
   const reset = () => {
+    generation++
     campaigns.value = []
     pendingInvites.value = []
     campaignCharacters.value = []
@@ -103,6 +106,7 @@ export const useCampaignStore = defineStore('campaigns', () => {
 
   const fetch = async () => {
     if (!authStore.isAuthenticated) return
+    const requestGeneration = generation
     isLoading.value = true
     error.value = null
     try {
@@ -110,13 +114,15 @@ export const useCampaignStore = defineStore('campaigns', () => {
         CampaignService.getMyCampaigns(),
         CampaignService.getPendingInvites(),
       ])
-      campaigns.value = userCampaigns
-      pendingInvites.value = invites
+      if (requestGeneration === generation) {
+        campaigns.value = userCampaigns
+        pendingInvites.value = invites
+      }
     } catch (err) {
       console.error('Error fetching campaigns:', err)
-      error.value = err.message
+      if (requestGeneration === generation) error.value = err.message
     } finally {
-      isLoading.value = false
+      if (requestGeneration === generation) isLoading.value = false
     }
   }
 
@@ -446,24 +452,44 @@ export const useCampaignStore = defineStore('campaigns', () => {
     // Optimistic update
     const idx = tabletops.value.findIndex((t) => t.id === tabletopId)
     const original = idx !== -1 ? tabletops.value[idx] : null
-    if (original) {
-      tabletops.value[idx] = { ...original, ...updates }
-    }
+    if (!original) throw new Error('Tabletop must be loaded before updating it')
+    tabletops.value[idx] = { ...original, ...updates }
+    const optimistic = tabletops.value[idx]
     try {
-      const updated = await CampaignService.updateTabletop(campaignId, tabletopId, updates)
+      const updated = await CampaignService.updateTabletop(campaignId, tabletopId, {
+        ...updates,
+        revision: updates.revision ?? original.revision ?? 0,
+      })
       // Re-find the index after the async call: a concurrent fetchTabletops may have
       // replaced the array, making the original idx stale.
       const freshIdx = tabletops.value.findIndex((t) => t.id === tabletopId)
-      if (freshIdx !== -1) tabletops.value[freshIdx] = updated
+      if (freshIdx !== -1 && (tabletops.value[freshIdx].revision ?? 0) <= updated.revision) {
+        tabletops.value[freshIdx] = updated
+      }
       return updated
     } catch (err) {
       if (original) {
         const rollbackIdx = tabletops.value.findIndex((t) => t.id === tabletopId)
-        if (rollbackIdx !== -1) tabletops.value[rollbackIdx] = original
+        if (rollbackIdx !== -1 && tabletops.value[rollbackIdx] === optimistic) tabletops.value[rollbackIdx] = original
       }
       console.error('Error updating tabletop:', err)
+      if (err.statusCode === 409) reloadForTabletopConflict()
       throw err
     }
+  }
+
+  const applyTabletopSnapshot = (tabletopId, snapshot) => {
+    const idx = tabletops.value.findIndex((tabletop) => tabletop.id === tabletopId)
+    if (idx !== -1) tabletops.value[idx] = { ...tabletops.value[idx], ...snapshot }
+  }
+
+  const clearTabletopRollLog = async (campaignId, tabletopId, rollLogVersion) => {
+    const updated = await CampaignService.clearTabletopRollLog(campaignId, tabletopId, rollLogVersion)
+    const current = tabletops.value.find((tabletop) => tabletop.id === tabletopId)
+    if (current && updated.rollLogVersion >= (current.rollLogVersion ?? 0)) {
+      applyTabletopSnapshot(tabletopId, { rollLog: updated.rollLog, rollLogVersion: updated.rollLogVersion })
+    }
+    return updated
   }
 
   const deleteTabletop = async (campaignId, tabletopId) => {
@@ -562,6 +588,8 @@ export const useCampaignStore = defineStore('campaigns', () => {
     fetchTabletops,
     createTabletop,
     updateTabletop,
+    applyTabletopSnapshot,
+    clearTabletopRollLog,
     deleteTabletop,
     reorderTabletops,
     setActiveTabletop,

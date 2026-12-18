@@ -277,10 +277,7 @@ const handleTransferEquipment = (equipment) => {
 }
 
 const handleEquipmentTransferred = (updatedSource) => {
-  if (selectedCharacter.value?.id === updatedSource?.id) {
-    selectedCharacter.value.equipment = updatedSource.equipment
-  }
-  charactersStore.update(updatedSource)
+  charactersStore.applyEquipmentTransfer(updatedSource)
   showTransferEquipmentModal.value = false
   transferEquipmentItem.value = null
 }

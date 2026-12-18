@@ -145,6 +145,11 @@ class CampaignService {
     return response.data
   }
 
+  async clearTabletopRollLog(campaignId, tabletopId, rollLogVersion) {
+    const response = await apiClient.delete(`/campaigns/${campaignId}/tabletops/${tabletopId}/roll-log`, { data: { rollLogVersion } })
+    return response.data
+  }
+
   async deleteTabletop(campaignId, tabletopId) {
     const response = await apiClient.delete(`/campaigns/${campaignId}/tabletops/${tabletopId}`)
     return response.data

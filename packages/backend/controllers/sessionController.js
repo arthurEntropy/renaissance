@@ -2,12 +2,14 @@ import { v4 as uuidv4 } from 'uuid'
 import { SESSION_STATUS } from '../../../shared/constants/sessionStatus.js'
 import { SESSION_EVENTS } from '../../../shared/constants/sessionEvents.js'
 import { engagementConfig } from './sessionConfigs/engagementConfig.js'
-import { socketAuthMiddleware, socketRequireApproved, validateSocketPayloads } from '../middleware/socketAuth.js'
+import { socketAuthMiddleware, socketRequireApproved, validateSocketPayloads, isApprovedSocket } from '../middleware/socketAuth.js'
 import { getCampaignById, getCampaignMembership } from '../utils/campaignUtils.js'
 import { getCharacterRecordById } from '../utils/fileService.js'
 import { CAMPAIGN_MEMBER_STATUS, CAMPAIGN_ROLE } from '../../../shared/constants/campaignConstants.js'
 import { getUserProfile } from './userController.js'
 import { USER_ROLE, USER_STATUS } from '../../../shared/constants/userConstants.js'
+import { STANDARD_DIE_SIZES } from '../../../shared/constants/dice.js'
+import { socketRequireCurrentDataGeneration } from '../utils/maintenance.js'
 
 const SESSION_CLEANUP_INTERVAL = 5 * 60 * 1000 // 5 minutes
 const SESSION_MAX_AGE = 30 * 60 * 1000 // 30 minutes
@@ -42,6 +44,7 @@ function createSessionController(config) {
       socket.emit(SESSION_EVENTS.ERROR, { error: 'Session access denied' })
       return null
     }
+    session.lastActivityAt = Date.now()
     return { session, participant }
   }
 
@@ -51,7 +54,8 @@ function createSessionController(config) {
     for (const id of sessionIO.adapter.rooms.get(sessionId) || []) {
       const recipient = sessionIO.sockets.get(id)
       if (!recipient) continue
-      if (session.campaignId && !isCampaignMember(session.campaignId, recipient.user.uid)) {
+      if (!isApprovedSocket(recipient) ||
+          (session.campaignId && !isCampaignMember(session.campaignId, recipient.user.uid))) {
         recipient.leave(sessionId)
         recipient.emit(SESSION_EVENTS.ERROR, { error: 'Session access denied' })
       } else if (id !== excludeSocketId) {
@@ -64,6 +68,7 @@ function createSessionController(config) {
     sessionIO = io.of(namespace)
     sessionIO.use(socketAuthMiddleware)
     sessionIO.use(socketRequireApproved)
+    sessionIO.use(socketRequireCurrentDataGeneration)
 
     sessionIO.on('connection', (socket) => {
       validateSocketPayloads(socket, SESSION_EVENTS.ERROR)
@@ -77,7 +82,7 @@ function createSessionController(config) {
     setInterval(() => {
       const now = new Date()
       for (const [sessionId, session] of activeSessions.entries()) {
-        const sessionAge = now - session.createdAt
+        const sessionAge = now - session.lastActivityAt
         if (sessionAge > SESSION_MAX_AGE) {
           // Notify all connected clients before cleanup
           emitSession(sessionId, SESSION_EVENTS.SESSION_EXPIRED, {
@@ -131,7 +136,9 @@ function createSessionController(config) {
           (!character.campaignId || character.campaignId === campaignId) &&
           (profile.role === USER_ROLE.ADMIN || character.ownerId === socket.user.uid ||
             (character.campaignId === campaignId && campaignId && member?.role === CAMPAIGN_ROLE.GM))
-        if (!canControlCharacter || !Array.isArray(data.selectedDice) || !Array.isArray(data.engagementSuccesses)) {
+        if (!canControlCharacter || !Array.isArray(data.selectedDice) ||
+            !data.selectedDice.every((die) => STANDARD_DIE_SIZES.includes(die?.dieSize)) ||
+            !Array.isArray(data.engagementSuccesses)) {
           return socket.emit(SESSION_EVENTS.ERROR, { error: 'Invalid or unauthorized character' })
         }
         const userData = createUserData({
@@ -144,6 +151,7 @@ function createSessionController(config) {
           if (session.users.length === 1 && session.status === SESSION_STATUS.WAITING) {
             session.users.push(userData)
             session.status = SESSION_STATUS.ACTIVE
+            session.lastActivityAt = Date.now()
             socket.join(availableSessionId)
             socket.data.engagementSessionId = availableSessionId
 
@@ -160,6 +168,7 @@ function createSessionController(config) {
         const newSession = {
           id: sessionId,
           createdAt: new Date(),
+          lastActivityAt: Date.now(),
           users: [userData],
           campaignId,
           status: SESSION_STATUS.WAITING

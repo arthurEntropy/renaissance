@@ -1,5 +1,14 @@
 <template>
     <div class="tabletop-root" @wheel.prevent="handleWheel" @contextmenu.prevent>
+        <div v-if="saveError" role="alert">
+            {{ saveError }} <button type="button" @click="retrySave">Retry save</button>
+        </div>
+        <div v-if="rollSaveError" role="alert">
+            {{ rollSaveError }} <button type="button" @click="retryRolls">Retry rolls</button>
+        </div>
+        <div v-if="clearLogError" role="alert">
+            {{ clearLogError }} <button type="button" @click="clearRollLog">Retry clear</button>
+        </div>
 
         <!-- Canvas Container -->
         <div class="canvas-container" :class="{ 'is-panning': isPanning }" :style="canvasCursorStyle"
@@ -197,10 +206,14 @@ const {
     saveState,
     recordSnapshot,
     rollLog,
+    rollLogVersion,
     rollLogExpanded,
     setRollLogExpanded,
     clearRollLog,
+    clearLogError,
     applyExternalState,
+    saveError,
+    retrySave,
     pixelsPerMile,
     characterTokenSize,
     cultureTokenSize,
@@ -239,10 +252,10 @@ watch(cultureTokensLocked, (locked) => {
 }, { immediate: true })
 
 // ─── Roll log ────────────────────────────────────────────────────────────────
-const { clearBubbles } = useTabletopRollLog({
+const { clearBubbles, rollSaveError, retryRolls } = useTabletopRollLog({
     canvasItems,
     rollLog,
-    saveStateFn: saveState,
+    rollLogVersion,
     tabletopId: worldMapTabletopId,
     campaignId,
 })

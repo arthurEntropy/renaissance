@@ -3,6 +3,8 @@ import { useRollsStore } from '@/stores/rollsStore'
 import { RollTypes } from '@/constants/rollTypes'
 import tabletopSocketService from '@/services/sessions/tabletopSocketService'
 import { TABLETOP_EVENTS } from '@shared/constants/tabletopSocketEvents.js'
+import { ROLL_LOG_CONFLICT } from '@shared/constants/rollLog.js'
+import { reloadForTabletopConflict } from '@/utils/tabletopConflict'
 
 const MAX_LOG_ENTRIES = 100
 
@@ -82,11 +84,10 @@ function buildRollLogEntry(rollResult, canvasItem) {
  * @param {import('vue').Ref<import('@shared/types/tabletop.js').TabletopCanvasItem[]>} opts.canvasItems
  * @param {import('vue').Ref<import('@shared/types/tabletop.js').RollLogEntry[]>} opts.rollLog
  *   The reactive ref owned by `useTabletopCanvas` – this composable mutates it.
- * @param {Function} opts.saveStateFn  Called after each local log entry to schedule persistence.
  * @param {import('vue').Ref<string|null>} opts.tabletopId
  * @param {import('vue').Ref<string|null>} opts.campaignId
  */
-export function useTabletopRollLog({ canvasItems, rollLog, saveStateFn, tabletopId, campaignId }) {
+export function useTabletopRollLog({ canvasItems, rollLog, rollLogVersion, tabletopId, campaignId }) {
   const rollsStore = useRollsStore()
 
   /**
@@ -94,6 +95,36 @@ export function useTabletopRollLog({ canvasItems, rollLog, saveStateFn, tabletop
    * Session-only (not persisted). Drives the speech bubble layer.
    */
   const activeBubbles = ref({})
+  const rollSaveError = ref('')
+  const pendingRolls = []
+  let savingRoll = false
+
+  async function retryRolls() {
+    if (savingRoll) return
+    savingRoll = true
+    try {
+      while (pendingRolls.length) {
+        const { tid, cid, entry, version } = pendingRolls[0]
+        await tabletopSocketService.broadcastRollLogged(tid, cid, entry, version)
+        pendingRolls.shift()
+      }
+      rollSaveError.value = ''
+    } catch (error) {
+      if (error.code === ROLL_LOG_CONFLICT) reloadForTabletopConflict()
+      rollSaveError.value = `Roll history is not saved: ${error.message}`
+    } finally {
+      savingRoll = false
+    }
+  }
+
+  function queueRoll(entry) {
+    if (!tabletopId.value || !campaignId.value) {
+      rollSaveError.value = 'Roll history is not saved: tabletop is not loaded'
+      return
+    }
+    pendingRolls.push({ tid: tabletopId.value, cid: campaignId.value, entry, version: rollLogVersion.value })
+    retryRolls()
+  }
 
   // Roll IDs we have already processed, to avoid reprocessing on re-renders.
   // Pre-populated with all rolls that exist at init time so that stale entries
@@ -199,9 +230,8 @@ export function useTabletopRollLog({ canvasItems, rollLog, saveStateFn, tabletop
         if (canvasItemId && entry.type !== RollTypes.CHAT_LINK) {
           _showBubble(canvasItemId, entry)
         }
-        saveStateFn()
         if (!fromSocket && tabletopId.value && campaignId.value) {
-          tabletopSocketService.broadcastRollLogged(tabletopId.value, campaignId.value, combined)
+          queueRoll(combined)
         }
         return
       }
@@ -215,10 +245,9 @@ export function useTabletopRollLog({ canvasItems, rollLog, saveStateFn, tabletop
       _showBubble(canvasItemId, entry)
     }
 
-    saveStateFn()
 
     if (!fromSocket && tabletopId.value && campaignId.value) {
-      tabletopSocketService.broadcastRollLogged(tabletopId.value, campaignId.value, entry)
+      queueRoll(entry)
     }
   }
 
@@ -258,8 +287,12 @@ export function useTabletopRollLog({ canvasItems, rollLog, saveStateFn, tabletop
 
   // ── Socket: receive remote roll events ──────────────────────────────────────
 
-  function _onRollReceived({ entry }) {
-    if (!entry) return
+  function _onRollReceived({ tabletopId: remoteTid, entry, rollLogVersion: version }) {
+    if (!entry || (remoteTid && remoteTid !== tabletopId.value)) return
+    if (version !== rollLogVersion.value) {
+      if (version > rollLogVersion.value) reloadForTabletopConflict()
+      return
+    }
 
     // Combined engagement entries share the same id as the first participant's individual
     // entry, so we handle them before the generic ID dedup to avoid early-exit.
@@ -293,7 +326,6 @@ export function useTabletopRollLog({ canvasItems, rollLog, saveStateFn, tabletop
             _showBubble(opponentCanvasItem.id, opponentEntry)
           }
         }
-        saveStateFn()
         return
       }
       // No matching individual entry – fall through to add combined as a new entry.
@@ -307,15 +339,24 @@ export function useTabletopRollLog({ canvasItems, rollLog, saveStateFn, tabletop
   }
 
   tabletopSocketService.on(TABLETOP_EVENTS.ROLL_RECEIVED, _onRollReceived)
+  function _onJoinAck({ tabletopId: remoteTid }) {
+    for (const pending of pendingRolls) {
+      if (pending.tid === remoteTid) _onRollReceived({ tabletopId: remoteTid, entry: pending.entry, rollLogVersion: pending.version })
+    }
+  }
+  tabletopSocketService.on(TABLETOP_EVENTS.JOIN_ACK, _onJoinAck)
 
   onUnmounted(() => {
     tabletopSocketService.off(TABLETOP_EVENTS.ROLL_RECEIVED, _onRollReceived)
+    tabletopSocketService.off(TABLETOP_EVENTS.JOIN_ACK, _onJoinAck)
   })
 
   // ── Exports ─────────────────────────────────────────────────────────────────
 
   return {
     activeBubbles,
+    rollSaveError,
+    retryRolls,
     clearBubbles,
     toggleBubbleExpanded,
     dismissBubble,

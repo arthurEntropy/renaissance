@@ -117,13 +117,13 @@ const downloadData = async () => {
 const uploadData = async () => {
     if (!selectedFile.value) return
     const { confirm } = useConfirm()
-    if (!await confirm('This will replace ALL data on the server with the contents of the uploaded archive. This cannot be undone. Continue?')) return
+    if (!await confirm('This replaces ALL server data with the archive and disconnects other users. Everyone must reload. Continue?')) return
     isUploading.value = true
     uploadStatus.value = ''
     uploadIsError.value = false
     try {
         await AdminDataService.uploadData(selectedFile.value)
-        uploadStatus.value = 'Data imported successfully.'
+        uploadStatus.value = 'Data imported successfully. Everyone must reload the app.'
         selectedFile.value = null
         if (fileInput.value) fileInput.value.value = ''
     } catch (err) {

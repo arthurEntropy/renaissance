@@ -1,8 +1,10 @@
 import { TABLETOP_EVENTS } from '../../../shared/constants/tabletopSocketEvents.js'
 import { getCampaignById, getCampaignMembership } from '../utils/campaignUtils.js'
 import { CAMPAIGN_MEMBER_STATUS } from '../../../shared/constants/campaignConstants.js'
-import { getAllDataByDirectory, getDirectory, saveFile } from '../utils/fileService.js'
-import { socketAuthMiddleware, socketRequireApproved, validateSocketPayloads } from '../middleware/socketAuth.js'
+import { getAllDataByDirectory, getCharacterRecordById, getDirectory, saveFile } from '../utils/fileService.js'
+import { socketAuthMiddleware, socketRequireApproved, validateSocketPayloads, isApprovedSocket } from '../middleware/socketAuth.js'
+import { socketRequireCurrentDataGeneration } from '../utils/maintenance.js'
+import { ROLL_LOG_CONFLICT } from '../../../shared/constants/rollLog.js'
 
 const TABLETOPS_DIRECTORY = getDirectory('tabletops')
 const ROLL_LOG_CAPACITY = 100
@@ -14,6 +16,20 @@ const ROLL_LOG_CAPACITY = 100
 function getTabletopById(tabletopId) {
   const all = getAllDataByDirectory(TABLETOPS_DIRECTORY)
   return all.find((t) => t.id === tabletopId && !t.isDeleted) || null
+}
+
+function sharedSnapshot(tabletop, includeRollLog = false) {
+  const snapshot = { revision: tabletop.revision ?? 0 }
+  for (const field of ['items', 'backgroundImage', 'gridSize', 'gridColor', 'gridOpacity', 'mapScale',
+    'showPaths', 'radiusAreas', 'combatGroups', 'isInitiativeActive', 'pixelsPerMile',
+    'characterTokenSize', 'cultureTokenSize', 'cultureTokensLocked']) {
+    if (Object.hasOwn(tabletop, field)) snapshot[field] = tabletop[field]
+  }
+  if (includeRollLog) {
+    snapshot.rollLog = tabletop.rollLog || []
+    snapshot.rollLogVersion = tabletop.rollLogVersion ?? 0
+  }
+  return snapshot
 }
 
 /**
@@ -33,6 +49,7 @@ export function setupTabletopSocketHandlers(io) {
   // automatically inherited by named namespaces.  Apply auth here explicitly.
   ns.use(socketAuthMiddleware)
   ns.use(socketRequireApproved)
+  ns.use(socketRequireCurrentDataGeneration)
 
   ns.on('connection', (socket) => {
     validateSocketPayloads(socket, TABLETOP_EVENTS.ERROR, [TABLETOP_EVENTS.LEAVE])
@@ -62,7 +79,7 @@ export function setupTabletopSocketHandlers(io) {
         const recipient = ns.sockets.get(id)
         if (!recipient) continue
         const member = getCampaignMembership(campaign, recipient.user?.uid)
-        if (!member || member.status !== CAMPAIGN_MEMBER_STATUS.ACCEPTED) {
+        if (!isApprovedSocket(recipient) || !member || member.status !== CAMPAIGN_MEMBER_STATUS.ACCEPTED) {
           recipient.leave(roomId)
           recipient.data.tabletopId = null
           recipient.data.campaignId = null
@@ -82,7 +99,8 @@ export function setupTabletopSocketHandlers(io) {
         return socket.emit(TABLETOP_EVENTS.ERROR, { message: 'tabletopId and campaignId are required' })
       }
 
-      if (!authorizeTabletop(tabletopId, campaignId)) return
+      const access = authorizeTabletop(tabletopId, campaignId)
+      if (!access) return
 
       // Leave any previous tabletop rooms to avoid cross-tabletop leakage
       for (const room of socket.rooms) {
@@ -96,7 +114,7 @@ export function setupTabletopSocketHandlers(io) {
       socket.data.tabletopId = tabletopId
       socket.data.campaignId = campaignId
 
-      socket.emit(TABLETOP_EVENTS.JOIN_ACK, { tabletopId })
+      socket.emit(TABLETOP_EVENTS.JOIN_ACK, { tabletopId, snapshot: sharedSnapshot(access.tabletop, true) })
     })
 
     // ── Leave a tabletop room ────────────────────────────────────────────────
@@ -118,30 +136,42 @@ export function setupTabletopSocketHandlers(io) {
       if (socket.data.tabletopId !== tabletopId) return
       const access = authorizeTabletop(tabletopId, socket.data.campaignId)
       if (!access) return
-      broadcastToMembers(tabletopId, access.campaign, TABLETOP_EVENTS.STATE_UPDATED, { tabletopId, snapshot })
+      const authoritative = sharedSnapshot(access.tabletop, Object.hasOwn(snapshot, 'rollLog'))
+      broadcastToMembers(tabletopId, access.campaign, TABLETOP_EVENTS.STATE_UPDATED, { tabletopId, snapshot: authoritative })
     })
 
     // ── Persist and relay a roll log entry ───────────────────────────────────
     // Any campaign member can log a roll; the server persists it and broadcasts it.
-    socket.on(TABLETOP_EVENTS.ROLL_LOGGED, ({ tabletopId, campaignId: cid, entry }) => {
-      if (!tabletopId || !entry) return
+    socket.on(TABLETOP_EVENTS.ROLL_LOGGED, ({ tabletopId, campaignId: cid, entry, rollLogVersion }, acknowledge) => {
+      const reply = (result) => { if (typeof acknowledge === 'function') acknowledge(result) }
+      if (!tabletopId || !entry || typeof entry !== 'object' || Array.isArray(entry)) {
+        return reply({ error: 'Invalid roll entry' })
+      }
       const access = authorizeTabletop(tabletopId, cid)
-      if (!access) return
+      if (!access) return reply({ error: 'Tabletop access denied' })
+      if (typeof entry.id !== 'string' || !entry.id) return reply({ error: 'Invalid roll entry ID' })
+      if (!Number.isSafeInteger(rollLogVersion) || rollLogVersion < 0 ||
+          rollLogVersion !== (access.tabletop.rollLogVersion ?? 0)) {
+        return reply({ code: ROLL_LOG_CONFLICT, error: 'Roll history changed; reload the tabletop' })
+      }
 
       // Persist to the tabletop file
       try {
         const { tabletop } = access
         const log = Array.isArray(tabletop.rollLog) ? [...tabletop.rollLog] : []
-        log.push(entry)
+        const index = entry.id ? log.findIndex((item) => item.id === entry.id) : -1
+        if (index >= 0) log[index] = entry
+        else log.push(entry)
         if (log.length > ROLL_LOG_CAPACITY) log.shift()
         saveFile({ ...tabletop, rollLog: log }, TABLETOPS_DIRECTORY, tabletop.name, tabletop.id)
       } catch (err) {
         console.error('[tabletopSocket] Failed to persist roll log entry:', err)
         socket.emit(TABLETOP_EVENTS.ERROR, { message: 'Failed to persist roll log entry' })
-        return
+        return reply({ error: 'Failed to persist roll log entry' })
       }
 
-      broadcastToMembers(tabletopId, access.campaign, TABLETOP_EVENTS.ROLL_RECEIVED, { tabletopId, entry })
+      broadcastToMembers(tabletopId, access.campaign, TABLETOP_EVENTS.ROLL_RECEIVED, { tabletopId, entry, rollLogVersion })
+      reply({ ok: true })
     })
 
     // ── Relay character stat updates to other room members ───────────────────
@@ -153,7 +183,13 @@ export function setupTabletopSocketHandlers(io) {
       if (socket.data.tabletopId !== tabletopId) return
       const access = authorizeTabletop(tabletopId, socket.data.campaignId)
       if (!access) return
-      broadcastToMembers(tabletopId, access.campaign, TABLETOP_EVENTS.CHARACTER_SYNCED, { tabletopId, character })
+      const saved = getCharacterRecordById(character.id)?.character
+      if (!saved) return
+      const visible = saved.campaignId === access.campaign.id || saved.characterType === 'beast' ||
+        (access.campaign.members || []).some((member) =>
+          member.status === CAMPAIGN_MEMBER_STATUS.ACCEPTED && (member.characterIds || []).includes(saved.id))
+      if (!visible) return
+      broadcastToMembers(tabletopId, access.campaign, TABLETOP_EVENTS.CHARACTER_SYNCED, { tabletopId, character: saved })
     })
 
     // ── Announce active tabletop change to all campaign members ──────────────
@@ -173,7 +209,7 @@ export function setupTabletopSocketHandlers(io) {
       // (including the sender, so their own store updates consistently)
       for (const [, s] of ns.sockets) {
         const recipient = getCampaignMembership(campaign, s.user?.uid)
-        if (s.data.campaignId === campaignId && recipient?.status === CAMPAIGN_MEMBER_STATUS.ACCEPTED) {
+        if (s.data.campaignId === campaignId && isApprovedSocket(s) && recipient?.status === CAMPAIGN_MEMBER_STATUS.ACCEPTED) {
           s.emit(TABLETOP_EVENTS.ACTIVE_TABLETOP_CHANGED, { campaignId, activeTabletopId })
         }
       }

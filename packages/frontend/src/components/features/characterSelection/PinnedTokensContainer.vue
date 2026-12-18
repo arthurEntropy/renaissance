@@ -1,5 +1,8 @@
 <template>
     <div class="token-rail-container">
+        <div v-if="groupSaveError" role="alert">
+            {{ groupSaveError }} <button type="button" @click="persistGroupsToTabletop(retryGroupRevision)">Retry save</button>
+        </div>
 
         <!-- ─── World map mode groups ─────────────────────────────────────────── -->
         <template v-if="isWorldMap">
@@ -233,6 +236,7 @@
                 <div class="token-group-header">
                     <textarea class="token-group-name" :value="group.name" :title="group.name" rows="1"
                         :readonly="!isGMOnTabletop"
+                        @focus="captureGroupRevision"
                         @input="e => { if (isGMOnTabletop) { e.target.style.height = 'auto'; e.target.style.height = e.target.scrollHeight + 'px' } }"
                         @blur="e => { if (isGMOnTabletop) saveGroupName(group.id, e.target.value) }"
                         @keydown.enter.prevent="e => { if (isGMOnTabletop) e.target.blur() }"
@@ -802,11 +806,20 @@ function isGroupFullyPlaced(group) {
 
 // ─── Inline group name editing (feature 7) ───────────────────────────────────
 
+let groupNameRevision = null
+const groupSaveError = ref('')
+let retryGroupRevision = null
+function captureGroupRevision() {
+    groupNameRevision = campaignStore.tabletops.find((tabletop) => tabletop.id === route.params.tabletopId)?.revision ?? 0
+}
+
 function saveGroupName(groupId, name) {
     const trimmed = name.trim()
     if (!trimmed) return
+    if (trimmed === characterContextStore.pinnedGroupsById[groupId]?.name) return
     characterContextStore.updatePinnedGroup(groupId, { name: trimmed })
-    persistGroupsToTabletop()
+    persistGroupsToTabletop(groupNameRevision)
+    groupNameRevision = null
 }
 
 // Auto-resize all group-name textareas when names change (e.g. after TokenGroupEditModal saves).
@@ -824,13 +837,19 @@ watch(
 
 // ─── Group persistence ────────────────────────────────────────────────────────
 
-function persistGroupsToTabletop() {
+function persistGroupsToTabletop(revision = null) {
     const tabletopId = route.params.tabletopId
     const cid = campaignStore.activeCampaign?.id
     if (!tabletopId || !cid) return
     const combatGroups = characterContextStore.toCombatGroupsFormat()
-    campaignStore.updateTabletop(cid, tabletopId, { combatGroups })
-        .catch(err => console.error('[PinnedTokensContainer] Failed to persist groups:', err))
+    const expectedRevision = revision ?? campaignStore.tabletops.find((tabletop) => tabletop.id === tabletopId)?.revision ?? 0
+    campaignStore.updateTabletop(cid, tabletopId, { combatGroups, revision: expectedRevision })
+        .then(() => { groupSaveError.value = ''; retryGroupRevision = null })
+        .catch(err => {
+            console.error('[PinnedTokensContainer] Failed to persist groups:', err)
+            retryGroupRevision = expectedRevision
+            groupSaveError.value = `Combat groups are not saved: ${err.message}`
+        })
 }
 
 // ─── Group edit modal ─────────────────────────────────────────────────────────

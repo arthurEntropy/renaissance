@@ -1,5 +1,17 @@
 <template>
     <div class="tabletop-root" @wheel.prevent="handleWheel" @contextmenu.prevent>
+        <div v-if="saveError" role="alert">
+            {{ saveError }} <button type="button" @click="retrySave">Retry save</button>
+        </div>
+        <div v-if="rollSaveError" role="alert">
+            {{ rollSaveError }} <button type="button" @click="retryRolls">Retry rolls</button>
+        </div>
+        <div v-if="clearLogError" role="alert">
+            {{ clearLogError }} <button type="button" @click="clearRollLog">Retry clear</button>
+        </div>
+        <div v-if="groupsSaveError" role="alert">
+            {{ groupsSaveError }} <button type="button" @click="persistCombatGroups">Retry save</button>
+        </div>
 
         <!-- Canvas Container -->
         <div class="canvas-container" :class="{ 'is-panning': isPanning }"
@@ -187,6 +199,7 @@ import { useRollsStore } from '@/stores/rollsStore'
 import { isBeastInstance } from '@/utils/characterTypeGuards'
 import { getHalfTokenOffsets } from '@/utils/tabletopTokenLayout'
 import { clampReflectionExtent, reflectionMask } from '@/utils/tabletopReflection'
+import { reloadForTabletopConflict } from '@/utils/tabletopConflict'
 import InitiativeRollService from '@/services/rolls/initiativeRollService'
 import InjuryRollService from '@/services/rolls/injuryRollService'
 import SkillCheckService from '@/services/rolls/skillCheckService'
@@ -283,10 +296,14 @@ const {
     saveState,
     recordSnapshot,
     rollLog,
+    rollLogVersion,
     rollLogExpanded,
     setRollLogExpanded,
     clearRollLog,
+    clearLogError,
     applyExternalState,
+    saveError,
+    retrySave,
 } = useTabletopCanvas(campaignId, tabletopId, {
     onStateSaved: (snapshot) => broadcastStateUpdate(snapshot),
 })
@@ -305,11 +322,25 @@ function broadcastStateUpdate(snapshot) {
 // in the process of applying combat-group data received from the socket. Without
 // this guard, every socket echo triggers another save+broadcast, creating a loop.
 let _applyingExternalCombatGroups = false
+let _combatGroupsSaveTimer = null
+let _combatGroupsRevision = 0
+let _combatGroupsDirty = false
+let _combatGroupsSaving = false
+const groupsSaveError = ref('')
 
 // Wraps the canvas applyExternalState to also handle combat-group order and
 // initiative-active flag that the GM broadcasts after sorting or cycling.
 function handleExternalState(snapshot) {
-    applyExternalState(snapshot)
+    if (_combatGroupsDirty || _combatGroupsSaving) {
+        if (snapshot.revision > _combatGroupsRevision) {
+            reloadForTabletopConflict()
+            return
+        }
+        const { combatGroups, isInitiativeActive, ...canvasSnapshot } = snapshot
+        applyExternalState(canvasSnapshot)
+        return
+    }
+    if (!applyExternalState(snapshot)) return
     const hasCombatGroupData = Array.isArray(snapshot.combatGroups) || snapshot.isInitiativeActive != null
     if (hasCombatGroupData) {
         _applyingExternalCombatGroups = true
@@ -376,13 +407,15 @@ watch(canvasItems, (items) => {
 // ─── Roll log + speech bubbles ───────────────────────────────────────────────
 const {
     activeBubbles,
+    rollSaveError,
+    retryRolls,
     clearBubbles,
     toggleBubbleExpanded,
     dismissBubble,
 } = useTabletopRollLog({
     canvasItems,
     rollLog,
-    saveStateFn: saveState,
+    rollLogVersion,
     tabletopId,
     campaignId,
 })
@@ -773,6 +806,19 @@ watch(
         if (!combatGroups) return
         const tabletop = campaignStore.tabletops.find((t) => t.id === tabletopId.value)
         if (!tabletop) return
+        if (_combatGroupsDirty || _combatGroupsSaving) {
+            if (!_combatGroupsSaving && (tabletop.revision ?? 0) > _combatGroupsRevision) {
+                const current = reconstructCombatGroups(characterContextStore.pinnedGroups)
+                if (JSON.stringify(current) !== JSON.stringify(tabletop.combatGroups) ||
+                    characterContextStore.isInitiativeActive !== (tabletop.isInitiativeActive ?? false)) {
+                    reloadForTabletopConflict()
+                } else {
+                    _combatGroupsRevision = tabletop.revision
+                    _combatGroupsDirty = false
+                }
+            }
+            return
+        }
         characterContextStore.setGroupsFromTabletop(combatGroups)
         characterContextStore.setIsInitiativeActive(tabletop.isInitiativeActive ?? false)
     },
@@ -782,8 +828,6 @@ watch(
 // ─── Persist combat-group changes from the rail back to the tabletop ─────────
 // When the GM renames, reorders, or sets initiative results for a group in
 // PinnedTokensContainer, we reconstruct the combatGroups and save to the tabletop.
-let _combatGroupsSaveTimer = null
-
 function reconstructCombatGroups(pinnedGroups) {
     return pinnedGroups.map((group) => ({
         id: group.id,
@@ -800,6 +844,34 @@ function reconstructCombatGroups(pinnedGroups) {
     }))
 }
 
+async function persistCombatGroups() {
+    if (_combatGroupsSaving || !_combatGroupsDirty) return
+    const combatGroups = reconstructCombatGroups(characterContextStore.pinnedGroups)
+    const tabletop = campaignStore.tabletops.find((entry) => entry.id === tabletopId.value)
+    if (tabletop && JSON.stringify(combatGroups) === JSON.stringify(tabletop.combatGroups ?? []) &&
+        characterContextStore.isInitiativeActive === (tabletop.isInitiativeActive ?? false)) {
+        _combatGroupsDirty = false
+        _combatGroupsRevision = tabletop.revision ?? 0
+        return
+    }
+    _combatGroupsDirty = false
+    _combatGroupsSaving = true
+    const payload = { combatGroups, isInitiativeActive: characterContextStore.isInitiativeActive, revision: _combatGroupsRevision }
+    try {
+        const updated = await campaignStore.updateTabletop(campaignId.value, tabletopId.value, payload)
+        _combatGroupsRevision = updated.revision
+        groupsSaveError.value = ''
+        broadcastStateUpdate(payload)
+    } catch (error) {
+        _combatGroupsDirty = true
+        groupsSaveError.value = `Combat groups are not saved: ${error.message}`
+        return
+    } finally {
+        _combatGroupsSaving = false
+    }
+    if (_combatGroupsDirty && !_combatGroupsSaveTimer) persistCombatGroups()
+}
+
 watch(
     [() => characterContextStore.pinnedGroups, () => characterContextStore.isInitiativeActive],
     () => {
@@ -807,17 +879,14 @@ watch(
         // Skip save when the change originated from an incoming socket update to
         // prevent an echo loop: socket → setGroupsFromTabletop → watch → save → broadcast → socket…
         if (_applyingExternalCombatGroups) return
+        if (!_combatGroupsDirty && !_combatGroupsSaving) {
+            _combatGroupsRevision = campaignStore.tabletops.find((tabletop) => tabletop.id === tabletopId.value)?.revision ?? 0
+        }
+        _combatGroupsDirty = true
         if (_combatGroupsSaveTimer) clearTimeout(_combatGroupsSaveTimer)
         _combatGroupsSaveTimer = setTimeout(() => {
-            // Read live store state at fire time rather than values captured when the
-            // timer was set. This prevents stale-data broadcasts when a socket update
-            // (e.g. initiative results from the other browser) arrives between the
-            // moment this timer was scheduled and the moment it fires.
-            const combatGroups = reconstructCombatGroups(characterContextStore.pinnedGroups)
-            const payload = { combatGroups, isInitiativeActive: characterContextStore.isInitiativeActive }
-            campaignStore.updateTabletop(campaignId.value, tabletopId.value, payload)
-                .then(() => broadcastStateUpdate(payload))
-                .catch(err => console.error('[VTT] Failed to persist combat groups:', err))
+            _combatGroupsSaveTimer = null
+            persistCombatGroups()
         }, 400)
     },
     { deep: true }

@@ -4,6 +4,7 @@ import { constants as fsConstants } from 'fs'
 import { Readable } from 'stream'
 import * as tar from 'tar'
 import { getDirectory } from './fileService.js'
+import { isInternalDataPath } from './dataRestore.js'
 
 let driveClient = null
 
@@ -71,6 +72,7 @@ export async function backupDataToDrive() {
       {
         gzip: true,
         cwd: dataDir,
+        filter: (path) => !isInternalDataPath(path),
       },
       ['./']
     ))

@@ -5,6 +5,8 @@ import {
 } from 'firebase/auth'
 import { auth, googleProvider } from '@/config/firebase'
 import { USER_ROLE } from '@shared/constants/userConstants'
+import { DATA_GENERATION_HEADER, DATA_GENERATION_STALE } from '@shared/constants/dataGeneration.js'
+import { assertDataCurrent, getDataGeneration, requireDataReload } from '../api/dataGeneration'
 
 class AuthService {
   constructor() {
@@ -81,17 +83,21 @@ class AuthService {
 
   async syncUserProfile(user) {
     try {
+      assertDataCurrent()
       const token = await user.getIdToken()
+      const generation = await getDataGeneration()
       const response = await fetch(`${import.meta.env.VITE_API_URL || 'http://localhost:3000'}/auth/sync-profile`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
-          'Authorization': `Bearer ${token}`
+          'Authorization': `Bearer ${token}`,
+          [DATA_GENERATION_HEADER]: generation,
         },
         body: JSON.stringify({})
       })
       
       const data = await response.json()
+      if (data.code === DATA_GENERATION_STALE) requireDataReload()
       
       if (!response.ok) {
         // If 403, it means the email is not invited

@@ -4,8 +4,9 @@ import AuthService from '@/services/auth/authService'
 import router from '@/router/router'
 import { useUserStore } from './userStore'
 import { useCampaignStore } from './campaignStore'
+import { useCharactersStore } from './charactersStore'
 import { USER_STATUS, USER_ROLE } from '@shared/constants/userConstants'
-import apiCache from '@/services/api/cache'
+import { cancelAllRequests } from '@/services/api/apiClient'
 
 export const useAuthStore = defineStore('auth', () => {
   // State
@@ -37,6 +38,7 @@ export const useAuthStore = defineStore('auth', () => {
   // The auth listener and explicit signIn/signOut calls can both trigger syncAuthScopedData;
   // this guard ensures only one sync runs at a time per user/null state.
   let syncingUid = undefined
+  let syncGeneration = 0
 
   const syncAuthScopedData = async (firebaseUser) => {
     const uid = firebaseUser?.uid ?? null
@@ -44,22 +46,27 @@ export const useAuthStore = defineStore('auth', () => {
 
     try {
       syncingUid = uid
+      const generation = ++syncGeneration
+      const previousUid = user.value?.uid ?? null
       user.value = firebaseUser
 
       const userStore = useUserStore()
       const campaignStore = useCampaignStore()
 
-      if (!firebaseUser) {
-        apiCache.clear()
-        userStore.userProfile = null
+      if (uid !== previousUid) {
+        cancelAllRequests()
+        userStore.reset()
         campaignStore.reset()
+        useCharactersStore().reset()
+      }
+      if (!firebaseUser) {
         return
       }
 
       await userStore.fetch()
-      await campaignStore.fetch()
+      if (generation === syncGeneration) await campaignStore.fetch()
     } finally {
-      syncingUid = undefined
+      if (syncingUid === uid) syncingUid = undefined
     }
   }
 

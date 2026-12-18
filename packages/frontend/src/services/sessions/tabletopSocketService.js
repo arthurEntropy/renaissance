@@ -2,6 +2,8 @@ import { io } from 'socket.io-client'
 import AuthService from '../auth/authService'
 import { SOCKET_CONFIG } from '@shared/constants/socketConfig.js'
 import { TABLETOP_EVENTS } from '@shared/constants/tabletopSocketEvents.js'
+import { DATA_GENERATION_CHANGED, DATA_GENERATION_STALE } from '@shared/constants/dataGeneration.js'
+import { assertDataCurrent, getDataGeneration, requireDataReload } from '../api/dataGeneration'
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000'
 
@@ -29,7 +31,9 @@ class TabletopSocketService {
 
     this._connectionInProgress = true
     try {
+      assertDataCurrent()
       const token = await AuthService.getIdToken()
+      const dataGeneration = await getDataGeneration()
       if (!token) throw new Error('Auth token required for tabletop socket')
 
       this.socket = io(`${API_BASE_URL}/tabletop`, {
@@ -37,7 +41,7 @@ class TabletopSocketService {
         reconnectionDelay: SOCKET_CONFIG.RECONNECTION_DELAY,
         reconnectionAttempts: SOCKET_CONFIG.RECONNECTION_ATTEMPTS,
         timeout: SOCKET_CONFIG.TIMEOUT,
-        auth: { token },
+        auth: { token, dataGeneration },
       })
 
       this.socket.on('connect', () => {
@@ -54,8 +58,11 @@ class TabletopSocketService {
 
       this.socket.on('connect_error', (err) => {
         this._connectionInProgress = false
+        if (err.data?.code === DATA_GENERATION_STALE) requireDataReload()
         console.error('[TabletopSocket] connection error:', err)
+        this._notifyListeners(TABLETOP_EVENTS.ERROR, { message: 'Tabletop connection failed' })
       })
+      this.socket.on(DATA_GENERATION_CHANGED, requireDataReload)
 
       // Relay server → listeners
       this.socket.on(TABLETOP_EVENTS.STATE_UPDATED, (data) => {
@@ -87,6 +94,8 @@ class TabletopSocketService {
       this.socket?.disconnect()
       this.socket = null
       console.error('[TabletopSocket] failed to connect:', err)
+      this._notifyListeners(TABLETOP_EVENTS.ERROR, { message: 'Tabletop connection failed' })
+      throw err
     }
   }
 
@@ -147,9 +156,14 @@ class TabletopSocketService {
    * @param {string} campaignId
    * @param {import('@shared/types/tabletop.js').RollLogEntry} entry
    */
-  broadcastRollLogged(tabletopId, campaignId, entry) {
-    if (!this.socket?.connected || !tabletopId || !entry) return
-    this.socket.emit(TABLETOP_EVENTS.ROLL_LOGGED, { tabletopId, campaignId, entry })
+  async broadcastRollLogged(tabletopId, campaignId, entry, rollLogVersion) {
+    if (!this.socket?.connected || !tabletopId || !entry) throw new Error('Tabletop is disconnected')
+    const result = await this.socket.timeout(5000).emitWithAck(TABLETOP_EVENTS.ROLL_LOGGED, { tabletopId, campaignId, entry, rollLogVersion })
+    if (!result?.ok) {
+      const error = new Error(result?.error || 'Roll was not saved')
+      error.code = result?.code
+      throw error
+    }
   }
 
   /**

@@ -13,6 +13,9 @@
         </template>
 
         <div class="tge-body">
+            <div v-if="persistError" role="alert">
+                {{ persistError }} <button type="button" @click="persistToTabletop">Retry save</button>
+            </div>
             <!-- Member token grid (drag to reorder) + inline add slot -->
             <div class="tge-token-grid" :class="{ 'tge-token-grid--empty': localCombatants.length === 0 }">
                 <draggable v-if="localCombatants.length > 0" v-model="localCombatants" item-key="id" tag="div"
@@ -90,6 +93,8 @@ const characterContextStore = useCharacterContextStore()
 const charactersStore = useCharactersStore()
 const campaignStore = useCampaignStore()
 const { placedCharacterIds, hiddenCharacterIds, setCharactersVisibility, removeTokensByCharacterIds } = useTabletopSharedCanvas()
+let groupRevision = campaignStore.tabletops.find((tabletop) => tabletop.id === route.params.tabletopId)?.revision ?? 0
+const persistError = ref('')
 
 // ─── Group data ───────────────────────────────────────────────────────────────
 
@@ -231,10 +236,15 @@ function persistToTabletop() {
         return Promise.resolve(false)
     }
     const combatGroups = characterContextStore.toCombatGroupsFormat()
-    return campaignStore.updateTabletop(cid, tabletopId, { combatGroups })
-        .then(() => true)
+    return campaignStore.updateTabletop(cid, tabletopId, { combatGroups, revision: groupRevision })
+        .then((updated) => {
+            groupRevision = updated.revision
+            persistError.value = ''
+            return true
+        })
         .catch(err => {
             console.error('[TokenGroupEditModal] Failed to persist:', err)
+            persistError.value = `Combat groups are not saved: ${err.message}`
             return false
         })
 }

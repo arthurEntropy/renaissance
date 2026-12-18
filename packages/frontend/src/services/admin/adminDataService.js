@@ -1,4 +1,5 @@
 import apiClient from '@/services/api/apiClient'
+import { requireDataReload } from '@/services/api/dataGeneration'
 
 class AdminDataService {
   async downloadData() {
@@ -28,6 +29,7 @@ class AdminDataService {
       maxBodyLength: Infinity,
       maxContentLength: Infinity,
     })
+    requireDataReload()
     return response.data
   }
 }

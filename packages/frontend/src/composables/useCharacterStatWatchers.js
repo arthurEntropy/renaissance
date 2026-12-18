@@ -1,4 +1,4 @@
-import { watch, onUnmounted } from 'vue'
+import { ref, watch, onUnmounted } from 'vue'
 import * as CharacterUtils from '@shared/utils/characterUtils'
 import { useCharactersStore } from '@/stores/charactersStore'
 import { normalizeRollStats } from '@/services/rolls/rollStatsService'
@@ -25,8 +25,9 @@ export function scheduleStatsRefund(character, { xp = 0, treasure = 0 } = {}) {
   })
 }
 
-export function useCharacterStatWatchers(selectedCharacter, allEquipment, { onSaved, onChanged } = {}) {
+export function useCharacterStatWatchers(selectedCharacter, allEquipment, { onSaved } = {}) {
   const charactersStore = useCharactersStore()
+  const saveError = ref('')
 
   // Main character save watcher with debouncing and save-locking.
   // Only one save is in flight at a time. If a change arrives while a save is
@@ -35,23 +36,25 @@ export function useCharacterStatWatchers(selectedCharacter, allEquipment, { onSa
   // Without this, two concurrent requests could arrive at the server out-of-order
   // and the stale response could overwrite newer data (visible after page reload).
   let saveTimeout = null
-  let changeTimeout = null
   let isSaving = false
   let hasPendingSave = false
   // Capture the character at queue time so the correct character is saved even
   // if selectedCharacter changes before the debounce fires (e.g. popup closes).
   let pendingChar = null
+  let lastObserved
 
   async function performSave() {
     isSaving = true
     const charToSave = pendingChar ?? selectedCharacter.value
     try {
       if (charToSave) {
-        await charactersStore.update(charToSave)
-        onSaved?.(charToSave)
+        const saved = await charactersStore.update(charToSave)
+        saveError.value = ''
+        onSaved?.(saved)
       }
     } catch (err) {
       console.error('[CharacterWatcher] Failed to save character:', err)
+      saveError.value = `Character changes are not saved: ${err.message}`
     } finally {
       isSaving = false
       if (hasPendingSave) {
@@ -63,17 +66,16 @@ export function useCharacterStatWatchers(selectedCharacter, allEquipment, { onSa
 
   watch(selectedCharacter, (newCharacter) => {
     if (!newCharacter) return
-    // Skip when the change originated from a socket broadcast — saving would create
-    // an echo loop where every client re-saves what they just received.
-    if (charactersStore.isSocketUpdatePending(newCharacter.id)) return
+    const { revision, updatedAt, lastModified, ...content } = newCharacter
+    const observed = JSON.stringify(content)
+    // Skip when the change originated from a socket broadcast.
+    if (charactersStore.isSocketUpdatePending(newCharacter.id)) {
+      lastObserved = observed
+      return
+    }
+    if (observed === lastObserved) return
+    lastObserved = observed
     pendingChar = newCharacter
-
-    // Notify immediately (short debounce batches derived state mutations)
-    if (changeTimeout) clearTimeout(changeTimeout)
-    changeTimeout = setTimeout(() => {
-      changeTimeout = null
-      onChanged?.(newCharacter)
-    }, 100)
 
     if (saveTimeout) clearTimeout(saveTimeout)
     saveTimeout = setTimeout(() => {
@@ -91,10 +93,6 @@ export function useCharacterStatWatchers(selectedCharacter, allEquipment, { onSa
 
   // Cleanup on unmount — flush any pending debounce immediately.
   onUnmounted(() => {
-    if (changeTimeout) {
-      clearTimeout(changeTimeout)
-      changeTimeout = null
-    }
     if (saveTimeout) {
       clearTimeout(saveTimeout)
       saveTimeout = null
@@ -102,7 +100,7 @@ export function useCharacterStatWatchers(selectedCharacter, allEquipment, { onSa
         hasPendingSave = true
       } else {
         const char = pendingChar ?? selectedCharacter.value
-        if (char) performSave().catch(() => {})
+        if (char) performSave()
       }
     }
   })
@@ -254,4 +252,11 @@ export function useCharacterStatWatchers(selectedCharacter, allEquipment, { onSa
     }
     char.rollStats = stats
   })
+
+  const retrySave = () => {
+    if (isSaving) hasPendingSave = true
+    else performSave()
+  }
+
+  return { saveError, retrySave }
 }

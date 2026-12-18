@@ -5,29 +5,42 @@ export function useSingleEntityStore(service, entityName, fetchMethod = 'getCurr
   const entity = ref(null)
   const isLoading = ref(false)
   const error = ref(null)
+  let generation = 0
+
+  const reset = () => {
+    generation++
+    entity.value = null
+    isLoading.value = false
+    error.value = null
+  }
   
   // Actions
   const fetch = async () => {
+    const requestGeneration = generation
     isLoading.value = true
     error.value = null
     try {
-      entity.value = await service[fetchMethod]()
+      const result = await service[fetchMethod]()
+      if (requestGeneration === generation) entity.value = result
     } catch (err) {
       console.error(`Error fetching ${entityName}:`, err)
-      error.value = err.message
+      if (requestGeneration === generation) error.value = err.message
       throw err
     } finally {
-      isLoading.value = false
+      if (requestGeneration === generation) isLoading.value = false
     }
   }
   
   const update = async (updates) => {
+    const requestGeneration = generation
     try {
-      entity.value = await service[updateMethod](updates)
-      return entity.value
+      const result = await service[updateMethod](updates)
+      if (requestGeneration !== generation) throw new Error('Account changed while updating profile')
+      entity.value = result
+      return result
     } catch (err) {
       console.error(`Error updating ${entityName}:`, err)
-      error.value = err.message
+      if (requestGeneration === generation) error.value = err.message
       throw err
     }
   }
@@ -37,6 +50,7 @@ export function useSingleEntityStore(service, entityName, fetchMethod = 'getCurr
     isLoading,
     error,
     fetch,
+    reset,
     update,
   }
 }

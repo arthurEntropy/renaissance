@@ -23,9 +23,10 @@ process.env.FIREBASE_PROJECT_ID = 'security-test'
 const { getAuth } = await import('../config/firebase.js')
 const { setupEngagementHandlers } = await import('./sessionController.js')
 const { setupTabletopSocketHandlers } = await import('./tabletopSocketController.js')
-const { verifyToken, requireAdmin } = await import('../middleware/auth.js')
+const { getDataGeneration } = await import('../utils/maintenance.js')
+const { verifyToken, optionalVerifyToken, requireAdmin } = await import('../middleware/auth.js')
 const { deleteUser, syncUserProfile, updateUser } = await import('./userController.js')
-const { getPendingInvites, getUserCampaigns, respondToInvite } = await import('./campaignController.js')
+const { getPendingInvites, getUserCampaigns, respondToInvite, updateCampaignTabletop, clearTabletopRollLog } = await import('./campaignController.js')
 
 const auth = getAuth()
 auth.verifyIdToken = async (token, checkRevoked) => {
@@ -85,7 +86,7 @@ const connect = async (namespace, token, expected = 'connect') => {
   const socket = connectClient(`${url}/${namespace}`, {
     autoConnect: false,
     reconnection: false,
-    auth: token ? { token } : {},
+    auth: { ...(token ? { token } : {}), dataGeneration: getDataGeneration() },
   })
   clients.push(socket)
   const result = nextEvent(socket, expected)
@@ -120,7 +121,7 @@ test('engagement requires approved accounts and enforces participants and campai
   assert.match((await reply).error, /denied/)
 
   reply = nextEvent(alice, SESSION_EVENTS.SESSION_CREATED)
-  alice.emit(SESSION_EVENTS.AUTO_JOIN_OR_CREATE, { campaignId: 'a', characterInfo: { id: 'alice-character', name: 'spoofed' }, selectedDice: [], engagementSuccesses: [] })
+  alice.emit(SESSION_EVENTS.AUTO_JOIN_OR_CREATE, { campaignId: 'a', characterInfo: { id: 'alice-character', name: 'spoofed' }, selectedDice: [{ dieSize: 6 }], engagementSuccesses: [] })
   const created = await reply
   const sessionId = created.sessionId
   assert.equal(created.session.users[0].characterInfo.name, 'Alice')
@@ -137,12 +138,20 @@ test('engagement requires approved accounts and enforces participants and campai
   assert.match((await reply).error, /denied/)
 
   reply = nextEvent(alice, SESSION_EVENTS.SESSION_UPDATED)
-  bob.emit(SESSION_EVENTS.AUTO_JOIN_OR_CREATE, { campaignId: 'a', characterInfo: { id: 'bob-character' }, selectedDice: [], engagementSuccesses: [] })
+  bob.emit(SESSION_EVENTS.AUTO_JOIN_OR_CREATE, { campaignId: 'a', characterInfo: { id: 'bob-character' }, selectedDice: [{ dieSize: 6 }], engagementSuccesses: [] })
   assert.equal((await reply).session.users.length, 2)
 
   reply = nextEvent(bob, SESSION_EVENTS.ERROR)
   bob.emit(SESSION_EVENTS.SUBMIT_ROLL_RESULTS, { sessionId, characterId: 'alice-character', rollResults: { diceResults: [] } })
   assert.match((await reply).error, /denied/)
+  for (const value of [0, 7, 1.5]) {
+    reply = nextEvent(alice, SESSION_EVENTS.ERROR)
+    alice.emit(SESSION_EVENTS.SUBMIT_ROLL_RESULTS, { sessionId, characterId: 'alice-character', rollResults: { diceResults: [{ dieRollValue: value, die: { dieSize: 6 } }] } })
+    assert.match((await reply).error, /Invalid/)
+  }
+  reply = nextEvent(alice, SESSION_EVENTS.ERROR)
+  alice.emit(SESSION_EVENTS.SUBMIT_ROLL_RESULTS, { sessionId, characterId: 'alice-character', rollResults: { diceResults: [{ dieRollValue: 3, die: { dieSize: 8 } }] } })
+  assert.match((await reply).error, /Invalid/)
   reply = nextEvent(bob, SESSION_EVENTS.SESSION_UPDATED)
   alice.emit(SESSION_EVENTS.SUBMIT_ROLL_RESULTS, { sessionId, characterId: 'alice-character', rollResults: { diceResults: [{ dieRollValue: 3, die: { dieSize: 6 } }] } })
   assert.equal((await reply).session.users[0].rollTotal, 3)
@@ -166,6 +175,39 @@ test('engagement requires approved accounts and enforces participants and campai
   await reply
 })
 
+test('optional authentication treats unapproved profiles as visitors', async () => {
+  const req = { headers: { authorization: 'Bearer pending' } }
+  const res = response()
+  let called = false
+  await optionalVerifyToken(req, res, () => { called = true })
+  assert.equal(called, true)
+  assert.equal(req.user, undefined)
+})
+
+test('revoked socket accounts cannot send or receive tabletop updates', async () => {
+  await writeRecord('campaigns', 'a', campaignA)
+  const alice = await connect('tabletop', 'alice')
+  const bob = await connect('tabletop', 'bob')
+  for (const client of [alice, bob]) {
+    const reply = nextEvent(client, TABLETOP_EVENTS.JOIN_ACK)
+    client.emit(TABLETOP_EVENTS.JOIN, { tabletopId: 'table-a', campaignId: 'a' })
+    await reply
+  }
+  try {
+    await writeRecord('users', 'bob', user('bob', 'user', 'pending'))
+    let reply = nextEvent(bob, TABLETOP_EVENTS.ERROR)
+    bob.emit(TABLETOP_EVENTS.ROLL_LOGGED, { tabletopId: 'table-a', entry: { value: 'forged' } })
+    assert.match((await reply).message, /denied/)
+    reply = nextEvent(bob, TABLETOP_EVENTS.ERROR)
+    alice.emit(TABLETOP_EVENTS.STATE_PUSH, { tabletopId: 'table-a', snapshot: { items: [] } })
+    assert.match((await reply).message, /denied/)
+  } finally {
+    await writeRecord('users', 'bob', user('bob'))
+    alice.disconnect()
+    bob.disconnect()
+  }
+})
+
 test('tabletop events require membership in the tabletop campaign and recheck recipients', async () => {
   await writeRecord('campaigns', 'a', campaignA)
   const alice = await connect('tabletop', 'alice')
@@ -186,7 +228,7 @@ test('tabletop events require membership in the tabletop campaign and recheck re
     await reply
   }
   reply = nextEvent(bob, TABLETOP_EVENTS.ROLL_RECEIVED)
-  alice.emit(TABLETOP_EVENTS.ROLL_LOGGED, { tabletopId: 'table-a', entry: { value: 'legitimate' } })
+  alice.emit(TABLETOP_EVENTS.ROLL_LOGGED, { tabletopId: 'table-a', rollLogVersion: 0, entry: { id: 'legitimate', value: 'legitimate' } })
   assert.equal((await reply).entry.value, 'legitimate')
   assert.equal(JSON.parse(await readFile(join(root, 'tabletops/table_a.json'), 'utf8')).rollLog[0].value, 'legitimate')
 
@@ -197,6 +239,101 @@ test('tabletop events require membership in the tabletop campaign and recheck re
   reply = nextEvent(bob, TABLETOP_EVENTS.ERROR)
   bob.emit(TABLETOP_EVENTS.ROLL_LOGGED, { tabletopId: 'table-a', campaignId: 'a', entry: { value: 'forged' } })
   assert.match((await reply).message, /denied/)
+})
+
+test('tabletop revisions reject stale writers and preserve independently appended rolls', async () => {
+  await writeRecord('campaigns', 'a', campaignA)
+  await writeRecord('tabletops', 'revision', { id: 'revision', name: 'revision', campaignId: 'a', items: [], rollLog: [] })
+  const alice = await connect('tabletop', 'alice')
+  const bob = await connect('tabletop', 'bob')
+  for (const client of [alice, bob]) {
+    const joined = nextEvent(client, TABLETOP_EVENTS.JOIN_ACK)
+    client.emit(TABLETOP_EVENTS.JOIN, { tabletopId: 'revision', campaignId: 'a' })
+    assert.equal((await joined).snapshot.revision, 0)
+  }
+  const request = (body) => ({ params: { id: 'a', tabletopId: 'revision' }, body })
+  let res = response()
+  updateCampaignTabletop(request({ revision: 0, items: [{ id: 'token', x: 1, y: 2 }] }), res)
+  assert.equal(res.body.revision, 1)
+
+  const received = nextEvent(bob, TABLETOP_EVENTS.ROLL_RECEIVED)
+  assert.deepEqual(await alice.timeout(3000).emitWithAck(TABLETOP_EVENTS.ROLL_LOGGED, {
+    tabletopId: 'revision', campaignId: 'a', rollLogVersion: 0, entry: { id: 'roll', value: 5 },
+  }), { ok: true })
+  await received
+  res = response()
+  updateCampaignTabletop(request({ revision: 0, items: [] }), res)
+  assert.equal(res.statusCode, 409)
+  res = response()
+  updateCampaignTabletop(request({ revision: 1, items: [{ id: 'token', x: 3, y: 4 }] }), res)
+  assert.equal(res.body.revision, 2)
+  assert.equal(res.body.rollLog[0].id, 'roll')
+  for (const invalid of [
+    { items: [null] },
+    { items: [{ id: 'bad', x: '1', y: 2 }] },
+    { transform: { x: 0, y: 0, scale: 0 } },
+    { combatGroups: [{ id: 'group', name: 'Group', combatants: [null] }] },
+    { radiusAreas: [{ id: 'area', originX: 0, originY: 0, radiusFeet: -1 }] },
+  ]) {
+    res = response()
+    updateCampaignTabletop(request({ revision: 2, ...invalid }), res)
+    assert.equal(res.statusCode, 400)
+  }
+  res = response()
+  updateCampaignTabletop(request({ revision: 2, rollLog: [] }), res)
+  assert.equal(res.statusCode, 400)
+
+  const update = nextEvent(bob, TABLETOP_EVENTS.STATE_UPDATED)
+  alice.emit(TABLETOP_EVENTS.STATE_PUSH, { tabletopId: 'revision', snapshot: { revision: 1, items: [] } })
+  const snapshot = (await update).snapshot
+  assert.equal(snapshot.revision, 2)
+  assert.equal(snapshot.items[0].x, 3)
+
+  const joined = nextEvent(bob, TABLETOP_EVENTS.JOIN_ACK)
+  bob.emit(TABLETOP_EVENTS.JOIN, { tabletopId: 'revision', campaignId: 'a' })
+  assert.equal((await joined).snapshot.rollLog[0].id, 'roll')
+  res = response()
+  clearTabletopRollLog(request({ rollLogVersion: 0 }), res)
+  assert.deepEqual(res.body.rollLog, [])
+  assert.equal(res.body.rollLogVersion, 1)
+  const stale = await alice.timeout(3000).emitWithAck(TABLETOP_EVENTS.ROLL_LOGGED, {
+    tabletopId: 'revision', campaignId: 'a', rollLogVersion: 0, entry: { id: 'late-roll' },
+  })
+  assert.equal(stale.code, 'ROLL_LOG_CONFLICT')
+  assert.deepEqual(JSON.parse(await readFile(join(root, 'tabletops/revision.json'), 'utf8')).rollLog, [])
+  assert.deepEqual(await alice.timeout(3000).emitWithAck(TABLETOP_EVENTS.ROLL_LOGGED, {
+    tabletopId: 'revision', campaignId: 'a', rollLogVersion: 1, entry: { id: 'new-roll' },
+  }), { ok: true })
+  res = response()
+  clearTabletopRollLog(request({ rollLogVersion: 0 }), res)
+  assert.equal(res.statusCode, 409)
+  assert.equal(res.body.code, 'ROLL_LOG_CONFLICT')
+  assert.equal(JSON.parse(await readFile(join(root, 'tabletops/revision.json'), 'utf8')).rollLog[0].id, 'new-roll')
+  alice.disconnect()
+  bob.disconnect()
+})
+
+test('tabletop character notifications use persisted campaign-visible data', async () => {
+  await writeRecord('campaigns', 'a', {
+    ...campaignA,
+    members: campaignA.members.map((entry) => entry.userId === 'alice'
+      ? { ...entry, characterIds: ['alice-character'] } : entry),
+  })
+  const alice = await connect('tabletop', 'alice')
+  const bob = await connect('tabletop', 'bob')
+  for (const client of [alice, bob]) {
+    const joined = nextEvent(client, TABLETOP_EVENTS.JOIN_ACK)
+    client.emit(TABLETOP_EVENTS.JOIN, { tabletopId: 'table-a', campaignId: 'a' })
+    await joined
+  }
+  const received = nextEvent(bob, TABLETOP_EVENTS.CHARACTER_SYNCED)
+  alice.emit(TABLETOP_EVENTS.CHARACTER_UPDATED, {
+    tabletopId: 'table-a', character: { id: 'alice-character', name: 'unsaved forged name' },
+  })
+  assert.equal((await received).character.name, 'Alice')
+  alice.disconnect()
+  bob.disconnect()
+  await writeRecord('campaigns', 'a', campaignA)
 })
 
 test('matchmaking isolates campaigns and sessions without a campaign cannot be spectated', async () => {

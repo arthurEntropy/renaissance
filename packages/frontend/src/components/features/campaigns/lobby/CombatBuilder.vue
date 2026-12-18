@@ -1,5 +1,8 @@
 <template>
     <div class="combat-builder-body">
+        <div v-if="persistError" role="alert">
+            {{ persistError }} <button type="button" @click="flushGroups">Retry save</button>
+        </div>
         <div class="combat-groups-grid">
             <div v-for="group in combatGroups" :key="group.id" class="combat-group">
                 <div class="combat-group-header">
@@ -89,6 +92,7 @@ import { useCharactersStore } from '@/stores/charactersStore'
 import { useAppCharacterSheetModal } from '@/composables/useAppCharacterSheetModal'
 import { useCascadeColumnPositioning } from '@/composables/useCascadeColumnPositioning'
 import { pickNextCircledSuffix } from '@shared/utils/letterSuffix'
+import { reloadForTabletopConflict } from '@/utils/tabletopConflict'
 
 const props = defineProps({
     tabletop: { type: Object, required: true },
@@ -154,22 +158,40 @@ const cloneCombatGroups = (groups) => {
 
 let persistTimeoutId = null
 let isSyncingFromTabletop = false
+let groupRevision = props.tabletop?.revision ?? 0
+let groupsDirty = false
+let groupsSaving = false
+const persistError = ref('')
 
-const persistToTabletop = (groups) => {
+const flushGroups = async () => {
     const campaignId = props.tabletop?.campaignId
     const tabletopId = props.tabletop?.id
-    if (!campaignId || !tabletopId) return
+    if (!campaignId || !tabletopId || groupsSaving || !groupsDirty) return
+    groupsDirty = false
+    groupsSaving = true
+    try {
+        const updated = await campaignStore.updateTabletop(campaignId, tabletopId, {
+            combatGroups: cloneCombatGroups(combatGroups.value),
+            revision: groupRevision,
+        })
+        groupRevision = updated.revision
+        persistError.value = ''
+    } catch (error) {
+        groupsDirty = true
+        persistError.value = `Combat groups are not saved: ${error.message}`
+        return
+    } finally {
+        groupsSaving = false
+    }
+    if (groupsDirty && !persistTimeoutId) flushGroups()
+}
 
+const persistToTabletop = () => {
+    groupsDirty = true
     if (persistTimeoutId) clearTimeout(persistTimeoutId)
-
-    persistTimeoutId = setTimeout(async () => {
-        try {
-            await campaignStore.updateTabletop(campaignId, tabletopId, {
-                combatGroups: cloneCombatGroups(groups),
-            })
-        } catch (error) {
-            console.error('Failed to persist combat groups:', error)
-        }
+    persistTimeoutId = setTimeout(() => {
+        persistTimeoutId = null
+        flushGroups()
     }, 250)
 }
 
@@ -249,6 +271,11 @@ const pickerAnchorCenterY = computed(() => {
 watch(
     () => props.tabletop?.combatGroups,
     (groups) => {
+        if (groupsDirty || groupsSaving) {
+            if (!groupsSaving && (props.tabletop?.revision ?? 0) > groupRevision) reloadForTabletopConflict()
+            return
+        }
+        groupRevision = props.tabletop?.revision ?? 0
         isSyncingFromTabletop = true
         combatGroups.value = cloneCombatGroups(groups ?? [])
         nextTick(() => { isSyncingFromTabletop = false })
@@ -278,9 +305,9 @@ watch(
     { immediate: true }
 )
 
-watch(combatGroups, (value) => {
+watch(combatGroups, () => {
     if (!isSyncingFromTabletop) {
-        persistToTabletop(value)
+        persistToTabletop()
     }
 }, { deep: true })
 

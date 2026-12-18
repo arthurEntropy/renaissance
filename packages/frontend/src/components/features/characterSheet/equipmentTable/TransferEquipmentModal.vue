@@ -132,7 +132,8 @@ const confirmTransfer = async () => {
             props.character.id,
             props.equipment.id,
             selectedRecipient.value.id,
-            transferQuantity.value
+            transferQuantity.value,
+            props.character.revision ?? 0
         )
         emit('transferred', result.source)
     } catch (err) {

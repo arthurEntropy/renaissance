@@ -4,6 +4,9 @@ import { useTabletopSelectionState } from './useTabletopSelectionState'
 import { useCampaignStore } from '@/stores/campaignStore'
 import { useConfirm } from './useConfirm'
 import { clampReflectionExtent } from '@/utils/tabletopReflection'
+import { reloadForTabletopConflict } from '@/utils/tabletopConflict'
+import { tabletopSnapshotAction } from '@/utils/tabletopSnapshotPolicy'
+import { ROLL_LOG_CONFLICT } from '@shared/constants/rollLog.js'
 
 const MIN_SCALE = 0.1
 const MAX_SCALE = 4
@@ -25,11 +28,17 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
     let _stateReady = false
     // True while applyExternalState() is running so saveState() does not echo back.
     let _applyingExternalState = false
+    let _revision = 0
+    let _saving = false
+    let _pendingSave = null
+    const saveError = ref('')
+    const clearLogError = ref('')
 
     // ─── Roll log (persisted) ────────────────────────────────────────────────
     // This ref is owned here so it can be included in the persistence snapshot.
     // All logic that populates it lives in useTabletopRollLog.
     const rollLog = ref([])
+    const rollLogVersion = ref(0)
     // Per-user, per-tabletop expanded state for the roll log panel.
     // Saved to REST (not broadcast via socket) so each user has their own preference.
     const rollLogExpanded = ref(false)
@@ -1141,9 +1150,21 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
         saveState()
     }
 
-    const clearRollLog = () => {
-        rollLog.value = []
-        saveState()
+    const clearRollLog = async () => {
+        const cid = typeof campaignId === 'object' ? campaignId.value : campaignId
+        const tid = typeof tabletopId === 'object' ? tabletopId.value : tabletopId
+        try {
+            const updated = await campaignStore.clearTabletopRollLog(cid, tid, rollLogVersion.value)
+            if (updated.rollLogVersion >= rollLogVersion.value) {
+                rollLog.value = updated.rollLog
+                rollLogVersion.value = updated.rollLogVersion
+            }
+            clearLogError.value = ''
+            onStateSaved?.({ rollLog: updated.rollLog, rollLogVersion: updated.rollLogVersion })
+        } catch (error) {
+            if (error.originalError?.response?.data?.code === ROLL_LOG_CONFLICT) reloadForTabletopConflict()
+            clearLogError.value = `Could not clear roll history: ${error.message}`
+        }
     }
 
     // ─── Keyboard ─────────────────────────────────────────────────────────────
@@ -1249,6 +1270,34 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
     }
 
     // ─── Persistence ─────────────────────────────────────────────────────────
+    const persistPendingState = async () => {
+        if (_saving || !_pendingSave) return
+        const pending = _pendingSave
+        _pendingSave = null
+        _saving = true
+        try {
+            const updated = await campaignStore.updateTabletop(pending.cid, pending.tid, {
+                ...pending.snapshot, transform: pending.transform, revision: _revision,
+            })
+            if ((typeof tabletopId === 'object' ? tabletopId.value : tabletopId) === pending.tid) {
+                _revision = updated.revision
+                saveError.value = ''
+                onStateSaved?.({ ...pending.snapshot, revision: _revision })
+            }
+        } catch (error) {
+            if (!_pendingSave && (typeof tabletopId === 'object' ? tabletopId.value : tabletopId) === pending.tid) {
+                _pendingSave = pending
+            }
+            saveError.value = `Tabletop changes are not saved: ${error.message}`
+            return
+        } finally {
+            _saving = false
+        }
+        if (_pendingSave) persistPendingState()
+    }
+
+    const retrySave = () => persistPendingState()
+
     const saveState = () => {
         // Guard: never persist while the canvas is in its reset/default state.
         // This prevents overwriting real tabletop data when loadState() hasn't
@@ -1277,7 +1326,6 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
             mapScale: mapScale.value,
             showPaths: showPaths.value,
             radiusAreas: JSON.parse(JSON.stringify(radiusAreas.value)),
-            rollLog: JSON.parse(JSON.stringify(rollLog.value)),
             pixelsPerMile: pixelsPerMile.value,
             characterTokenSize: characterTokenSize.value,
             cultureTokenSize: cultureTokenSize.value,
@@ -1289,12 +1337,9 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
             // but this is defence-in-depth).
             const currentTid = typeof tabletopId === 'object' ? tabletopId.value : tabletopId
             if (currentTid !== tid) return
-            campaignStore.updateTabletop(cid, tid, { ...snapshot, transform: { ...transform.value }, rollLogExpanded: rollLogExpanded.value })
-                .then(() => {
-                    console.log('[VTT] State persisted; calling onStateSaved to broadcast via socket')
-                    onStateSaved?.(snapshot)
-                })
-                .catch((err) => console.warn('[VTT] Failed to persist tabletop state:', err))
+            _saveTimer = null
+            _pendingSave = { cid, tid, snapshot: { ...snapshot, rollLogExpanded: rollLogExpanded.value }, transform: { ...transform.value } }
+            persistPendingState()
         }, 500)
     }
 
@@ -1306,7 +1351,17 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
      * @param {Object} snapshot - Partial canvas state (items, grid, background, etc.)
      */
     const applyExternalState = (snapshot) => {
-        if (!snapshot) return
+        if (!snapshot) return false
+        const action = tabletopSnapshotAction(snapshot.revision, _revision, Boolean(_saveTimer || _saving || _pendingSave))
+        if (action === 'conflict') reloadForTabletopConflict()
+        if (action === 'roll-log-only' && Array.isArray(snapshot.rollLog) &&
+            snapshot.rollLogVersion >= rollLogVersion.value) {
+            rollLog.value = snapshot.rollLog
+            rollLogVersion.value = snapshot.rollLogVersion
+        }
+        if (action !== 'apply') return false
+        _revision = snapshot.revision
+        campaignStore.applyTabletopSnapshot(typeof tabletopId === 'object' ? tabletopId.value : tabletopId, snapshot)
         _applyingExternalState = true
         try {
             if (Array.isArray(snapshot.items)) {
@@ -1321,8 +1376,12 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
             if (snapshot.gridColor) gridColor.value = snapshot.gridColor
             if (snapshot.gridOpacity != null) gridOpacity.value = snapshot.gridOpacity
             if (snapshot.mapScale != null) mapScale.value = snapshot.mapScale
+            if (snapshot.showPaths != null) showPaths.value = snapshot.showPaths
             if (Array.isArray(snapshot.radiusAreas)) radiusAreas.value = snapshot.radiusAreas
-            if (Array.isArray(snapshot.rollLog)) rollLog.value = snapshot.rollLog
+            if (Array.isArray(snapshot.rollLog) && snapshot.rollLogVersion >= rollLogVersion.value) {
+                rollLog.value = snapshot.rollLog
+                rollLogVersion.value = snapshot.rollLogVersion
+            }
             if (snapshot.pixelsPerMile != null) pixelsPerMile.value = snapshot.pixelsPerMile
             if (snapshot.characterTokenSize != null) characterTokenSize.value = snapshot.characterTokenSize
             if (snapshot.cultureTokenSize != null) cultureTokenSize.value = snapshot.cultureTokenSize
@@ -1330,6 +1389,7 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
         } finally {
             _applyingExternalState = false
         }
+        return true
     }
 
     const loadState = () => {
@@ -1341,6 +1401,7 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
             console.warn(`[VTT] loadState: tabletop "${tid}" not found in store (${campaignStore.tabletops.length} tabletop(s) available). State will not be saved until it is loaded.`)
             return
         }
+        _revision = tabletop.revision ?? 0
         if (Array.isArray(tabletop.items)) {
             tabletop.items.forEach((item, i) => {
                 if (item.zIndex == null) item.zIndex = i + 1
@@ -1356,6 +1417,7 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
         if (tabletop.mapScale != null) mapScale.value = tabletop.mapScale
         if (Array.isArray(tabletop.radiusAreas)) radiusAreas.value = tabletop.radiusAreas
         if (Array.isArray(tabletop.rollLog)) rollLog.value = tabletop.rollLog
+        rollLogVersion.value = tabletop.rollLogVersion ?? 0
         if (tabletop.rollLogExpanded != null) rollLogExpanded.value = tabletop.rollLogExpanded
         if (tabletop.pixelsPerMile != null) pixelsPerMile.value = tabletop.pixelsPerMile
         if (tabletop.characterTokenSize != null) characterTokenSize.value = tabletop.characterTokenSize
@@ -1363,6 +1425,17 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
         if (tabletop.cultureTokensLocked != null) cultureTokensLocked.value = tabletop.cultureTokensLocked
         _stateReady = true
     }
+
+    watch(
+        () => {
+            const tid = typeof tabletopId === 'object' ? tabletopId.value : tabletopId
+            return campaignStore.tabletops.find((tabletop) => tabletop.id === tid)?.revision
+        },
+        (revision) => {
+            if (!_saving && Number.isSafeInteger(revision) && revision > _revision) _revision = revision
+        },
+        { flush: 'sync' }
+    )
 
     // ─── Tabletop switch (route param changes without component re-mount) ───────
     // When tabletopId changes (Vue Router reuses this component), cancel any
@@ -1373,6 +1446,8 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
         (newId, oldId) => {
             if (!newId || newId === oldId) return
             if (_saveTimer) { clearTimeout(_saveTimer); _saveTimer = null }
+            _pendingSave = null
+            saveError.value = ''
             canvasItems.value = []
             transform.value = { x: 0, y: 0, scale: 1 }
             backgroundImage.value = null
@@ -1400,6 +1475,7 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
             hoveringRadiusAreaId.value = null
             hoveredCanvasPos.value = null
             rollLog.value = []
+            rollLogVersion.value = 0
             rollLogExpanded.value = false
             pixelsPerMile.value = 40
             characterTokenSize.value = 40
@@ -1513,9 +1589,13 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
         saveState,
         recordSnapshot,
         rollLog,
+        rollLogVersion,
         rollLogExpanded,
         setRollLogExpanded,
         clearRollLog,
+        clearLogError,
+        saveError,
+        retrySave,
         applyExternalState,
         pixelsPerMile,
         increasePixelsPerMile,

@@ -38,9 +38,14 @@ export function useTabletopSync({ tabletopId, campaignId, applyExternalState, on
     onActiveTabletopChanged?.(data)
   }
 
+  function _onJoinAck({ tabletopId: remoteTid, snapshot }) {
+    if (remoteTid === tabletopId.value && snapshot) applyExternalState(snapshot)
+  }
+
   tabletopSocketService.on(TABLETOP_EVENTS.STATE_UPDATED, _onStateUpdated)
   tabletopSocketService.on(TABLETOP_EVENTS.CHARACTER_SYNCED, _onCharacterSynced)
   tabletopSocketService.on(TABLETOP_EVENTS.ACTIVE_TABLETOP_CHANGED, _onActiveTabletopChanged)
+  tabletopSocketService.on(TABLETOP_EVENTS.JOIN_ACK, _onJoinAck)
 
   // ── Join / leave lifecycle ───────────────────────────────────────────────
 
@@ -48,7 +53,11 @@ export function useTabletopSync({ tabletopId, campaignId, applyExternalState, on
     const tid = tabletopId.value
     const cid = campaignId.value
     if (tid && cid) {
-      await tabletopSocketService.join(tid, cid)
+      try {
+        await tabletopSocketService.join(tid, cid)
+      } catch (error) {
+        console.error('[TabletopSync] Failed to join tabletop:', error)
+      }
     }
   }
 
@@ -80,6 +89,7 @@ export function useTabletopSync({ tabletopId, campaignId, applyExternalState, on
     tabletopSocketService.off(TABLETOP_EVENTS.STATE_UPDATED, _onStateUpdated)
     tabletopSocketService.off(TABLETOP_EVENTS.CHARACTER_SYNCED, _onCharacterSynced)
     tabletopSocketService.off(TABLETOP_EVENTS.ACTIVE_TABLETOP_CHANGED, _onActiveTabletopChanged)
+    tabletopSocketService.off(TABLETOP_EVENTS.JOIN_ACK, _onJoinAck)
     _leaveRoom()
   })
 

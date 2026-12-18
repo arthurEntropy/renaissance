@@ -1,6 +1,14 @@
 <template>
   <!-- Overlay For Readability In Equipment/Abilities Views-->
   <div id="app" class="app" :class="{ 'overlay-background': shouldShowOverlay }">
+    <div v-if="reloadRequired" role="alert" class="tabletop-conflict-notice">
+      Application data may have changed. Reload before continuing; unsaved changes will be lost.
+      <button type="button" @click="reloadPage">Reload</button>
+    </div>
+    <div v-if="tabletopConflictNotice" role="alert" class="tabletop-conflict-notice">
+      {{ tabletopConflictNotice }}
+      <button type="button" @click="tabletopConflictNotice = null">Dismiss</button>
+    </div>
 
     <!-- Mobile Side Menu -->
     <div class="nav-menu" :class="{ open: menuOpen }">
@@ -82,6 +90,7 @@
 <script setup>
 import { ref, computed, onMounted, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
+import { reloadRequired } from '@/services/api/dataGeneration'
 import { Bars3Icon } from '@heroicons/vue/24/outline'
 import { useAuthStore } from '@/stores/authStore'
 import { useUserStore } from '@/stores/userStore'
@@ -105,10 +114,13 @@ import { useAppCharacterSheetModal } from '@/composables/useAppCharacterSheetMod
 import { useProgressiveOptimizedImage } from '@/composables/useOptimizedImage'
 import { PROGRESSIVE_IMAGE_CONTEXTS } from '@/constants/imageOptimization'
 import { useBackgroundImagesStore } from '@/stores/backgroundImagesStore'
+import { takeTabletopConflictNotice } from '@/utils/tabletopConflict'
 
 const { isOpen: isCharacterSheetOpen, close: closeCharacterSheet } = useAppCharacterSheetModal()
 
 const menuOpen = ref(false)
+const reloadPage = () => window.location.reload()
+const tabletopConflictNotice = ref(takeTabletopConflictNotice())
 const route = useRoute()
 const router = useRouter()
 const authStore = useAuthStore()
@@ -281,3 +293,17 @@ watch(
   { immediate: true }
 )
 </script>
+
+<style scoped>
+.tabletop-conflict-notice {
+  position: fixed;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10000;
+  padding: 1rem;
+  color: white;
+  background: #482b19;
+  border: 1px solid #e8ab69;
+}
+</style>
