@@ -4,7 +4,7 @@
   "createdAt": "2026-09-16T14:47:49.311Z",
   "lastModified": "2026-11-10T00:23:23.276Z",
   "name": "Crowd-wise",
-  "artUrl": "https://cdn.midjourney.com/85062581-2295-4cc8-a5ee-5156fd2ed03f/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/85062581-2295-4cc8-a5ee-5156fd2ed03f/0/530381650b8d209d4a044653a63ceaf57e61bff45410ad96fc292976e00ccab2/original.png",
   "description": "<p><em>Your time spent amid the chaos of Sila City has made you comfortable in a crowd.</em></p><p>All your skill checks are favored while at least eight creatures are within short range of you.</p><p><strong>Describe how you navigate the crowd.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/85062581-2295-4cc8-a5ee-5156fd2ed03f/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/85062581-2295-4cc8-a5ee-5156fd2ed03f/0/530381650b8d209d4a044653a63ceaf57e61bff45410ad96fc292976e00ccab2/original.png"
       }
     ]
   }

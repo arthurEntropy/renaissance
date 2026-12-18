@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Francisca",
-  "artUrl": "https://cdn.midjourney.com/5dce08eb-4dc7-43d7-b20f-c03c44deb64d/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5dce08eb-4dc7-43d7-b20f-c03c44deb64d/2/dd7da26664d14201fed2356eff68cc7df1b645059c54743cffa9bd76f2a37dda/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,12 +36,12 @@
   "createdAt": "2026-10-09T17:31:15.347Z",
   "lastModified": "2026-11-11T18:35:11.572Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/5dce08eb-4dc7-43d7-b20f-c03c44deb64d/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5dce08eb-4dc7-43d7-b20f-c03c44deb64d/2/dd7da26664d14201fed2356eff68cc7df1b645059c54743cffa9bd76f2a37dda/original.png"
       }
     ]
   }

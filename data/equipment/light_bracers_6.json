@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Light Bracers",
-  "artUrl": "https://cdn.midjourney.com/6fce7de4-320a-4692-a898-05cadfc5faaa/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6fce7de4-320a-4692-a898-05cadfc5faaa/0/6e51de8b44153f69c8248ce8bb099b45ad4eb3a85d410859e29d4804a92aecbd/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.162Z",
   "lastModified": "2026-11-10T19:37:03.139Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6fce7de4-320a-4692-a898-05cadfc5faaa/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6fce7de4-320a-4692-a898-05cadfc5faaa/0/6e51de8b44153f69c8248ce8bb099b45ad4eb3a85d410859e29d4804a92aecbd/original.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Bardiche",
-  "artUrl": "https://cdn.midjourney.com/12ac82a9-caf8-4c8a-b44d-5ab079c4c9ea/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/12ac82a9-caf8-4c8a-b44d-5ab079c4c9ea/0/a901a3d7f2b94a010a1cdf45919b22fd183c8226376f5de67b777bae4a76b61a/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -40,12 +40,12 @@
   "createdAt": "2026-10-09T17:31:15.447Z",
   "lastModified": "2026-11-11T14:01:42.140Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/12ac82a9-caf8-4c8a-b44d-5ab079c4c9ea/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/12ac82a9-caf8-4c8a-b44d-5ab079c4c9ea/0/a901a3d7f2b94a010a1cdf45919b22fd183c8226376f5de67b777bae4a76b61a/original.png"
       }
     ]
   }

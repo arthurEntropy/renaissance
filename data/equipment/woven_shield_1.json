@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Woven Shield",
-  "artUrl": "https://cdn.midjourney.com/4ebafe5b-2b19-499b-99f0-a845000b7e09/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4ebafe5b-2b19-499b-99f0-a845000b7e09/3/bde3bd1ad935eef4fc27adc20ad8e7160af85163051566b334d7eb52f765d5b4/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.134Z",
   "lastModified": "2026-11-11T13:40:46.989Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/4ebafe5b-2b19-499b-99f0-a845000b7e09/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4ebafe5b-2b19-499b-99f0-a845000b7e09/3/bde3bd1ad935eef4fc27adc20ad8e7160af85163051566b334d7eb52f765d5b4/original.png"
       }
     ]
   }

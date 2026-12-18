@@ -5,10 +5,10 @@
   "description": "<p>Once a fierce seafaring people feared the world over, the Dwarves of Azca met their match when they provoked the Red Dragon Flight, beginning a long and bloody conflict which, strangely enough, ended in an alliance between the Dwarves and the Dragons. Their mutual love of riches and finely crafted treasures being amplified in each other’s presence, the resultant civilization turned greedily inward, hungrily forging the region’s natural resources into craftings for their ever-growing hordes.</p><p>Whether it was the presence of the Dragons or the deep delving of the Dwarves, the land broke and belched forth its riches from innumerable cracks and crevices amid the steaming jungle hills. The Azcans seized these fiery rivers, channeling them into canals that ran through their growing towns and cities to fuel their massive ceremonial forges.</p><p>Today, the residents of the ancient Dwarven realm bear little resemblance to the bloodthirsty, seafaring conquerors of centuries past, and the Dragons are nowhere to be seen (though Dragonborn of Dwarven stature abound). Life in Azca is centered around highly ritualized traditions of forge work and the solemn deposit of these works into the Royal Hoards, which are never seen except by members of the Royal Family and the highest-ranking members of the Priesthood.</p><p>That solemnity, however, is broken more and more by an influx of pleasure-seekers, who come to visit or - increasingly - to stay among the beautiful, lush lagoons, the shady groves laden with fruit, the luxuriant hot springs, and the ever-so-charming locals, who keep up their ever-so-charming traditions.</p><p>But even as these newcomers bring with them a love of peace and pleasure, they also bring rumor of the great wealth of other nations - rumor which no doubt reaches the ears of those who remember days of glory. The Great Mountain has become restless, and there are those who whisper that the Red Dragon Flight is not gone from this world...</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/719dc876-0061-4353-b0d2-145bd7cecbc9/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/719dc876-0061-4353-b0d2-145bd7cecbc9/2/b407890203369c642de5d3e0b57a3b0f6840def519ab88671c785faa6ad85ad4/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/6a9fbbb2-4d32-4eca-9611-2f791acf1d93/0_3_2048_N.webp",
-  "cardBackgroundImage": "https://cdn.midjourney.com/c922125b-208d-4788-82d5-f5fc640c48ac/0_0.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/6a9fbbb2-4d32-4eca-9611-2f791acf1d93/3/02d5295c4569e9342e2cbcfab7277b16bccaadb04b151f72ceacafd44c414613/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/c922125b-208d-4788-82d5-f5fc640c48ac/0/6565cc3400e86603b2dcfe26530e8670fd96585332c3859580ecee83bb21babc/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/azca/pl.u-qxylgXDFGkb7Kv?theme=dark\"></iframe>",
@@ -47,22 +47,22 @@
   },
   "lastModified": "2026-11-05T20:18:46.673Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/719dc876-0061-4353-b0d2-145bd7cecbc9/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/719dc876-0061-4353-b0d2-145bd7cecbc9/2/b407890203369c642de5d3e0b57a3b0f6840def519ab88671c785faa6ad85ad4/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/6a9fbbb2-4d32-4eca-9611-2f791acf1d93/0_3_2048_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6a9fbbb2-4d32-4eca-9611-2f791acf1d93/3/02d5295c4569e9342e2cbcfab7277b16bccaadb04b151f72ceacafd44c414613/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/c922125b-208d-4788-82d5-f5fc640c48ac/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c922125b-208d-4788-82d5-f5fc640c48ac/0/6565cc3400e86603b2dcfe26530e8670fd96585332c3859580ecee83bb21babc/original.png"
       }
     ]
   }

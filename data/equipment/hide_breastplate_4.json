@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Hide Breastplate",
-  "artUrl": "https://cdn.midjourney.com/ed04ffbb-9a52-446c-b31b-b630a168a162/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ed04ffbb-9a52-446c-b31b-b630a168a162/3/129d3c9abda8f6a53d2c4ee154dab9b8773ff80e6636252ba1f0c789976aba3c/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:15.567Z",
   "lastModified": "2026-11-11T17:00:34.561Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/ed04ffbb-9a52-446c-b31b-b630a168a162/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ed04ffbb-9a52-446c-b31b-b630a168a162/3/129d3c9abda8f6a53d2c4ee154dab9b8773ff80e6636252ba1f0c789976aba3c/original.png"
       }
     ]
   }

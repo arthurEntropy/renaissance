@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Champion's Helm",
-  "artUrl": "https://cdn.midjourney.com/df816e2b-1fb7-4b0f-9d00-50985907c10b/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/df816e2b-1fb7-4b0f-9d00-50985907c10b/0/d5118072362d20bb8acb90684fbf9ab9c9629dd58e5ad081977c9b0d9c7112d5/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.399Z",
   "lastModified": "2026-11-11T18:22:34.517Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/df816e2b-1fb7-4b0f-9d00-50985907c10b/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/df816e2b-1fb7-4b0f-9d00-50985907c10b/0/d5118072362d20bb8acb90684fbf9ab9c9629dd58e5ad081977c9b0d9c7112d5/original.png"
       }
     ]
   }

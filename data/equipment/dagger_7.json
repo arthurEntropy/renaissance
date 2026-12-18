@@ -4,7 +4,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-04-21T14:22:33.616Z",
   "name": "Dagger",
-  "artUrl": "https://cdn.midjourney.com/6e574395-7b87-485c-97af-da2614acea13/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6e574395-7b87-485c-97af-da2614acea13/0/928ac922803ad0efc0bb48ceb457d51eb1b5d32a4193f2a619586de62d888461/original.png",
   "description": "<p>When you deal damage with this, roll Craft to set the Difficulty. The creature that took damage from this must roll Fortitude against the Difficulty at the start of each of its turns. On a pass, the effect ends. On a failure, it takes 1d4 damage.</p>",
   "successes": null,
   "improvements": [],
@@ -35,12 +35,12 @@
   "hasDifficulty": true,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6e574395-7b87-485c-97af-da2614acea13/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6e574395-7b87-485c-97af-da2614acea13/0/928ac922803ad0efc0bb48ceb457d51eb1b5d32a4193f2a619586de62d888461/original.png"
       }
     ]
   }

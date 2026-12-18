@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Leather Cap",
-  "artUrl": "https://cdn.midjourney.com/cbf5efbc-1cbb-4ae7-beab-ed5f03c6f00a/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/cbf5efbc-1cbb-4ae7-beab-ed5f03c6f00a/2/d6f7bb2db9cad08a094635dd8c39d4ae209063f0b2db9dde87d76c118b91a81b/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.169Z",
   "lastModified": "2026-11-11T13:35:47.950Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/cbf5efbc-1cbb-4ae7-beab-ed5f03c6f00a/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cbf5efbc-1cbb-4ae7-beab-ed5f03c6f00a/2/d6f7bb2db9cad08a094635dd8c39d4ae209063f0b2db9dde87d76c118b91a81b/original.png"
       }
     ]
   }

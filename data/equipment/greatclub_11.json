@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Greatclub",
-  "artUrl": "https://cdn.midjourney.com/855cebe8-fe1b-401b-ad99-d3f830aca19b/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/855cebe8-fe1b-401b-ad99-d3f830aca19b/3/6431099e0247f0c9a9ff3ef6c29753bdc545c28ecd001ed18df8a81fee5cd931/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -41,12 +41,12 @@
   "createdAt": "2026-10-09T17:31:15.432Z",
   "lastModified": "2026-11-11T12:57:20.051Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/855cebe8-fe1b-401b-ad99-d3f830aca19b/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/855cebe8-fe1b-401b-ad99-d3f830aca19b/3/6431099e0247f0c9a9ff3ef6c29753bdc545c28ecd001ed18df8a81fee5cd931/original.png"
       }
     ]
   }

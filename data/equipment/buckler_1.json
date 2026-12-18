@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Buckler",
-  "artUrl": "https://cdn.midjourney.com/2e50d832-bd25-4b4c-bab4-8483983c85c1/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2e50d832-bd25-4b4c-bab4-8483983c85c1/2/f8108c06d484cab908c73104e17dda478fff3fad7e780cf73ba932494a982b53/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.197Z",
   "lastModified": "2026-11-11T00:49:44.400Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/2e50d832-bd25-4b4c-bab4-8483983c85c1/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2e50d832-bd25-4b4c-bab4-8483983c85c1/2/f8108c06d484cab908c73104e17dda478fff3fad7e780cf73ba932494a982b53/original.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Dragon Hunter's Shield",
-  "artUrl": "https://cdn.midjourney.com/b8875be8-c95d-45f8-87f2-502eb5d3272b/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b8875be8-c95d-45f8-87f2-502eb5d3272b/0/3ca0f7878d097a6da84d8791495a83e2adad2d002125749e5a5d14cf4dd350f4/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.413Z",
   "lastModified": "2026-11-12T00:22:00.639Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/b8875be8-c95d-45f8-87f2-502eb5d3272b/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b8875be8-c95d-45f8-87f2-502eb5d3272b/0/3ca0f7878d097a6da84d8791495a83e2adad2d002125749e5a5d14cf4dd350f4/original.png"
       }
     ]
   }

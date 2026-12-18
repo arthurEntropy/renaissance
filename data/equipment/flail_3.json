@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Flail",
-  "artUrl": "https://cdn.midjourney.com/49f88812-f87a-48b1-b830-f4a361c982f0/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/49f88812-f87a-48b1-b830-f4a361c982f0/0/c7237d72acc18e208459aa940606e0882b746c55e1849b860d710a8d125a3830/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -41,12 +41,12 @@
   "createdAt": "2026-10-09T17:31:15.403Z",
   "lastModified": "2026-11-11T18:35:19.681Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/49f88812-f87a-48b1-b830-f4a361c982f0/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/49f88812-f87a-48b1-b830-f4a361c982f0/0/c7237d72acc18e208459aa940606e0882b746c55e1849b860d710a8d125a3830/original.png"
       }
     ]
   }

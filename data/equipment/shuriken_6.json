@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Shuriken",
-  "artUrl": "https://cdn.midjourney.com/29ae0303-6315-46ce-a170-c2d02d4750e9/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/29ae0303-6315-46ce-a170-c2d02d4750e9/2/591aff3416ce55b47299fdc0cbc6e8ce94d8589166590463e11ea5ab1c229ecb/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -34,12 +34,12 @@
   "createdAt": "2026-10-09T17:31:15.537Z",
   "lastModified": "2026-11-11T13:22:59.622Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/29ae0303-6315-46ce-a170-c2d02d4750e9/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/29ae0303-6315-46ce-a170-c2d02d4750e9/2/591aff3416ce55b47299fdc0cbc6e8ce94d8589166590463e11ea5ab1c229ecb/original.png"
       }
     ]
   }

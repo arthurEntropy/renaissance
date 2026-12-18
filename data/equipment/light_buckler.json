@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Light Buckler",
-  "artUrl": "https://cdn.midjourney.com/e9adc8bc-8686-4793-a19f-f2f922d1f585/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e9adc8bc-8686-4793-a19f-f2f922d1f585/3/dba573bc8a6ed6d9f7854f8fea6526f3f580bd9ca5d101969bde540b15162bf8/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.165Z",
   "lastModified": "2026-11-10T19:35:59.833Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e9adc8bc-8686-4793-a19f-f2f922d1f585/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e9adc8bc-8686-4793-a19f-f2f922d1f585/3/dba573bc8a6ed6d9f7854f8fea6526f3f580bd9ca5d101969bde540b15162bf8/original.png"
       }
     ]
   }

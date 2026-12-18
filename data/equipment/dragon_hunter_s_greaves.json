@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Dragon Hunter's Greaves",
-  "artUrl": "https://cdn.midjourney.com/516a3f49-74ef-4c2a-b83c-292da7550934/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/516a3f49-74ef-4c2a-b83c-292da7550934/3/33265fbf3e8f011b342ff160c8a6f2d093c6c30f4de7f562b88928dc25760da7/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.409Z",
   "lastModified": "2026-11-12T00:21:53.599Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/516a3f49-74ef-4c2a-b83c-292da7550934/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/516a3f49-74ef-4c2a-b83c-292da7550934/3/33265fbf3e8f011b342ff160c8a6f2d093c6c30f4de7f562b88928dc25760da7/original.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Bastard Sword",
-  "artUrl": "https://cdn.midjourney.com/ec429233-79a6-432f-be15-c83178fc8151/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ec429233-79a6-432f-be15-c83178fc8151/1/40e4af98840dd064ce24435856730f11a950d9509957623fd0a3d8e2c4c2841e/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -41,12 +41,12 @@
   "createdAt": "2026-10-09T17:31:15.424Z",
   "lastModified": "2026-11-10T18:55:12.409Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/ec429233-79a6-432f-be15-c83178fc8151/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ec429233-79a6-432f-be15-c83178fc8151/1/40e4af98840dd064ce24435856730f11a950d9509957623fd0a3d8e2c4c2841e/original.png"
       }
     ]
   }

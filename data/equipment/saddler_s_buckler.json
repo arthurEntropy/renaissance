@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Saddler's Buckler",
-  "artUrl": "https://cdn.midjourney.com/cc495d33-1196-4509-8589-8097e41221b2/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/cc495d33-1196-4509-8589-8097e41221b2/3/397853765df43817bf254d352fe27edfaf78f65bd3367ab62eeb3b8e75e9e2fb/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.178Z",
   "lastModified": "2026-11-10T18:47:11.768Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/cc495d33-1196-4509-8589-8097e41221b2/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cc495d33-1196-4509-8589-8097e41221b2/3/397853765df43817bf254d352fe27edfaf78f65bd3367ab62eeb3b8e75e9e2fb/original.png"
       }
     ]
   }

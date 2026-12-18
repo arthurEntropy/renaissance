@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Anguvigaq",
-  "artUrl": "https://cdn.midjourney.com/6d367850-e3bb-4dda-b675-fb879e0649b5/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6d367850-e3bb-4dda-b675-fb879e0649b5/1/0f89ab19aa7300e57d7c72f505ec9cf6c72572a9f4992c6b34f1e00ae8bffc62/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,12 +36,12 @@
   "createdAt": "2026-10-09T17:31:15.436Z",
   "lastModified": "2026-11-11T02:45:16.856Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6d367850-e3bb-4dda-b675-fb879e0649b5/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6d367850-e3bb-4dda-b675-fb879e0649b5/1/0f89ab19aa7300e57d7c72f505ec9cf6c72572a9f4992c6b34f1e00ae8bffc62/original.png"
       }
     ]
   }

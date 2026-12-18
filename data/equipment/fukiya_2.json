@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Fukiya",
-  "artUrl": "https://cdn.midjourney.com/e2304cab-d5a5-4791-8ac6-3976a235a9c1/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e2304cab-d5a5-4791-8ac6-3976a235a9c1/1/4d2725f5e706a24629ba3ecf270d96442184007d428ee7d42c8a73d8728ef632/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -34,12 +34,12 @@
   "createdAt": "2026-10-09T17:31:15.486Z",
   "lastModified": "2026-11-11T16:03:01.414Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e2304cab-d5a5-4791-8ac6-3976a235a9c1/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e2304cab-d5a5-4791-8ac6-3976a235a9c1/1/4d2725f5e706a24629ba3ecf270d96442184007d428ee7d42c8a73d8728ef632/original.png"
       }
     ]
   }

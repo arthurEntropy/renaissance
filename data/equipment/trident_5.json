@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Trident",
-  "artUrl": "https://cdn.midjourney.com/0929a742-2a65-4c99-ad43-ee49a45b6472/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0929a742-2a65-4c99-ad43-ee49a45b6472/2/e7da7c64bca3e4e4a4e2056f657b6e1eccbeacb5ac7de2a96afd69b48fd3c491/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,12 +38,12 @@
   "createdAt": "2026-10-09T17:31:15.390Z",
   "lastModified": "2026-11-11T02:50:24.159Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/0929a742-2a65-4c99-ad43-ee49a45b6472/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0929a742-2a65-4c99-ad43-ee49a45b6472/2/e7da7c64bca3e4e4a4e2056f657b6e1eccbeacb5ac7de2a96afd69b48fd3c491/original.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Acrobat's Pole",
-  "artUrl": "https://cdn.midjourney.com/cb3a858d-72ec-4fa4-9f67-00c469530496/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/cb3a858d-72ec-4fa4-9f67-00c469530496/3/49b0d321e34a49967a9ba3e8a4d8f04a428e9dd12d1e20cce13fdec32a3cd942/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,12 +39,12 @@
   "createdAt": "2026-10-09T17:31:15.545Z",
   "lastModified": "2026-11-10T21:34:06.797Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/cb3a858d-72ec-4fa4-9f67-00c469530496/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cb3a858d-72ec-4fa4-9f67-00c469530496/3/49b0d321e34a49967a9ba3e8a4d8f04a428e9dd12d1e20cce13fdec32a3cd942/original.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Reinforced Breastplate",
-  "artUrl": "https://cdn.midjourney.com/b9068df1-46ce-4f91-8f52-44de9b7b9d3a/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b9068df1-46ce-4f91-8f52-44de9b7b9d3a/3/77f726720e0a626c58aa7ca2a6a7b6c68ab8552764103cca2c6282b2ac8de473/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:15.576Z",
   "lastModified": "2026-11-10T19:46:14.095Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/b9068df1-46ce-4f91-8f52-44de9b7b9d3a/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b9068df1-46ce-4f91-8f52-44de9b7b9d3a/3/77f726720e0a626c58aa7ca2a6a7b6c68ab8552764103cca2c6282b2ac8de473/original.png"
       }
     ]
   }

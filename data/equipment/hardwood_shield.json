@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Hardwood Shield",
-  "artUrl": "https://cdn.midjourney.com/df9c3a0e-11c1-4ab4-923d-40f236ce1a2b/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/df9c3a0e-11c1-4ab4-923d-40f236ce1a2b/1/02de90952e9caa84c9026fbe40b56b1b5354edd86943cc62b3e7645db0ed4d00/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.266Z",
   "lastModified": "2026-11-11T03:32:39.538Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/df9c3a0e-11c1-4ab4-923d-40f236ce1a2b/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/df9c3a0e-11c1-4ab4-923d-40f236ce1a2b/1/02de90952e9caa84c9026fbe40b56b1b5354edd86943cc62b3e7645db0ed4d00/original.png"
       }
     ]
   }

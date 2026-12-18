@@ -5,10 +5,10 @@
   "description": "<p>From their dark and stately towers atop a broad seamount, the Tritoni of Sotoonda long claimed authority over the Underwave. This largely undisputed authority was shaken by warnings of an impending abyssal emergence of terrifying scale. The foundations of the city were shaken and chasms yawned open on the seafloor, releasing plumes of living darkness and creatures of unspeakable horror.</p><p>Those were grim days. Much of the city was overrun, and many of the villages in the surrounding reefs and kelp forests were destroyed. In their desperation, the Tritoni looked to the surface-dwellers for succor. An alliance resulted, and after many hard-fought battles, a magical Barrier was established around the city, keeping back the darkness, but forsaking much of the wide, watery realm.</p><p>Many Tritoni held the \"victory\" to be hollow, and left to take up a life in exile among the surface-dwellers, but their places were taken by newcomers from the land, drawn to the dark allure of the city and the exotic novelty of life Underwave.</p><p>As time passed, the magical Barrier proved to be resilient, keeping the forces of the abyss at bay and allowing the city to flourish once more. But even as goods change hands, children grow and life bubbles on, always there is the many-eyed darkness roiling on all sides, like a threatening storm...</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/295c82f3-ce0c-4c45-aa20-2e41611959c7/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/295c82f3-ce0c-4c45-aa20-2e41611959c7/2/61c39d7298fe8751011c5524b64d4ec8394d16facd71620be600f3080b093f30/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/8b77bb2c-e165-49a1-9a50-d0d3d0adc797/0_3.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/ebfd23bf-feda-496a-9feb-00e45c09f0db/0_2.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/8b77bb2c-e165-49a1-9a50-d0d3d0adc797/3/e6b6a88ddda6c17bcab73cf5765f0b85abf039087505a8781b6dc16f822f4d2d/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/ebfd23bf-feda-496a-9feb-00e45c09f0db/2/19769e3271fb570f39e1ccf4d97bac3a3000afcaa45175b8c5d88c959235019e/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/sotoonda-the-abyss/pl.u-zPyL8W6TxaR5Xr?theme=dark\"></iframe>",
@@ -47,22 +47,22 @@
   },
   "lastModified": "2026-11-09T19:58:25.551Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/295c82f3-ce0c-4c45-aa20-2e41611959c7/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/295c82f3-ce0c-4c45-aa20-2e41611959c7/2/61c39d7298fe8751011c5524b64d4ec8394d16facd71620be600f3080b093f30/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/8b77bb2c-e165-49a1-9a50-d0d3d0adc797/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8b77bb2c-e165-49a1-9a50-d0d3d0adc797/3/e6b6a88ddda6c17bcab73cf5765f0b85abf039087505a8781b6dc16f822f4d2d/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/ebfd23bf-feda-496a-9feb-00e45c09f0db/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ebfd23bf-feda-496a-9feb-00e45c09f0db/2/19769e3271fb570f39e1ccf4d97bac3a3000afcaa45175b8c5d88c959235019e/original.png"
       }
     ]
   }

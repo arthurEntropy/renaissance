@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Leather Greaves",
-  "artUrl": "https://cdn.midjourney.com/7a31449d-8af0-4601-aeb6-c683776ff9e0/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7a31449d-8af0-4601-aeb6-c683776ff9e0/2/16666c99509b688c7b5724e3121825a25a26857aa325616d690fa236cfafb3fc/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.252Z",
   "lastModified": "2026-11-11T16:18:42.103Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/7a31449d-8af0-4601-aeb6-c683776ff9e0/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7a31449d-8af0-4601-aeb6-c683776ff9e0/2/16666c99509b688c7b5724e3121825a25a26857aa325616d690fa236cfafb3fc/original.png"
       }
     ]
   }

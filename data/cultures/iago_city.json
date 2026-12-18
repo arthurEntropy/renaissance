@@ -5,10 +5,10 @@
   "description": "<p>Founded centuries ago by Karto Graffikos himself, the shining towers of the university stand as a beacon of knowledge at the head of the great Bay of Iago. Protected by the swords of the long-indentured Adjuncts, the University is now surrounded by a labyrinthine city and several outlying towns ringing the bay.</p><p>Even as some decry the University’s aggressive tradition of acquiring relics from around the world, others point to the city’s vulnerability. Indeed, as each expedition returns with new rarities from far-flung lands, people from those lands often follow closely behind. Some seeking a better life in the city, others seeking revenge for things taken...</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/3d13bcb8-0a72-4366-b8d6-b0a2f98ba7d6/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/3d13bcb8-0a72-4366-b8d6-b0a2f98ba7d6/3/e974ee7813005ce1a027cec24fd17a4608192a92b79a0d14c14bbabe70442ac8/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/1f611311-2f88-47af-841a-07a76b6ee011/0_1.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/87115586-0f4f-4946-8b59-5a20604f72f4/0_3.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/1f611311-2f88-47af-841a-07a76b6ee011/1/3baa14f201f625b05ca4e26db261a75a11d44f7fb5e3b3fc2cb4bfef253cc2b8/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/87115586-0f4f-4946-8b59-5a20604f72f4/3/9bbf2ad2f57c61f3001fe5e7c0ab1a3f659762b074b5e4d207966f362853623a/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/iago-city/pl.u-55D60dltVRap4d?theme=dark\"></iframe>",
@@ -47,22 +47,22 @@
   },
   "lastModified": "2026-11-10T02:34:37.500Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/3d13bcb8-0a72-4366-b8d6-b0a2f98ba7d6/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3d13bcb8-0a72-4366-b8d6-b0a2f98ba7d6/3/e974ee7813005ce1a027cec24fd17a4608192a92b79a0d14c14bbabe70442ac8/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/1f611311-2f88-47af-841a-07a76b6ee011/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1f611311-2f88-47af-841a-07a76b6ee011/1/3baa14f201f625b05ca4e26db261a75a11d44f7fb5e3b3fc2cb4bfef253cc2b8/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/87115586-0f4f-4946-8b59-5a20604f72f4/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/87115586-0f4f-4946-8b59-5a20604f72f4/3/9bbf2ad2f57c61f3001fe5e7c0ab1a3f659762b074b5e4d207966f362853623a/original.png"
       }
     ]
   }

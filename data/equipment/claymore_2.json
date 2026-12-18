@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Claymore",
-  "artUrl": "https://cdn.midjourney.com/cafbc53b-67e3-4ac7-a53e-24f4fada94a9/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/cafbc53b-67e3-4ac7-a53e-24f4fada94a9/1/b403ce4ad55015cec689d97298ca3b0053ec40d0ba416182246f6b11ed9d7d15/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -42,12 +42,12 @@
   "createdAt": "2026-10-09T17:31:15.428Z",
   "lastModified": "2026-11-11T14:06:23.164Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/cafbc53b-67e3-4ac7-a53e-24f4fada94a9/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cafbc53b-67e3-4ac7-a53e-24f4fada94a9/1/b403ce4ad55015cec689d97298ca3b0053ec40d0ba416182246f6b11ed9d7d15/original.png"
       }
     ]
   }

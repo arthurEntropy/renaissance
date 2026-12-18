@@ -6,7 +6,7 @@
   "characterType": "playerCharacter",
   "name": "Kemetra",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/2/bc87273fc18ceb4db785ca6aca7ef0a1d92fa3f6d330121ee64e2534b23d0d1b/original.png"
   ],
   "speed": {
     "current": 30,
@@ -392,12 +392,12 @@
   "description": "",
   "updatedAt": "2026-12-09T18:41:34.333Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/0_2_640_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2061cdb3-0ffd-4272-a3c8-0fcbb22a88c3/2/bc87273fc18ceb4db785ca6aca7ef0a1d92fa3f6d330121ee64e2534b23d0d1b/original.png"
       }
     ]
   }

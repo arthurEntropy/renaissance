@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Net",
-  "artUrl": "https://cdn.midjourney.com/3b39e400-b945-4eae-ad15-168c65166471/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3b39e400-b945-4eae-ad15-168c65166471/0/2a4d480356ecd3bfc521f36f1d25b428e2cc4297ccec3f5be99ce278b03fbc2c/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,12 +38,12 @@
   "createdAt": "2026-10-09T17:31:15.541Z",
   "lastModified": "2026-11-11T02:48:37.317Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/3b39e400-b945-4eae-ad15-168c65166471/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3b39e400-b945-4eae-ad15-168c65166471/0/2a4d480356ecd3bfc521f36f1d25b428e2cc4297ccec3f5be99ce278b03fbc2c/original.png"
       }
     ]
   }

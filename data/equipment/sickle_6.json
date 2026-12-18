@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Sickle",
-  "artUrl": "https://cdn.midjourney.com/1324f598-db55-4e23-aaac-c5152799a939/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1324f598-db55-4e23-aaac-c5152799a939/1/bad5d83c7bd02ad6ba341739039bd4d7e6535e1439273da28bf0aa1db433dbc3/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,12 +39,12 @@
   "createdAt": "2026-10-09T17:31:15.342Z",
   "lastModified": "2026-11-11T13:07:35.966Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/1324f598-db55-4e23-aaac-c5152799a939/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1324f598-db55-4e23-aaac-c5152799a939/1/bad5d83c7bd02ad6ba341739039bd4d7e6535e1439273da28bf0aa1db433dbc3/original.png"
       }
     ]
   }

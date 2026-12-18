@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Champion's Bracers",
-  "artUrl": "https://cdn.midjourney.com/88afe22c-b9c2-4451-9e82-085179834d08/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/88afe22c-b9c2-4451-9e82-085179834d08/2/067305fc050579d95289150343056082d08f0f26d7b3d13e8552c71870bf0322/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.381Z",
   "lastModified": "2026-11-11T13:55:07.935Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/88afe22c-b9c2-4451-9e82-085179834d08/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/88afe22c-b9c2-4451-9e82-085179834d08/2/067305fc050579d95289150343056082d08f0f26d7b3d13e8552c71870bf0322/original.png"
       }
     ]
   }

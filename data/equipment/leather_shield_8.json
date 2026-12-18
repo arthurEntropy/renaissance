@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Leather Shield",
-  "artUrl": "https://cdn.midjourney.com/13a574af-c815-4ec7-9f70-b841fdb7b785/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/13a574af-c815-4ec7-9f70-b841fdb7b785/3/789b9aa1689f808897fff11147d63683cbb07864040a5f74ab43704d38936c74/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.191Z",
   "lastModified": "2026-11-11T18:53:24.733Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/13a574af-c815-4ec7-9f70-b841fdb7b785/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/13a574af-c815-4ec7-9f70-b841fdb7b785/3/789b9aa1689f808897fff11147d63683cbb07864040a5f74ab43704d38936c74/original.png"
       }
     ]
   }

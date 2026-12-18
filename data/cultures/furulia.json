@@ -5,10 +5,10 @@
   "description": "<p>The Torches have gone out.</p><p>For centuries, long lines of pilgrims would trek across the frozen tundras and forests of Furulia for the annual Turning of the Torches: when the tall evergreens leapt to life with light, sending shafts of bright colors high into the starry night sky. A great festival of storytelling took place around this event, facilitated by the Furu: the watchers, the rememberers, the Keepers of the Torches.</p><p>One year, the Torches did not turn. There was great fear and sadness, and the Furu were distraught. What had they done to cause this? What must they do to bring life back to the Torches?</p><p>Many long years have passed, and still the Torches have not turned. Many of the Furu have set out across the world to try discover some reason for the misfortune of their land, some answer that could set things aright. Still, their nocturnal tradition of storytelling remains strong, and many scholars and lovers of tales still flock to the frozen villages to listen, to speak and to bask in the fading glow of the land.</p><p>Has the time of the Torches passed? The snowy, feathered brows of the Furu and their acolytes are furrowed…</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/6f9e1248-9df5-4cb5-a342-dd59bf764aaf/0_3_640_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/6f9e1248-9df5-4cb5-a342-dd59bf764aaf/3/d65b807678fcf8a92c4165202bd3ff22ec1c7ca43f000e8d536c8f4633d54d0b/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/0b6a82b1-33e8-4c23-b70c-9a877b84e3fa/0_0.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/a310900e-5039-463c-b5c8-097299af7013/0_1.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/0b6a82b1-33e8-4c23-b70c-9a877b84e3fa/0/93235a84844e4bc605372a12e75ea08c94aab106ad8965295cf749f71e15aeb5/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/a310900e-5039-463c-b5c8-097299af7013/1/5aa0d7b2ea38e1c9ed91f0f3580c039dd413f92ccb7d6f322987137d43f466fc/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/furulia-town-tundra/pl.u-qxyl8jDuGkb7Kv?theme=dark\"></iframe>",
@@ -47,22 +47,22 @@
   },
   "lastModified": "2026-11-10T21:48:22.056Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6f9e1248-9df5-4cb5-a342-dd59bf764aaf/0_3_640_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6f9e1248-9df5-4cb5-a342-dd59bf764aaf/3/d65b807678fcf8a92c4165202bd3ff22ec1c7ca43f000e8d536c8f4633d54d0b/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/0b6a82b1-33e8-4c23-b70c-9a877b84e3fa/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0b6a82b1-33e8-4c23-b70c-9a877b84e3fa/0/93235a84844e4bc605372a12e75ea08c94aab106ad8965295cf749f71e15aeb5/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/a310900e-5039-463c-b5c8-097299af7013/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a310900e-5039-463c-b5c8-097299af7013/1/5aa0d7b2ea38e1c9ed91f0f3580c039dd413f92ccb7d6f322987137d43f466fc/original.png"
       }
     ]
   }

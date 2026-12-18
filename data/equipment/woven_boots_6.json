@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Woven Boots",
-  "artUrl": "https://cdn.midjourney.com/618b6557-1f5c-4882-a58b-490c86713e58/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/618b6557-1f5c-4882-a58b-490c86713e58/2/c789ae31ce2fd250085e9feff5e311ee727a8878444ee810954a06fb96079aaf/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.135Z",
   "lastModified": "2026-11-11T20:19:31.713Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/618b6557-1f5c-4882-a58b-490c86713e58/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/618b6557-1f5c-4882-a58b-490c86713e58/2/c789ae31ce2fd250085e9feff5e311ee727a8878444ee810954a06fb96079aaf/original.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Woven Bracers",
-  "artUrl": "https://cdn.midjourney.com/90b0a642-71d0-4422-bbda-99539b453f67/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/90b0a642-71d0-4422-bbda-99539b453f67/2/c43a652c40c0cd3336fb7717f5fee2fa2ab81a360a7a70851a5a066fa7be8a29/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.136Z",
   "lastModified": "2026-11-11T20:19:34.716Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/90b0a642-71d0-4422-bbda-99539b453f67/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/90b0a642-71d0-4422-bbda-99539b453f67/2/c43a652c40c0cd3336fb7717f5fee2fa2ab81a360a7a70851a5a066fa7be8a29/original.png"
       }
     ]
   }

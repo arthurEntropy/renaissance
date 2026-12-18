@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Wooden Breastplate",
-  "artUrl": "https://cdn.midjourney.com/f072b9e8-2b80-451f-bdbd-ae816451e9b6/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f072b9e8-2b80-451f-bdbd-ae816451e9b6/0/739107e0840ebefb3c2d4019ffc9dc7feb323967948eb7b883610988411c4d3c/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:15.582Z",
   "lastModified": "2026-11-11T16:22:24.536Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f072b9e8-2b80-451f-bdbd-ae816451e9b6/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f072b9e8-2b80-451f-bdbd-ae816451e9b6/0/739107e0840ebefb3c2d4019ffc9dc7feb323967948eb7b883610988411c4d3c/original.png"
       }
     ]
   }

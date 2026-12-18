@@ -5,10 +5,10 @@
   "description": "<p>It is not easy to get to End of Adventure. The deadly outer currents, a sheer range of mountain cliffs, an impassable swamp and the eruptive ruins of Eanna conspire to make this one of the least-accessible places in the world - which is exactly why its residents came here.</p><p>Its accidental founding by stranded balloonists a century ago is evidenced by the many dirigibles traveling between structures built precariously on the cliffs above the harbor. Here, feats of daring are cause for public celebration - often rowdy and excessive. But even as some new record is set, some limit cast down in triumph, there are some whose eyes come to rest on the horizon, which remains untested…</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/6600e48a-a9b5-4901-8630-f771a58abcba/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/6600e48a-a9b5-4901-8630-f771a58abcba/3/5f707b6654f116c8695b62d382fb0ad4698f0fdccb849f1ef6e0e5d83e611274/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/ea5c1e83-f937-425d-9481-e1399327b32b/0_2.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/571c035a-d12b-4bae-9c95-a246ee9e8cb6/0_3.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/ea5c1e83-f937-425d-9481-e1399327b32b/2/3d622fca3e16d1c68d269e8631f61a341e01a9797da220af4e7033148de5c3aa/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/571c035a-d12b-4bae-9c95-a246ee9e8cb6/3/158a3198d3fede9bc35ab5861f9bc4fc00b5bd3975196a07d1ad96a5ad800f9b/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/end-of-adventure-calm/pl.u-qxylg4JtGkb7Kv?theme=dark\"></iframe>",
@@ -48,22 +48,22 @@
   },
   "lastModified": "2026-11-09T22:06:37.559Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6600e48a-a9b5-4901-8630-f771a58abcba/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6600e48a-a9b5-4901-8630-f771a58abcba/3/5f707b6654f116c8695b62d382fb0ad4698f0fdccb849f1ef6e0e5d83e611274/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/ea5c1e83-f937-425d-9481-e1399327b32b/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ea5c1e83-f937-425d-9481-e1399327b32b/2/3d622fca3e16d1c68d269e8631f61a341e01a9797da220af4e7033148de5c3aa/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/571c035a-d12b-4bae-9c95-a246ee9e8cb6/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/571c035a-d12b-4bae-9c95-a246ee9e8cb6/3/158a3198d3fede9bc35ab5861f9bc4fc00b5bd3975196a07d1ad96a5ad800f9b/original.png"
       }
     ]
   }

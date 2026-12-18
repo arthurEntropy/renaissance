@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Wooden Bracers",
-  "artUrl": "https://cdn.midjourney.com/55833300-2c4f-4d14-a638-821082dfb9e8/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/55833300-2c4f-4d14-a638-821082dfb9e8/0/c7d2302f941da2f1a99e39068db3dd84b0688ef6eb3806463df59d4957bf4bcb/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.364Z",
   "lastModified": "2026-11-11T16:22:21.149Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/55833300-2c4f-4d14-a638-821082dfb9e8/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/55833300-2c4f-4d14-a638-821082dfb9e8/0/c7d2302f941da2f1a99e39068db3dd84b0688ef6eb3806463df59d4957bf4bcb/original.png"
       }
     ]
   }

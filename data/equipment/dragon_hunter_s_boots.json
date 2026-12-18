@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Dragon Hunter's Boots",
-  "artUrl": "https://cdn.midjourney.com/06877e8b-b324-409d-b7d0-7d93d52bf516/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/06877e8b-b324-409d-b7d0-7d93d52bf516/1/bb032fa892d4f65612d9633c9fb6b0b9dbf24d4d7bf8282b48e33a143bfade35/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.403Z",
   "lastModified": "2026-11-12T00:21:42.944Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/06877e8b-b324-409d-b7d0-7d93d52bf516/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/06877e8b-b324-409d-b7d0-7d93d52bf516/1/bb032fa892d4f65612d9633c9fb6b0b9dbf24d4d7bf8282b48e33a143bfade35/original.png"
       }
     ]
   }

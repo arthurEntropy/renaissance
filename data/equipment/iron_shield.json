@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Iron Shield",
-  "artUrl": "https://cdn.midjourney.com/6f96f4fc-fdd1-4059-a233-da328f9da197/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6f96f4fc-fdd1-4059-a233-da328f9da197/1/055703a4a87a55d3e2e207341ee2d1e018dbe89202e6567c24c967a825d61127/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.350Z",
   "lastModified": "2026-11-11T17:05:17.956Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6f96f4fc-fdd1-4059-a233-da328f9da197/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6f96f4fc-fdd1-4059-a233-da328f9da197/1/055703a4a87a55d3e2e207341ee2d1e018dbe89202e6567c24c967a825d61127/original.png"
       }
     ]
   }

@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-08T22:12:10.201Z",
   "name": "Hickory Pole",
-  "artUrl": "https://cdn.midjourney.com/03333597-abc6-4336-b7f4-e98d98d1e772/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/03333597-abc6-4336-b7f4-e98d98d1e772/1/96d5944b68a953330020f9e20800d2cad429cb306c46be56c44e4fcf75daf569/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,12 +38,12 @@
   "hasDifficulty": false,
   "projectile": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/03333597-abc6-4336-b7f4-e98d98d1e772/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/03333597-abc6-4336-b7f4-e98d98d1e772/1/96d5944b68a953330020f9e20800d2cad429cb306c46be56c44e4fcf75daf569/original.png"
       }
     ]
   }

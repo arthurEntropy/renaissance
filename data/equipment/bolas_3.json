@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Bolas",
-  "artUrl": "https://cdn.midjourney.com/e68e0b8b-ce68-4b9b-afe3-f24f1a04276a/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e68e0b8b-ce68-4b9b-afe3-f24f1a04276a/2/aaf13c4d905ca5c5bcfa4f389ec74ecf1d894e6b5c25f472e526b8731e1410f1/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -34,12 +34,12 @@
   "createdAt": "2026-10-09T17:31:15.486Z",
   "lastModified": "2026-11-11T14:04:36.296Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e68e0b8b-ce68-4b9b-afe3-f24f1a04276a/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e68e0b8b-ce68-4b9b-afe3-f24f1a04276a/2/aaf13c4d905ca5c5bcfa4f389ec74ecf1d894e6b5c25f472e526b8731e1410f1/original.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Leather Cuirass",
-  "artUrl": "https://cdn.midjourney.com/377f3373-282a-4427-9e8c-1a5f794c989d/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/377f3373-282a-4427-9e8c-1a5f794c989d/0/647a81b863c63eb9a62ad2bc9b106eca19a87cdc1a116d1fdbdfb89eab644528/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:15.568Z",
   "lastModified": "2026-11-10T19:30:58.644Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/377f3373-282a-4427-9e8c-1a5f794c989d/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/377f3373-282a-4427-9e8c-1a5f794c989d/0/647a81b863c63eb9a62ad2bc9b106eca19a87cdc1a116d1fdbdfb89eab644528/original.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Spetum",
-  "artUrl": "https://cdn.midjourney.com/dd9e0f93-afcd-40c2-84dd-27d550a30c2e/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/dd9e0f93-afcd-40c2-84dd-27d550a30c2e/3/c2fde94223da93a7cac43c3c39e84a23f45f27b64dfeab92cc112e749cbdb315/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -40,12 +40,12 @@
   "createdAt": "2026-10-09T17:31:15.466Z",
   "lastModified": "2026-11-11T13:09:38.051Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/dd9e0f93-afcd-40c2-84dd-27d550a30c2e/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/dd9e0f93-afcd-40c2-84dd-27d550a30c2e/3/c2fde94223da93a7cac43c3c39e84a23f45f27b64dfeab92cc112e749cbdb315/original.png"
       }
     ]
   }

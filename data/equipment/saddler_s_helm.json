@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Saddler's Helm",
-  "artUrl": "https://cdn.midjourney.com/def1fcd4-d899-485b-ad4f-6e7abd87cf12/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/def1fcd4-d899-485b-ad4f-6e7abd87cf12/1/bc8d4c2938f9806928441adb43d8efdfb7a4682824d640f371f2a266fdb1a318/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.177Z",
   "lastModified": "2026-11-10T18:46:17.983Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/def1fcd4-d899-485b-ad4f-6e7abd87cf12/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/def1fcd4-d899-485b-ad4f-6e7abd87cf12/1/bc8d4c2938f9806928441adb43d8efdfb7a4682824d640f371f2a266fdb1a318/original.png"
       }
     ]
   }

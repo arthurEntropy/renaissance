@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Woven Helm",
-  "artUrl": "https://cdn.midjourney.com/8a566d70-d8d6-47c4-b326-3cb38a238a25/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8a566d70-d8d6-47c4-b326-3cb38a238a25/1/069030d9e91fcbb042141f8384fafe6488086f41eafbc60741e87c872b3f7a6e/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.133Z",
   "lastModified": "2026-11-11T13:40:43.507Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/8a566d70-d8d6-47c4-b326-3cb38a238a25/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8a566d70-d8d6-47c4-b326-3cb38a238a25/1/069030d9e91fcbb042141f8384fafe6488086f41eafbc60741e87c872b3f7a6e/original.png"
       }
     ]
   }

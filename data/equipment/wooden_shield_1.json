@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Wooden Shield",
-  "artUrl": "https://cdn.midjourney.com/c34b5bb7-2af0-4712-ad56-3aad977c1ccc/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c34b5bb7-2af0-4712-ad56-3aad977c1ccc/2/3be6a9f4e7ace7c91a3a20f0bef719d78a8cf4c76b1c44fb35d4d3dd568eeb42/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.370Z",
   "lastModified": "2026-11-11T16:22:33.968Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/c34b5bb7-2af0-4712-ad56-3aad977c1ccc/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c34b5bb7-2af0-4712-ad56-3aad977c1ccc/2/3be6a9f4e7ace7c91a3a20f0bef719d78a8cf4c76b1c44fb35d4d3dd568eeb42/original.png"
       }
     ]
   }

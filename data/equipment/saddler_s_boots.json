@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Saddler's Boots",
-  "artUrl": "https://cdn.midjourney.com/dd6d5e85-78dd-4a1f-8b9a-0764c7542bd2/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/dd6d5e85-78dd-4a1f-8b9a-0764c7542bd2/0/b2b1d003d2db9e636338fb408ed03c5abb688e212c39ad64a35a6091b50e2079/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.174Z",
   "lastModified": "2026-11-10T18:43:30.977Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/dd6d5e85-78dd-4a1f-8b9a-0764c7542bd2/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/dd6d5e85-78dd-4a1f-8b9a-0764c7542bd2/0/b2b1d003d2db9e636338fb408ed03c5abb688e212c39ad64a35a6091b50e2079/original.png"
       }
     ]
   }

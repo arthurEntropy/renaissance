@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Iron Breastplate",
-  "artUrl": "https://cdn.midjourney.com/d47c71a4-7a20-4b7e-b369-95c5976198e6/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d47c71a4-7a20-4b7e-b369-95c5976198e6/0/709d7fdcb3f23044460c71e5b226878c31ae4e420aa75339654682aa65cab0f1/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:15.580Z",
   "lastModified": "2026-11-11T17:05:05.077Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/d47c71a4-7a20-4b7e-b369-95c5976198e6/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d47c71a4-7a20-4b7e-b369-95c5976198e6/0/709d7fdcb3f23044460c71e5b226878c31ae4e420aa75339654682aa65cab0f1/original.png"
       }
     ]
   }

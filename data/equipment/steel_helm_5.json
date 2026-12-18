@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Steel Helm",
-  "artUrl": "https://cdn.midjourney.com/6b26884b-b9a9-4a02-b870-7ce1388a981b/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6b26884b-b9a9-4a02-b870-7ce1388a981b/1/658501b16344d01af330fb7aa6ad57a6f7d06f1c239451a82f5bfd103dc5c1e6/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.333Z",
   "lastModified": "2026-11-11T13:51:15.296Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6b26884b-b9a9-4a02-b870-7ce1388a981b/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6b26884b-b9a9-4a02-b870-7ce1388a981b/1/658501b16344d01af330fb7aa6ad57a6f7d06f1c239451a82f5bfd103dc5c1e6/original.png"
       }
     ]
   }

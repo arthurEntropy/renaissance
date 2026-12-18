@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Painted Leather Boots",
-  "artUrl": "https://cdn.midjourney.com/443db2d7-38df-4cb5-9b5e-c793993aa480/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/443db2d7-38df-4cb5-9b5e-c793993aa480/0/9d52decce5e9abe71bd733b5095d6b811074f32d53ac957eec0ba5b38d73c502/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.149Z",
   "lastModified": "2026-11-10T21:46:54.166Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/443db2d7-38df-4cb5-9b5e-c793993aa480/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/443db2d7-38df-4cb5-9b5e-c793993aa480/0/9d52decce5e9abe71bd733b5095d6b811074f32d53ac957eec0ba5b38d73c502/original.png"
       }
     ]
   }

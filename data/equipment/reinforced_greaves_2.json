@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Reinforced Greaves",
-  "artUrl": "https://cdn.midjourney.com/7c690ea6-1ef1-4c87-b5e4-44b36adb3254/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7c690ea6-1ef1-4c87-b5e4-44b36adb3254/2/29e9cb2d001808eeb0276db5aaf08d8f0d59a67e61610a762d8428ed85d0fcd4/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.280Z",
   "lastModified": "2026-11-11T13:47:47.454Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/7c690ea6-1ef1-4c87-b5e4-44b36adb3254/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7c690ea6-1ef1-4c87-b5e4-44b36adb3254/2/29e9cb2d001808eeb0276db5aaf08d8f0d59a67e61610a762d8428ed85d0fcd4/original.png"
       }
     ]
   }

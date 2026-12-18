@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Baton",
-  "artUrl": "https://cdn.midjourney.com/85bd9d33-39e1-4944-bb1c-d328209932fa/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/85bd9d33-39e1-4944-bb1c-d328209932fa/1/20e5cde0ca13a3149b810524124c6d0e2391c9eeee61bc587088628ae4eca880/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,12 +38,12 @@
   "createdAt": "2026-10-09T17:31:15.362Z",
   "lastModified": "2026-11-10T18:00:26.921Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/85bd9d33-39e1-4944-bb1c-d328209932fa/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/85bd9d33-39e1-4944-bb1c-d328209932fa/1/20e5cde0ca13a3149b810524124c6d0e2391c9eeee61bc587088628ae4eca880/original.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Cloth Breastplate",
-  "artUrl": "https://cdn.midjourney.com/edf54c5b-bc97-4ebf-8591-24baf9a808c6/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/edf54c5b-bc97-4ebf-8591-24baf9a808c6/1/586a59eb7bcdf64fb336150050f149d7fe7cd9c35bfb925545948eee74e23656/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:15.560Z",
   "lastModified": "2026-11-11T00:48:23.662Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/edf54c5b-bc97-4ebf-8591-24baf9a808c6/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/edf54c5b-bc97-4ebf-8591-24baf9a808c6/1/586a59eb7bcdf64fb336150050f149d7fe7cd9c35bfb925545948eee74e23656/original.png"
       }
     ]
   }

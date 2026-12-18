@@ -4,7 +4,7 @@
   "createdAt": "2026-09-02T15:19:06.293Z",
   "lastModified": "2026-11-09T16:51:00.907Z",
   "name": "Court of Seasons",
-  "artUrl": "https://cdn.midjourney.com/fc50a943-30a9-4a40-93df-7c7e45e84ecb/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/fc50a943-30a9-4a40-93df-7c7e45e84ecb/3/f86947d9f120499c46c1ac8c62242afdd782e0ea0e864d3ac19dda891ce42718/original.png",
   "description": "<p><em>You belong to one of the four Houses of the Seasons of Tir Tylwyth.</em></p><p>When you gain this ability, choose one season, permanently: Winter, Spring, Summer, Autumn. You gain these benefits:</p><ul><li><p>Once per rest during your chosen season, +1d to a skill check of your choice.</p></li><li><p>On the solstice or equinox of your chosen season, +1d to all your skill checks.</p></li></ul><p>If the season in your current location differs from the season at Tir Tylwyth, use the latter to determine these benefits.</p><p><strong>Describe how your alignment with your chosen season manifests.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/fc50a943-30a9-4a40-93df-7c7e45e84ecb/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fc50a943-30a9-4a40-93df-7c7e45e84ecb/3/f86947d9f120499c46c1ac8c62242afdd782e0ea0e864d3ac19dda891ce42718/original.png"
       }
     ]
   }

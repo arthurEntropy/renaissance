@@ -6,7 +6,7 @@
   "campaignId": "f6d702d9-5f46-4ca5-b5c1-f6aca2fca9cd",
   "name": "Goo Beach",
   "backgroundImage": {
-    "url": "https://cdn.midjourney.com/32f60497-cf8a-4360-9ad6-6a1c1463940a/0_1_2048_N.webp",
+    "url": "https://images.renaissancegame.com/midjourney/v1/32f60497-cf8a-4360-9ad6-6a1c1463940a/1/dbc810ab0bca2676e3359fd3d4867f2696ffd80eeefbd26c814ff2eda941c23f/original.png",
     "naturalWidth": 1456,
     "naturalHeight": 816
   },
@@ -29,12 +29,12 @@
   "cultureTokenSize": 60,
   "cultureTokensLocked": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/32f60497-cf8a-4360-9ad6-6a1c1463940a/0_1_2048_N.webp",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/32f60497-cf8a-4360-9ad6-6a1c1463940a/1/dbc810ab0bca2676e3359fd3d4867f2696ffd80eeefbd26c814ff2eda941c23f/original.png"
       }
     ]
   }

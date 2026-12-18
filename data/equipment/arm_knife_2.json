@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Arm Knife",
-  "artUrl": "https://cdn.midjourney.com/1de7daff-7221-4273-9c87-7e158949d7cb/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1de7daff-7221-4273-9c87-7e158949d7cb/0/fab92fa48f4fb98dafa6e55d18935b6a9c2a287dcbf5693b8accabfe1656a1b6/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,12 +36,12 @@
   "createdAt": "2026-10-09T17:31:15.317Z",
   "lastModified": "2026-11-11T13:59:46.689Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/1de7daff-7221-4273-9c87-7e158949d7cb/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1de7daff-7221-4273-9c87-7e158949d7cb/0/fab92fa48f4fb98dafa6e55d18935b6a9c2a287dcbf5693b8accabfe1656a1b6/original.png"
       }
     ]
   }

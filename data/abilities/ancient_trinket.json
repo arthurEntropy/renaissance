@@ -4,7 +4,7 @@
   "createdAt": "2026-09-23T18:46:38.838Z",
   "lastModified": "2026-11-06T00:20:03.896Z",
   "name": "Ancient Trinket",
-  "artUrl": "https://cdn.midjourney.com/e375b24e-aa77-47cd-b05e-093fb6943458/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e375b24e-aa77-47cd-b05e-093fb6943458/1/9d3b9bcb54a56074f146e627aae6062920ecbde52273cfb2a3690b2caf8e119b/original.png",
   "description": "<p><em>You have a small object that was recovered from deep within the ancient structures of the Macchia Ferro. You do not know what the object's function is.</em></p><p>When you gain this ability, choose another player. That player chooses a skill at random and records that information in secret.</p><p>The first time you roll 🌞 with the chosen skill, the chosen player must notify you of this. The trinket activates and grants you a permanent enhancement: you gain 2 ranks in the chosen skill.</p><p><strong>Describe the object and how it activates.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -21,12 +21,12 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e375b24e-aa77-47cd-b05e-093fb6943458/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e375b24e-aa77-47cd-b05e-093fb6943458/1/9d3b9bcb54a56074f146e627aae6062920ecbde52273cfb2a3690b2caf8e119b/original.png"
       }
     ]
   }

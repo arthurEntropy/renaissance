@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Leather Breastplate",
-  "artUrl": "https://cdn.midjourney.com/8d07d1a8-0581-4f36-aaf3-be8971f76fce/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8d07d1a8-0581-4f36-aaf3-be8971f76fce/1/92a3f6f78a9f650168f5a9d0094b55ef15a4724261a1c0e47a29b76140fccfa3/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:15.557Z",
   "lastModified": "2026-11-11T13:35:39.173Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/8d07d1a8-0581-4f36-aaf3-be8971f76fce/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8d07d1a8-0581-4f36-aaf3-be8971f76fce/1/92a3f6f78a9f650168f5a9d0094b55ef15a4724261a1c0e47a29b76140fccfa3/original.png"
       }
     ]
   }

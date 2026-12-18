@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Hide Boots",
-  "artUrl": "https://cdn.midjourney.com/c9bbaaae-9447-40a0-978f-62cb4e8ab322/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c9bbaaae-9447-40a0-978f-62cb4e8ab322/2/d202b5e3c8b135e635b923934d22d7848eae13032418eb19e5f74886f45f0b2b/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.155Z",
   "lastModified": "2026-11-10T21:52:31.175Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/c9bbaaae-9447-40a0-978f-62cb4e8ab322/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c9bbaaae-9447-40a0-978f-62cb4e8ab322/2/d202b5e3c8b135e635b923934d22d7848eae13032418eb19e5f74886f45f0b2b/original.png"
       }
     ]
   }

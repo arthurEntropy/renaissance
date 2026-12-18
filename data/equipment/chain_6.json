@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Chain",
-  "artUrl": "https://cdn.midjourney.com/af0110a5-b26c-41c9-8830-c042c6a2ab48/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/af0110a5-b26c-41c9-8830-c042c6a2ab48/0/d71492e78d882eb7464a3ae494eb7ed1caa98e6f59e95075e670fd4bd35b6930/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,12 +39,12 @@
   "createdAt": "2026-10-09T17:31:15.319Z",
   "lastModified": "2026-11-11T18:26:59.943Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/af0110a5-b26c-41c9-8830-c042c6a2ab48/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/af0110a5-b26c-41c9-8830-c042c6a2ab48/0/d71492e78d882eb7464a3ae494eb7ed1caa98e6f59e95075e670fd4bd35b6930/original.png"
       }
     ]
   }

@@ -5,10 +5,10 @@
   "description": "<p>Once an empty stretch of sea, the sudden rising of ancient ruins populated by singing automatons was met with fear and wonder. As the ruins gathered beaches and vegetation about them, the Ranagenti appeared, quickly populating the new archipelago, seemingly immune to the “persistent magical malaise” emanating from the islands. Eventually, they learned to communicate with the automatons - the Gearborn, of ancient make - and quickly grew to rely on their services.</p><p>When a series of natural disasters wreaked havoc on the lazy frogkin, they placed blame on the Gearborn and made to scour the islands of their presence. A stalemate quickly developed and the emergence of yet more ruins from the sea quashed any notions of further major offensives from the Ranagenti. The two sides remain locked in endless exchanges of guerrilla warfare over an ever-changing patchwork of territory among the palms and rusting towers.</p><p>Even as the fighting rages on, newcomers begin to establish neutral settlements, seeking to profit from the sale of armaments to both sides, or to investigate the origins of the ruins and the secrets they may hold...</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/e270e21a-56a5-43d5-b824-99645450c6cd/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/e270e21a-56a5-43d5-b824-99645450c6cd/2/c2f197df81a657ce061d11e01becb0798b5d83d49b78c25090a53c8df096f402/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/a9f54e7e-71cd-47e8-bb05-72d8eddc512a/0_2.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/144c469b-9011-4088-9771-93f33af2f2c3/0_0.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/a9f54e7e-71cd-47e8-bb05-72d8eddc512a/2/e03618ab9d4ace9159da6149c259376527ab096444426e10225dcd698a8ca0bc/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/144c469b-9011-4088-9771-93f33af2f2c3/0/3299c88a5dcdda96398d3e7853c42e479f86814458ba5538c2ec8a51a197a670/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/macchia-ferro-villages/pl.u-pMyl81MuK7P3g1?theme=dark\"></iframe>",
@@ -48,22 +48,22 @@
   },
   "lastModified": "2026-11-06T00:18:04.165Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e270e21a-56a5-43d5-b824-99645450c6cd/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e270e21a-56a5-43d5-b824-99645450c6cd/2/c2f197df81a657ce061d11e01becb0798b5d83d49b78c25090a53c8df096f402/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/a9f54e7e-71cd-47e8-bb05-72d8eddc512a/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a9f54e7e-71cd-47e8-bb05-72d8eddc512a/2/e03618ab9d4ace9159da6149c259376527ab096444426e10225dcd698a8ca0bc/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/144c469b-9011-4088-9771-93f33af2f2c3/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/144c469b-9011-4088-9771-93f33af2f2c3/0/3299c88a5dcdda96398d3e7853c42e479f86814458ba5538c2ec8a51a197a670/original.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Hide Shield",
-  "artUrl": "https://cdn.midjourney.com/5fdab9f9-e574-447e-b97b-709df46e3cae/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5fdab9f9-e574-447e-b97b-709df46e3cae/3/b109191549ac9709b439e86613b4dfbaee76ee3a8d5f30db4c38b9514ba06f64/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.159Z",
   "lastModified": "2026-11-10T21:53:41.536Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/5fdab9f9-e574-447e-b97b-709df46e3cae/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5fdab9f9-e574-447e-b97b-709df46e3cae/3/b109191549ac9709b439e86613b4dfbaee76ee3a8d5f30db4c38b9514ba06f64/original.png"
       }
     ]
   }

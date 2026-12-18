@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Dirk",
-  "artUrl": "https://cdn.midjourney.com/5278b48d-0eb4-4440-8100-88d571ffe471/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5278b48d-0eb4-4440-8100-88d571ffe471/1/7322a18156fcb9eadc8f4a88d75be1b8721e3a0f92cd03deb409011a30590de6/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,12 +36,12 @@
   "createdAt": "2026-10-09T17:31:15.339Z",
   "lastModified": "2026-11-11T12:56:04.943Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/5278b48d-0eb4-4440-8100-88d571ffe471/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5278b48d-0eb4-4440-8100-88d571ffe471/1/7322a18156fcb9eadc8f4a88d75be1b8721e3a0f92cd03deb409011a30590de6/original.png"
       }
     ]
   }

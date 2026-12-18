@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Cloth Gauntlets",
-  "artUrl": "https://cdn.midjourney.com/58e2d61b-90ce-4aff-b532-7c244f72a592/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/58e2d61b-90ce-4aff-b532-7c244f72a592/0/311115478c29ec22a73aac4e3e397471a25453cd80cbd7c4a6d66fc65632d013/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.193Z",
   "lastModified": "2026-11-11T00:47:49.452Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/58e2d61b-90ce-4aff-b532-7c244f72a592/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/58e2d61b-90ce-4aff-b532-7c244f72a592/0/311115478c29ec22a73aac4e3e397471a25453cd80cbd7c4a6d66fc65632d013/original.png"
       }
     ]
   }

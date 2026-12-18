@@ -4,7 +4,7 @@
 
 Move the app's Midjourney images to storage under the project's control, incrementally, as exported ZIP batches become available. Keep the existing app on Render.
 
-**Implementation status:** The local JSON metadata has been initialized, the ZIP batch tool and owned-image resolver have been implemented, and three batches have migrated 3,472 images to R2. The latest batch migrated 2,646 images and 2,945 references in 2,643 files; the final local scan found 3,599 pending entries and no conflicts. Public delivery and checksums were verified; production deployment and sync have not yet been tested. The owner confirmed that the local dataset can be the working copy and that production will not be edited during migration; the existing Data Sync tool can be used after backing up production.
+**Implementation status:** The local JSON metadata has been initialized, the ZIP batch tool and owned-image resolver have been implemented, and four batches have migrated 6,862 images to R2. The latest batch migrated 3,390 images and 3,439 references in 3,378 files; the final local scan found 185 pending entries and no conflicts. The [pending image list](PENDING-MIDJOURNEY-IMAGES.md) also identifies hard-coded source URLs outside the JSON migration. Public delivery and checksums were verified; production deployment and sync have not yet been tested. The owner confirmed that the local dataset can be the working copy and that production will not be edited during migration; the existing Data Sync tool can be used after backing up production.
 
 - Track **Midjourney URLs only**. Leave other image hosts unchanged.
 - Preserve the exact original URL and an individual migrated boolean for each image, plus an overall migrated boolean for each file.

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Iron Boots",
-  "artUrl": "https://cdn.midjourney.com/f2579368-f614-4057-9c71-aacf4846c129/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f2579368-f614-4057-9c71-aacf4846c129/3/3ad7219a82fa5aa171aa90fb07e78eb173f11de39f03a7dadb3e0add4c5caab3/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.344Z",
   "lastModified": "2026-11-11T17:05:01.137Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f2579368-f614-4057-9c71-aacf4846c129/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f2579368-f614-4057-9c71-aacf4846c129/3/3ad7219a82fa5aa171aa90fb07e78eb173f11de39f03a7dadb3e0add4c5caab3/original.png"
       }
     ]
   }

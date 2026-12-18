@@ -5,10 +5,10 @@
   "description": "<p>Fierce folk of the desert and jealous guardians of the many engineering secrets of the ancients, the gnomes of the Kerok Desert long lived and thrived in the red sands and wind-carved mesas. The harsh climate and fierce fauna of the region have spurred them to construct more and more elaborate star-fortresses which - more than mere copies of ancient works - boast innumerable gnomish innovations. Among these are great advances in medicine and mechanized prosthetics.</p><p>Even as the fort-dwellers barter and study in the security of their fortresses, the wide flats and canyons are the domain of The Saddlers, who tame the fearful beasts and dodge the wildly tornadic weather patterns of the desert, escorting travelers and shipments of great value, as well as pursuing secret goals of their own.</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/c0cb8c78-4e5e-4cd5-94c7-cdeab800812a/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/c0cb8c78-4e5e-4cd5-94c7-cdeab800812a/1/8c1d0859afe3026cc2f0f9464d645628562468a3f9b4faf663dc8b2e4353e765/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/6062ba24-865b-4f32-a9a6-5db8f900d158/0_0.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/f20ee54b-4ea2-4fd7-9e8a-9e1d18c3ca5e/0_0.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/6062ba24-865b-4f32-a9a6-5db8f900d158/0/e48fd472f545f4bf67ecb57487e43d75d1c85c4aa8ee0a9ab9de49cf5a99d199/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/f20ee54b-4ea2-4fd7-9e8a-9e1d18c3ca5e/0/03db18f6ee38b87be0202b3c600ba5862aeb22ff20a168d67f48bc983ca6f7d7/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/kerok/pl.u-r2yB8MBTj1Wkpv?theme=dark\"></iframe>",
@@ -47,22 +47,22 @@
   },
   "lastModified": "2026-11-10T15:20:13.126Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/c0cb8c78-4e5e-4cd5-94c7-cdeab800812a/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c0cb8c78-4e5e-4cd5-94c7-cdeab800812a/1/8c1d0859afe3026cc2f0f9464d645628562468a3f9b4faf663dc8b2e4353e765/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/6062ba24-865b-4f32-a9a6-5db8f900d158/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6062ba24-865b-4f32-a9a6-5db8f900d158/0/e48fd472f545f4bf67ecb57487e43d75d1c85c4aa8ee0a9ab9de49cf5a99d199/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/f20ee54b-4ea2-4fd7-9e8a-9e1d18c3ca5e/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f20ee54b-4ea2-4fd7-9e8a-9e1d18c3ca5e/0/03db18f6ee38b87be0202b3c600ba5862aeb22ff20a168d67f48bc983ca6f7d7/original.png"
       }
     ]
   }

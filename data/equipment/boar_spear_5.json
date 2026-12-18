@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Boar Spear",
-  "artUrl": "https://cdn.midjourney.com/6b9e9dbf-dd25-4a23-b091-15cd9dda0111/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6b9e9dbf-dd25-4a23-b091-15cd9dda0111/0/b9338f1b8efc8a977de58896eb28096961d2b4572e4a503167c461008f382137/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,12 +38,12 @@
   "createdAt": "2026-10-09T17:31:15.439Z",
   "lastModified": "2026-11-10T21:57:38.942Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/6b9e9dbf-dd25-4a23-b091-15cd9dda0111/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6b9e9dbf-dd25-4a23-b091-15cd9dda0111/0/b9338f1b8efc8a977de58896eb28096961d2b4572e4a503167c461008f382137/original.png"
       }
     ]
   }

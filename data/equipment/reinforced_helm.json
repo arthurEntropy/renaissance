@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Reinforced Helm",
-  "artUrl": "https://cdn.midjourney.com/db887a15-b0f1-45c6-b8b6-51274cc06783/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/db887a15-b0f1-45c6-b8b6-51274cc06783/2/82861c7eae05890f18a7d1df0dff0b405f637c75aa8804b3f5c0c6a151e4c28f/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.295Z",
   "lastModified": "2026-11-10T19:46:20.801Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/db887a15-b0f1-45c6-b8b6-51274cc06783/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/db887a15-b0f1-45c6-b8b6-51274cc06783/2/82861c7eae05890f18a7d1df0dff0b405f637c75aa8804b3f5c0c6a151e4c28f/original.png"
       }
     ]
   }

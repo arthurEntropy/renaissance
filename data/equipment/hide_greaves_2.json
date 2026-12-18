@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Hide Greaves",
-  "artUrl": "https://cdn.midjourney.com/98e507cb-3ee5-4338-9731-5b851c6dd764/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/98e507cb-3ee5-4338-9731-5b851c6dd764/0/aeb4a8a0229eaa0ff55f6d38ec95570ad430cca1074001a46b12bcbd66277bef/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.157Z",
   "lastModified": "2026-11-10T21:52:26.490Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/98e507cb-3ee5-4338-9731-5b851c6dd764/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/98e507cb-3ee5-4338-9731-5b851c6dd764/0/aeb4a8a0229eaa0ff55f6d38ec95570ad430cca1074001a46b12bcbd66277bef/original.png"
       }
     ]
   }

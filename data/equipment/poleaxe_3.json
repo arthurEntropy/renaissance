@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Poleaxe",
-  "artUrl": "https://cdn.midjourney.com/67e62997-2fa8-497d-81a3-6d33b81b94e0/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/67e62997-2fa8-497d-81a3-6d33b81b94e0/3/de488c4c0fa4da7c4dbed0655d3841dd355b1abfd2dd2ac37896c108b082a1f3/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -43,12 +43,12 @@
   "createdAt": "2026-10-09T17:31:15.459Z",
   "lastModified": "2026-11-10T21:18:04.343Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/67e62997-2fa8-497d-81a3-6d33b81b94e0/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/67e62997-2fa8-497d-81a3-6d33b81b94e0/3/de488c4c0fa4da7c4dbed0655d3841dd355b1abfd2dd2ac37896c108b082a1f3/original.png"
       }
     ]
   }

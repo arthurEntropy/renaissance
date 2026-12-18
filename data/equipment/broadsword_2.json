@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Broadsword",
-  "artUrl": "https://cdn.midjourney.com/fc2089bf-644c-45f9-a081-014f831f24ef/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/fc2089bf-644c-45f9-a081-014f831f24ef/1/aae2cf12c20436760d0bf124e20df493b04b5258967fff8ed2d3557e57a43e03/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -41,12 +41,12 @@
   "createdAt": "2026-10-09T17:31:15.425Z",
   "lastModified": "2026-11-11T14:54:31.368Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/fc2089bf-644c-45f9-a081-014f831f24ef/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fc2089bf-644c-45f9-a081-014f831f24ef/1/aae2cf12c20436760d0bf124e20df493b04b5258967fff8ed2d3557e57a43e03/original.png"
       }
     ]
   }

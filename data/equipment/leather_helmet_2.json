@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Leather Helmet",
-  "artUrl": "https://cdn.midjourney.com/95634ffb-3c6e-403f-8da1-fe05bd530e3a/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/95634ffb-3c6e-403f-8da1-fe05bd530e3a/0/d8aca9bbd35f1db50185fa9fba7477615583ae056702c2e1a45ac603afb541c1/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.242Z",
   "lastModified": "2026-11-10T19:31:14.546Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/95634ffb-3c6e-403f-8da1-fe05bd530e3a/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/95634ffb-3c6e-403f-8da1-fe05bd530e3a/0/d8aca9bbd35f1db50185fa9fba7477615583ae056702c2e1a45ac603afb541c1/original.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Truncheon",
-  "artUrl": "https://cdn.midjourney.com/a75a900d-f9aa-462e-aee9-c1e5d3f64cb9/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a75a900d-f9aa-462e-aee9-c1e5d3f64cb9/1/1dc8c561017c02027640d565ab39fb827db211ff46c70745902ac815d0ed4d1b/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,12 +38,12 @@
   "createdAt": "2026-10-09T17:31:15.357Z",
   "lastModified": "2026-11-10T21:25:28.568Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/a75a900d-f9aa-462e-aee9-c1e5d3f64cb9/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a75a900d-f9aa-462e-aee9-c1e5d3f64cb9/1/1dc8c561017c02027640d565ab39fb827db211ff46c70745902ac815d0ed4d1b/original.png"
       }
     ]
   }

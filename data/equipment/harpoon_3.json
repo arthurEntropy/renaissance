@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Harpoon",
-  "artUrl": "https://cdn.midjourney.com/e5c077b0-e5e2-4041-be5d-0a1f088df2dd/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e5c077b0-e5e2-4041-be5d-0a1f088df2dd/2/f55c790f269aeb64b4d40fc74775561d67e265225a4aae069476aef64f9c4aca/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,12 +36,12 @@
   "createdAt": "2026-10-09T17:31:15.435Z",
   "lastModified": "2026-11-11T13:13:55.755Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/e5c077b0-e5e2-4041-be5d-0a1f088df2dd/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e5c077b0-e5e2-4041-be5d-0a1f088df2dd/2/f55c790f269aeb64b4d40fc74775561d67e265225a4aae069476aef64f9c4aca/original.png"
       }
     ]
   }

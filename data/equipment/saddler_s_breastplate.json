@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Saddler's Breastplate",
-  "artUrl": "https://cdn.midjourney.com/14a5bc88-b27b-4739-8ac3-4d57cd5e3379/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/14a5bc88-b27b-4739-8ac3-4d57cd5e3379/3/b8760d949e25fc47de91610ef3ad4694058546c9b68bb23372cb5f45fcbbff6a/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:15.558Z",
   "lastModified": "2026-11-10T18:46:01.081Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/14a5bc88-b27b-4739-8ac3-4d57cd5e3379/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/14a5bc88-b27b-4739-8ac3-4d57cd5e3379/3/b8760d949e25fc47de91610ef3ad4694058546c9b68bb23372cb5f45fcbbff6a/original.png"
       }
     ]
   }

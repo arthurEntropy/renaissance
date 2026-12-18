@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Woven Breastplate",
-  "artUrl": "https://cdn.midjourney.com/13a3ddac-dcb0-458a-a484-1121c78ca441/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/13a3ddac-dcb0-458a-a484-1121c78ca441/3/5f2f08d55ba6a1b524d2e338f98313030e9c4ee49cf39d334a8bc8353209bd13/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:15.559Z",
   "lastModified": "2026-11-11T16:14:35.422Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/13a3ddac-dcb0-458a-a484-1121c78ca441/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/13a3ddac-dcb0-458a-a484-1121c78ca441/3/5f2f08d55ba6a1b524d2e338f98313030e9c4ee49cf39d334a8bc8353209bd13/original.png"
       }
     ]
   }

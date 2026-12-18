@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Buckskin Cap",
-  "artUrl": "https://cdn.midjourney.com/f37ce752-7737-46bc-8743-c5ed5af67180/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f37ce752-7737-46bc-8743-c5ed5af67180/1/a2d76fd03fcee0fcf9d85dc37dc7a44cce2f4d2f3940aab8165ca7a2ef9440d3/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.202Z",
   "lastModified": "2026-11-11T03:32:20.251Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/f37ce752-7737-46bc-8743-c5ed5af67180/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f37ce752-7737-46bc-8743-c5ed5af67180/1/a2d76fd03fcee0fcf9d85dc37dc7a44cce2f4d2f3940aab8165ca7a2ef9440d3/original.png"
       }
     ]
   }

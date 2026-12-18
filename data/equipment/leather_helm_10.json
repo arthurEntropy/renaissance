@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Leather Helm",
-  "artUrl": "https://cdn.midjourney.com/c344151f-1089-4af7-81bd-968facd855fa/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c344151f-1089-4af7-81bd-968facd855fa/2/94be88ccf448e6888d53f0abd9cb5879ab5acc73c83934893b859fc0aec39f1f/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.225Z",
   "lastModified": "2026-11-11T20:23:23.176Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/c344151f-1089-4af7-81bd-968facd855fa/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c344151f-1089-4af7-81bd-968facd855fa/2/94be88ccf448e6888d53f0abd9cb5879ab5acc73c83934893b859fc0aec39f1f/original.png"
       }
     ]
   }

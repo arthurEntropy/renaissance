@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Backsword",
-  "artUrl": "https://cdn.midjourney.com/8980d5d9-ab94-4785-99a1-750495e3769f/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8980d5d9-ab94-4785-99a1-750495e3769f/1/3e129a6c3914d020d1f920b883176021ed8a71da9108a5ebf222bc305be06b53/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -40,12 +40,12 @@
   "createdAt": "2026-10-09T17:31:15.396Z",
   "lastModified": "2026-11-11T14:52:01.460Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/8980d5d9-ab94-4785-99a1-750495e3769f/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8980d5d9-ab94-4785-99a1-750495e3769f/1/3e129a6c3914d020d1f920b883176021ed8a71da9108a5ebf222bc305be06b53/original.png"
       }
     ]
   }

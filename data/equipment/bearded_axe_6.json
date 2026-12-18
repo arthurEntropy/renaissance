@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Bearded Axe",
-  "artUrl": "https://cdn.midjourney.com/eb157d5e-f1a2-43d5-9024-e098845cfcf6/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/eb157d5e-f1a2-43d5-9024-e098845cfcf6/2/ccfe72da7770fdcc9740e2260ea88ff7ee137c6bd534325433b062bbb6d615c8/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -40,12 +40,12 @@
   "createdAt": "2026-10-09T17:31:15.453Z",
   "lastModified": "2026-11-11T20:37:34.931Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/eb157d5e-f1a2-43d5-9024-e098845cfcf6/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/eb157d5e-f1a2-43d5-9024-e098845cfcf6/2/ccfe72da7770fdcc9740e2260ea88ff7ee137c6bd534325433b062bbb6d615c8/original.png"
       }
     ]
   }

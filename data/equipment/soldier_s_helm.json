@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Soldier's Helm",
-  "artUrl": "https://cdn.midjourney.com/843b86a4-bc7a-4eb8-8b82-43c33d2b3e7f/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/843b86a4-bc7a-4eb8-8b82-43c33d2b3e7f/1/bcdce1d12538e6c3e842ddb29942ab42ff480c09b7f39971f893ea8c87b9714f/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.309Z",
   "lastModified": "2026-11-10T18:41:10.884Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/843b86a4-bc7a-4eb8-8b82-43c33d2b3e7f/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/843b86a4-bc7a-4eb8-8b82-43c33d2b3e7f/1/bcdce1d12538e6c3e842ddb29942ab42ff480c09b7f39971f893ea8c87b9714f/original.png"
       }
     ]
   }

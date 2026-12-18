@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Painted Leather Shield",
-  "artUrl": "https://cdn.midjourney.com/35cdda10-3263-474f-a80d-5eb9e7c03581/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/35cdda10-3263-474f-a80d-5eb9e7c03581/0/6e73afd20ef0563140334e9e0d98272d169f632c54071288dca531610a308b69/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.153Z",
   "lastModified": "2026-11-10T21:47:33.008Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/35cdda10-3263-474f-a80d-5eb9e7c03581/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/35cdda10-3263-474f-a80d-5eb9e7c03581/0/6e73afd20ef0563140334e9e0d98272d169f632c54071288dca531610a308b69/original.png"
       }
     ]
   }

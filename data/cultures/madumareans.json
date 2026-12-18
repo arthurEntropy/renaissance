@@ -5,10 +5,10 @@
   "description": "<p>Now an obscure, isolated cult of the sea-goddess Madumare founded around a sacrificial wave-altar built from giant mineralized bones, the Madumareans were once of such great numbers that their ships carried their faith to every corner of the land.</p><p>But there was trouble at home: a mysterious orange goo began to seep out of the ground, corrupting the villages and grasslands around the temple, fouling the shores, and scattering the great majority of the faithful to the six winds.</p><p>While some remain, working to cleanse the region and discover the reasons for their goddess' abandonment of them, most Madumareans have become nomadic, traveling the world in sad, tired bands, offering their sacrifices to lesser watercourses of lesser divinity.</p><p>Meanwhile, forgotten on his remote island, Elder Brother persists in his undying solitude…</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/12b56a1d-b2ef-48d8-addf-80bb16c7fa50/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/12b56a1d-b2ef-48d8-addf-80bb16c7fa50/1/9639a328692a57d47ce080cbe1bde73973b1e417698486bc7704e41945db40e4/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/ef0ce190-f30a-4889-838b-4a0195424c57/0_0.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/b887cba2-116d-4735-b3cb-d4d0bfc0bbb0/0_1.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/ef0ce190-f30a-4889-838b-4a0195424c57/0/756d5844045a4a23aab847dd354fd52254f566dffddbbbb250459a1538bd8c61/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/b887cba2-116d-4735-b3cb-d4d0bfc0bbb0/1/3d7d797a0f8db398e4441e4bb2665ecf00fedebfa1b350789eefcb2a9d988d62/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/madumareans-festive/pl.u-r2yB81xsj1Wkpv?theme=dark\"></iframe>",
@@ -47,22 +47,22 @@
   },
   "lastModified": "2026-11-05T18:11:23.258Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/12b56a1d-b2ef-48d8-addf-80bb16c7fa50/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/12b56a1d-b2ef-48d8-addf-80bb16c7fa50/1/9639a328692a57d47ce080cbe1bde73973b1e417698486bc7704e41945db40e4/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/ef0ce190-f30a-4889-838b-4a0195424c57/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ef0ce190-f30a-4889-838b-4a0195424c57/0/756d5844045a4a23aab847dd354fd52254f566dffddbbbb250459a1538bd8c61/original.png"
       },
       {
         "originalUrl": "https://cdn.midjourney.com/b887cba2-116d-4735-b3cb-d4d0bfc0bbb0/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b887cba2-116d-4735-b3cb-d4d0bfc0bbb0/1/3d7d797a0f8db398e4441e4bb2665ecf00fedebfa1b350789eefcb2a9d988d62/original.png"
       }
     ]
   }

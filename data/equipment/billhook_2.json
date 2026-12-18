@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Billhook",
-  "artUrl": "https://cdn.midjourney.com/5114d108-a0fe-45d4-843a-71038fcde173/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5114d108-a0fe-45d4-843a-71038fcde173/0/6257aba299c26a74630624dc4f27b2c6fa62224a25e7b12711006584a6092dab/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -40,12 +40,12 @@
   "createdAt": "2026-10-09T17:31:15.462Z",
   "lastModified": "2026-11-11T14:04:43.437Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/5114d108-a0fe-45d4-843a-71038fcde173/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5114d108-a0fe-45d4-843a-71038fcde173/0/6257aba299c26a74630624dc4f27b2c6fa62224a25e7b12711006584a6092dab/original.png"
       }
     ]
   }

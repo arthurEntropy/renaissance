@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Hand Axe",
-  "artUrl": "https://cdn.midjourney.com/04645821-74e5-4e22-9938-1525dabcf2ed/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/04645821-74e5-4e22-9938-1525dabcf2ed/0/376fc6fa38b518f1bddf376a18d20cbe91006f456911f968cad91d88da043592/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,12 +36,12 @@
   "createdAt": "2026-10-09T17:31:15.345Z",
   "lastModified": "2026-11-11T20:41:36.852Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/04645821-74e5-4e22-9938-1525dabcf2ed/0_0.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/04645821-74e5-4e22-9938-1525dabcf2ed/0/376fc6fa38b518f1bddf376a18d20cbe91006f456911f968cad91d88da043592/original.png"
       }
     ]
   }

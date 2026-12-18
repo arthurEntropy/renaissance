@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Scimitar",
-  "artUrl": "https://cdn.midjourney.com/834e687f-d039-4a45-80dd-e61bfaad2c4e/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/834e687f-d039-4a45-80dd-e61bfaad2c4e/1/6f528af30f7b5652f916e4f9fcf0810a70cf0355c884dff5532806fc251bd910/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -40,12 +40,12 @@
   "createdAt": "2026-10-09T17:31:15.393Z",
   "lastModified": "2026-11-10T21:42:33.544Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/834e687f-d039-4a45-80dd-e61bfaad2c4e/0_1.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/834e687f-d039-4a45-80dd-e61bfaad2c4e/1/6f528af30f7b5652f916e4f9fcf0810a70cf0355c884dff5532806fc251bd910/original.png"
       }
     ]
   }

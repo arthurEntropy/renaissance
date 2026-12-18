@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Bec de Corbin",
-  "artUrl": "https://cdn.midjourney.com/b33f9ceb-b2da-4515-8ddf-9b8b874ea813/0_1.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b33f9ceb-b2da-4515-8ddf-9b8b874ea813/1/4fb0ab1b027974ad952ea1ff37b4626d330a50d7d7de5c8ca2b74e29c6356a61/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -43,12 +43,12 @@
   "createdAt": "2026-10-09T17:31:15.461Z",
   "lastModified": "2026-11-10T22:56:01.588Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/b33f9ceb-b2da-4515-8ddf-9b8b874ea813/0_1.jpeg",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b33f9ceb-b2da-4515-8ddf-9b8b874ea813/1/4fb0ab1b027974ad952ea1ff37b4626d330a50d7d7de5c8ca2b74e29c6356a61/original.png"
       }
     ]
   }

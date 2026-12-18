@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Soldier's Greaves",
-  "artUrl": "https://cdn.midjourney.com/4b16aa8d-bd54-4117-8f0f-4850796b4320/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4b16aa8d-bd54-4117-8f0f-4850796b4320/2/a13288bfe5afd1c8e5e322d94f1aca94c7cfd142c7e4c1067e7ab0bfedac2564/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,12 +32,12 @@
   "createdAt": "2026-10-09T17:31:26.306Z",
   "lastModified": "2026-11-10T18:41:06.954Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/4b16aa8d-bd54-4117-8f0f-4850796b4320/0_2.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4b16aa8d-bd54-4117-8f0f-4850796b4320/2/a13288bfe5afd1c8e5e322d94f1aca94c7cfd142c7e4c1067e7ab0bfedac2564/original.png"
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "War Hammer",
-  "artUrl": "https://cdn.midjourney.com/4e85092e-e9a5-4d38-9718-3d38b028726c/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4e85092e-e9a5-4d38-9718-3d38b028726c/3/2648b7b0110b8b15e241695d2f14bb016eecb8f6060eda13b09c72991b85b726/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,12 +39,12 @@
   "createdAt": "2026-10-09T17:31:15.418Z",
   "lastModified": "2026-11-11T16:08:17.756Z",
   "imageMigration": {
-    "migrated": false,
+    "migrated": true,
     "images": [
       {
         "originalUrl": "https://cdn.midjourney.com/4e85092e-e9a5-4d38-9718-3d38b028726c/0_3.png",
-        "migrated": false,
-        "targetUrl": null
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4e85092e-e9a5-4d38-9718-3d38b028726c/3/2648b7b0110b8b15e241695d2f14bb016eecb8f6060eda13b09c72991b85b726/original.png"
       }
     ]
   }
