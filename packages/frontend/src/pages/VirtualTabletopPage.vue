@@ -171,7 +171,7 @@
 </template>
 
 <script setup>
-import { computed, nextTick, ref, watch, onUnmounted } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useCampaignStore } from '@/stores/campaignStore'
 import { useAuthStore } from '@/stores/authStore'
@@ -191,15 +191,15 @@ import TabletopTokenContextMenu from '@/components/features/tabletop/TabletopTok
 import EngagementRollModal from '@/components/features/characterSheet/rollModal/EngagementRollModal.vue'
 import TabletopActiveAbilitiesBar from '@/components/features/tabletop/TabletopActiveAbilitiesBar.vue'
 import { useTabletopRollLog } from '@/composables/useTabletopRollLog'
+import { useTabletopCombatGroups } from '@/composables/useTabletopCombatGroups'
+import { useTabletopPageLifecycle } from '@/composables/useTabletopPageLifecycle'
 import { useTabletopSync } from '@/composables/useTabletopSync'
 import { useTabletopSharedCanvas } from '@/composables/useTabletopSharedCanvas'
 import { useEngagementSession, engagedCharacterIds } from '@/composables/useEngagementSession'
 import { useCharacterContextStore } from '@/stores/characterContextStore'
 import { useRollsStore } from '@/stores/rollsStore'
-import { isBeastInstance } from '@/utils/characterTypeGuards'
 import { getHalfTokenOffsets } from '@/utils/tabletopTokenLayout'
 import { clampReflectionExtent, reflectionMask } from '@/utils/tabletopReflection'
-import { reloadForTabletopConflict } from '@/utils/tabletopConflict'
 import InitiativeRollService from '@/services/rolls/initiativeRollService'
 import InjuryRollService from '@/services/rolls/injuryRollService'
 import SkillCheckService from '@/services/rolls/skillCheckService'
@@ -214,6 +214,7 @@ const authStore = useAuthStore()
 const charactersStore = useCharactersStore()
 const userStore = useUserStore()
 const characterContextStore = useCharacterContextStore()
+const isGM = computed(() => campaignStore.isGMInActiveCampaign || authStore.isAdmin)
 
 const campaignSlug = computed(() => route.params.slug)
 const tabletopId = computed(() => route.params.tabletopId)
@@ -318,63 +319,6 @@ function broadcastStateUpdate(snapshot) {
     _broadcastStateUpdateRef?.(snapshot)
 }
 
-// Prevents the [pinnedGroups, isInitiativeActive] watch from re-saving when we are
-// in the process of applying combat-group data received from the socket. Without
-// this guard, every socket echo triggers another save+broadcast, creating a loop.
-let _applyingExternalCombatGroups = false
-let _combatGroupsSaveTimer = null
-let _combatGroupsRevision = 0
-let _combatGroupsDirty = false
-let _combatGroupsSaving = false
-const groupsSaveError = ref('')
-
-// Wraps the canvas applyExternalState to also handle combat-group order and
-// initiative-active flag that the GM broadcasts after sorting or cycling.
-function handleExternalState(snapshot) {
-    if (_combatGroupsDirty || _combatGroupsSaving) {
-        if (snapshot.revision > _combatGroupsRevision) {
-            reloadForTabletopConflict()
-            return
-        }
-        const { combatGroups, isInitiativeActive, ...canvasSnapshot } = snapshot
-        applyExternalState(canvasSnapshot)
-        return
-    }
-    if (!applyExternalState(snapshot)) return
-    const hasCombatGroupData = Array.isArray(snapshot.combatGroups) || snapshot.isInitiativeActive != null
-    if (hasCombatGroupData) {
-        _applyingExternalCombatGroups = true
-    }
-    if (Array.isArray(snapshot.combatGroups)) {
-        // Re-fetch campaign characters if any combatant IDs can't be resolved locally.
-        // Covers the case where characters (e.g. beast instances) were created in
-        // another browser session after this browser's initial campaignCharacters load.
-        if (campaignId.value) {
-            const allIds = snapshot.combatGroups.flatMap(g =>
-                (g.combatants || []).map(c => c.characterId).filter(Boolean)
-            )
-            const hasUnknown = allIds.some(id =>
-                !charactersStore.getById(id) &&
-                !campaignStore.campaignCharacters.find(c => c.id === id)
-            )
-            if (hasUnknown) {
-                campaignStore.fetchCampaignCharacters(campaignId.value)
-            }
-        }
-        characterContextStore.setGroupsFromTabletop(snapshot.combatGroups)
-    }
-    if (snapshot.isInitiativeActive != null) {
-        characterContextStore.setIsInitiativeActive(snapshot.isInitiativeActive)
-    }
-    if (hasCombatGroupData) {
-        // nextTick must be called AFTER the reactive changes above so that Vue's
-        // flush promise (currentFlushPromise) is already scheduled when we chain
-        // onto it. If called before, resolvedPromise.then() fires the reset
-        // microtask ahead of the flush, clearing the flag before the watcher runs.
-        nextTick(() => { _applyingExternalCombatGroups = false })
-    }
-}
-
 // When the GM changes the active tabletop, redirect all viewers to that tabletop.
 function handleActiveTabletopChanged({ activeTabletopId }) {
     if (!activeTabletopId || !campaignSlug.value) return
@@ -388,10 +332,22 @@ function handleActiveTabletopChanged({ activeTabletopId }) {
     router.push(`/campaigns/${campaignSlug.value}/tabletop/${activeTabletopId}`)
 }
 
+const combatGroups = useTabletopCombatGroups({
+    campaignId,
+    tabletopId,
+    isGM,
+    campaignStore,
+    charactersStore,
+    characterContextStore,
+    applyCanvasState: applyExternalState,
+    broadcastStateUpdate,
+})
+const { groupsSaveError, persistCombatGroups } = combatGroups
+
 const { broadcastStateUpdate: _syncBroadcast, broadcastCharacterUpdate, announceActiveTabletopChanged } = useTabletopSync({
     tabletopId,
     campaignId,
-    applyExternalState: handleExternalState,
+    applyExternalState: combatGroups.handleExternalState,
     onActiveTabletopChanged: handleActiveTabletopChanged,
 })
 _broadcastStateUpdateRef = _syncBroadcast
@@ -462,8 +418,6 @@ const onRadiusAreaSelect = (id) => {
 }
 
 // Whether the current user is GM or admin
-const isGM = computed(() => campaignStore.isGMInActiveCampaign || authStore.isAdmin)
-
 // ─── Multi-token roll context menu (GM only) ─────────────────────────────────
 const rollsStore = useRollsStore()
 const tokenContextMenuVisible = ref(false)
@@ -690,211 +644,16 @@ function handleSwitchTabletop(targetTabletopId) {
     router.push(`/campaigns/${campaignSlug.value}/tabletop/${targetTabletopId}`)
 }
 
-// ─── Ensure activeCampaignId stays in sync on this page ─────────────────────
-// isGMInActiveCampaign (and therefore isGMOnTabletop in PinnedTokensContainer)
-// depends on userProfile.activeCampaignId matching the current campaign. On a
-// hard refresh without a lobby visit, activeCampaignId may be null/stale, and
-// a concurrent App.vue profile fetch can race against enterCampaign's REST call
-// and overwrite the local fix. This watcher corrects it immediately whenever
-// both campaignId and userProfile are available, without a REST roundtrip.
-watch(
-    [campaignId, () => userStore.userProfile],
-    ([id, profile]) => {
-        if (!id || !profile) return
-        if (profile.activeCampaignId !== id) {
-            userStore.userProfile = { ...profile, activeCampaignId: id }
-        }
-    },
-    { immediate: true }
-)
-
-// Load state when campaign data becomes available.
-// A watch (rather than onMounted) is required because child onMounted hooks run
-// before the parent App.vue onMounted, which is where auth + campaigns are fetched.
-// On a hard page refresh campaignId may therefore be null when the component first
-// mounts; the watch fires again once it becomes non-null.
-watch(campaignId, async (id) => {
-    if (!id) return
-
-    const fetches = []
-
-    // Ensure this campaign is the active campaign so that GM-specific UI (e.g.
-    // initiative badges in PinnedTokensContainer, which checks isGMInActiveCampaign)
-    // resolves correctly on a hard refresh directly to the tabletop URL without
-    // first navigating through the lobby page, which is where enterCampaign is
-    // normally called.
-    if (campaignStore.activeCampaign?.id !== id) {
-        fetches.push(campaignStore.enterCampaign(id))
-    }
-
-    // Fetch tabletops for this campaign if the current tabletop is not yet in the store.
-    const tid = tabletopId.value
-    if (tid && !campaignStore.tabletops.some((t) => t.id === tid)) {
-        fetches.push(campaignStore.fetchTabletops(id))
-    }
-
-    // Ensure campaign characters (NPCs & beast instances) are loaded so that
-    // PinnedTokensContainer can resolve group members on a hard page refresh.
-    // Always re-fetch rather than checking length: the array may hold characters
-    // from a different campaign (e.g. after navigating between campaigns), leaving
-    // beast-instance members in PinnedTokensContainer unresolvable.
-    fetches.push(campaignStore.fetchCampaignCharacters(id))
-
-    // Ensure player characters are loaded for the same reason.
-    if (!charactersStore.characters.length) {
-        fetches.push(charactersStore.fetch())
-    }
-
-    await Promise.all(fetches)
-    loadState()
-
-    // Populate the combat groups rail from the tabletop data for all users.
-    const tabletop = campaignStore.tabletops.find((t) => t.id === tabletopId.value)
-    characterContextStore.setGroupsFromTabletop(tabletop?.combatGroups ?? [])
-    characterContextStore.setIsInitiativeActive(tabletop?.isInitiativeActive ?? false)
-}, { immediate: true })
-
-// Reload canvas state and combat groups when the user switches tabletops within the
-// same campaign. The campaignId watcher above only fires on campaign change, so we
-// need a separate watcher here to handle intra-campaign tabletop navigation.
-watch(tabletopId, async (tid, oldTid) => {
-    if (!tid || !campaignId.value || tid === oldTid) return
-
-    if (!campaignStore.tabletops.some((t) => t.id === tid)) {
-        await campaignStore.fetchTabletops(campaignId.value)
-    }
-
-    loadState()
-
-    // Populate the combat groups rail from the tabletop data for all users.
-    const tabletop = campaignStore.tabletops.find((t) => t.id === tid)
-    characterContextStore.setGroupsFromTabletop(tabletop?.combatGroups ?? [])
-    characterContextStore.setIsInitiativeActive(tabletop?.isInitiativeActive ?? false)
-})
-
-// On a hard page refresh, isGMInActiveCampaign may resolve after the campaignId
-// watcher has already run (if the user profile loads late). Re-populate combat
-// groups the moment GM status is confirmed so the initiative controls appear.
-watch(isGM, (gm) => {
-    if (!gm || !campaignId.value || !tabletopId.value) return
-    if (characterContextStore.pinnedGroupIds.length > 0) return // already populated
-    const tabletop = campaignStore.tabletops.find((t) => t.id === tabletopId.value)
-    if (tabletop) {
-        characterContextStore.setGroupsFromTabletop(tabletop?.combatGroups ?? [])
-        characterContextStore.setIsInitiativeActive(tabletop?.isInitiativeActive ?? false)
-    }
-})
-
-// Reactive fallback: populate combat groups as soon as the tabletop data lands in the
-// store. This handles hard-refresh timing where the async campaignId watcher completes
-// its network fetches before (or after) other reactive paths have set the groups.
-// The getter returns null once groups are populated, stopping further firings.
-watch(
-    () => {
-        if (characterContextStore.pinnedGroupIds.length > 0) return null
-        const tid = tabletopId.value
-        if (!tid) return null
-        const tabletop = campaignStore.tabletops.find((t) => t.id === tid)
-        // Only trigger when the server has actual groups to populate from.
-        // Returning null for an empty server list prevents a loop where the timer
-        // writes [] optimistically, the new array reference triggers this watcher,
-        // setGroupsFromTabletop fires, and the pinnedGroups watcher sets another timer.
-        if (!Array.isArray(tabletop?.combatGroups) || tabletop.combatGroups.length === 0) return null
-        return tabletop.combatGroups
-    },
-    (combatGroups) => {
-        if (!combatGroups) return
-        const tabletop = campaignStore.tabletops.find((t) => t.id === tabletopId.value)
-        if (!tabletop) return
-        if (_combatGroupsDirty || _combatGroupsSaving) {
-            if (!_combatGroupsSaving && (tabletop.revision ?? 0) > _combatGroupsRevision) {
-                const current = reconstructCombatGroups(characterContextStore.pinnedGroups)
-                if (JSON.stringify(current) !== JSON.stringify(tabletop.combatGroups) ||
-                    characterContextStore.isInitiativeActive !== (tabletop.isInitiativeActive ?? false)) {
-                    reloadForTabletopConflict()
-                } else {
-                    _combatGroupsRevision = tabletop.revision
-                    _combatGroupsDirty = false
-                }
-            }
-            return
-        }
-        characterContextStore.setGroupsFromTabletop(combatGroups)
-        characterContextStore.setIsInitiativeActive(tabletop.isInitiativeActive ?? false)
-    },
-    { immediate: true }
-)
-
-// ─── Persist combat-group changes from the rail back to the tabletop ─────────
-// When the GM renames, reorders, or sets initiative results for a group in
-// PinnedTokensContainer, we reconstruct the combatGroups and save to the tabletop.
-function reconstructCombatGroups(pinnedGroups) {
-    return pinnedGroups.map((group) => ({
-        id: group.id,
-        name: group.name,
-        combatants: (group.memberIds || []).map((charId) => {
-            const campaignChar = campaignStore.campaignCharacters.find((c) => c.id === charId)
-            let type = 'pc'
-            if (campaignChar) {
-                type = isBeastInstance(campaignChar) ? 'beast' : 'npc'
-            }
-            return { id: `${type}:${charId}`, type, characterId: charId }
-        }),
-        ...(group.initiativeResults != null ? { initiativeResults: group.initiativeResults } : {}),
-    }))
-}
-
-async function persistCombatGroups() {
-    if (_combatGroupsSaving || !_combatGroupsDirty) return
-    const combatGroups = reconstructCombatGroups(characterContextStore.pinnedGroups)
-    const tabletop = campaignStore.tabletops.find((entry) => entry.id === tabletopId.value)
-    if (tabletop && JSON.stringify(combatGroups) === JSON.stringify(tabletop.combatGroups ?? []) &&
-        characterContextStore.isInitiativeActive === (tabletop.isInitiativeActive ?? false)) {
-        _combatGroupsDirty = false
-        _combatGroupsRevision = tabletop.revision ?? 0
-        return
-    }
-    _combatGroupsDirty = false
-    _combatGroupsSaving = true
-    const payload = { combatGroups, isInitiativeActive: characterContextStore.isInitiativeActive, revision: _combatGroupsRevision }
-    try {
-        const updated = await campaignStore.updateTabletop(campaignId.value, tabletopId.value, payload)
-        _combatGroupsRevision = updated.revision
-        groupsSaveError.value = ''
-        broadcastStateUpdate(payload)
-    } catch (error) {
-        _combatGroupsDirty = true
-        groupsSaveError.value = `Combat groups are not saved: ${error.message}`
-        return
-    } finally {
-        _combatGroupsSaving = false
-    }
-    if (_combatGroupsDirty && !_combatGroupsSaveTimer) persistCombatGroups()
-}
-
-watch(
-    [() => characterContextStore.pinnedGroups, () => characterContextStore.isInitiativeActive],
-    () => {
-        if (!isGM.value || !campaignId.value || !tabletopId.value) return
-        // Skip save when the change originated from an incoming socket update to
-        // prevent an echo loop: socket → setGroupsFromTabletop → watch → save → broadcast → socket…
-        if (_applyingExternalCombatGroups) return
-        if (!_combatGroupsDirty && !_combatGroupsSaving) {
-            _combatGroupsRevision = campaignStore.tabletops.find((tabletop) => tabletop.id === tabletopId.value)?.revision ?? 0
-        }
-        _combatGroupsDirty = true
-        if (_combatGroupsSaveTimer) clearTimeout(_combatGroupsSaveTimer)
-        _combatGroupsSaveTimer = setTimeout(() => {
-            _combatGroupsSaveTimer = null
-            persistCombatGroups()
-        }, 400)
-    },
-    { deep: true }
-)
-
-onUnmounted(() => {
-    if (_combatGroupsSaveTimer) clearTimeout(_combatGroupsSaveTimer)
-    characterContextStore.clearPinnedGroups()
+useTabletopPageLifecycle({
+    campaignId,
+    tabletopId,
+    isGM,
+    campaignStore,
+    charactersStore,
+    userStore,
+    characterContextStore,
+    loadState,
+    loadGroups: combatGroups.loadFromTabletop,
 })
 </script>
 
