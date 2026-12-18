@@ -1,11 +1,14 @@
-import { ref, shallowRef, computed, watch, onMounted, onUnmounted } from 'vue'
+import { ref, shallowRef, computed, watch, onMounted, onUnmounted, unref } from 'vue'
 import { useTabletopDragState } from './useTabletopDragState'
 import { useTabletopSelectionState } from './useTabletopSelectionState'
+import { useTabletopCanvasPersistence } from './useTabletopCanvasPersistence'
+import { useTabletopCanvasKeyboard } from './useTabletopCanvasKeyboard'
+import { useTabletopRadiusAreas } from './useTabletopRadiusAreas'
 import { useCampaignStore } from '@/stores/campaignStore'
 import { useConfirm } from './useConfirm'
 import { clampReflectionExtent } from '@/utils/tabletopReflection'
+import { createTabletopBackgroundImageLoader } from '@/utils/tabletopBackgroundImageLoader'
 import { reloadForTabletopConflict } from '@/utils/tabletopConflict'
-import { tabletopSnapshotAction } from '@/utils/tabletopSnapshotPolicy'
 import { ROLL_LOG_CONFLICT } from '@shared/constants/rollLog.js'
 
 const MIN_SCALE = 0.1
@@ -19,19 +22,6 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
     const { setSelectedCharacterIds, clearSelectedCharacterIds } = useTabletopSelectionState()
     const campaignStore = useCampaignStore()
 
-    // Debounce timer for persisting canvas state to the backend
-    let _saveTimer = null
-    // True only after loadState() has successfully populated canvas from the store.
-    // Prevents saveState() from overwriting real server data with the reset/default
-    // state that exists before the tabletop has been loaded (the primary cause of
-    // data corruption reported by users).
-    let _stateReady = false
-    // True while applyExternalState() is running so saveState() does not echo back.
-    let _applyingExternalState = false
-    let _revision = 0
-    let _saving = false
-    let _pendingSave = null
-    const saveError = ref('')
     const clearLogError = ref('')
 
     // ─── Roll log (persisted) ────────────────────────────────────────────────
@@ -149,26 +139,17 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
         }
     })
 
-    const setBackgroundImage = (url) => {
-        if (!url) { clearBackgroundImage(); return }
-        const img = new Image()
-        img.onload = () => {
-            backgroundImage.value = {
-                url, naturalWidth: img.naturalWidth, naturalHeight: img.naturalHeight,
-                reflectionEnabled: backgroundImage.value?.reflectionEnabled ?? false,
-                reflectionExtent: clampReflectionExtent(backgroundImage.value?.reflectionExtent),
-            }
-            saveState()
-            resetView()
-        }
-        img.onerror = () => console.warn('[VTT] Failed to load background image:', url)
-        img.src = url
-    }
-
-    const clearBackgroundImage = () => {
-        backgroundImage.value = null
-        saveState()
-    }
+    const backgroundImageLoader = createTabletopBackgroundImageLoader({
+        getCampaignId: () => unref(campaignId),
+        getTabletopId: () => unref(tabletopId),
+        getCurrentImage: () => backgroundImage.value,
+        setImage: (image) => { backgroundImage.value = image },
+        saveState: () => saveState(),
+        resetView: () => resetView(),
+        onError: (url) => console.warn('[VTT] Failed to load background image:', url),
+    })
+    const setBackgroundImage = backgroundImageLoader.load
+    const clearBackgroundImage = backgroundImageLoader.clear
 
     const setReflectionEnabled = (enabled) => {
         if (!backgroundImage.value) return
@@ -287,28 +268,40 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
     const isShiftHeld = ref(false)
     const isAltHeld = ref(false)
 
-    // ─── Radius measurement ───────────────────────────────────────────────────
-    // { x, y } canvas-space origin (center of square or token)
-    const isRadiusMeasuring = ref(false)
-    const radiusOrigin = ref(null)
-    // Raw cursor position in canvas-space (snapping is handled in the overlay component)
-    const radiusCurrent = ref(null)    // Token id this radius measurement originated from (null for canvas-origin)
-    let _radiusSourceTokenId = null
-
-    // ─── Persistent radius areas ──────────────────────────────────────────────
-    // Each area: { id, originX, originY, radiusFeet, color, tokenId? }
-    const radiusAreas = ref([])
-    const selectedRadiusAreaId = ref(null)
-    // id of the radius area currently being re-adjusted (resize drag)
-    const editingRadiusAreaId = ref(null)
-    // id of the area the cursor is currently inside (computed from mousemove)
-    const hoveringRadiusAreaId = ref(null)
-    // Canvas-space cursor position; passed to overlay for edge-cursor direction
-    const hoveredCanvasPos = ref(null)
-    // True while the user is dragging an edge to resize an existing area
-    let _isResizeDrag = false
-    // { areaId, originX, originY, startMouseX, startMouseY } while dragging an anchor circle
-    let _areaMoveState = null
+    // ─── Radius areas and measurement state ───────────────────────────────────
+    const radiusAreaState = useTabletopRadiusAreas({
+        gridSize,
+        snapCenter,
+        isShiftHeld,
+        saveState: () => saveState(),
+    })
+    const {
+        isRadiusMeasuring,
+        radiusOrigin,
+        radiusCurrent,
+        radiusAreas,
+        selectedRadiusAreaId,
+        editingRadiusAreaId,
+        hoveringRadiusAreaId,
+        hoveredCanvasPos,
+        isResizeDrag,
+        startMeasurement: startRadiusMeasurement,
+        clearMeasurement: clearRadiusMeasurement,
+        setSourceTokenId: setRadiusSourceTokenId,
+        updateHover: updateRadiusHover,
+        commit: commitRadiusArea,
+        removeRadiusArea,
+        setRadiusAreaColor,
+        setRadiusAreaLabel,
+        beginEditRadiusArea,
+        beginRadiusResize,
+        beginAreaMove,
+        bringRadiusAreaToFront,
+        moveArea: moveRadiusArea,
+        finishAreaMove: finishRadiusAreaMove,
+        finishResize: finishRadiusResize,
+        reset: resetRadiusAreas,
+    } = radiusAreaState
     // ─── Rubber-band selection ────────────────────────────────────────────────
     const isSelecting = ref(false)
     const selectionRectCanvas = ref(null) // { x1, y1, x2, y2 } in canvas coords
@@ -325,7 +318,7 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
         if (e.button === 2) {
             // Right-click during radius measurement: persist the area
             if (isRadiusMeasuring.value && radiusOrigin.value && radiusCurrent.value) {
-                _commitRadiusArea()
+                commitRadiusArea()
                 return
             }
             // Right-click: start pan, cancel any active canvas measurement
@@ -340,10 +333,7 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
                 measureCurrent.value = null
             }
             if (isRadiusMeasuring.value) {
-                isRadiusMeasuring.value = false
-                radiusOrigin.value = null
-                radiusCurrent.value = null
-                _radiusSourceTokenId = null
+                clearRadiusMeasurement()
             }
         } else if (e.button === 0) {
             if (e.shiftKey && (e.metaKey || e.ctrlKey)) {
@@ -355,15 +345,11 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
                 isMeasuring.value = false
                 measureWaypoints.value = []
                 measureCurrent.value = null
-                isRadiusMeasuring.value = true
-                radiusOrigin.value = { x: cx, y: cy }
-                radiusCurrent.value = { x: cx, y: cy }
+                startRadiusMeasurement({ x: cx, y: cy })
             } else if (e.shiftKey) {
                 // Shift+left-click on empty canvas: start or extend canvas linear measurement
                 if (isRadiusMeasuring.value) {
-                    isRadiusMeasuring.value = false
-                    radiusOrigin.value = null
-                    radiusCurrent.value = null
+                    clearRadiusMeasurement()
                 }
                 const pos = _containerPos(e)
                 if (!pos) return
@@ -387,10 +373,7 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
                     measureCurrent.value = null
                 }
                 if (isRadiusMeasuring.value) {
-                    isRadiusMeasuring.value = false
-                    radiusOrigin.value = null
-                    radiusCurrent.value = null
-                    _radiusSourceTokenId = null
+                    clearRadiusMeasurement()
                 }
                 selectedRadiusAreaId.value = null
                 clearSelection()
@@ -438,17 +421,14 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
                 measureWaypoints.value = []
                 measureCurrent.value = null
                 const halfPx = (item.size * (isWorldMap ? 1 : gridSize.value)) / 2
-                isRadiusMeasuring.value = true
-                radiusOrigin.value = { x: item.x + halfPx, y: item.y + halfPx }
-                radiusCurrent.value = { x: item.x + halfPx, y: item.y + halfPx }
-                _radiusSourceTokenId = item.characterId ?? item.id
+                startRadiusMeasurement(
+                    { x: item.x + halfPx, y: item.y + halfPx },
+                    item.characterId ?? item.id
+                )
             } else {
                 // Shift+click: start linear measurement from this token's center
                 if (isRadiusMeasuring.value) {
-                    isRadiusMeasuring.value = false
-                    radiusOrigin.value = null
-                    radiusCurrent.value = null
-                    _radiusSourceTokenId = null
+                    clearRadiusMeasurement()
                 }
                 const halfPx = (item.size * (isWorldMap ? 1 : gridSize.value)) / 2
                 isMeasuring.value = true
@@ -461,10 +441,7 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
 
         // Cancel any active radius measurement when starting a token drag
         if (isRadiusMeasuring.value) {
-            isRadiusMeasuring.value = false
-            radiusOrigin.value = null
-            radiusCurrent.value = null
-            _radiusSourceTokenId = null
+            clearRadiusMeasurement()
         }
 
         // Clicking a token deselects any selected radius area
@@ -713,16 +690,7 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
         }
 
         // ── Area anchor drag ────────────────────────────────────────────────
-        if (_areaMoveState) {
-            const dx = (e.clientX - _areaMoveState.startMouseX) / transform.value.scale
-            const dy = (e.clientY - _areaMoveState.startMouseY) / transform.value.scale
-            const area = radiusAreas.value.find(a => a.id === _areaMoveState.areaId)
-            if (area) {
-                area.originX = snapCenter(_areaMoveState.originX + dx)
-                area.originY = snapCenter(_areaMoveState.originY + dy)
-            }
-            return
-        }
+        if (moveRadiusArea(e.clientX, e.clientY, transform.value.scale)) return
 
         if (dragState.value) {
             const ds = dragState.value
@@ -809,171 +777,20 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
                 radiusCurrent.value = { x: pos.canvasX, y: pos.canvasY }
             }
             // Compute which area (if any) the cursor is inside — topmost wins
-            let newHoveredId = null
-            for (let i = radiusAreas.value.length - 1; i >= 0; i--) {
-                const area = radiusAreas.value[i]
-                const r = area.radiusFeet * gridSize.value / 5
-                const dx = pos.canvasX - area.originX
-                const dy = pos.canvasY - area.originY
-                if (dx * dx + dy * dy <= r * r) { newHoveredId = area.id; break }
-            }
-            hoveringRadiusAreaId.value = newHoveredId
-        } else {
-            hoveringRadiusAreaId.value = null
         }
-    }
-
-    // ─── Radius area helpers ──────────────────────────────────────────────────
-    // Named range values (feet). Shift-held snaps to these; otherwise 5ft grid.
-    const _RADIUS_RANGE_FEET = [5, 25, 50, 100, 200]
-
-    const _computeRadiusFeet = (originX, originY, currentX, currentY, shiftHeld) => {
-        const dx = currentX - originX
-        const dy = currentY - originY
-        const rawPx = Math.sqrt(dx * dx + dy * dy)
-        const rawFeet = rawPx * 5 / gridSize.value
-        if (shiftHeld) {
-            // Snap to nearest named range
-            return _RADIUS_RANGE_FEET.reduce((best, feet) =>
-                Math.abs(feet - rawFeet) < Math.abs(best - rawFeet) ? feet : best,
-                _RADIUS_RANGE_FEET[0])
-        }
-        // Default: always snap to 5ft grid, minimum 5ft
-        return Math.max(5, Math.round(rawFeet / 5) * 5)
-    }
-
-    const _commitRadiusArea = () => {
-        if (!radiusOrigin.value || !radiusCurrent.value) return
-        const feet = _computeRadiusFeet(
-            radiusOrigin.value.x, radiusOrigin.value.y,
-            radiusCurrent.value.x, radiusCurrent.value.y,
-            isShiftHeld.value
-        )
-        if (feet < 1) return
-        // If editing an existing area, update it and bring it to front
-        if (editingRadiusAreaId.value) {
-            const idx = radiusAreas.value.findIndex(a => a.id === editingRadiusAreaId.value)
-            if (idx !== -1) {
-                const area = radiusAreas.value[idx]
-                area.originX = radiusOrigin.value.x
-                area.originY = radiusOrigin.value.y
-                area.radiusFeet = feet
-                radiusAreas.value.splice(idx, 1)
-                radiusAreas.value.push(area)
-            }
-            editingRadiusAreaId.value = null
-        } else {
-            radiusAreas.value.push({
-                id: crypto.randomUUID(),
-                originX: radiusOrigin.value.x,
-                originY: radiusOrigin.value.y,
-                radiusFeet: feet,
-                color: '#ffffff',
-                label: '',
-                tokenId: _radiusSourceTokenId ?? null,
-            })
-        }
-        isRadiusMeasuring.value = false
-        radiusOrigin.value = null
-        radiusCurrent.value = null
-        _radiusSourceTokenId = null
-        saveState()
-    }
-
-    const removeRadiusArea = (id) => {
-        radiusAreas.value = radiusAreas.value.filter(a => a.id !== id)
-        if (selectedRadiusAreaId.value === id) selectedRadiusAreaId.value = null
-        saveState()
-    }
-
-    const setRadiusAreaColor = (id, color) => {
-        const area = radiusAreas.value.find(a => a.id === id)
-        if (area) { area.color = color; saveState() }
-    }
-
-    const setRadiusAreaLabel = (id, label) => {
-        const area = radiusAreas.value.find(a => a.id === id)
-        if (area) { area.label = label; saveState() }
-    }
-
-    const beginEditRadiusArea = (id) => {
-        const area = radiusAreas.value.find(a => a.id === id)
-        if (!area) return
-        editingRadiusAreaId.value = id
-        isRadiusMeasuring.value = true
-        radiusOrigin.value = { x: area.originX, y: area.originY }
-        // Place current at the east edge so the measurement overlay has a starting point
-        const radiusPx = area.radiusFeet * gridSize.value / 5
-        radiusCurrent.value = { x: area.originX + radiusPx, y: area.originY }
-        _radiusSourceTokenId = area.tokenId ?? null
-    }
-
-    // Moves a radius area to the top of the rendering stack (end of the array).
-    const bringRadiusAreaToFront = (areaId) => {
-        const idx = radiusAreas.value.findIndex(a => a.id === areaId)
-        if (idx !== -1 && idx !== radiusAreas.value.length - 1) {
-            const [area] = radiusAreas.value.splice(idx, 1)
-            radiusAreas.value.push(area)
-        }
-    }
-
-    // Called by the overlay when the user mousedowns on an area's edge outline.
-    // Puts the area into resize-drag mode; mouseup commits the new radius.
-    const beginRadiusResize = (areaId) => {
-        bringRadiusAreaToFront(areaId)
-        beginEditRadiusArea(areaId)
-        _isResizeDrag = true
-    }
-
-    // Called by the overlay when the user mousedowns on a free area's anchor circle.
-    // Drag moves the area origin; mouseup snaps and commits.
-    const beginAreaMove = (areaId, clientX, clientY) => {
-        const area = radiusAreas.value.find(a => a.id === areaId)
-        if (!area) return
-        _areaMoveState = {
-            areaId,
-            originX: area.originX,
-            originY: area.originY,
-            startMouseX: clientX,
-            startMouseY: clientY,
-        }
-        bringRadiusAreaToFront(areaId)
+        updateRadiusHover(pos)
     }
 
     const handleGlobalMouseup = () => {
         // ── Area anchor drag: snap origin and commit ─────────────────────────
-        if (_areaMoveState) {
-            const area = radiusAreas.value.find(a => a.id === _areaMoveState.areaId)
-            if (area) {
-                area.originX = snapCenter(area.originX)
-                area.originY = snapCenter(area.originY)
-            }
-            _areaMoveState = null
-            saveState()
-            return
-        }
+        if (finishRadiusAreaMove()) return
 
         // ── Edge resize drag: commit the new radius on mouseup ───────────────
-        if (_isResizeDrag) {
-            _isResizeDrag = false
-            if (isRadiusMeasuring.value && radiusOrigin.value && radiusCurrent.value) {
-                _commitRadiusArea()
-            } else {
-                isRadiusMeasuring.value = false
-                radiusOrigin.value = null
-                radiusCurrent.value = null
-                _radiusSourceTokenId = null
-                editingRadiusAreaId.value = null
-            }
-            return
-        }
+        if (finishRadiusResize()) return
 
         // Stop radius measurement on any other mouseup
         if (isRadiusMeasuring.value && !isPanning.value) {
-            isRadiusMeasuring.value = false
-            radiusOrigin.value = null
-            radiusCurrent.value = null
-            _radiusSourceTokenId = null
+            clearRadiusMeasurement()
         }
 
         if (isPanning.value) {
@@ -1168,156 +985,37 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
     }
 
     // ─── Keyboard ─────────────────────────────────────────────────────────────
-    const handleGlobalKeydown = (e) => {
-        const tag = document.activeElement?.tagName?.toLowerCase()
-        if (tag === 'input' || tag === 'textarea' || document.activeElement?.isContentEditable) return
-
-        // Track modifier keys for measurement modes
-        if (e.key === 'Meta' || e.key === 'Control') isCmdHeld.value = true
-        if (e.key === 'Shift') isShiftHeld.value = true
-        if (e.key === 'Alt') isAltHeld.value = true
-
-        const ctrlOrCmd = e.metaKey || e.ctrlKey
-
-        if (ctrlOrCmd && e.key === 'z') {
-            e.preventDefault()
-            if (e.shiftKey) redo()
-            else undo()
-            return
-        }
-
-        if (ctrlOrCmd && e.key === 'y') {
-            e.preventDefault()
-            redo()
-            return
-        }
-
-        if ((e.key === 'Delete' || e.key === 'Backspace') && selectedIds.value.size > 0) {
-            e.preventDefault()
-            recordSnapshot()
-            const toDelete = new Set(selectedIds.value)
-            canvasItems.value = canvasItems.value.filter(i => !toDelete.has(i.id))
-            selectedIds.value = new Set()
-            saveState()
-            return
-        }
-
-        if (e.key === 'Shift' && isMeasuring.value) {
-            e.preventDefault()
-            if (dragState.value) {
-                // Lock current snapped position as a waypoint for each token track
-                measureTracks.value = measureTracks.value.map(track => {
-                    if (!track.currentPoint) return track
-                    return {
-                        ...track,
-                        waypoints: [...track.waypoints, { ...track.currentPoint }],
-                    }
-                })
-            } else if (measureCurrent.value) {
-                // Insert a waypoint at the current canvas measurement position
-                measureWaypoints.value = [...measureWaypoints.value, { ...measureCurrent.value }]
-            }
-            return
-        }
-
-        if (e.key === 'Escape') {
-            if (isMeasuring.value && !dragState.value) {
-                e.preventDefault()
-                isMeasuring.value = false
-                measureWaypoints.value = []
-                measureCurrent.value = null
-            }
-            if (isRadiusMeasuring.value) {
-                e.preventDefault()
-                isRadiusMeasuring.value = false
-                radiusOrigin.value = null
-                radiusCurrent.value = null
-                _radiusSourceTokenId = null
-                editingRadiusAreaId.value = null
-                _isResizeDrag = false
-            }
-            if (selectedRadiusAreaId.value) {
-                e.preventDefault()
-                selectedRadiusAreaId.value = null
-            }
-        }
-
-        if ((e.key === 'Delete' || e.key === 'Backspace') && selectedRadiusAreaId.value && selectedIds.value.size === 0) {
-            e.preventDefault()
-            removeRadiusArea(selectedRadiusAreaId.value)
-        }
-    }
-
-    const handleGlobalKeyup = (e) => {
-        if (e.key === 'Meta' || e.key === 'Control') isCmdHeld.value = false
-        if (e.key === 'Shift') isShiftHeld.value = false
-        if (e.key === 'Alt') isAltHeld.value = false
-    }
-
-    // Reset modifier keys when the window loses focus or the tab is hidden.
-    // Without this, pressing Shift on another tab leaves isShiftHeld stuck true,
-    // causing the cursor to appear in ruler mode when returning to the tabletop.
-    const handleWindowBlur = () => {
-        isShiftHeld.value = false
-        isCmdHeld.value = false
-        isAltHeld.value = false
-    }
-    const handleVisibilityChange = () => {
-        if (document.visibilityState !== 'visible') return
-        isShiftHeld.value = false
-        isCmdHeld.value = false
-        isAltHeld.value = false
-    }
+    const keyboard = useTabletopCanvasKeyboard({
+        undo,
+        redo,
+        canvasItems,
+        selectedIds,
+        recordSnapshot,
+        saveState,
+        isCmdHeld,
+        isShiftHeld,
+        isAltHeld,
+        isMeasuring,
+        dragState,
+        measureTracks,
+        measureWaypoints,
+        measureCurrent,
+        isRadiusMeasuring,
+        radiusOrigin,
+        radiusCurrent,
+        selectedRadiusAreaId,
+        editingRadiusAreaId,
+        removeRadiusArea,
+        clearRadiusSourceToken: () => setRadiusSourceTokenId(null),
+        clearRadiusResize: () => { isResizeDrag.value = false },
+    })
 
     // ─── Persistence ─────────────────────────────────────────────────────────
-    const persistPendingState = async () => {
-        if (_saving || !_pendingSave) return
-        const pending = _pendingSave
-        _pendingSave = null
-        _saving = true
-        try {
-            const updated = await campaignStore.updateTabletop(pending.cid, pending.tid, {
-                ...pending.snapshot, transform: pending.transform, revision: _revision,
-            })
-            if ((typeof tabletopId === 'object' ? tabletopId.value : tabletopId) === pending.tid) {
-                _revision = updated.revision
-                saveError.value = ''
-                onStateSaved?.({ ...pending.snapshot, revision: _revision })
-            }
-        } catch (error) {
-            if (!_pendingSave && (typeof tabletopId === 'object' ? tabletopId.value : tabletopId) === pending.tid) {
-                _pendingSave = pending
-            }
-            saveError.value = `Tabletop changes are not saved: ${error.message}`
-            return
-        } finally {
-            _saving = false
-        }
-        if (_pendingSave) persistPendingState()
-    }
-
-    const retrySave = () => persistPendingState()
-
-    const saveState = () => {
-        // Guard: never persist while the canvas is in its reset/default state.
-        // This prevents overwriting real tabletop data when loadState() hasn't
-        // been called yet (e.g. the user scrolls or zooms before auth completes).
-        if (!_stateReady) {
-            console.warn('[VTT] saveState blocked: state not yet loaded for this tabletop')
-            return
-        }
-        // Guard: do not echo back state that was just applied from an external sync.
-        if (_applyingExternalState) return
-
-        const cid = typeof campaignId === 'object' ? campaignId.value : campaignId
-        const tid = typeof tabletopId === 'object' ? tabletopId.value : tabletopId
-        if (!cid || !tid) return
-        if (_saveTimer) clearTimeout(_saveTimer)
-        // Snapshot current state immediately so that any resets that occur between
-        // this call and the timer firing do not corrupt the saved payload.
-        // NOTE: transform is excluded from the sync snapshot (each user has their
-        // own viewport) but IS saved to the REST API for personal persistence.
-        const snapshot = {
+    const persistence = useTabletopCanvasPersistence({
+        campaignId,
+        tabletopId,
+        campaignStore,
+        readState: () => ({
             items: JSON.parse(JSON.stringify(canvasItems.value)),
             backgroundImage: backgroundImage.value ? { ...backgroundImage.value } : null,
             gridSize: gridSize.value,
@@ -1330,40 +1028,42 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
             characterTokenSize: characterTokenSize.value,
             cultureTokenSize: cultureTokenSize.value,
             cultureTokensLocked: cultureTokensLocked.value,
-        }
-        _saveTimer = setTimeout(() => {
-            // Safety guard: abort if the active tabletop has changed since this
-            // save was scheduled (watch handler should have cancelled the timer,
-            // but this is defence-in-depth).
-            const currentTid = typeof tabletopId === 'object' ? tabletopId.value : tabletopId
-            if (currentTid !== tid) return
-            _saveTimer = null
-            _pendingSave = { cid, tid, snapshot: { ...snapshot, rollLogExpanded: rollLogExpanded.value }, transform: { ...transform.value } }
-            persistPendingState()
-        }, 500)
-    }
-
-    /**
-     * Apply a canvas state snapshot received from another user via the socket.
-     * This updates all shared canvas state WITHOUT triggering another save/broadcast.
-     * The user's own transform (viewport) and any measurement state are NOT touched.
-     *
-     * @param {Object} snapshot - Partial canvas state (items, grid, background, etc.)
-     */
-    const applyExternalState = (snapshot) => {
-        if (!snapshot) return false
-        const action = tabletopSnapshotAction(snapshot.revision, _revision, Boolean(_saveTimer || _saving || _pendingSave))
-        if (action === 'conflict') reloadForTabletopConflict()
-        if (action === 'roll-log-only' && Array.isArray(snapshot.rollLog) &&
-            snapshot.rollLogVersion >= rollLogVersion.value) {
-            rollLog.value = snapshot.rollLog
-            rollLogVersion.value = snapshot.rollLogVersion
-        }
-        if (action !== 'apply') return false
-        _revision = snapshot.revision
-        campaignStore.applyTabletopSnapshot(typeof tabletopId === 'object' ? tabletopId.value : tabletopId, snapshot)
-        _applyingExternalState = true
-        try {
+            rollLogExpanded: rollLogExpanded.value,
+            transform: { ...transform.value },
+        }),
+        applyLoadedState: (tabletop) => {
+            backgroundImageLoader.invalidate()
+            if (Array.isArray(tabletop.items)) {
+                tabletop.items.forEach((item, i) => {
+                    if (item.zIndex == null) item.zIndex = i + 1
+                })
+                canvasItems.value = tabletop.items
+                topZIndex.value = Math.max(1, ...tabletop.items.map((i) => i.zIndex ?? 0))
+            }
+            if (tabletop.transform) transform.value = tabletop.transform
+            if (tabletop.backgroundImage) backgroundImage.value = normalizeBackgroundImage(tabletop.backgroundImage)
+            if (tabletop.gridSize) gridSize.value = tabletop.gridSize
+            if (tabletop.gridColor) gridColor.value = tabletop.gridColor
+            if (tabletop.gridOpacity != null) gridOpacity.value = tabletop.gridOpacity
+            if (tabletop.mapScale != null) mapScale.value = tabletop.mapScale
+            if (tabletop.showPaths != null) showPaths.value = tabletop.showPaths
+            if (Array.isArray(tabletop.radiusAreas)) radiusAreas.value = tabletop.radiusAreas
+            if (Array.isArray(tabletop.rollLog)) rollLog.value = tabletop.rollLog
+            rollLogVersion.value = tabletop.rollLogVersion ?? 0
+            if (tabletop.rollLogExpanded != null) rollLogExpanded.value = tabletop.rollLogExpanded
+            if (tabletop.pixelsPerMile != null) pixelsPerMile.value = tabletop.pixelsPerMile
+            if (tabletop.characterTokenSize != null) characterTokenSize.value = tabletop.characterTokenSize
+            if (tabletop.cultureTokenSize != null) cultureTokenSize.value = tabletop.cultureTokenSize
+            if (tabletop.cultureTokensLocked != null) cultureTokensLocked.value = tabletop.cultureTokensLocked
+        },
+        applyExternalState: (snapshot, { rollLogOnly = false } = {}) => {
+            if (rollLogOnly) {
+                if (Array.isArray(snapshot.rollLog) && snapshot.rollLogVersion >= rollLogVersion.value) {
+                    rollLog.value = snapshot.rollLog
+                    rollLogVersion.value = snapshot.rollLogVersion
+                }
+                return
+            }
             if (Array.isArray(snapshot.items)) {
                 snapshot.items.forEach((item, i) => {
                     if (item.zIndex == null) item.zIndex = i + 1
@@ -1371,7 +1071,10 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
                 canvasItems.value = snapshot.items
                 topZIndex.value = Math.max(1, ...snapshot.items.map((i) => i.zIndex ?? 0))
             }
-            if (snapshot.backgroundImage !== undefined) backgroundImage.value = normalizeBackgroundImage(snapshot.backgroundImage)
+            if (snapshot.backgroundImage !== undefined) {
+                backgroundImageLoader.invalidate()
+                backgroundImage.value = normalizeBackgroundImage(snapshot.backgroundImage)
+            }
             if (snapshot.gridSize != null) gridSize.value = snapshot.gridSize
             if (snapshot.gridColor) gridColor.value = snapshot.gridColor
             if (snapshot.gridOpacity != null) gridOpacity.value = snapshot.gridOpacity
@@ -1386,68 +1089,9 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
             if (snapshot.characterTokenSize != null) characterTokenSize.value = snapshot.characterTokenSize
             if (snapshot.cultureTokenSize != null) cultureTokenSize.value = snapshot.cultureTokenSize
             if (snapshot.cultureTokensLocked != null) cultureTokensLocked.value = snapshot.cultureTokensLocked
-        } finally {
-            _applyingExternalState = false
-        }
-        return true
-    }
-
-    const loadState = () => {
-        // Mark not-ready until we confirm the tabletop exists in the store.
-        _stateReady = false
-        const tid = typeof tabletopId === 'object' ? tabletopId.value : tabletopId
-        const tabletop = campaignStore.tabletops.find((t) => t.id === tid)
-        if (!tabletop) {
-            console.warn(`[VTT] loadState: tabletop "${tid}" not found in store (${campaignStore.tabletops.length} tabletop(s) available). State will not be saved until it is loaded.`)
-            return
-        }
-        _revision = tabletop.revision ?? 0
-        if (Array.isArray(tabletop.items)) {
-            tabletop.items.forEach((item, i) => {
-                if (item.zIndex == null) item.zIndex = i + 1
-            })
-            canvasItems.value = tabletop.items
-            topZIndex.value = Math.max(1, ...tabletop.items.map((i) => i.zIndex ?? 0))
-        }
-        if (tabletop.transform) transform.value = tabletop.transform
-        if (tabletop.backgroundImage) backgroundImage.value = normalizeBackgroundImage(tabletop.backgroundImage)
-        if (tabletop.gridSize) gridSize.value = tabletop.gridSize
-        if (tabletop.gridColor) gridColor.value = tabletop.gridColor
-        if (tabletop.gridOpacity != null) gridOpacity.value = tabletop.gridOpacity
-        if (tabletop.mapScale != null) mapScale.value = tabletop.mapScale
-        if (Array.isArray(tabletop.radiusAreas)) radiusAreas.value = tabletop.radiusAreas
-        if (Array.isArray(tabletop.rollLog)) rollLog.value = tabletop.rollLog
-        rollLogVersion.value = tabletop.rollLogVersion ?? 0
-        if (tabletop.rollLogExpanded != null) rollLogExpanded.value = tabletop.rollLogExpanded
-        if (tabletop.pixelsPerMile != null) pixelsPerMile.value = tabletop.pixelsPerMile
-        if (tabletop.characterTokenSize != null) characterTokenSize.value = tabletop.characterTokenSize
-        if (tabletop.cultureTokenSize != null) cultureTokenSize.value = tabletop.cultureTokenSize
-        if (tabletop.cultureTokensLocked != null) cultureTokensLocked.value = tabletop.cultureTokensLocked
-        _stateReady = true
-    }
-
-    watch(
-        () => {
-            const tid = typeof tabletopId === 'object' ? tabletopId.value : tabletopId
-            return campaignStore.tabletops.find((tabletop) => tabletop.id === tid)?.revision
         },
-        (revision) => {
-            if (!_saving && Number.isSafeInteger(revision) && revision > _revision) _revision = revision
-        },
-        { flush: 'sync' }
-    )
-
-    // ─── Tabletop switch (route param changes without component re-mount) ───────
-    // When tabletopId changes (Vue Router reuses this component), cancel any
-    // pending save (to avoid writing stale data to the new tabletop), reset all
-    // canvas state, and load the incoming tabletop's persisted state.
-    watch(
-        () => (typeof tabletopId === 'object' ? tabletopId.value : tabletopId),
-        (newId, oldId) => {
-            if (!newId || newId === oldId) return
-            if (_saveTimer) { clearTimeout(_saveTimer); _saveTimer = null }
-            _pendingSave = null
-            saveError.value = ''
+        resetState: () => {
+            backgroundImageLoader.invalidate()
             canvasItems.value = []
             transform.value = { x: 0, y: 0, scale: 1 }
             backgroundImage.value = null
@@ -1462,18 +1106,8 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
             _redoCount.value = 0
             selectedIds.value = new Set()
             topZIndex.value = 1
-            isRadiusMeasuring.value = false
-            radiusOrigin.value = null
-            radiusCurrent.value = null
-            _radiusSourceTokenId = null
-            editingRadiusAreaId.value = null
-            _isResizeDrag = false
-            _areaMoveState = null
+            resetRadiusAreas()
             isShiftHeld.value = false
-            radiusAreas.value = []
-            selectedRadiusAreaId.value = null
-            hoveringRadiusAreaId.value = null
-            hoveredCanvasPos.value = null
             rollLog.value = []
             rollLogVersion.value = 0
             rollLogExpanded.value = false
@@ -1481,15 +1115,16 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
             characterTokenSize.value = 40
             cultureTokenSize.value = 60
             cultureTokensLocked.value = false
-            loadState()
-        }
-    )
+        },
+        onStateSaved,
+    })
+    const { saveError, saveState, loadState, applyExternalState, retrySave } = persistence
 
     // ─── Global right-click → commit radius area ──────────────────────────────
     const handleGlobalMousedown = (e) => {
         if (e.button === 2 && isRadiusMeasuring.value) {
             e.preventDefault()
-            _commitRadiusArea()
+            commitRadiusArea()
         }
     }
 
@@ -1498,22 +1133,20 @@ export function useTabletopCanvas(campaignId, tabletopId, { onStateSaved, isWorl
         window.addEventListener('mousedown', handleGlobalMousedown, true)
         window.addEventListener('mousemove', handleGlobalMousemove)
         window.addEventListener('mouseup', handleGlobalMouseup)
-        window.addEventListener('keydown', handleGlobalKeydown)
-        window.addEventListener('keyup', handleGlobalKeyup)
-        window.addEventListener('blur', handleWindowBlur)
-        document.addEventListener('visibilitychange', handleVisibilityChange)
+        window.addEventListener('keydown', keyboard.handleGlobalKeydown)
+        window.addEventListener('keyup', keyboard.handleGlobalKeyup)
+        window.addEventListener('blur', keyboard.handleWindowBlur)
+        document.addEventListener('visibilitychange', keyboard.handleVisibilityChange)
     })
 
     onUnmounted(() => {
-        _stateReady = false
-        if (_saveTimer) clearTimeout(_saveTimer)
         window.removeEventListener('mousedown', handleGlobalMousedown, true)
         window.removeEventListener('mousemove', handleGlobalMousemove)
         window.removeEventListener('mouseup', handleGlobalMouseup)
-        window.removeEventListener('keydown', handleGlobalKeydown)
-        window.removeEventListener('keyup', handleGlobalKeyup)
-        window.removeEventListener('blur', handleWindowBlur)
-        document.removeEventListener('visibilitychange', handleVisibilityChange)
+        window.removeEventListener('keydown', keyboard.handleGlobalKeydown)
+        window.removeEventListener('keyup', keyboard.handleGlobalKeyup)
+        window.removeEventListener('blur', keyboard.handleWindowBlur)
+        document.removeEventListener('visibilitychange', keyboard.handleVisibilityChange)
         clearSelectedCharacterIds()
     })
 
