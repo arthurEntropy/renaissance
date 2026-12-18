@@ -10,7 +10,9 @@
         </div>
         <div class="form-field">
             <label class="form-label">Cover Image URL</label>
-            <input v-model="createForm.coverImageUrl" class="modal-input" placeholder="https://…" />
+            <ImageUrlUpload @uploaded="createForm.coverImageUrl = $event">
+                <input v-model="createForm.coverImageUrl" class="modal-input" placeholder="https://…" />
+            </ImageUrlUpload>
         </div>
         <p v-if="errorMessage" class="form-error">{{ errorMessage }}</p>
 
@@ -27,6 +29,7 @@
 import { ref, watch } from 'vue'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import BaseModal from '@/components/ui/modals/BaseModal.vue'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 
 const props = defineProps({
     visible: {

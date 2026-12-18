@@ -357,9 +357,9 @@ const hasAnyNovizioData = computed(() => {
     .some(k => n.martialTraining?.[k]?.length > 0)
   const hasDice = hasAnyEngagementDice(n.engagementDice)
   const hasEngagement = hasDice || n.engagementSuccesses?.length > 0 || n.engagementDiceNotes?.toString().trim() || n.engagementSuccessNotes?.toString().trim()
-  return hasMartial || hasEngagement
+  return !!(hasMartial || hasEngagement
     || [n.description, n.abilities, n.spellcasting, n.gratuiti, n.baseMpNotes, n.martialTrainingNotes].some(val => val?.toString().trim())
-    || n.baseMP > 1
+    || n.baseMP > 1)
 })
 
 const safeDescription = computed(() => sanitizeHtml(concept.value?.novizio?.description))

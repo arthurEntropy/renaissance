@@ -5,6 +5,18 @@
 
     <editor-content class="rich-text-content" :editor="editor" @click.stop />
     <div v-if="!editor" class="editor-loading">Loading editor...</div>
+    <BaseModal v-if="imageModalOpen" title="Insert Image" :close-on-escape="false"
+      :overlay-style="{ zIndex: 'var(--z-modal-sheet)' }" @close="imageModalOpen = false">
+      <label for="editor-image-url">Image URL</label>
+      <ImageUrlUpload @uploaded="imageUrl = $event" @open-change="imageUploadOpen = $event">
+        <input id="editor-image-url" v-model="imageUrl" class="modal-input" placeholder="Image URL"
+          @keydown.enter.stop="confirmImage" />
+      </ImageUrlUpload>
+      <template #actions>
+        <ActionButton variant="neutral" size="large" text="Cancel" @click="imageModalOpen = false" />
+        <ActionButton variant="primary" size="large" text="Insert" @click="confirmImage" />
+      </template>
+    </BaseModal>
   </div>
 </template>
 
@@ -19,6 +31,9 @@ import TextAlign from '@tiptap/extension-text-align'
 import { Table, TableRow, TableHeader, TableCell } from '@tiptap/extension-table'
 import DiceFontNode from '@/extensions/DiceFontNode'
 import TextEditorToolbar from './TextEditorToolbar.vue'
+import BaseModal from '@/components/ui/modals/BaseModal.vue'
+import ActionButton from '@/components/ui/buttons/ActionButton.vue'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 
 const MIN_EDITOR_HEIGHT = 200
 const AUTO_HEIGHT_BUFFER = 50
@@ -51,6 +66,9 @@ const emit = defineEmits(['update:modelValue'])
 const editor = ref()
 const editorWrapper = ref()
 const dynamicHeight = ref(props.height)
+const imageModalOpen = ref(false)
+const imageUploadOpen = ref(false)
+const imageUrl = ref('')
 
 const updateHeight = () => {
   if (!props.autoHeight || !editorWrapper.value) return
@@ -89,10 +107,21 @@ const setLink = () => {
 }
 
 const insertImage = () => {
-  const url = window.prompt('Image URL')
+  imageUrl.value = ''
+  imageModalOpen.value = true
+}
 
-  if (url) {
-    editor.value.chain().focus().setImage({ src: url }).run()
+const confirmImage = () => {
+  if (imageUrl.value.trim()) {
+    editor.value.chain().focus().setImage({ src: imageUrl.value.trim() }).run()
+  }
+  imageModalOpen.value = false
+}
+
+const handleImageModalEscape = (event) => {
+  if (event.key === 'Escape' && imageModalOpen.value && !imageUploadOpen.value) {
+    event.stopImmediatePropagation()
+    imageModalOpen.value = false
   }
 }
 
@@ -135,6 +164,7 @@ watch(() => props.height, (newHeight) => {
 })
 
 onMounted(() => {
+  window.addEventListener('keydown', handleImageModalEscape, true)
   editor.value = new Editor({
     content: props.modelValue,
     editable: !props.readonly,
@@ -173,7 +203,7 @@ onMounted(() => {
       // Check if content is effectively empty (just empty p tags or whitespace)
       const isEmpty = htmlContent === '<p></p>' ||
         htmlContent.replace(/<p><\/p>/g, '').trim() === '' ||
-        editor.value.getText().trim() === ''
+        (editor.value.getText().trim() === '' && !editor.value.view.dom.querySelector('img'))
 
       emit('update:modelValue', isEmpty ? '' : htmlContent)
       if (props.autoHeight) {
@@ -188,6 +218,7 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
+  window.removeEventListener('keydown', handleImageModalEscape, true)
   if (editor.value) {
     editor.value.destroy()
   }

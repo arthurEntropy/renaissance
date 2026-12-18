@@ -29,8 +29,10 @@
         <!-- EDIT MODE: Image URL input and text editor -->
         <div v-if="isContentEditMode" class="image-url-container">
           <label for="section-image-url">Side Image URL:</label>
-          <input id="section-image-url" type="text" v-model="localSection.imageUrl" @input="unsavedChanges = true"
-            class="image-url-input" placeholder="Enter image URL (optional)" />
+          <ImageUrlUpload @uploaded="localSection.imageUrl = $event; unsavedChanges = true">
+            <input id="section-image-url" type="text" v-model="localSection.imageUrl" @input="unsavedChanges = true"
+              class="image-url-input" placeholder="Enter image URL (optional)" />
+          </ImageUrlUpload>
         </div>
         <TextEditor v-if="isContentEditMode" v-model="localSection.content" @update:modelValue="unsavedChanges = true"
           class="section-text-editor" height="100%" />
@@ -48,6 +50,7 @@ import { ref, computed, watch, provide, inject, nextTick, onMounted, onUnmounted
 import { useAuthStore } from '@/stores/authStore'
 import { useRulesStore } from '@/stores/rulesStore'
 import TextEditor from '@/components/ui/textEditor/TextEditor.vue'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 import FloatingActionButton from '@/components/ui/buttons/FloatingActionButton.vue'
 import { FAB_TYPES, FAB_VISIBILITIES } from '@/constants/fab'
 import { sanitizeHtml } from '@/utils/sanitizeHtml'

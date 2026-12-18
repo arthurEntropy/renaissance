@@ -81,7 +81,8 @@
             <div class="tabletop-toolbar-portal">
                 <TabletopToolbar :scale="transform.scale" :grid-size="1" :grid-color="'#ffffff'" :grid-opacity="0"
                     :item-count="canvasItems.length" :can-undo="canUndo" :can-redo="canRedo"
-                    :has-background="!!backgroundImage" :map-scale="mapScale" :show-paths="false"
+                    :has-background="!!backgroundImage" :current-background-url="backgroundImage?.url ?? ''"
+                    :map-scale="mapScale" :show-paths="false"
                     :is-g-m="campaignStore.isGMInActiveCampaign" :is-world-map="true" :pixels-per-mile="pixelsPerMile"
                     :character-token-size="characterTokenSize" :culture-token-size="cultureTokenSize"
                     @zoom-in="adjustZoom(1.2)" @zoom-out="adjustZoom(1 / 1.2)" @increase-map-scale="increaseMapScale"

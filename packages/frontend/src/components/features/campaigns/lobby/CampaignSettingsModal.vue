@@ -4,7 +4,9 @@
             <h3 class="settings-section-title">Background Image</h3>
             <div class="form-field">
                 <label class="form-label">Image URL</label>
-                <input v-model="editImageUrl" class="form-input" type="text" placeholder="https://…" autofocus />
+                <ImageUrlUpload @uploaded="editImageUrl = $event">
+                    <input v-model="editImageUrl" class="form-input" type="text" placeholder="https://…" autofocus />
+                </ImageUrlUpload>
             </div>
         </div>
 
@@ -32,6 +34,7 @@
 <script setup>
 import { ref, computed } from 'vue'
 import BaseModal from '@/components/ui/modals/BaseModal.vue'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import CampaignCurationPanel from './CampaignCurationPanel.vue'
 import DeleteCampaignModal from './DeleteCampaignModal.vue'

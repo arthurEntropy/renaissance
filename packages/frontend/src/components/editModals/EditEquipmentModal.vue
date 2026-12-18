@@ -37,7 +37,9 @@
       <!-- Art URL -->
       <div class="form-group vertical">
         <label for="artUrl" class="left-aligned">Art URL:</label>
-        <input type="text" id="artUrl" v-model="editedEquipment.artUrl" class="modal-input" />
+        <ImageUrlUpload @uploaded="editedEquipment.artUrl = $event">
+          <input type="text" id="artUrl" v-model="editedEquipment.artUrl" class="modal-input" />
+        </ImageUrlUpload>
       </div>
 
       <!-- Description -->
@@ -263,6 +265,7 @@ import TextEditor from '@/components/ui/textEditor/TextEditor.vue'
 import SourceCascadePicker from '@/components/ui/pickers/SourceCascadePicker.vue'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import BaseModal from '@/components/ui/modals/BaseModal.vue'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 import { useEditModalForm } from '@/composables/useEditModalForm'
 import { useAuthStore } from '@/stores/authStore'
 import { getDiceFontMaxClass } from '@/utils/diceFontUtils'

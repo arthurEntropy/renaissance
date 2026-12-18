@@ -33,7 +33,9 @@
       <!-- Art URL -->
       <div class="form-group vertical">
         <label for="artUrl" class="left-aligned">Art URL:</label>
-        <input type="text" id="artUrl" v-model="editedAbility.artUrl" class="modal-input" />
+        <ImageUrlUpload @uploaded="editedAbility.artUrl = $event">
+          <input type="text" id="artUrl" v-model="editedAbility.artUrl" class="modal-input" />
+        </ImageUrlUpload>
       </div>
 
       <!-- Description -->
@@ -146,6 +148,7 @@ import ActionTypePicker from '@/components/ui/pickers/ActionTypePicker.vue'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import FloatingActionButton from '@/components/ui/buttons/FloatingActionButton.vue'
 import BaseModal from '@/components/ui/modals/BaseModal.vue'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 import BiomeTagsCyclePicker from '@/components/ui/biome/BiomeTagsCyclePicker.vue'
 import { useEditModalForm } from '@/composables/useEditModalForm'
 import { FAB_TYPES, FAB_SIZES, FAB_VISIBILITIES } from '@/constants/fab'

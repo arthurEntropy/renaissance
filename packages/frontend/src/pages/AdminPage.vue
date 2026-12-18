@@ -17,7 +17,9 @@
                 <div class="expansion-admin-fields">
                     <div class="expansion-top-row">
                         <input v-model="item.name" @blur="update" class="name-input" placeholder="Expansion Name" />
-                        <input v-model="item.logoUrl" @blur="update" class="logo-input" placeholder="Logo URL" />
+                        <ImageUrlUpload @uploaded="item.logoUrl = $event; update()">
+                            <input v-model="item.logoUrl" @blur="update" class="logo-input" placeholder="Logo URL" />
+                        </ImageUrlUpload>
                         <img v-if="item.logoUrl" :src="previewUrl(item.logoUrl)" class="logo-preview" alt="Logo preview" loading="lazy" decoding="async" />
                     </div>
                     <div class="expansion-visibility-row">
@@ -107,7 +109,9 @@
                             placeholder="Description" />
                     </div>
                     <div class="biome-art-row">
-                        <input v-model="item.artUrl" @blur="update" class="url-input" placeholder="Art URL" />
+                        <ImageUrlUpload @uploaded="item.artUrl = $event; update()">
+                            <input v-model="item.artUrl" @blur="update" class="url-input" placeholder="Art URL" />
+                        </ImageUrlUpload>
                         <img v-if="item.artUrl" :src="previewUrl(item.artUrl)" class="biome-art-preview"
                             alt="Beast type art preview" loading="lazy" decoding="async" />
                     </div>
@@ -124,7 +128,9 @@
                     <input v-model="item.name" @blur="update" class="field-input" placeholder="Name" />
                     <input v-model="item.description" @blur="update" class="field-input" placeholder="Description" />
                     <div class="biome-art-row">
-                        <input v-model="item.artUrl" @blur="update" class="url-input" placeholder="Art URL" />
+                        <ImageUrlUpload @uploaded="item.artUrl = $event; update()">
+                            <input v-model="item.artUrl" @blur="update" class="url-input" placeholder="Art URL" />
+                        </ImageUrlUpload>
                         <img v-if="item.artUrl" :src="previewUrl(item.artUrl)" class="biome-art-preview" alt="Biome art preview" loading="lazy" decoding="async" />
                     </div>
                     <BiomeTagsCyclePicker :augment-tags="item.tags" :inhibit-tags="[]"
@@ -156,8 +162,10 @@
                         <input v-model="item.name" @blur="update" class="field-input" placeholder="Keeping Name" />
                         <input v-model.number="item.cost" @blur="update" type="number" min="0"
                             class="field-input cost-input" placeholder="Cost" />
-                        <input v-model="item.imageUrl" @blur="update" class="field-input flex-1"
-                            placeholder="Image URL" />
+                        <ImageUrlUpload @uploaded="item.imageUrl = $event; update()">
+                            <input v-model="item.imageUrl" @blur="update" class="field-input flex-1"
+                                placeholder="Image URL" />
+                        </ImageUrlUpload>
                         <img v-if="item.imageUrl" :src="previewUrl(item.imageUrl)" class="keeping-art-preview"
                             alt="Keeping image preview" loading="lazy" decoding="async" />
                     </div>
@@ -178,7 +186,9 @@
             :delete-confirm-message="() => 'Delete this placeholder image?'" :default-item="{ url: '', index: 0 }">
             <template #fields="{ item, update }">
                 <div class="placeholder-admin-fields">
-                    <input v-model="item.url" @blur="update" class="field-input flex-1" placeholder="Image URL" />
+                    <ImageUrlUpload @uploaded="item.url = $event; update()">
+                        <input v-model="item.url" @blur="update" class="field-input flex-1" placeholder="Image URL" />
+                    </ImageUrlUpload>
                     <img v-if="item.url" :src="previewUrl(item.url)" class="placeholder-preview" alt="Placeholder preview" loading="lazy" decoding="async" />
                 </div>
             </template>
@@ -190,7 +200,9 @@
             :delete-confirm-message="() => 'Delete this background image?'" :default-item="{ imageUrl: '', index: 0 }">
             <template #fields="{ item, update }">
                 <div class="placeholder-admin-fields">
-                    <input v-model="item.imageUrl" @blur="update" class="field-input flex-1" placeholder="Image URL" />
+                    <ImageUrlUpload @uploaded="item.imageUrl = $event; update()">
+                        <input v-model="item.imageUrl" @blur="update" class="field-input flex-1" placeholder="Image URL" />
+                    </ImageUrlUpload>
                     <img v-if="item.imageUrl" :src="previewUrl(item.imageUrl)" class="placeholder-preview" alt="Background preview" loading="lazy" decoding="async" />
                 </div>
             </template>
@@ -204,8 +216,10 @@
                 <div class="biome-admin-fields">
                     <input v-model="item.name" @blur="update" class="field-input" placeholder="Name" />
                     <div class="biome-art-row">
-                        <input v-model="item.cardBackgroundImage" @blur="update" class="url-input"
-                            placeholder="Card Background Image URL" />
+                        <ImageUrlUpload @uploaded="item.cardBackgroundImage = $event; update()">
+                            <input v-model="item.cardBackgroundImage" @blur="update" class="url-input"
+                                placeholder="Card Background Image URL" />
+                        </ImageUrlUpload>
                         <img v-if="item.cardBackgroundImage" :src="previewUrl(item.cardBackgroundImage)" class="biome-art-preview"
                             alt="Card background preview" loading="lazy" decoding="async" />
                     </div>
@@ -224,6 +238,7 @@ import { MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'
 import AdminToolsLayout from '@/components/features/admin/AdminToolsLayout.vue'
 import CollapsibleAdminSection from '@/components/features/admin/CollapsibleAdminSection.vue'
 import DataViewer from '@/components/features/admin/DataViewer.vue'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 import AdminListManager from '@/components/features/admin/AdminListManager.vue'
 import AdminCleanupPanel from '@/components/features/admin/AdminCleanupPanel.vue'
 import AdminReportingPanel from '@/components/features/admin/AdminReportingPanel.vue'

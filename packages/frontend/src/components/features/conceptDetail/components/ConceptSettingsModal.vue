@@ -3,15 +3,19 @@
     <!-- Detail Background Image URL -->
     <div class="form-group vertical settings-group">
       <label for="backgroundImage">Main Background Image URL:</label>
-      <input type="text" id="backgroundImage" v-model="localSettings.backgroundImage" class="modal-input"
-        placeholder="https://example.com/image.png" />
+      <ImageUrlUpload @uploaded="localSettings.backgroundImage = $event">
+        <input type="text" id="backgroundImage" v-model="localSettings.backgroundImage" class="modal-input"
+          placeholder="https://example.com/image.png" />
+      </ImageUrlUpload>
     </div>
 
     <!-- Card Background Image URL -->
     <div class="form-group vertical settings-group">
       <label for="cardBackgroundImage">Card Background Image URL:</label>
-      <input type="text" id="cardBackgroundImage" v-model="localSettings.cardBackgroundImage" class="modal-input"
-        placeholder="https://example.com/image.png" />
+      <ImageUrlUpload @uploaded="localSettings.cardBackgroundImage = $event">
+        <input type="text" id="cardBackgroundImage" v-model="localSettings.cardBackgroundImage" class="modal-input"
+          placeholder="https://example.com/image.png" />
+      </ImageUrlUpload>
     </div>
 
     <!-- Expansion Dropdown -->
@@ -39,6 +43,7 @@ import { useExpansionsStore } from '@/stores/expansionsStore'
 import { useConceptsStore } from '@/stores/conceptsStore'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import BaseModal from '@/components/ui/modals/BaseModal.vue'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 import { useConfirm } from '@/composables/useConfirm'
 
 const props = defineProps({

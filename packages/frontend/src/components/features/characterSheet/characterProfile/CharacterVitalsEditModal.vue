@@ -10,8 +10,10 @@
             <div class="form-group row">
                 <div class="form-column" style="flex: 1">
                     <label for="featured-art-url" class="left-aligned">Art URL:</label>
-                    <input type="url" v-model="formData.featuredArtUrl" id="featured-art-url" class="modal-input"
-                        placeholder="https://..." />
+                    <ImageUrlUpload @uploaded="formData.featuredArtUrl = $event">
+                        <input type="url" v-model="formData.featuredArtUrl" id="featured-art-url" class="modal-input"
+                            placeholder="https://..." />
+                    </ImageUrlUpload>
                 </div>
             </div>
 
@@ -282,6 +284,7 @@ import { useBeastTypesStore } from '@/stores/beastTypesStore'
 import { useAbilitiesStore } from '@/stores/abilitiesStore'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import BaseModal from '@/components/ui/modals/BaseModal.vue'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 import GeneticsWizardModal from './GeneticsWizardModal.vue'
 import AbilityCard from '@/components/ui/cards/item/AbilityCard.vue'
 import BiomeTagsCyclePicker from '@/components/ui/biome/BiomeTagsCyclePicker.vue'
