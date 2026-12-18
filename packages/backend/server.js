@@ -18,6 +18,7 @@ import {
 import { exportData, importData } from './controllers/adminDataController.js'
 import { listFiles, readFile, createFile, updateFile, deleteFile } from './controllers/adminFilesController.js'
 import { uploadImage } from './controllers/imageUploadController.js'
+import { scanUnusedImages, deleteUnusedImages } from './controllers/adminImageCleanupController.js'
 import { sendDiscordMessage } from './controllers/discordController.js'
 import { setupEngagementHandlers } from './controllers/sessionController.js'
 import { setupTabletopSocketHandlers } from './controllers/tabletopSocketController.js'
@@ -108,6 +109,7 @@ io.use(socketRequireApproved)
 const PORT = process.env.PORT || 3000
 
 app.use('/admin/files', express.json({ limit: '20mb' }))
+app.use('/admin/cleanup/images', express.json({ limit: '2mb' }))
 app.use(express.json())
 app.use(cors(corsOptions))
 
@@ -155,6 +157,8 @@ app.post('/images', verifyToken, requireAuth, requireApproved,
 // Admin cleanup routes
 app.get('/admin/cleanup/scan', verifyToken, requireAuth, requireAdmin, scanCleanup)
 app.post('/admin/cleanup/delete', verifyToken, requireAuth, requireAdmin, deleteCleanupItems)
+app.get('/admin/cleanup/images', verifyToken, requireAuth, requireAdmin, scanUnusedImages)
+app.post('/admin/cleanup/images/delete', verifyToken, requireAuth, requireAdmin, deleteUnusedImages)
 
 // Campaign routes (all require auth + approval)
 app.get('/campaigns/invites/pending', requireAuth, requireApproved, getPendingInvites)
