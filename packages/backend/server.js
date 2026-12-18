@@ -1,4 +1,4 @@
-import { config } from 'dotenv'
+import './config/environment.js'
 import express from 'express'
 import cors from 'cors'
 import { createServer } from 'http'
@@ -17,6 +17,8 @@ import {
 } from './controllers/adminCleanupController.js'
 import { exportData, importData } from './controllers/adminDataController.js'
 import { listFiles, readFile, createFile, updateFile, deleteFile } from './controllers/adminFilesController.js'
+import { uploadImage } from './controllers/imageUploadController.js'
+import { scanUnusedImages, deleteUnusedImages } from './controllers/adminImageCleanupController.js'
 import { sendDiscordMessage } from './controllers/discordController.js'
 import { setupEngagementHandlers } from './controllers/sessionController.js'
 import { setupTabletopSocketHandlers } from './controllers/tabletopSocketController.js'
@@ -71,10 +73,6 @@ import {
   requireCampaignFoundingGM,
 } from './middleware/campaignAuth.js'
 import { getAuth } from './config/firebase.js'
-
-// Load environment variables
-config({ path: new URL('../../.env', import.meta.url) })
-
 // Initialize Firebase Admin
 const auth = getAuth()
 if (!auth) {
@@ -111,6 +109,7 @@ io.use(socketRequireApproved)
 const PORT = process.env.PORT || 3000
 
 app.use('/admin/files', express.json({ limit: '20mb' }))
+app.use('/admin/cleanup/images', express.json({ limit: '2mb' }))
 app.use(express.json())
 app.use(cors(corsOptions))
 
@@ -152,10 +151,14 @@ app.get('/admin/files/content', verifyToken, requireAuth, requireAdmin, readFile
 app.post('/admin/files', verifyToken, requireAuth, requireAdmin, createFile)
 app.put('/admin/files', verifyToken, requireAuth, requireAdmin, updateFile)
 app.delete('/admin/files', verifyToken, requireAuth, requireAdmin, deleteFile)
+app.post('/images', verifyToken, requireAuth, requireApproved,
+  express.raw({ type: 'application/octet-stream', limit: '20mb' }), uploadImage)
 
 // Admin cleanup routes
 app.get('/admin/cleanup/scan', verifyToken, requireAuth, requireAdmin, scanCleanup)
 app.post('/admin/cleanup/delete', verifyToken, requireAuth, requireAdmin, deleteCleanupItems)
+app.get('/admin/cleanup/images', verifyToken, requireAuth, requireAdmin, scanUnusedImages)
+app.post('/admin/cleanup/images/delete', verifyToken, requireAuth, requireAdmin, deleteUnusedImages)
 
 // Campaign routes (all require auth + approval)
 app.get('/campaigns/invites/pending', requireAuth, requireApproved, getPendingInvites)

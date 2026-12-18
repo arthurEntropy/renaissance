@@ -81,21 +81,13 @@
         </template>
 
         <!-- Background map image -->
-        <template v-if="showBgInput">
-            <input ref="bgInputRef" v-model="bgUrlDraft" type="url" placeholder="Image URL…" class="bg-url-input"
-                @mousedown.stop @keydown.enter.stop="submitBgUrl" @keydown.escape.stop="cancelBgInput" />
-            <button class="tool-btn" @click="submitBgUrl">Apply</button>
-            <button class="tool-btn" @click="cancelBgInput">Cancel</button>
-        </template>
-        <template v-else>
-            <button class="tool-btn" @click="openBgInput">
-                <MapIcon class="btn-icon" /> {{ hasBackground ? 'Change Map' : 'Set Map' }}
-            </button>
-            <button v-if="hasBackground" class="tool-btn danger-btn" title="Remove background map"
-                @click="$emit('clear-background')">
-                Clear Map
-            </button>
-        </template>
+        <button class="tool-btn" @click="openBgInput">
+            <MapIcon class="btn-icon" /> {{ hasBackground ? 'Change Map' : 'Set Map' }}
+        </button>
+        <button v-if="hasBackground" class="tool-btn danger-btn" title="Remove background map"
+            @click="$emit('clear-background')">
+            Clear Map
+        </button>
 
         <div class="toolbar-divider" />
 
@@ -128,6 +120,18 @@
         </template>
     </div>
 
+    <BaseModal v-if="showBgInput" title="Map Image" @close="cancelBgInput">
+        <label for="map-image-url">Image URL</label>
+        <ImageUrlUpload @uploaded="bgUrlDraft = $event">
+            <input id="map-image-url" v-model="bgUrlDraft" type="url" placeholder="Image URL…"
+                class="modal-input" @keydown.enter.stop="submitBgUrl" />
+        </ImageUrlUpload>
+        <template #actions>
+            <ActionButton variant="neutral" size="large" text="Cancel" @click="cancelBgInput" />
+            <ActionButton variant="primary" size="large" text="Apply" @click="submitBgUrl" />
+        </template>
+    </BaseModal>
+
     <!-- Tabletop Switcher Modal -->
     <TabletopSwitcherModal v-if="showSwitcher && !isWorldMap" :tabletops="tabletops"
         :current-tabletop-id="currentTabletopId" :active-tabletop-id="activeTabletopId" @close="showSwitcher = false"
@@ -135,9 +139,12 @@
 </template>
 
 <script setup>
-import { ref, computed, nextTick } from 'vue'
+import { ref, computed } from 'vue'
 import { ArrowUturnLeftIcon, ArrowUturnRightIcon, MapIcon, BoltIcon, BoltSlashIcon } from '@heroicons/vue/24/outline'
 import TabletopSwitcherModal from './TabletopSwitcherModal.vue'
+import BaseModal from '@/components/ui/modals/BaseModal.vue'
+import ActionButton from '@/components/ui/buttons/ActionButton.vue'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 import { MIN_REFLECTION_EXTENT, MAX_REFLECTION_EXTENT, DEFAULT_REFLECTION_EXTENT } from '@/utils/tabletopReflection'
 
 const props = defineProps({
@@ -169,7 +176,6 @@ const emit = defineEmits(['zoom-in', 'zoom-out', 'increase-grid', 'decrease-grid
 
 const showBgInput = ref(false)
 const bgUrlDraft = ref('')
-const bgInputRef = ref(null)
 const showSwitcher = ref(false)
 
 const isCurrentTabletopActive = computed(
@@ -179,7 +185,6 @@ const isCurrentTabletopActive = computed(
 const openBgInput = () => {
     bgUrlDraft.value = props.currentBackgroundUrl || ''
     showBgInput.value = true
-    nextTick(() => bgInputRef.value?.focus())
 }
 
 const submitBgUrl = () => {
@@ -299,22 +304,6 @@ const handleSwitchTabletop = (tabletopId) => {
 .toolbar-checkbox input[type="checkbox"] {
     cursor: pointer;
     accent-color: var(--color-primary);
-}
-
-.bg-url-input {
-    background: var(--overlay-white-medium);
-    border: 1px solid var(--overlay-white-medium);
-    border-radius: var(--radius-5);
-    color: var(--color-text-primary);
-    font-size: var(--font-size-12);
-    font-family: var(--font-family-primary);
-    padding: 4px 8px;
-    width: 240px;
-    outline: none;
-}
-
-.bg-url-input:focus {
-    border-color: var(--color-primary);
 }
 
 .grid-color-input {

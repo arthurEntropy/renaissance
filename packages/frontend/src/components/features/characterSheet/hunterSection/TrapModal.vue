@@ -11,8 +11,10 @@
                     <img :src="icon.url" :alt="icon.label" class="icon-grid__img" />
                 </button>
             </div>
-            <input v-model="customUrl" type="url" placeholder="Or paste a custom image URL…"
-                class="modal-input url-input" @input="onCustomUrlInput" />
+            <ImageUrlUpload @uploaded="customUrl = $event; onCustomUrlInput()">
+                <input v-model="customUrl" type="url" placeholder="Or paste a custom image URL…"
+                    class="modal-input url-input" @input="onCustomUrlInput" />
+            </ImageUrlUpload>
             <div v-if="customUrl && isCustomSelected" class="custom-preview">
                 <img :src="customUrl" alt="Custom preview" class="custom-preview__img" />
             </div>
@@ -30,6 +32,7 @@ import { ref, computed, watch } from 'vue'
 import { HUNTER_ICON_KEYS, HUNTER_ICON_LABELS } from '@/constants/hunterConstants'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import BaseModal from '@/components/ui/modals/BaseModal.vue'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 
 // Static PNG icon imports resolved at build time
 import boxTrapIcon from '@/assets/icons/hunter/box_trap.png'

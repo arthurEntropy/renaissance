@@ -72,12 +72,14 @@
                     :disabled="selectedCount === 0 || isDeleting" @click="deleteSelected" />
             </div>
         </div>
+        <AdminImageCleanup />
     </CollapsibleAdminSection>
 </template>
 
 <script setup>
 import { ref, computed } from 'vue'
 import CollapsibleAdminSection from './CollapsibleAdminSection.vue'
+import AdminImageCleanup from './AdminImageCleanup.vue'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import AdminCleanupService from '@/services/admin/adminCleanupService'
 import AdminDataService from '@/services/admin/adminDataService'

@@ -2,10 +2,10 @@
   "id": "43887543-9783-44fd-b784-1b7ea909d564",
   "isDeleted": false,
   "createdAt": "2026-09-25T17:23:27.566Z",
-  "lastModified": "2026-12-11T13:21:17.146Z",
+  "lastModified": "2026-12-18T13:43:04.444Z",
   "name": "Future Release",
   "logoUrl": "https://images.renaissancegame.com/midjourney/v1/d0fa4406-d044-44a4-b7c5-20bb972d1d01/3/25bbd1990547322db19ce1719199929e4f12685a2e7f93acc5b6221f527c4e58/original.png",
-  "isAdminVisible": false,
+  "isAdminVisible": true,
   "isPublic": false,
   "index": 2,
   "imageMigration": {

@@ -12,8 +12,10 @@
                     <img :src="icon.url" :alt="icon.label" class="icon-grid__img" />
                 </button>
             </div>
-            <input v-model="customUrl" type="url" placeholder="Or paste a custom image URL…"
-                class="modal-input url-input" @input="onCustomUrlInput" />
+            <ImageUrlUpload @uploaded="customUrl = $event; onCustomUrlInput()">
+                <input v-model="customUrl" type="url" placeholder="Or paste a custom image URL…"
+                    class="modal-input url-input" @input="onCustomUrlInput" />
+            </ImageUrlUpload>
             <!-- Preview of custom URL -->
             <div v-if="customUrl && isCustomSelected" class="custom-preview">
                 <img :src="customUrl" alt="Custom preview" class="custom-preview__img" />
@@ -56,6 +58,7 @@ import { ref, computed, watch, onBeforeUnmount } from 'vue'
 import { WITCH_ICON_KEYS, WITCH_ICON_LABELS } from '@/constants/witchcraftConstants'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import BaseModal from '@/components/ui/modals/BaseModal.vue'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 
 // Static icon imports – resolved at build time by Vite
 import beadsIcon from '@/assets/icons/witch/beads.png'

@@ -100,7 +100,9 @@
     <div v-if="addModalOpen" class="modal-overlay" @click.self="closeAddModal">
       <div class="modal-content">
         <h3>Add New Image</h3>
-        <input type="text" v-model="newImageUrl" class="modal-input" placeholder="Enter image URL" ref="addUrlInput" />
+        <ImageUrlUpload @uploaded="newImageUrl = $event">
+          <input type="text" v-model="newImageUrl" class="modal-input" placeholder="Enter image URL" ref="addUrlInput" />
+        </ImageUrlUpload>
         <div class="modal-buttons">
           <ActionButton variant="neutral" size="small" text="Cancel" @click="closeAddModal" />
           <ActionButton variant="primary" size="small" text="Add Image" @click="saveNewImage" />
@@ -112,8 +114,10 @@
     <div v-if="editModalOpen" class="modal-overlay" @click.self="closeEditModal">
       <div class="modal-content">
         <h3>Edit Image</h3>
-        <input type="text" v-model="editImageUrl" class="modal-input" placeholder="Enter image URL"
-          ref="editUrlInput" />
+        <ImageUrlUpload @uploaded="editImageUrl = $event">
+          <input type="text" v-model="editImageUrl" class="modal-input" placeholder="Enter image URL"
+            ref="editUrlInput" />
+        </ImageUrlUpload>
         <div class="modal-buttons">
           <ActionButton variant="danger" size="small" text="Delete" @click="deleteImage" />
           <ActionButton variant="neutral" size="small" text="Cancel" @click="closeEditModal" />
@@ -137,6 +141,7 @@ import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import FloatingActionButton from '@/components/ui/buttons/FloatingActionButton.vue'
 import { FAB_TYPES, FAB_SIZES, FAB_VISIBILITIES } from '@/constants/fab'
 import FullSizeImageModal from '@/components/ui/modals/FullSizeImageModal.vue'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 import { ChevronLeftIcon, ChevronRightIcon } from '@heroicons/vue/24/outline'
 import { useArtStore } from '@/stores/artStore'
 import { ART_TYPES, IMAGE_GALLERY_MODES, MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'

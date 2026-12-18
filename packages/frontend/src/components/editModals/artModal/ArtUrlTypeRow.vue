@@ -2,8 +2,10 @@
     <div class="form-group url-type-row" :class="{ multi: isMultiEdit }">
         <div v-if="!isMultiEdit" class="url-field-group">
             <label for="art-url">Image URL</label>
-            <input id="art-url" :value="url" @input="$emit('update:url', $event.target.value)" type="text"
-                class="modal-input" placeholder="https://..." />
+            <ImageUrlUpload @uploaded="$emit('update:url', $event)">
+                <input id="art-url" :value="url" @input="$emit('update:url', $event.target.value)" type="text"
+                    class="modal-input" placeholder="https://..." />
+            </ImageUrlUpload>
         </div>
         <div class="type-toggle">
             <button type="button" class="type-button faces" :class="{ 'selected': selectedType === ART_TYPES.FACES }"
@@ -25,6 +27,7 @@
 <script setup>
 import { UserCircleIcon, PhotoIcon, MapIcon } from '@heroicons/vue/24/outline'
 import { ART_TYPES } from '@shared/constants/artConstants'
+import ImageUrlUpload from '@/components/ui/forms/ImageUrlUpload.vue'
 
 defineProps({
     url: {
