@@ -18,7 +18,7 @@
                     <div class="expansion-top-row">
                         <input v-model="item.name" @blur="update" class="name-input" placeholder="Expansion Name" />
                         <input v-model="item.logoUrl" @blur="update" class="logo-input" placeholder="Logo URL" />
-                        <img v-if="item.logoUrl" :src="item.logoUrl" class="logo-preview" alt="Logo preview" />
+                        <img v-if="item.logoUrl" :src="previewUrl(item.logoUrl)" class="logo-preview" alt="Logo preview" loading="lazy" decoding="async" />
                     </div>
                     <div class="expansion-visibility-row">
                         <label class="checkbox-label">
@@ -108,8 +108,8 @@
                     </div>
                     <div class="biome-art-row">
                         <input v-model="item.artUrl" @blur="update" class="url-input" placeholder="Art URL" />
-                        <img v-if="item.artUrl" :src="item.artUrl" class="biome-art-preview"
-                            alt="Beast type art preview" />
+                        <img v-if="item.artUrl" :src="previewUrl(item.artUrl)" class="biome-art-preview"
+                            alt="Beast type art preview" loading="lazy" decoding="async" />
                     </div>
                 </div>
             </template>
@@ -125,7 +125,7 @@
                     <input v-model="item.description" @blur="update" class="field-input" placeholder="Description" />
                     <div class="biome-art-row">
                         <input v-model="item.artUrl" @blur="update" class="url-input" placeholder="Art URL" />
-                        <img v-if="item.artUrl" :src="item.artUrl" class="biome-art-preview" alt="Biome art preview" />
+                        <img v-if="item.artUrl" :src="previewUrl(item.artUrl)" class="biome-art-preview" alt="Biome art preview" loading="lazy" decoding="async" />
                     </div>
                     <BiomeTagsCyclePicker :augment-tags="item.tags" :inhibit-tags="[]"
                         @update:augment-tags="(tags) => { item.tags = tags; update() }" />
@@ -158,8 +158,8 @@
                             class="field-input cost-input" placeholder="Cost" />
                         <input v-model="item.imageUrl" @blur="update" class="field-input flex-1"
                             placeholder="Image URL" />
-                        <img v-if="item.imageUrl" :src="item.imageUrl" class="keeping-art-preview"
-                            alt="Keeping image preview" />
+                        <img v-if="item.imageUrl" :src="previewUrl(item.imageUrl)" class="keeping-art-preview"
+                            alt="Keeping image preview" loading="lazy" decoding="async" />
                     </div>
                     <textarea v-model="item.description" @blur="update" class="field-input" placeholder="Description" />
                     <textarea v-model="item.gratuiti" @blur="update" class="field-input gratuiti-input"
@@ -179,7 +179,7 @@
             <template #fields="{ item, update }">
                 <div class="placeholder-admin-fields">
                     <input v-model="item.url" @blur="update" class="field-input flex-1" placeholder="Image URL" />
-                    <img v-if="item.url" :src="item.url" class="placeholder-preview" alt="Placeholder preview" />
+                    <img v-if="item.url" :src="previewUrl(item.url)" class="placeholder-preview" alt="Placeholder preview" loading="lazy" decoding="async" />
                 </div>
             </template>
         </AdminListManager>
@@ -191,7 +191,7 @@
             <template #fields="{ item, update }">
                 <div class="placeholder-admin-fields">
                     <input v-model="item.imageUrl" @blur="update" class="field-input flex-1" placeholder="Image URL" />
-                    <img v-if="item.imageUrl" :src="item.imageUrl" class="placeholder-preview" alt="Background preview" />
+                    <img v-if="item.imageUrl" :src="previewUrl(item.imageUrl)" class="placeholder-preview" alt="Background preview" loading="lazy" decoding="async" />
                 </div>
             </template>
         </AdminListManager>
@@ -206,8 +206,8 @@
                     <div class="biome-art-row">
                         <input v-model="item.cardBackgroundImage" @blur="update" class="url-input"
                             placeholder="Card Background Image URL" />
-                        <img v-if="item.cardBackgroundImage" :src="item.cardBackgroundImage" class="biome-art-preview"
-                            alt="Card background preview" />
+                        <img v-if="item.cardBackgroundImage" :src="previewUrl(item.cardBackgroundImage)" class="biome-art-preview"
+                            alt="Card background preview" loading="lazy" decoding="async" />
                     </div>
                 </div>
             </template>
@@ -219,6 +219,8 @@
 </template>
 
 <script setup>
+import { getOptimizedImageUrl } from '@/utils/imageOptimization'
+import { MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'
 import AdminToolsLayout from '@/components/features/admin/AdminToolsLayout.vue'
 import CollapsibleAdminSection from '@/components/features/admin/CollapsibleAdminSection.vue'
 import DataViewer from '@/components/features/admin/DataViewer.vue'
@@ -244,6 +246,8 @@ import { useArtPlaceholdersStore } from '@/stores/artPlaceholdersStore'
 import { useBackgroundImagesStore } from '@/stores/backgroundImagesStore'
 import { computed } from 'vue'
 import BiomeTagsCyclePicker from '@/components/ui/biome/BiomeTagsCyclePicker.vue'
+
+const previewUrl = (url) => getOptimizedImageUrl(url, MIDJOURNEY_IMAGE_CONTEXTS.SMALL)
 
 const toolNames = [
     'Ability Schools', 'Art Placeholders', 'Background Images', 'Beast Item Themes', 'Beast Types', 'Biomes',

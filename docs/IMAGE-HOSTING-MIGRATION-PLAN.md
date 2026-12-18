@@ -178,6 +178,14 @@ Confirm its size is under 200 MB, then use Admin > Data Sync to upload it. Verif
 
 **Remaining scope:** The CLI inventories JSON data only; the hard-coded application image URLs were migrated separately. The complete production sync and browser rendering after deployment have not yet been validated.
 
+### Frontend loading after migration
+
+Art, concept, and item cards defer offscreen images using native lazy loading. Item-card backgrounds and gallery neighbor preloads start when their container is within 600px of the viewport; full-size modal images load only when opened. Small art-library grids use the 384px variant, while large grids use 640px. Full-size maps retain their original resolution for zooming.
+
+The art library virtualizes both grouped and ungrouped grids, rendering rows near the viewport while retaining focused rows. Its filters and modal navigation still use the full dataset, but browser Find can only search mounted cards. Ability, equipment, and grouped concept cards use responsive independent columns rather than masonry measurements.
+
+Variant numbers are bounding-box limits, not guaranteed image widths: portrait or small originals may produce narrower files. Do not use these numbers as `srcset` width descriptors without recording the actual dimensions.
+
 ## Implementation sequence and acceptance checks
 
 1. **Inventory and safety:** implement read-only scanning and dry-run reports; identify live data, backups, duplicate references, nested arrays, query strings, and unsupported cases.

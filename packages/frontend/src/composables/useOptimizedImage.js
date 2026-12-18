@@ -74,22 +74,20 @@ export function useProgressiveOptimizedImage(
 
   const preloadFinalImage = () => {
     const targetFinalUrl = finalUrl.value
+    const currentRequestId = ++requestId
+    cleanupLoader()
 
     if (!targetFinalUrl) {
       isFinalLoaded.value = false
-      cleanupLoader()
       return
     }
 
     if (!isProgressive.value) {
       isFinalLoaded.value = true
-      cleanupLoader()
       return
     }
 
     isFinalLoaded.value = false
-    const currentRequestId = ++requestId
-    cleanupLoader()
 
     const img = new Image()
     img.decoding = 'async'

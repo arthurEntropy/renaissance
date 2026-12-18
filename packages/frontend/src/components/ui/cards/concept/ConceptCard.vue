@@ -2,13 +2,13 @@
   <div class="concept-card" role="button" tabindex="0" :aria-label="`Select ${concept.name}`"
     @click="$emit('select', concept, $event)" @keydown.enter="$emit('select', concept, $event)"
     @keydown.space.prevent="$emit('select', concept, $event)">
-    <img v-if="expansionLogoUrl" :src="expansionLogoUrl" :alt="`Expansion: ${expansion.name}`"
-      :title="`Expansion: ${expansion.name}`" class="expansion-logo-badge" />
+    <img v-if="expansionLogoUrl" :src="optimizedExpansionLogoUrl" :alt="`Expansion: ${expansion.name}`"
+      :title="`Expansion: ${expansion.name}`" class="expansion-logo-badge" loading="lazy" decoding="async" />
     <span v-if="concept.characterType === 'beast'" class="challenge-badge">
       {{ concept.challenge ?? 0 }}
     </span>
     <img v-if="conceptArtUrl" :src="optimizedConceptArtUrl" :alt="`${concept.name} concept art`"
-      class="concept-card-image" />
+      class="concept-card-image" loading="lazy" decoding="async" />
     <p ref="nameRef" class="concept-card-name">{{ concept.name }}</p>
     <slot />
   </div>
@@ -31,6 +31,7 @@ const optimizedConceptArtUrl = useOptimizedImage(() => conceptArtUrl.value, MIDJ
 
 const expansion = computed(() => props.expansions.find(e => e.id === props.concept.expansion))
 const expansionLogoUrl = computed(() => expansion.value?.logoUrl || '')
+const optimizedExpansionLogoUrl = useOptimizedImage(expansionLogoUrl, MIDJOURNEY_IMAGE_CONTEXTS.THUMBNAIL)
 
 defineEmits(['select'])
 

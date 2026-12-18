@@ -19,7 +19,7 @@
             </template>
 
             <!-- Grouped display -->
-            <GroupedMasonryGrid v-if="isGrouped" :gap="20" :row-height="10" justify-content="start"
+            <GroupedColumnGrid v-if="isGrouped" :gap="20" justify-content="start"
                 :grouped-items="groupedEquipment" persistence-key="concept-equipment-groups" class="cards-container">
                 <template #default="{ item }">
                     <EquipmentCard :equipment="item" :editable="isEditMode" :sources="sources" :art-expanded="true"
@@ -29,17 +29,19 @@
                         @update:showImprovements="updateEquipmentShowImprovements(item.id, $event)"
                         @update="handleCharacterUpdate" />
                 </template>
-            </GroupedMasonryGrid>
+            </GroupedColumnGrid>
 
             <!-- Ungrouped display -->
-            <MasonryGrid v-else :gap="20" :row-height="10" justify-content="start" class="cards-container">
-                <EquipmentCard v-for="item in sortedEquipment" :key="item.id" :equipment="item" :editable="isEditMode"
-                    :sources="sources" :art-expanded="true" :engagement-success-options="engagementSuccessOptions"
-                    :character="character" :show-improvement-toggle="!!character" @edit="$emit('edit-equipment', item)"
-                    :collapsible="false" :show-improvements="getEquipmentShowImprovements(item.id)"
-                    @update:showImprovements="updateEquipmentShowImprovements(item.id, $event)"
-                    @update="handleCharacterUpdate" />
-            </MasonryGrid>
+            <ColumnGrid v-else :items="sortedEquipment" :gap="20" justify-content="start" class="cards-container">
+                <template #default="{ item }">
+                    <EquipmentCard :equipment="item" :editable="isEditMode"
+                        :sources="sources" :art-expanded="true" :engagement-success-options="engagementSuccessOptions"
+                        :character="character" :show-improvement-toggle="!!character" @edit="$emit('edit-equipment', item)"
+                        :collapsible="false" :show-improvements="getEquipmentShowImprovements(item.id)"
+                        @update:showImprovements="updateEquipmentShowImprovements(item.id, $event)"
+                        @update="handleCharacterUpdate" />
+                </template>
+            </ColumnGrid>
 
         </ConceptSection>
     </div>
@@ -49,8 +51,8 @@
 import { computed, ref, onMounted } from 'vue'
 import ConceptSection from '../shared/ConceptSection.vue'
 import EquipmentCard from '@/components/ui/cards/item/EquipmentCard.vue'
-import MasonryGrid from '@/components/ui/layouts/MasonryGrid.vue'
-import GroupedMasonryGrid from '@/components/ui/layouts/GroupedMasonryGrid.vue'
+import ColumnGrid from '@/components/ui/layouts/ColumnGrid.vue'
+import GroupedColumnGrid from '@/components/ui/layouts/GroupedColumnGrid.vue'
 import SortingPicker from '@/components/ui/pickers/SortingPicker.vue'
 import FloatingActionButton from '@/components/ui/buttons/FloatingActionButton.vue'
 import { FAB_TYPES, FAB_VISIBILITIES } from '@/constants/fab'

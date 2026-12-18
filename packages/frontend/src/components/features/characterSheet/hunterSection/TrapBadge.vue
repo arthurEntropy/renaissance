@@ -20,7 +20,7 @@
 
         <!-- Art area -->
         <div class="badge__art-area" :class="{ 'badge__art-area--custom': isCustomImage }">
-            <img v-if="trap.imageUrl" :src="trap.imageUrl" class="badge__art-img"
+            <img v-if="trap.imageUrl" :src="optimizedTrapImage" class="badge__art-img"
                 :class="{ 'badge__art-img--custom': isCustomImage }" alt="" />
             <div v-else class="badge__art-placeholder">
                 <MapPinIcon class="badge__art-placeholder-icon" />
@@ -44,6 +44,8 @@ import FloatingActionButton from '@/components/ui/buttons/FloatingActionButton.v
 import DifficultyBadge from '@/components/ui/cards/item/DifficultyBadge.vue'
 import { FAB_TYPES, FAB_SIZES, FAB_VISIBILITIES } from '@/constants/fab'
 import { useConfirm } from '@/composables/useConfirm'
+import { useOptimizedImage } from '@/composables/useOptimizedImage'
+import { MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'
 
 const props = defineProps({
     trap: {
@@ -59,6 +61,7 @@ const props = defineProps({
 const emit = defineEmits(['add', 'edit', 'remove', 'update-difficulty'])
 
 const isCustomImage = computed(() => /^https?:\/\//i.test(props.trap?.imageUrl ?? ''))
+const optimizedTrapImage = useOptimizedImage(() => props.trap?.imageUrl, MIDJOURNEY_IMAGE_CONTEXTS.SMALL)
 
 async function handleRemove() {
     const { confirm } = useConfirm()
@@ -178,7 +181,7 @@ async function handleRemove() {
     position: relative;
     min-height: 32px;
     overflow: visible;
-    background-image: url('https://images.renaissancegame.com/midjourney/v1/25a3ebcf-bf80-4100-abb6-257d30e3538b/0/07aad44624ace79c622e115832060a51e3b803c30312b42fc50adbf7f1702946/original.png');
+    background-image: url('https://images.renaissancegame.com/midjourney/v1/25a3ebcf-bf80-4100-abb6-257d30e3538b/0/07aad44624ace79c622e115832060a51e3b803c30312b42fc50adbf7f1702946/w384.webp');
     background-size: cover;
     background-position: center;
 }

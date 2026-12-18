@@ -17,19 +17,20 @@
             <!-- Grouped by school display -->
             <template v-if="isGroupedBySchool">
                 <!-- Ungrouped abilities (no school) shown above groups, no header -->
-                <MasonryGrid v-if="noSchoolAbilities.length > 0" :gap="20" :row-height="10" justify-content="start"
-                    class="cards-container">
-                    <AbilityCard v-for="ability in noSchoolAbilities" :key="ability.id" :ability="ability"
-                        :editable="isEditMode" :sources="sources" :collapsible="false"
-                        :showImprovements="getAbilityShowImprovements(ability.id)"
-                        @update:showImprovements="updateAbilityShowImprovements(ability.id, $event)"
-                        @edit="$emit('edit-ability', ability)" :character="character"
-                        :show-improvement-toggle="!!character" :showSuccesses="getAbilityShowSuccesses(ability.id)"
-                        @update:showSuccesses="updateAbilityShowSuccesses(ability.id, $event)"
-                        @update="handleCharacterUpdate" />
-                </MasonryGrid>
+                <ColumnGrid v-if="noSchoolAbilities.length > 0" :items="noSchoolAbilities" :gap="20"
+                    justify-content="start" class="cards-container">
+                    <template #default="{ item: ability }">
+                        <AbilityCard :ability="ability" :editable="isEditMode" :sources="sources" :collapsible="false"
+                            :showImprovements="getAbilityShowImprovements(ability.id)"
+                            @update:showImprovements="updateAbilityShowImprovements(ability.id, $event)"
+                            @edit="$emit('edit-ability', ability)" :character="character"
+                            :show-improvement-toggle="!!character" :showSuccesses="getAbilityShowSuccesses(ability.id)"
+                            @update:showSuccesses="updateAbilityShowSuccesses(ability.id, $event)"
+                            @update="handleCharacterUpdate" />
+                    </template>
+                </ColumnGrid>
                 <!-- School-grouped abilities -->
-                <GroupedMasonryGrid v-if="schoolGroupedAbilities.length > 0" :gap="20" :row-height="10"
+                <GroupedColumnGrid v-if="schoolGroupedAbilities.length > 0" :gap="20"
                     justify-content="start" :grouped-items="schoolGroupedAbilities"
                     :persistence-key="`concept-abilities-school-groups-${concept?.id}`" class="cards-container">
                     <template #default="{ item }">
@@ -41,12 +42,12 @@
                             @update:showSuccesses="updateAbilityShowSuccesses(item.id, $event)"
                             @update="handleCharacterUpdate" />
                     </template>
-                </GroupedMasonryGrid>
+                </GroupedColumnGrid>
             </template>
 
             <!-- Grouped by mana color display -->
             <template v-else-if="isGroupedByManaColor">
-                <GroupedMasonryGrid v-if="manaColorGroupedAbilities.length > 0" :gap="20" :row-height="10"
+                <GroupedColumnGrid v-if="manaColorGroupedAbilities.length > 0" :gap="20"
                     justify-content="start" :grouped-items="manaColorGroupedAbilities"
                     :persistence-key="`concept-abilities-mana-color-groups-${concept?.id}`" class="cards-container">
                     <template #default="{ item }">
@@ -58,20 +59,21 @@
                             @update:showSuccesses="updateAbilityShowSuccesses(item.id, $event)"
                             @update="handleCharacterUpdate" />
                     </template>
-                </GroupedMasonryGrid>
+                </GroupedColumnGrid>
             </template>
 
             <!-- Ungrouped display -->
-            <MasonryGrid v-else :gap="20" :row-height="10" justify-content="start" class="cards-container">
-                <AbilityCard v-for="ability in sortedAbilities" :key="ability.id" :ability="ability"
-                    :editable="isEditMode" :sources="sources" :collapsible="false"
-                    :showImprovements="getAbilityShowImprovements(ability.id)"
-                    @update:showImprovements="updateAbilityShowImprovements(ability.id, $event)"
-                    @edit="$emit('edit-ability', ability)" :character="character" :show-improvement-toggle="!!character"
-                    :showSuccesses="getAbilityShowSuccesses(ability.id)"
-                    @update:showSuccesses="updateAbilityShowSuccesses(ability.id, $event)"
-                    @update="handleCharacterUpdate" />
-            </MasonryGrid>
+            <ColumnGrid v-else :items="sortedAbilities" :gap="20" justify-content="start" class="cards-container">
+                <template #default="{ item: ability }">
+                    <AbilityCard :ability="ability" :editable="isEditMode" :sources="sources" :collapsible="false"
+                        :showImprovements="getAbilityShowImprovements(ability.id)"
+                        @update:showImprovements="updateAbilityShowImprovements(ability.id, $event)"
+                        @edit="$emit('edit-ability', ability)" :character="character" :show-improvement-toggle="!!character"
+                        :showSuccesses="getAbilityShowSuccesses(ability.id)"
+                        @update:showSuccesses="updateAbilityShowSuccesses(ability.id, $event)"
+                        @update="handleCharacterUpdate" />
+                </template>
+            </ColumnGrid>
 
 
         </ConceptSection>
@@ -82,8 +84,8 @@
 import { computed, ref } from 'vue'
 import ConceptSection from '../shared/ConceptSection.vue'
 import AbilityCard from '@/components/ui/cards/item/AbilityCard.vue'
-import MasonryGrid from '@/components/ui/layouts/MasonryGrid.vue'
-import GroupedMasonryGrid from '@/components/ui/layouts/GroupedMasonryGrid.vue'
+import ColumnGrid from '@/components/ui/layouts/ColumnGrid.vue'
+import GroupedColumnGrid from '@/components/ui/layouts/GroupedColumnGrid.vue'
 import SortingPicker from '@/components/ui/pickers/SortingPicker.vue'
 import FloatingActionButton from '@/components/ui/buttons/FloatingActionButton.vue'
 import { FAB_TYPES, FAB_VISIBILITIES } from '@/constants/fab'

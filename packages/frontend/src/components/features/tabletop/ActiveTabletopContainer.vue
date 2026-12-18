@@ -13,6 +13,8 @@
 import { computed } from 'vue'
 import { useRouter } from 'vue-router'
 import { useCampaignStore } from '@/stores/campaignStore'
+import { getOptimizedImageUrl } from '@/utils/imageOptimization'
+import { MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'
 
 const router = useRouter()
 const campaignStore = useCampaignStore()
@@ -21,7 +23,7 @@ const activeCampaign = computed(() => campaignStore.activeCampaign)
 const activeTabletop = computed(() => campaignStore.activeTabletop)
 
 const previewStyle = computed(() => {
-    const url = activeTabletop.value?.backgroundImage?.url
+    const url = getOptimizedImageUrl(activeTabletop.value?.backgroundImage?.url, MIDJOURNEY_IMAGE_CONTEXTS.SMALL)
     if (!url) return {}
     return {
         backgroundImage: `url(${url})`,

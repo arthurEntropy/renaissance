@@ -3,7 +3,7 @@
         @keydown.space.prevent="handleClick" tabindex="0" role="button" :aria-label="`Select ${art?.type || 'art'} art`"
         :data-art-id="art.id">
         <div class="art-image">
-            <img :src="optimizedImageUrl" :alt="`${art?.type || 'art'} art`" />
+            <img :src="optimizedImageUrl" :alt="`${art?.type || 'art'} art`" loading="lazy" decoding="async" />
         </div>
         <div class="art-info">
             <div class="art-tags">
@@ -26,7 +26,7 @@ import { computed } from 'vue'
 import { UserCircleIcon, PhotoIcon, MapIcon, CheckIcon } from '@heroicons/vue/24/outline'
 import ChipTag from '@/components/ui/chips/ChipTag.vue'
 import { CHIP_TAG_VARIANTS } from '@/constants/chipTag'
-import { useOptimizedImage } from '@/composables/useOptimizedImage'
+import { getOptimizedImageUrl } from '@/utils/imageOptimization'
 import { MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'
 
 const props = defineProps({
@@ -37,12 +37,19 @@ const props = defineProps({
     isSelected: {
         type: Boolean,
         default: false
+    },
+    gridSize: {
+        type: String,
+        default: 'large'
     }
 })
 
 const emit = defineEmits(['click'])
 
-const optimizedImageUrl = useOptimizedImage(() => props.art?.url, MIDJOURNEY_IMAGE_CONTEXTS.MEDIUM)
+const optimizedImageUrl = computed(() => getOptimizedImageUrl(
+    props.art?.url,
+    props.gridSize === 'small' ? MIDJOURNEY_IMAGE_CONTEXTS.SMALL : MIDJOURNEY_IMAGE_CONTEXTS.MEDIUM
+))
 
 const typeIcon = computed(() => {
     const icons = {

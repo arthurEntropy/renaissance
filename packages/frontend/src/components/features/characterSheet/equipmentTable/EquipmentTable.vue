@@ -787,7 +787,4 @@ onMounted(async () => {
   z-index: 1;
 }
 
-.masonry-item {
-  position: relative;
-}
 </style>

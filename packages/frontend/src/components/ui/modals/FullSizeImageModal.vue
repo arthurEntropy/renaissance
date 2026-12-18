@@ -67,7 +67,7 @@ const {
     activeUrl: modalImageSrc,
     isProgressive,
     isFinalLoaded: isFullQualityLoaded
-} = useProgressiveOptimizedImage(() => props.imageUrl, {
+} = useProgressiveOptimizedImage(() => props.isOpen ? props.imageUrl : '', {
     previewContext: PROGRESSIVE_IMAGE_CONTEXTS.FULL_SIZE_MODAL.preview,
     finalContext: PROGRESSIVE_IMAGE_CONTEXTS.FULL_SIZE_MODAL.final
 })

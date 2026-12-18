@@ -103,7 +103,7 @@
     </ItemTableLayout>
 
     <!-- Flat/Ungrouped view using ItemCardsLayout -->
-    <ItemCardsLayout v-else-if="!groupByOption" ref="cardsLayoutRef" v-model:searchQuery="searchQuery"
+    <ItemCardsLayout v-else-if="!groupByOption" v-model:searchQuery="searchQuery"
         v-model:tagFilters="equipmentTagFilters" v-model:groupBy="groupByOption" v-model:sortOption="sortOption"
         v-model:viewMode="viewMode" :show-view-toggle="canShowTable" v-bind="layoutProps" @create="createEquipment"
         :alphabet-items="allFilteredEquipment" @load-more="loadMore" @select-letter="jumpToLetter">
@@ -138,8 +138,8 @@
         </template>
 
         <!-- Item cards slot -->
-        <template #item-cards="{ items }">
-            <EquipmentCard v-for="item in items" :key="item.id" :equipment="item"
+        <template #item-card="{ item }">
+            <EquipmentCard :equipment="item"
                 :data-alpha-letter="letterAnchorById.get(item.id)" :editable="isAdmin" :duplicatable="isAdmin"
                 :sources="sources" :art-expanded="true" :engagement-success-options="engagementSuccessOptions"
                 :collapsible="false" :showImprovements="getEquipmentShowImprovements(item.id)"
@@ -202,7 +202,7 @@
             </template>
         </FilterBar>
 
-        <GroupedMasonryGrid :gap="20" :row-height="10" justify-content="center" :grouped-items="groupedEquipment"
+        <GroupedColumnGrid :gap="20" justify-content="center" :grouped-items="groupedEquipment"
             :persistence-key="groupPersistenceKey" class="cards-container">
             <template #default="{ item }">
                 <EquipmentCard :equipment="item" :editable="isAdmin" :duplicatable="isAdmin" :sources="sources"
@@ -214,7 +214,7 @@
                     @update:showSuccesses="updateEquipmentShowSuccesses(item.id, $event)" :character="selectedCharacter"
                     :show-improvement-toggle="!!selectedCharacter" @update="handleCharacterUpdate" />
             </template>
-        </GroupedMasonryGrid>
+        </GroupedColumnGrid>
 
         <EditEquipmentModal v-if="showEditEquipmentModal" :equipment="equipmentToEdit" @update="saveEditedEquipment"
             @close="closeEditEquipmentModal" @delete="deleteEquipment(equipmentToEdit)" />
@@ -266,7 +266,7 @@ import ItemTableLayout from '@/components/ui/layouts/ItemTableLayout.vue'
 import EquipmentKeepingBadge from '@/components/ui/cards/item/EquipmentKeepingBadge.vue'
 import ChipTag from '@/components/ui/chips/ChipTag.vue'
 import FilterBar from '@/components/ui/FilterBar.vue'
-import GroupedMasonryGrid from '@/components/ui/layouts/GroupedMasonryGrid.vue'
+import GroupedColumnGrid from '@/components/ui/layouts/GroupedColumnGrid.vue'
 
 // Stores
 const equipmentStore = useEquipmentStore()
@@ -307,7 +307,6 @@ const engagementSuccessOptions = computed(() => engagementSuccessesStore.items)
 const isLoadingMore = ref(false)
 const improvementVisibility = ref(new Map())
 const successesVisibility = ref(new Map())
-const cardsLayoutRef = ref(null)
 
 // Computed properties
 const isAdmin = computed(() => authStore.isAdmin)
@@ -623,8 +622,6 @@ const jumpToLetter = async (letter) => {
     const itemIndex = allFilteredEquipment.value.findIndex((item) => getAlphabetLetter(item.name) === letter)
     if (itemIndex < 0) return
     revealThroughIndex(itemIndex)
-    await nextTick()
-    cardsLayoutRef.value?.updateGridLayout()
     await nextTick()
     document.querySelector(`.item-cards-layout [data-alpha-letter="${letter}"]`)
         ?.scrollIntoView({ behavior: 'instant', block: 'start' })

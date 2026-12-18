@@ -43,7 +43,7 @@
 
         <!-- Art Image -->
         <div v-if="item.artUrl && showCardArtwork" class="art-frame">
-          <img :src="optimizedArtUrl" :alt="item.name" class="art-image" />
+          <img :src="optimizedArtUrl" :alt="item.name" class="art-image" loading="lazy" decoding="async" />
         </div>
 
         <!-- Content sections for properties, description, and mechanics -->
@@ -99,7 +99,7 @@
 </template>
 
 <script setup>
-import { computed, inject } from 'vue'
+import { computed, inject, ref } from 'vue'
 import { useSourcesStore } from '@/stores/sourcesStore'
 import { useUserStore } from '@/stores/userStore'
 import { useBiomeStore } from '@/stores/biomeStore'
@@ -109,6 +109,7 @@ import { FAB_TYPES, FAB_SIZES, FAB_VISIBILITIES } from '@/constants/fab'
 import CardDescription from '@/components/ui/cards/item/CardDescription.vue'
 import { ItemType } from '@shared/constants/itemTypes'
 import { useOptimizedImage, useProgressiveOptimizedImage } from '@/composables/useOptimizedImage'
+import { useNearViewport } from '@/composables/useNearViewport'
 import ManaCostDisplay from '@/components/ui/mana/ManaCostDisplay.vue'
 import BiomeTagDisplay from '@/components/ui/biome/BiomeTagDisplay.vue'
 import { getManaCostColors } from '@/utils/calculateManaCost'
@@ -146,6 +147,8 @@ const userStore = useUserStore()
 
 // Composables
 const optimizedArtUrl = useOptimizedImage(() => props.item.artUrl, MIDJOURNEY_IMAGE_CONTEXTS.SMALL)
+const cardElement = ref(null)
+const isNearViewport = useNearViewport(cardElement)
 
 // Computed properties
 const sources = computed(() => sourcesStore.sources)
@@ -172,7 +175,7 @@ const rawCardBackgroundUrl = computed(() => {
 
 const {
   activeUrl: activeCardBackgroundUrl
-} = useProgressiveOptimizedImage(() => rawCardBackgroundUrl.value, {
+} = useProgressiveOptimizedImage(() => isNearViewport.value ? rawCardBackgroundUrl.value : null, {
   previewContext: PROGRESSIVE_IMAGE_CONTEXTS.BASE_CARD_BACKGROUND.preview,
   finalContext: PROGRESSIVE_IMAGE_CONTEXTS.BASE_CARD_BACKGROUND.final
 })

@@ -62,7 +62,7 @@
 html,
 body {
   background-size: cover;
-  background-image: var(--background-image-url, url('https://images.renaissancegame.com/midjourney/v1/b380594a-e352-4deb-b7b0-c3fff0095472/3/9dcd25a0d2d8ce98edfa9f7206496c4f15543f1f0e4000424cfdb967674d10d0/original.png')) !important;
+  background-image: var(--background-image-url, url('https://images.renaissancegame.com/midjourney/v1/b380594a-e352-4deb-b7b0-c3fff0095472/3/9dcd25a0d2d8ce98edfa9f7206496c4f15543f1f0e4000424cfdb967674d10d0/w2048.webp')) !important;
   background-position: center;
   background-attachment: fixed;
   background-color: var(--color-bg-primary);
@@ -88,7 +88,7 @@ body {
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background-image: var(--background-image-url, url('https://images.renaissancegame.com/midjourney/v1/b380594a-e352-4deb-b7b0-c3fff0095472/3/9dcd25a0d2d8ce98edfa9f7206496c4f15543f1f0e4000424cfdb967674d10d0/original.png'));
+    background-image: var(--background-image-url, url('https://images.renaissancegame.com/midjourney/v1/b380594a-e352-4deb-b7b0-c3fff0095472/3/9dcd25a0d2d8ce98edfa9f7206496c4f15543f1f0e4000424cfdb967674d10d0/w2048.webp'));
     background-position: left center;
     background-size: cover;
     background-repeat: no-repeat;
