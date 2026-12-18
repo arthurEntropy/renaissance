@@ -1,9 +1,19 @@
 {
   "name": "Ice",
-  "cardBackgroundImage": "https://cdn.midjourney.com/87f9b788-3024-40fe-a6b1-cdd2ed8b8cf6/0_3.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/87f9b788-3024-40fe-a6b1-cdd2ed8b8cf6/3/254adf267e26f80456048f013b8f12014db036a095d4b4962ce1d1efe14139df/original.png",
   "index": 1,
   "conceptType": "BEAST_ITEM_THEME",
   "id": "0ba19930-6743-4d2f-8039-d5a730d55002",
   "createdAt": "2026-07-22T01:50:54.284Z",
-  "lastModified": "2026-07-22T01:51:17.122Z"
+  "lastModified": "2026-07-22T01:51:17.122Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/87f9b788-3024-40fe-a6b1-cdd2ed8b8cf6/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/87f9b788-3024-40fe-a6b1-cdd2ed8b8cf6/3/254adf267e26f80456048f013b8f12014db036a095d4b4962ce1d1efe14139df/original.png"
+      }
+    ]
+  }
 }

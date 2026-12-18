@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Orbrin",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/28a52335-a55e-446d-b0e1-2cc5da0a21c3/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/28a52335-a55e-446d-b0e1-2cc5da0a21c3/0/e37c4076fd05fda91248207ecb35c5acc991c844874931323ead2c99446eeca7/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-12-11T15:01:55.660Z"
+  "updatedAt": "2026-12-11T15:01:55.660Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/28a52335-a55e-446d-b0e1-2cc5da0a21c3/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/28a52335-a55e-446d-b0e1-2cc5da0a21c3/0/e37c4076fd05fda91248207ecb35c5acc991c844874931323ead2c99446eeca7/original.png"
+      }
+    ]
+  }
 }

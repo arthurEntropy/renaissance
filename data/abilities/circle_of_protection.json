@@ -4,7 +4,7 @@
   "createdAt": "2026-01-22T15:37:29.741Z",
   "lastModified": "2026-08-03T22:12:32.515Z",
   "name": "Circle of Protection",
-  "artUrl": "https://cdn.midjourney.com/cc328b96-ee70-42eb-8e36-29058f20d45a/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/cc328b96-ee70-42eb-8e36-29058f20d45a/2/321985b04180ff79c21660ccb8e4f2d34a387d819dedf4fa1239b1880bb2b8f5/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Uncheck a Condition. If you did, you create a protective circle out to short range, which moves with you as you move.</p><p>Whenever a creature within the circle is targeted by an attack, you may check a Condition to apply one of the following effects, once per attack:</p><ul><li><p>Any rolls the creature is forced to make by the attack are favored.</p></li><li><p>The attack’s damage or Injury is reduced by 1d4+HEART.</p></li><li><p>The creature may reroll one engagement die for the attack.</p></li></ul><p>If the Condition you unchecked was Troubled, you may apply a second effect per attack.</p><p><strong>Describe the circle.</strong></p>",
   "successes": "",
   "improvements": [
@@ -29,5 +29,15 @@
   "manaCost": "",
   "canBeActive": true,
   "hasDifficulty": false,
-  "school": null
+  "school": null,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/cc328b96-ee70-42eb-8e36-29058f20d45a/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cc328b96-ee70-42eb-8e36-29058f20d45a/2/321985b04180ff79c21660ccb8e4f2d34a387d819dedf4fa1239b1880bb2b8f5/original.png"
+      }
+    ]
+  }
 }

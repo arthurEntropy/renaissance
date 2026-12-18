@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Steel Boots",
-  "artUrl": "https://cdn.midjourney.com/684c3282-5e22-45ab-a0f1-4f4e4a0cb9c5/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/684c3282-5e22-45ab-a0f1-4f4e4a0cb9c5/1/6967b76981c9b5ddb7498973b6f71bff1ca7b1d0e4b9f4ff36a3d73bb70e2103/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 4,
   "id": "3b153abb-0127-40cc-abbd-690f6ae9f06f",
   "createdAt": "2026-10-09T17:31:26.351Z",
-  "lastModified": "2026-11-10T19:45:29.452Z"
+  "lastModified": "2026-11-10T19:45:29.452Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/684c3282-5e22-45ab-a0f1-4f4e4a0cb9c5/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/684c3282-5e22-45ab-a0f1-4f4e4a0cb9c5/1/6967b76981c9b5ddb7498973b6f71bff1ca7b1d0e4b9f4ff36a3d73bb70e2103/original.png"
+      }
+    ]
+  }
 }

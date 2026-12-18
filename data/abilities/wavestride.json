@@ -4,7 +4,7 @@
   "createdAt": "2026-01-13T02:22:50.039Z",
   "lastModified": "2026-08-04T12:37:35.285Z",
   "name": "Wavestride",
-  "artUrl": "https://cdn.midjourney.com/e0ffc130-4bde-4039-a7b4-5490fe7a2f0b/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e0ffc130-4bde-4039-a7b4-5490fe7a2f0b/0/433cc470e5612a3359b4acc060c9b1d065a0c9a95ea064952d96704c3cd18225/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>You move water from a large source within short range. The water surrounds you, enhancing your movement. Uncheck any number of Conditions. For each Condition you unchecked (twice for Insecure), choose one:</p><ul><li><p>Your Speed increases by 15 ft.</p></li><li><p>The water may lift you in the air 15 ft.</p></li></ul><p>You may choose each option multiple times. The effects are cumulative.</p><p><strong>Describe how you are propelled.</strong></p>",
   "successes": "",
   "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
@@ -14,5 +14,15 @@
   "xpCost": 25,
   "manaCost": "3UU",
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e0ffc130-4bde-4039-a7b4-5490fe7a2f0b/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e0ffc130-4bde-4039-a7b4-5490fe7a2f0b/0/433cc470e5612a3359b4acc060c9b1d065a0c9a95ea064952d96704c3cd18225/original.png"
+      }
+    ]
+  }
 }

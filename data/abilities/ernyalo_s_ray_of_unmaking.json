@@ -4,7 +4,7 @@
   "createdAt": "2025-12-30T16:40:17.828Z",
   "lastModified": "2026-12-11T18:37:37.925Z",
   "name": "Ernyalo's Ray of Unmaking",
-  "artUrl": "https://cdn.midjourney.com/25fef22a-e56b-4eb1-adae-9819dbb309fc/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/25fef22a-e56b-4eb1-adae-9819dbb309fc/0/8f574fa73749fddb0d17b0c96b525ad67bdaeb6d8d900d31873dba684777f344/original.png",
   "description": "<p>A thin ray of light flashes from your pointing finger toward a creature or object within medium range.</p><p>If the target is a creature, roll Lore vs Dexterity. On a loss, the target rolls Injury twice. On a win, the target takes 10d6+40 damage. If this damage reduces the target to 0 Endurance, its body is disintegrated into scattered points of light. The creature dies immediately, leaving no physical remains.</p><p>If the target is an object, roll Lore (ill-favored if the object is magical), then halve the result. The halved result determines the maximum object size and Keeping that the spell can affect:</p><ul><li><p><strong>Size. </strong>If the object’s largest dimension, in feet, is less than or equal to the halved result, the object is completely disintegrated. Otherwise, a portion of the object up to that size is disintegrated instead.</p></li><li><p><strong>Keeping. </strong>If the object's Keeping's cost, in Treasure, is greater than the halved result, the spell cannot affect it, regardless of size.</p></li></ul><p><strong>Describe how you unmake your target.</strong></p>",
   "successes": "<p>✨: You may shape the spell so as to avoid disintegrating a particular portion of the target or a particular item that the creature is carrying.</p><p>🌞: If the target is a creature, the damage dice increase to d8s. If the target is an object, do not halve the result of the Lore role.</p><p>💀: The energy of the spell is more than you can handle. You cast the spell, but you also take 3d6 damage, roll Injury and check a Condition.</p>",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
@@ -14,5 +14,15 @@
   "mpCost": 10,
   "xpCost": 50,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/25fef22a-e56b-4eb1-adae-9819dbb309fc/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/25fef22a-e56b-4eb1-adae-9819dbb309fc/0/8f574fa73749fddb0d17b0c96b525ad67bdaeb6d8d900d31873dba684777f344/original.png"
+      }
+    ]
+  }
 }

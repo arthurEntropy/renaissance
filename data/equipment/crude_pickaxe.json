@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T15:34:44.836Z",
   "lastModified": "2026-12-10T21:30:00.013Z",
   "name": "Crude Pickaxe",
-  "artUrl": "https://cdn.midjourney.com/41bc49b5-7258-42b6-9f11-ba2ada91abc4/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/41bc49b5-7258-42b6-9f11-ba2ada91abc4/2/dce2a183fe1e568945622c842a96ce4377a945810eb2262dfc8bc450e64a5090/original.png",
   "description": "<p>When you Gather with this tool, roll 1d4.</p>",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/41bc49b5-7258-42b6-9f11-ba2ada91abc4/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/41bc49b5-7258-42b6-9f11-ba2ada91abc4/2/dce2a183fe1e568945622c842a96ce4377a945810eb2262dfc8bc450e64a5090/original.png"
+      }
+    ]
+  }
 }

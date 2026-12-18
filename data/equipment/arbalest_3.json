@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:33:27.533Z",
   "name": "Arbalest",
-  "artUrl": "https://cdn.midjourney.com/ced19db8-3355-4b82-8630-926a742756fe/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ced19db8-3355-4b82-8630-926a742756fe/1/666c5690566ece1bfb643add2c287be3bba9ecf7d10ba997e8742f1b21d610e6/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -31,5 +31,15 @@
   "defenseBonus": 0,
   "id": "ddbd3a1d-f13c-4ad3-924e-9f386a5b1a0c",
   "hasDifficulty": false,
-  "projectile": true
+  "projectile": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ced19db8-3355-4b82-8630-926a742756fe/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ced19db8-3355-4b82-8630-926a742756fe/1/666c5690566ece1bfb643add2c287be3bba9ecf7d10ba997e8742f1b21d610e6/original.png"
+      }
+    ]
+  }
 }

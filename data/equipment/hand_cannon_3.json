@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-08-28T15:36:22.038Z",
   "name": "Hand Cannon",
-  "artUrl": "https://cdn.midjourney.com/51d1706e-742a-4798-b8d3-aaf39743fa79/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/51d1706e-742a-4798-b8d3-aaf39743fa79/3/8a2ffedaf14ff4b7cc5ba70427eb99c3a49968c1d0447b6f0b28e73cc2da0469/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,5 +32,15 @@
   "defenseBonus": 0,
   "id": "4e5e912f-d4d9-44dc-afd3-8d776bc95dfd",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/51d1706e-742a-4798-b8d3-aaf39743fa79/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/51d1706e-742a-4798-b8d3-aaf39743fa79/3/8a2ffedaf14ff4b7cc5ba70427eb99c3a49968c1d0447b6f0b28e73cc2da0469/original.png"
+      }
+    ]
+  }
 }

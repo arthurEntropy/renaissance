@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T11:49:09.275Z",
   "name": "Redwood Pole",
-  "artUrl": "https://cdn.midjourney.com/798184f6-33b8-46e9-aece-ec0046edbf96/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/798184f6-33b8-46e9-aece-ec0046edbf96/0/7776b7323b49e567965a817688df8ff3398dd11b74559b823dd7229000b540bf/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,5 +36,15 @@
   "defenseBonus": 0,
   "id": "a0656587-f4ad-4bf3-a2b1-c4d68071de73",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/798184f6-33b8-46e9-aece-ec0046edbf96/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/798184f6-33b8-46e9-aece-ec0046edbf96/0/7776b7323b49e567965a817688df8ff3398dd11b74559b823dd7229000b540bf/original.png"
+      }
+    ]
+  }
 }

@@ -5,10 +5,10 @@
   "description": "<p>The ground is springy beneath your feet, the duff of ages piled in deep drifts among the great trees, whose bases rise far above your head before their first branches even begin. The smell of sap and bark permeates your nostrils until your own odor is lost to you. You feel insignificant in this ancient place. But there's something else here, too. Just visible under the curve of a root is a carved stone. And what's that overgrown structure just ahead? Could it be that people once lived here, in the very heart of the dominion of trees? Could there still be people here?</p><p>The ruins of the Haro Wood speak of a great civilization: grand staircases, tall temples, wide plazas, roads paved with flagstones. These are works of a scale, quality and artistry that could only have been achieved by a great and numerous people. And yet, today, one can walk for days through the Wood without meeting a soul.</p><p>Those that do dwell here are scattered. Here and there you'll find rangers, explorers, scholars, mercenaries, guides, hermits - outsiders who have come to this ancient land to discover, to exploit, to find themselves, or to forget some other place. There also persist a few small communities that maintain old ways and claim the ancient builders as kin. Even they, though, give the ruins a wide berth, fearing a latent magic within them.</p><p>In that fear lies a question: Are the ruins dead, or just sleeping?</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/0e1617a8-1110-4c7e-898f-00beaeddea42/0_2_640_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/0e1617a8-1110-4c7e-898f-00beaeddea42/2/47e5b61036667fb672a2c6a71b96d92555244b77be3bba30952e23c531cd6a15/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/eb7e50af-9ce2-4c8a-8902-7378886de60d/0_2.jpeg",
-  "cardBackgroundImage": "https://cdn.midjourney.com/f4e7e92b-e6eb-42b2-9572-aa0ed5dc3582/0_1.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/eb7e50af-9ce2-4c8a-8902-7378886de60d/2/95d100fb430e5b7586ecc7b31773efe674c05461540fafeb09b455f47f42456b/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/f4e7e92b-e6eb-42b2-9572-aa0ed5dc3582/1/276afec8bba6b420d76dca8bfb4c36dd9aa2a0bffdc61d937a23974c8e1e1bec/original.png",
   "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/the-harrow-wood-villages/pl.u-pMyljoEUK7P3g1?theme=dark\"></iframe>",
@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Green Stair, Bulge-Eye Falls, Grandfather Hemlock, The Haven Under-Root, The Dead Grove, The Map Cave, The Shrine of the Silver Monkey",
     "floraFauna": "Great Cedar, Hanging Moss, Hemlock, Cinnamon Fern, Waterflower, Redwood, Cress, Raven, Dire Elk, Green Bear, Red Salamander, Owlcat, Pine Viper, Star Beetle, Jade-Eyed Frog, Blink Lynx"
   },
-  "lastModified": "2026-11-07T16:10:15.515Z"
+  "lastModified": "2026-11-07T16:10:15.515Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0e1617a8-1110-4c7e-898f-00beaeddea42/0_2_640_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0e1617a8-1110-4c7e-898f-00beaeddea42/2/47e5b61036667fb672a2c6a71b96d92555244b77be3bba30952e23c531cd6a15/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/eb7e50af-9ce2-4c8a-8902-7378886de60d/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/eb7e50af-9ce2-4c8a-8902-7378886de60d/2/95d100fb430e5b7586ecc7b31773efe674c05461540fafeb09b455f47f42456b/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/f4e7e92b-e6eb-42b2-9572-aa0ed5dc3582/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f4e7e92b-e6eb-42b2-9572-aa0ed5dc3582/1/276afec8bba6b420d76dca8bfb4c36dd9aa2a0bffdc61d937a23974c8e1e1bec/original.png"
+      }
+    ]
+  }
 }

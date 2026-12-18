@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-08T19:54:50.896Z",
   "name": "Hand Axe",
-  "artUrl": "https://cdn.midjourney.com/a7299498-2081-4156-8bcb-1ffaaf11693d/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a7299498-2081-4156-8bcb-1ffaaf11693d/1/66a33045209542080dc4567d7f20006b79deca8ebba1a2ad95d0d23071ddc266/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -33,5 +33,15 @@
   "defenseBonus": 0,
   "id": "a03514b2-d777-4699-8137-275b24206c3a",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a7299498-2081-4156-8bcb-1ffaaf11693d/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a7299498-2081-4156-8bcb-1ffaaf11693d/1/66a33045209542080dc4567d7f20006b79deca8ebba1a2ad95d0d23071ddc266/original.png"
+      }
+    ]
+  }
 }

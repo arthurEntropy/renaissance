@@ -3,7 +3,7 @@
   "createdAt": "2026-04-14T01:11:48.892Z",
   "lastModified": "2026-12-11T18:38:51.674Z",
   "name": "Grikk's Heat",
-  "artUrl": "https://cdn.midjourney.com/6e24f4ed-668e-4406-b74e-0de3df09053f/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6e24f4ed-668e-4406-b74e-0de3df09053f/3/9db2f37b000091dba564e5bb5e3ebf4e0cab64eda16195ea2cfe708adf7510ed/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Choose a humanoid-made metal object within medium range. You cause the object to heat rapidly. Roll Lore to set the Difficulty.</p><p>Any creature touching the object takes 2d4 damage when you cast the spell. Once per round, beginning with your next turn, you may use a half action to cause this damage again.</p><p>Any time a creature holding or wearing the object and takes damage from it, it must roll Fortitude against the Difficulty. On a failure, it drops the object if possible. If it can't drop the object, all its skill checks are ill-favored for the next round.</p><p><strong>Describe how you heat the metal.</strong></p>",
   "successes": "<p>✨: +1d damage.</p><p>🌞: +2d damage.</p><p>💀: Another worn or carried metal object within medium range, chosen at random, becomes the target. Check a Condition.</p>",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
@@ -13,5 +13,15 @@
   "mpCost": 2,
   "xpCost": 10,
   "canBeActive": true,
-  "hasDifficulty": true
+  "hasDifficulty": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6e24f4ed-668e-4406-b74e-0de3df09053f/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6e24f4ed-668e-4406-b74e-0de3df09053f/3/9db2f37b000091dba564e5bb5e3ebf4e0cab64eda16195ea2cfe708adf7510ed/original.png"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Painted Leather Helm",
-  "artUrl": "https://cdn.midjourney.com/2d7cccf8-29e6-455a-8936-242ab6b58f03/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2d7cccf8-29e6-455a-8936-242ab6b58f03/0/113deb408f074bc5f5adb6c41bc5eb6e9c1f343db90f69ca54e502188b3f2e7d/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "a7e2be37-4932-48e5-b188-7471cd5ddd17",
   "createdAt": "2026-10-09T17:31:26.152Z",
-  "lastModified": "2026-11-10T21:47:09.052Z"
+  "lastModified": "2026-11-10T21:47:09.052Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2d7cccf8-29e6-455a-8936-242ab6b58f03/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2d7cccf8-29e6-455a-8936-242ab6b58f03/0/113deb408f074bc5f5adb6c41bc5eb6e9c1f343db90f69ca54e502188b3f2e7d/original.png"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Whip",
-  "artUrl": "https://cdn.midjourney.com/8853211c-bf1a-4405-81d4-ed4e74f0583f/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8853211c-bf1a-4405-81d4-ed4e74f0583f/3/3bfaffd66534e296f1e62fea003189a6f6ce800d4be917d8acd50e2703d0b336/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "98fbe67a-9c6e-4113-9ad4-1ca445579efc",
   "createdAt": "2026-10-09T17:31:15.351Z",
-  "lastModified": "2026-11-10T22:02:45.938Z"
+  "lastModified": "2026-11-10T22:02:45.938Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8853211c-bf1a-4405-81d4-ed4e74f0583f/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8853211c-bf1a-4405-81d4-ed4e74f0583f/3/3bfaffd66534e296f1e62fea003189a6f6ce800d4be917d8acd50e2703d0b336/original.png"
+      }
+    ]
+  }
 }

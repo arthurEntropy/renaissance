@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Javelin",
-  "artUrl": "https://cdn.midjourney.com/d0167957-37c8-4a38-9ce7-0809e59e7957/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d0167957-37c8-4a38-9ce7-0809e59e7957/0/8b7a147594bf5b30796c76b97ca1b4d2b81dbd9809a68f0798361d988643374f/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,5 +32,15 @@
   "defenseBonus": 0,
   "id": "5423a36f-1516-430d-aa79-5cce3544d66e",
   "createdAt": "2026-10-09T17:31:15.512Z",
-  "lastModified": "2026-11-11T14:15:14.805Z"
+  "lastModified": "2026-11-11T14:15:14.805Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d0167957-37c8-4a38-9ce7-0809e59e7957/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d0167957-37c8-4a38-9ce7-0809e59e7957/0/8b7a147594bf5b30796c76b97ca1b4d2b81dbd9809a68f0798361d988643374f/original.png"
+      }
+    ]
+  }
 }

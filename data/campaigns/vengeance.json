@@ -6,7 +6,7 @@
   "slug": "vengeance",
   "name": "Vengeance",
   "description": "Long ago, the Ascendant visited our world and unlocked a hidden power. For many long years the Chthonic Subcommittee greedily hoarded that power away while the people learned magic in secret and at risk of death. Then came the rising of the bards, stirring the people into revolution. The Subcommittee was overthrown and an age of free magic began. It is in this happy time that our heroes meet and discover that all is not well. Will they rise to defend their world against a growing threat? Or will they mostly focus on root vegetables and magic cows?",
-  "coverImageUrl": "https://cdn.midjourney.com/579f3b17-4c19-4409-80c6-875df4546d87/0_0.png",
+  "coverImageUrl": "https://images.renaissancegame.com/midjourney/v1/579f3b17-4c19-4409-80c6-875df4546d87/0/4f82f8bd7eaa654f645f314ff7b9009ca3577165be1b4f96849f4a3146b0b8b5/original.png",
   "foundingGmUserId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
   "members": [
     {
@@ -106,5 +106,15 @@
   ],
   "activeTabletopId": "3f52681d-7231-472d-9ce1-305d7db7c791",
   "worldMapTabletopId": "4549d4a8-2a44-48fe-9d9d-96117f6b3b4e",
-  "baneBoonPosition": 0.49066666666666664
+  "baneBoonPosition": 0.49066666666666664,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/579f3b17-4c19-4409-80c6-875df4546d87/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/579f3b17-4c19-4409-80c6-875df4546d87/0/4f82f8bd7eaa654f645f314ff7b9009ca3577165be1b4f96849f4a3146b0b8b5/original.png"
+      }
+    ]
+  }
 }

@@ -39,6 +39,8 @@ import { PlusIcon, SparklesIcon } from '@heroicons/vue/24/outline'
 import FloatingActionButton from '@/components/ui/buttons/FloatingActionButton.vue'
 import { FAB_TYPES, FAB_SIZES, FAB_VISIBILITIES } from '@/constants/fab'
 import { useConfirm } from '@/composables/useConfirm'
+import { useOptimizedImage } from '@/composables/useOptimizedImage'
+import { MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'
 
 const props = defineProps({
     familiar: {
@@ -49,9 +51,9 @@ const props = defineProps({
 
 const emit = defineEmits(['edit', 'remove', 'open'])
 
-const artUrl = computed(() => props.familiar?.featuredArtUrls?.[0] ?? null)
+const artUrl = useOptimizedImage(() => props.familiar?.featuredArtUrls?.[0] ?? null, MIDJOURNEY_IMAGE_CONTEXTS.SMALL)
 
-const isCustomImage = computed(() => /^https?:\/\//i.test(artUrl.value ?? ''))
+const isCustomImage = computed(() => /^https?:\/\//i.test(props.familiar?.featuredArtUrls?.[0] ?? ''))
 
 async function handleRemove() {
     const { confirm } = useConfirm()

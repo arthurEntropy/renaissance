@@ -1,7 +1,7 @@
 {
   "name": "Marsh",
   "description": "A permanently or seasonally flooded grassland of shallow water and emergent vegetation such as reeds, cattails, and sedges.",
-  "artUrl": "https://cdn.midjourney.com/57d30673-aa95-4c65-be91-490d952336d0/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/57d30673-aa95-4c65-be91-490d952336d0/1/60a9db170b774a9f15f6cb7618a3de68bd35391b0d8d0434555d5e489d6f65b5/original.png",
   "tags": [
     "plains",
     "wetland",
@@ -10,5 +10,15 @@
   "index": 21,
   "id": "11347618-17bc-4d34-9911-34cae40a5c97",
   "createdAt": "2026-03-04T13:54:37.411Z",
-  "lastModified": "2026-03-04T14:51:43.193Z"
+  "lastModified": "2026-03-04T14:51:43.193Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/57d30673-aa95-4c65-be91-490d952336d0/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/57d30673-aa95-4c65-be91-490d952336d0/1/60a9db170b774a9f15f6cb7618a3de68bd35391b0d8d0434555d5e489d6f65b5/original.png"
+      }
+    ]
+  }
 }

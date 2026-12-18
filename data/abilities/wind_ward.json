@@ -4,7 +4,7 @@
   "createdAt": "2026-08-03T22:28:04.942Z",
   "lastModified": "2026-08-04T00:09:40.412Z",
   "name": "Wind Ward",
-  "artUrl": "https://cdn.midjourney.com/99626bea-4314-4f9c-a064-af41be0de9ce/0_2.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/99626bea-4314-4f9c-a064-af41be0de9ce/2/6347d71bd08b821510b25d0e01b4427d9b3ee95cc80c1094df2257e53c8d8f7f/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Choose a creature within medium range. You surround them with swirling winds, granting them +3 temporary Defense.</p><p>Check a Condition. If the Condition you checked was Troubled, the creature gets an additional +2 temporary Defense.</p><p><strong>Describe how you defend them.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -19,5 +19,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/99626bea-4314-4f9c-a064-af41be0de9ce/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/99626bea-4314-4f9c-a064-af41be0de9ce/2/6347d71bd08b821510b25d0e01b4427d9b3ee95cc80c1094df2257e53c8d8f7f/original.png"
+      }
+    ]
+  }
 }

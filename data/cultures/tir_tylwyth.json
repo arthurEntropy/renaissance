@@ -5,10 +5,10 @@
   "description": "<p>Deep in the half-light beneath towering colonnades of ancient trees, the Fey Court presides over the city which has grown up around it. Pageantry and intrigue are the rule of the day among the courtiers, while the rest of the city maneuvers to anticipate and benefit from the various fads, rises and falls of the four Houses of the Seasons.</p><p>Despite this turmoil, the Court seems to draw more and more power from the forest, and new, fearsome beasts have begun appearing in the surrounding hills. It is said that the Court was built where the border between our world and the Fey Realm is worn thin. Some now fear whether the machinations of the Court threaten to tear it open completely...</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/b392c2f0-750f-47fe-ba27-d906e661d74a/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/b392c2f0-750f-47fe-ba27-d906e661d74a/0/42f1ac2a0336ac28aec4ff48dc55c9f697831693e9bef81623d21178eb804090/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/9ff8cfd6-5d65-4257-96ce-3d9ea4e258c1/0_2_2048_N.webp",
-  "cardBackgroundImage": "https://cdn.midjourney.com/ce7aa2b1-a531-4201-acaf-b95e9d99c25c/0_1.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/9ff8cfd6-5d65-4257-96ce-3d9ea4e258c1/2/133cc485ee974adadca241c5cfb71987f2f603347747189aef923d16c047c4ba/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/ce7aa2b1-a531-4201-acaf-b95e9d99c25c/1/0e3ebcee2f8cb9afd4369749985da0193c07fc1f434834fa8d3d56ce0223791e/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/tir-tylwyth-court-of-seasons/pl.u-zPyLq8RuxaR5Xr?theme=dark\"></iframe>",
@@ -46,5 +46,25 @@
     "pointsOfInterest": "The Fey Court, The Hall of Seasons, The Thousand-Root Banyan, Yewshade Grove, Lake Maelur, The Procession Road, The Elephant Yard, The Garland Market, The Old Boundary Stones, The Cove of Unquiet",
     "floraFauna": "Banyan, Neem, Tamarind, Sandalwood, Curry Leaf, Oak, Yew, Rowan, Kurinji, Palmyra Palm, Blue Deer, Wild Boar, Elephant, Peafowl, Nilgai, Otter, Raven, Rock Python, Blackbuck, Hound-of-the-Woods"
   },
-  "lastModified": "2026-11-09T16:47:42.070Z"
+  "lastModified": "2026-11-09T16:47:42.070Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b392c2f0-750f-47fe-ba27-d906e661d74a/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b392c2f0-750f-47fe-ba27-d906e661d74a/0/42f1ac2a0336ac28aec4ff48dc55c9f697831693e9bef81623d21178eb804090/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/9ff8cfd6-5d65-4257-96ce-3d9ea4e258c1/0_2_2048_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9ff8cfd6-5d65-4257-96ce-3d9ea4e258c1/2/133cc485ee974adadca241c5cfb71987f2f603347747189aef923d16c047c4ba/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/ce7aa2b1-a531-4201-acaf-b95e9d99c25c/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ce7aa2b1-a531-4201-acaf-b95e9d99c25c/1/0e3ebcee2f8cb9afd4369749985da0193c07fc1f434834fa8d3d56ce0223791e/original.png"
+      }
+    ]
+  }
 }

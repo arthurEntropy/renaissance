@@ -1,7 +1,7 @@
 {
   "name": "Open Sea",
   "description": "The vast expanse of ocean beyond coastal shallows, characterized by deep blue water, strong currents, and variable winds.",
-  "artUrl": "https://cdn.midjourney.com/ea5a35df-07e0-4609-bf36-08c08810330c/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ea5a35df-07e0-4609-bf36-08c08810330c/1/4e9d1753fa5a9a45303742c2cc0d9a325e4c3e414959c2738d1c2e43237b4f29/original.png",
   "tags": [
     "water",
     "temperate"
@@ -9,5 +9,15 @@
   "index": 25,
   "id": "f9c369c4-a416-4b7a-9c45-606710ea1892",
   "createdAt": "2026-03-04T13:54:37.411Z",
-  "lastModified": "2026-03-04T14:58:07.392Z"
+  "lastModified": "2026-03-04T14:58:07.392Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ea5a35df-07e0-4609-bf36-08c08810330c/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ea5a35df-07e0-4609-bf36-08c08810330c/1/4e9d1753fa5a9a45303742c2cc0d9a325e4c3e414959c2738d1c2e43237b4f29/original.png"
+      }
+    ]
+  }
 }

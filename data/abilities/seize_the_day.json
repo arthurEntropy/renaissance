@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-03-17T13:12:58.317Z",
   "name": "Seize The Day",
-  "artUrl": "https://cdn.midjourney.com/94512610-dc73-40ad-996f-113029631dce/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/94512610-dc73-40ad-996f-113029631dce/0/6e1461eaeed245e94575bf2c7c1260ffb4e50ec06ffe09ebc725126735c7bc9b/original.png",
   "description": "<p>Take another turn immediately after this one.</p><p><strong>Describe what inspires you to seize this moment.</strong></p>",
   "improvements": [],
   "source": "d4dce5e2-e767-464d-91f0-c40b47f788b3",
@@ -11,5 +11,15 @@
   "mpCost": 5,
   "xpCost": 10,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/94512610-dc73-40ad-996f-113029631dce/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/94512610-dc73-40ad-996f-113029631dce/0/6e1461eaeed245e94575bf2c7c1260ffb4e50ec06ffe09ebc725126735c7bc9b/original.png"
+      }
+    ]
+  }
 }

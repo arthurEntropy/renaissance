@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Dragon Hunter's Bracers",
-  "artUrl": "https://cdn.midjourney.com/8d8f717a-c720-4658-b5b2-bde89b3e7b03/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8d8f717a-c720-4658-b5b2-bde89b3e7b03/1/e4ff6c08c411a0c477cab1ed9425a84b409b0a03b872a540b57e3e7f95ef3b88/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 5,
   "id": "80051522-ed23-40ec-988e-8c1bf6662622",
   "createdAt": "2026-10-09T17:31:26.406Z",
-  "lastModified": "2026-11-12T00:21:46.852Z"
+  "lastModified": "2026-11-12T00:21:46.852Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8d8f717a-c720-4658-b5b2-bde89b3e7b03/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8d8f717a-c720-4658-b5b2-bde89b3e7b03/1/e4ff6c08c411a0c477cab1ed9425a84b409b0a03b872a540b57e3e7f95ef3b88/original.png"
+      }
+    ]
+  }
 }

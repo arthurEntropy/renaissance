@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:26:29.613Z",
   "name": "Spear",
-  "artUrl": "https://cdn.midjourney.com/9e3f49bc-27e3-4f47-b140-d73787f7eda3/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/9e3f49bc-27e3-4f47-b140-d73787f7eda3/1/932f472656ddd1ac68e045acc9e2e02928cddb25f4d772534e3e3f9d5f4d07f4/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -33,5 +33,15 @@
   "defenseBonus": 0,
   "id": "e0dcdf6f-48b6-4840-82b4-40b81843a87d",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9e3f49bc-27e3-4f47-b140-d73787f7eda3/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9e3f49bc-27e3-4f47-b140-d73787f7eda3/1/932f472656ddd1ac68e045acc9e2e02928cddb25f4d772534e3e3f9d5f4d07f4/original.png"
+      }
+    ]
+  }
 }

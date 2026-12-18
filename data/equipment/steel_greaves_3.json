@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Steel Greaves",
-  "artUrl": "https://cdn.midjourney.com/ccc9a0a8-ec65-4ba7-b6f5-bc9aec8773c8/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ccc9a0a8-ec65-4ba7-b6f5-bc9aec8773c8/2/dd3680bc65d7c9b4893287dcc7f3f874b2e27eb4380a6317e89912de51c63187/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 4,
   "id": "7ba04970-2343-4a9b-965f-0d9f47970aa1",
   "createdAt": "2026-10-09T17:31:26.355Z",
-  "lastModified": "2026-11-10T19:45:44.458Z"
+  "lastModified": "2026-11-10T19:45:44.458Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ccc9a0a8-ec65-4ba7-b6f5-bc9aec8773c8/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ccc9a0a8-ec65-4ba7-b6f5-bc9aec8773c8/2/dd3680bc65d7c9b4893287dcc7f3f874b2e27eb4380a6317e89912de51c63187/original.png"
+      }
+    ]
+  }
 }

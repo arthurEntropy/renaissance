@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Zazen",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/e6b69afe-f4c6-4128-8bd6-971c01dc46f8/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/e6b69afe-f4c6-4128-8bd6-971c01dc46f8/1/4740734a8e5c0cadb22c2ff7b9949d88cd540ea2d9e9cfd84419e59c30743898/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-12-11T14:55:15.532Z"
+  "updatedAt": "2026-12-11T14:55:15.532Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e6b69afe-f4c6-4128-8bd6-971c01dc46f8/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e6b69afe-f4c6-4128-8bd6-971c01dc46f8/1/4740734a8e5c0cadb22c2ff7b9949d88cd540ea2d9e9cfd84419e59c30743898/original.png"
+      }
+    ]
+  }
 }

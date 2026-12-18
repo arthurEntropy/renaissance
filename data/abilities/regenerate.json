@@ -3,7 +3,7 @@
   "createdAt": "2026-03-05T14:19:54.010Z",
   "lastModified": "2026-03-17T15:16:58.543Z",
   "name": "Regenerate",
-  "artUrl": "https://cdn.midjourney.com/eaadf410-1130-4fa1-b9ee-4223a495e6ad/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/eaadf410-1130-4fa1-b9ee-4223a495e6ad/0/bcf731c16fd2d44538445e18d6df1af5dea8960e676a16bed9cfa199330e006d/original.png",
   "description": "<p><em>Casting time: 1 minute.</em></p><p>You touch a creature and transfer some of your Symbiotes to it, stimulating its natural healing. The creature regains 4d8+HEART Endurance and halves its current Injury.</p><p>For the next hour, the Symbiotes continue to mend the creature’s body. It regains 1 Endurance at the start of each of its turns, or 12 Endurance per minute spent outside of combat. At the end of each minute, it also halves its current Injury.</p><p>Any severed digits or limbs regrow over the course of the hour. If you possess the severed part and hold it in place while casting this spell, it reattaches instantly.</p><p><strong>Describe the regeneration.</strong></p>",
   "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
   "school": "c1bc149a-25c9-4414-a736-1a6cdffb5719",
@@ -14,5 +14,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/eaadf410-1130-4fa1-b9ee-4223a495e6ad/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/eaadf410-1130-4fa1-b9ee-4223a495e6ad/0/bcf731c16fd2d44538445e18d6df1af5dea8960e676a16bed9cfa199330e006d/original.png"
+      }
+    ]
+  }
 }

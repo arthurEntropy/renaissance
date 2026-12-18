@@ -5,10 +5,10 @@
   "description": "",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/e1729a2c-2612-460c-9adc-3e1b4b708957/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/e1729a2c-2612-460c-9adc-3e1b4b708957/3/a6db5155e6e9bd421424bf3399d424add7f419ae7ca20a1334d6f005e5b209c3/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/7bc8c979-5c0d-4256-be74-e6b677199c01/0_2.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/25f66101-72b0-4c6a-b05d-9f91fbd0b1cd/0_3.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/7bc8c979-5c0d-4256-be74-e6b677199c01/2/f2dd7139ec529eee16917a6898e94e0d09b7a22493458b90a50fde9364ea0ff2/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/25f66101-72b0-4c6a-b05d-9f91fbd0b1cd/3/6b6b499e23fa47f963d7bf7c17ec76241588f55278f2c57a6cbcfd217ba45565/original.png",
   "expansion": "43887543-9783-44fd-b784-1b7ea909d564",
   "novizio": {
     "description": "<p>Aenean mollis egestas rutrum. Donec tincidunt sed elit nec fermentum. Sed facilisis velit eros, quis pretium neque fermentum dignissim. Nulla nec vestibulum nisl, nec rutrum mauris. Maecenas ac purus sit amet felis maximus sodales. Suspendisse potenti. Suspendisse at elit dapibus.</p>",
@@ -44,5 +44,25 @@
   },
   "lastModified": "2026-12-09T16:47:31.796Z",
   "hooks": [],
-  "playlists": []
+  "playlists": [],
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e1729a2c-2612-460c-9adc-3e1b4b708957/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e1729a2c-2612-460c-9adc-3e1b4b708957/3/a6db5155e6e9bd421424bf3399d424add7f419ae7ca20a1334d6f005e5b209c3/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/7bc8c979-5c0d-4256-be74-e6b677199c01/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7bc8c979-5c0d-4256-be74-e6b677199c01/2/f2dd7139ec529eee16917a6898e94e0d09b7a22493458b90a50fde9364ea0ff2/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/25f66101-72b0-4c6a-b05d-9f91fbd0b1cd/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/25f66101-72b0-4c6a-b05d-9f91fbd0b1cd/3/6b6b499e23fa47f963d7bf7c17ec76241588f55278f2c57a6cbcfd217ba45565/original.png"
+      }
+    ]
+  }
 }

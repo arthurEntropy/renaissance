@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Mandible",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/99dacecf-4e88-4f09-a152-88bf9723ea7c/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/99dacecf-4e88-4f09-a152-88bf9723ea7c/3/109a164013c8c0383174045c8e281c4da7e3c082601cdb38988834105c1ec118/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-12-11T15:05:28.932Z"
+  "updatedAt": "2026-12-11T15:05:28.932Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/99dacecf-4e88-4f09-a152-88bf9723ea7c/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/99dacecf-4e88-4f09-a152-88bf9723ea7c/3/109a164013c8c0383174045c8e281c4da7e3c082601cdb38988834105c1ec118/original.png"
+      }
+    ]
+  }
 }

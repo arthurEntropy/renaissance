@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Lich",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/4c84e15c-285a-4964-96eb-3e03a26a3d71/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/4c84e15c-285a-4964-96eb-3e03a26a3d71/1/ad7a82fa25c1d387d6cae41b6b6b616c76244b734588b867ac63db9fc337d280/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,5 +274,15 @@
     "b7e57001-0000-4000-a000-00000000000e",
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-12-11T15:05:46.384Z"
+  "updatedAt": "2026-12-11T15:05:46.384Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4c84e15c-285a-4964-96eb-3e03a26a3d71/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4c84e15c-285a-4964-96eb-3e03a26a3d71/1/ad7a82fa25c1d387d6cae41b6b6b616c76244b734588b867ac63db9fc337d280/original.png"
+      }
+    ]
+  }
 }

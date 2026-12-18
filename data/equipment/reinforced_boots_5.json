@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Reinforced Boots",
-  "artUrl": "https://cdn.midjourney.com/ce8727ba-4683-46ce-93b0-aacffe79b962/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ce8727ba-4683-46ce-93b0-aacffe79b962/2/a2992e9d8f2e80aab88a630b7f1fccbf03cff0ef75b639519dd4c32c7af074b4/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 3,
   "id": "d35cba37-2b00-4a92-bad9-9b7978cfdff1",
   "createdAt": "2026-10-09T17:31:26.283Z",
-  "lastModified": "2026-11-11T20:27:22.012Z"
+  "lastModified": "2026-11-11T20:27:22.012Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ce8727ba-4683-46ce-93b0-aacffe79b962/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ce8727ba-4683-46ce-93b0-aacffe79b962/2/a2992e9d8f2e80aab88a630b7f1fccbf03cff0ef75b639519dd4c32c7af074b4/original.png"
+      }
+    ]
+  }
 }

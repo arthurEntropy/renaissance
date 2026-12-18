@@ -1,7 +1,7 @@
 {
   "name": "Rocky Coast",
   "description": "A shoreline of exposed bedrock and sea cliffs battered by ocean waves, dotted with tide pools and nesting seabirds.",
-  "artUrl": "https://cdn.midjourney.com/471878eb-b913-4ce7-ac64-fad72f823f59/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/471878eb-b913-4ce7-ac64-fad72f823f59/1/d8d902072b14be6e8a54993feef65b7d13411dc57ea17e4b78e804eef32c830c/original.png",
   "tags": [
     "mountain",
     "water",
@@ -10,5 +10,15 @@
   "index": 27,
   "id": "f673cbca-b0a0-42da-8921-c8583d287a0a",
   "createdAt": "2026-03-04T13:54:37.411Z",
-  "lastModified": "2026-03-04T14:59:54.191Z"
+  "lastModified": "2026-03-04T14:59:54.191Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/471878eb-b913-4ce7-ac64-fad72f823f59/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/471878eb-b913-4ce7-ac64-fad72f823f59/1/d8d902072b14be6e8a54993feef65b7d13411dc57ea17e4b78e804eef32c830c/original.png"
+      }
+    ]
+  }
 }

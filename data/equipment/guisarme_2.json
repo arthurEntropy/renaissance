@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Guisarme",
-  "artUrl": "https://cdn.midjourney.com/52bcac65-5a3e-4613-b15e-05cec99ab713/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/52bcac65-5a3e-4613-b15e-05cec99ab713/2/e671e315911aecd64a27c6f9e9b2498d4947dd359ed9b623da11775928e57889/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "5bdef626-0afe-48bd-82a8-153ae2917e0f",
   "createdAt": "2026-10-09T17:31:15.464Z",
-  "lastModified": "2026-11-11T18:37:00.930Z"
+  "lastModified": "2026-11-11T18:37:00.930Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/52bcac65-5a3e-4613-b15e-05cec99ab713/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/52bcac65-5a3e-4613-b15e-05cec99ab713/2/e671e315911aecd64a27c6f9e9b2498d4947dd359ed9b623da11775928e57889/original.png"
+      }
+    ]
+  }
 }

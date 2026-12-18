@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Rootling",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/5049ef91-7c2a-4d94-9619-94bf8a66b8d3/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/5049ef91-7c2a-4d94-9619-94bf8a66b8d3/1/4506bdf11435568e5c88276e8a8a3f4744c75798fba9cf049a7b9e9be5de02c0/original.png"
   ],
   "speed": {
     "current": 0,
@@ -273,5 +273,15 @@
     "b7e57001-0000-4000-a000-00000000000d",
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-12-11T15:01:11.575Z"
+  "updatedAt": "2026-12-11T15:01:11.575Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/5049ef91-7c2a-4d94-9619-94bf8a66b8d3/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5049ef91-7c2a-4d94-9619-94bf8a66b8d3/1/4506bdf11435568e5c88276e8a8a3f4744c75798fba9cf049a7b9e9be5de02c0/original.png"
+      }
+    ]
+  }
 }

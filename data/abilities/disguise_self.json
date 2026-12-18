@@ -1,9 +1,9 @@
 {
   "id": "56619d29-3c7b-4d27-9a22-1616c5a54fb7",
   "createdAt": "2026-04-03T15:21:31.509Z",
-  "lastModified": "2026-10-12T02:56:52.361Z",
+  "lastModified": "2026-12-14T21:54:36.588Z",
   "name": "Disguise Self",
-  "artUrl": "https://cdn.midjourney.com/c8b9057a-9f0b-4f42-ae77-a1dc86e0f4a0/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a7078277-3ad2-4595-946e-1e902fb231d0/3/5f4a3255096800b091451bd85c63a55c7f4bf3a7bd3760ae5c1bb9ad0f6e513a/original.png",
   "description": "<p><em>Concentration, up to 1 hour.</em></p><p>You create an illusory disguise, transforming your appearance. You determine every detail of your physical attributes, apparel, equipment and voice. Your appearance must remain humanoid and the changes to your height and weight may be no more than 2 ft and 200 lbs, respectively. Roll Perform to set the Difficulty.</p><p>If a creature interacts with you physically, it may roll Insight against the Difficulty to see through the illusion, which becomes permanently translucent to them on a pass.</p><p><strong>Describe how you transform.</strong></p>",
   "improvements": [
     {
@@ -13,7 +13,7 @@
       "id": "9d4f6632-b4e0-406d-8451-b3e940828d26"
     },
     {
-      "name": "Seeming",
+      "name": "Mass Disguise",
       "description": "<p>You may target any number of creatures - humanoid or non-humanoid - within short range. In addition to the restrictions described above, you cannot change a creature's body type (for example, a four-legged creature must remain four-legged when disguised).</p>",
       "xpCost": 30,
       "id": "2566be82-185a-42eb-ab5d-591c5dadc04e"
@@ -26,5 +26,15 @@
   "mpCost": 2,
   "xpCost": 10,
   "canBeActive": true,
-  "hasDifficulty": true
+  "hasDifficulty": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a7078277-3ad2-4595-946e-1e902fb231d0/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a7078277-3ad2-4595-946e-1e902fb231d0/3/5f4a3255096800b091451bd85c63a55c7f4bf3a7bd3760ae5c1bb9ad0f6e513a/original.png"
+      }
+    ]
+  }
 }

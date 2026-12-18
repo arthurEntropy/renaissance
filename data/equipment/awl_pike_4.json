@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Awl-Pike",
-  "artUrl": "https://cdn.midjourney.com/dae2d96a-8f84-4e8a-a292-7f3ca6a0c1bd/0_0.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/dae2d96a-8f84-4e8a-a292-7f3ca6a0c1bd/0/9094fa313ab299f7a0fc102637f21517ea61b8a08dc622106ec3d6cb0b562e65/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -37,5 +37,15 @@
   "defenseBonus": 0,
   "id": "f1524522-c74a-460b-9105-33742109601b",
   "createdAt": "2026-10-09T17:31:15.445Z",
-  "lastModified": "2026-11-10T22:58:26.216Z"
+  "lastModified": "2026-11-10T22:58:26.216Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/dae2d96a-8f84-4e8a-a292-7f3ca6a0c1bd/0_0.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/dae2d96a-8f84-4e8a-a292-7f3ca6a0c1bd/0/9094fa313ab299f7a0fc102637f21517ea61b8a08dc622106ec3d6cb0b562e65/original.png"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Buckskin Greaves",
-  "artUrl": "https://cdn.midjourney.com/b6d1ee0b-b390-4647-859e-6e2b067f4794/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b6d1ee0b-b390-4647-859e-6e2b067f4794/0/e0a8f6af5f9a4ad10fac0f9df2a2c08cb59e271b00a41cad790a90ca44eeefb8/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "1f50b0ca-00c3-4e46-90f3-06fc89290953",
   "createdAt": "2026-10-09T17:31:26.201Z",
-  "lastModified": "2026-11-11T03:32:27.809Z"
+  "lastModified": "2026-11-11T03:32:27.809Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b6d1ee0b-b390-4647-859e-6e2b067f4794/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b6d1ee0b-b390-4647-859e-6e2b067f4794/0/e0a8f6af5f9a4ad10fac0f9df2a2c08cb59e271b00a41cad790a90ca44eeefb8/original.png"
+      }
+    ]
+  }
 }

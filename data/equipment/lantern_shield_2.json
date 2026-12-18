@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Lantern Shield",
-  "artUrl": "https://cdn.midjourney.com/cd1b7376-5fdd-472d-9773-9550da574785/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/cd1b7376-5fdd-472d-9773-9550da574785/3/feae76ad96431ec9bbfeb9a4312ffafa0ffad662ae27c717bda56d30e6f969bb/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -37,5 +37,15 @@
   "defenseBonus": 0,
   "id": "c7eb75a3-633a-4712-90f4-a8496a28c75d",
   "createdAt": "2026-10-09T17:31:15.422Z",
-  "lastModified": "2026-11-10T19:06:54.798Z"
+  "lastModified": "2026-11-10T19:06:54.798Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/cd1b7376-5fdd-472d-9773-9550da574785/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cd1b7376-5fdd-472d-9773-9550da574785/3/feae76ad96431ec9bbfeb9a4312ffafa0ffad662ae27c717bda56d30e6f969bb/original.png"
+      }
+    ]
+  }
 }

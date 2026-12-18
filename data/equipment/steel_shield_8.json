@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Steel Shield",
-  "artUrl": "https://cdn.midjourney.com/22e9f45a-6cd5-432a-8d09-5f36cec35410/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/22e9f45a-6cd5-432a-8d09-5f36cec35410/0/62c83fec07683bb3f97db42243c00ee4784e8abb752271e1a697730ac53c2b65/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 4,
   "id": "53969e83-6fc0-46df-b3b1-4e523b6be974",
   "createdAt": "2026-10-09T17:31:26.379Z",
-  "lastModified": "2026-11-12T00:12:49.031Z"
+  "lastModified": "2026-11-12T00:12:49.031Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/22e9f45a-6cd5-432a-8d09-5f36cec35410/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/22e9f45a-6cd5-432a-8d09-5f36cec35410/0/62c83fec07683bb3f97db42243c00ee4784e8abb752271e1a697730ac53c2b65/original.png"
+      }
+    ]
+  }
 }

@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Dread Squire",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/c569ddd0-3264-43e6-a74a-9cb9cc209926/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/c569ddd0-3264-43e6-a74a-9cb9cc209926/0/6f6c91bcc3f08a73a23874a1ae3ea95ee94ca1400108eddcc92c970932bcad6e/original.png"
   ],
   "speed": {
     "current": 30,
@@ -382,5 +382,15 @@
     "b7e57001-0000-4000-a000-000000000008"
   ],
   "updatedAt": "2026-11-30T14:17:41.229Z",
-  "challenge": 32
+  "challenge": 32,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c569ddd0-3264-43e6-a74a-9cb9cc209926/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c569ddd0-3264-43e6-a74a-9cb9cc209926/0/6f6c91bcc3f08a73a23874a1ae3ea95ee94ca1400108eddcc92c970932bcad6e/original.png"
+      }
+    ]
+  }
 }

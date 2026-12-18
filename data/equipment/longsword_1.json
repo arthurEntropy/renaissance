@@ -4,7 +4,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-08T19:55:30.424Z",
   "name": "Longsword",
-  "artUrl": "https://cdn.midjourney.com/e71ae3f7-7cee-47b5-86b0-f9eaa2c5d5a6/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e71ae3f7-7cee-47b5-86b0-f9eaa2c5d5a6/1/7ca54d66665a26dccbe78862e58240b0ca61df7a666ed45057947e9e1c166cae/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,5 +39,15 @@
   ],
   "defenseBonus": 0,
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e71ae3f7-7cee-47b5-86b0-f9eaa2c5d5a6/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e71ae3f7-7cee-47b5-86b0-f9eaa2c5d5a6/1/7ca54d66665a26dccbe78862e58240b0ca61df7a666ed45057947e9e1c166cae/original.png"
+      }
+    ]
+  }
 }

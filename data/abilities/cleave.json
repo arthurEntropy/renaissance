@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-03-17T00:40:47.344Z",
   "name": "Cleave",
-  "artUrl": "https://cdn.midjourney.com/ff15e619-f33b-4e24-8748-6f3aa5f74428/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ff15e619-f33b-4e24-8748-6f3aa5f74428/1/3976b2e5a7a5be150e55ac36c4e0232f9c9ea645846156e13058b9ce4bcd93fe/original.png",
   "description": "<p><em>Trigger: You hit a creature with a melee attack.</em></p><p>You may hit another adjacent creature with a glancing blow, dealing BODY damage to them.</p><p><strong>Describe the arc of your swing.</strong></p>",
   "source": "1e4131c7-8a6f-422c-998a-5147600c946e",
   "actionCost": "c4df395c-8284-4c4f-bf01-e293ed51c58c",
   "mpCost": 1,
   "xpCost": 5,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ff15e619-f33b-4e24-8748-6f3aa5f74428/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ff15e619-f33b-4e24-8748-6f3aa5f74428/1/3976b2e5a7a5be150e55ac36c4e0232f9c9ea645846156e13058b9ce4bcd93fe/original.png"
+      }
+    ]
+  }
 }

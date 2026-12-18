@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Soldier's Shield",
-  "artUrl": "https://cdn.midjourney.com/17b05fff-7ed4-4bc0-99c6-e7b42a16cd1c/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/17b05fff-7ed4-4bc0-99c6-e7b42a16cd1c/2/3563174747b60b28aa86134bc6623d165f9c65ab84552fd2e8e54ca2d4991101/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 3,
   "id": "c5809f27-28a6-4e7c-a648-304bab1c177f",
   "createdAt": "2026-10-09T17:31:26.310Z",
-  "lastModified": "2026-11-10T18:41:14.618Z"
+  "lastModified": "2026-11-10T18:41:14.618Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/17b05fff-7ed4-4bc0-99c6-e7b42a16cd1c/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/17b05fff-7ed4-4bc0-99c6-e7b42a16cd1c/2/3563174747b60b28aa86134bc6623d165f9c65ab84552fd2e8e54ca2d4991101/original.png"
+      }
+    ]
+  }
 }

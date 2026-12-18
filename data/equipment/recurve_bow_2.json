@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:30:03.017Z",
   "name": "Recurve Bow",
-  "artUrl": "https://cdn.midjourney.com/8cccf722-0d97-4fc3-a534-8740760c0282/0_2.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8cccf722-0d97-4fc3-a534-8740760c0282/2/d90f95fe55de17811c5798a819fdf011c8df0cf069a9ca81898f2f3df609ba4a/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -31,5 +31,15 @@
   "defenseBonus": 0,
   "id": "b1ded4ca-8f7c-4a9b-98f9-924d670c2091",
   "hasDifficulty": false,
-  "projectile": true
+  "projectile": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8cccf722-0d97-4fc3-a534-8740760c0282/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8cccf722-0d97-4fc3-a534-8740760c0282/2/d90f95fe55de17811c5798a819fdf011c8df0cf069a9ca81898f2f3df609ba4a/original.png"
+      }
+    ]
+  }
 }

@@ -4,7 +4,7 @@
   "createdAt": "2026-09-18T02:21:17.076Z",
   "lastModified": "2026-11-09T21:41:19.388Z",
   "name": "Cold-Hardened",
-  "artUrl": "https://cdn.midjourney.com/a1f64c6d-ac0a-45a9-bbc5-0dca16542863/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a1f64c6d-ac0a-45a9-bbc5-0dca16542863/1/55bdcdfa17d8654d578c97c4980e44c97f26c3e9b7dcccb7f77696eb6507f4ea/original.png",
   "description": "<p><em>Living among the frozen forests of Furulia has made you cold-hardy.</em></p><p style=\"text-align: left;\">Halve all damage dealt to you by ice or extreme cold, and whenever you roll <a target=\"_blank\" rel=\"noopener noreferrer\" class=\"roll-link\" href=\"https://www.renaissancegame.com/abilities#\">Fortitude</a> to endure ice or extreme cold, the roll is favored.</p><p style=\"text-align: left;\"><strong>Describe how you handle the cold.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -19,5 +19,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a1f64c6d-ac0a-45a9-bbc5-0dca16542863/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a1f64c6d-ac0a-45a9-bbc5-0dca16542863/1/55bdcdfa17d8654d578c97c4980e44c97f26c3e9b7dcccb7f77696eb6507f4ea/original.png"
+      }
+    ]
+  }
 }

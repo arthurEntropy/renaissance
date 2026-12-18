@@ -3,10 +3,20 @@
   "createdAt": "2026-02-26T03:10:27.131Z",
   "lastModified": "2026-05-15T17:25:59.943Z",
   "name": "Sensate",
-  "artUrl": "https://cdn.midjourney.com/5f9caa2d-ebd0-4273-a205-7c6305441939/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5f9caa2d-ebd0-4273-a205-7c6305441939/2/8644983d12ee4f22970fec25ced43602b1f6825729d7a1f3b381d66aa31dafbd/original.png",
   "description": "<p><em>Your sensitivities let you perceive the motivations of others.</em></p><p>Whenever you roll Insight, +1d.</p><p><strong>Describe your sensitivities.</strong></p>",
   "source": "d7578278-c801-410b-b194-12b555042f29",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/5f9caa2d-ebd0-4273-a205-7c6305441939/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5f9caa2d-ebd0-4273-a205-7c6305441939/2/8644983d12ee4f22970fec25ced43602b1f6825729d7a1f3b381d66aa31dafbd/original.png"
+      }
+    ]
+  }
 }

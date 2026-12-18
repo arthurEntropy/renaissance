@@ -1,7 +1,7 @@
 {
   "name": "Deep Sea",
   "description": "The lightless abyssal depths of the ocean, where crushing pressure and near-freezing temperatures define a sparse and alien ecosystem.",
-  "artUrl": "https://cdn.midjourney.com/09ea7e78-7d08-456f-be19-9cabb132a8a8/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/09ea7e78-7d08-456f-be19-9cabb132a8a8/2/9b81d90b6f65cfbc27e0b301fb89484d546bf6a62f77e8ac96964f516bd0deba/original.png",
   "tags": [
     "water",
     "cold"
@@ -9,5 +9,15 @@
   "index": 8,
   "id": "7ece6e7b-923a-4eab-8f7a-e608d64b62d7",
   "createdAt": "2026-03-04T13:54:37.411Z",
-  "lastModified": "2026-03-04T14:16:20.429Z"
+  "lastModified": "2026-03-04T14:16:20.429Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/09ea7e78-7d08-456f-be19-9cabb132a8a8/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/09ea7e78-7d08-456f-be19-9cabb132a8a8/2/9b81d90b6f65cfbc27e0b301fb89484d546bf6a62f77e8ac96964f516bd0deba/original.png"
+      }
+    ]
+  }
 }

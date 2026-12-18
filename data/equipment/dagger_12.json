@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:12:28.539Z",
   "name": "Dagger",
-  "artUrl": "https://cdn.midjourney.com/0e8ba8e1-5822-4eca-bcdd-7ca93bdf9663/0_1.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0e8ba8e1-5822-4eca-bcdd-7ca93bdf9663/1/22e894e286fc32a798464492c15b6e29f1743273cc74e158e7de46399426141b/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -33,5 +33,15 @@
   "defenseBonus": 0,
   "id": "279eff22-e9ed-43e6-bbb1-80eb343f0086",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0e8ba8e1-5822-4eca-bcdd-7ca93bdf9663/0_1.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0e8ba8e1-5822-4eca-bcdd-7ca93bdf9663/1/22e894e286fc32a798464492c15b6e29f1743273cc74e158e7de46399426141b/original.png"
+      }
+    ]
+  }
 }

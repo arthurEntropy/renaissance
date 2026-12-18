@@ -4,7 +4,7 @@
   "createdAt": "2026-08-01T23:44:31.984Z",
   "lastModified": "2026-12-11T18:31:17.266Z",
   "name": "Dauloro's Flight",
-  "artUrl": "https://cdn.midjourney.com/27e118d9-ff90-4593-997b-c3bbd03b51ae/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/27e118d9-ff90-4593-997b-c3bbd03b51ae/0/46bf624a3c1bf4753c07fa37167e2c5286e6c4666e9905157047b5ecccd39123/original.png",
   "description": "<p><em>Concentration, up to 10 minutes.</em></p><p>You touch a creature and grant it the ability to fly, up to its Speed. Roll Lore to determine any additional effects.</p><p>When the spell ends, if the creature is in flight, it falls to the ground.</p>",
   "successes": "<p><strong>✨: </strong>The creature's Speed increases by 10 ft.</p><p><strong>🌞</strong>: The creature's Speed increases by 20 ft and the spell lasts for 10 minutes without concentration.</p><p><strong>💀</strong>: Whenever the creature attempts to fly, they fly in a random direction determined by the GM, then roll a d8. On a 1, the spell ends.</p>",
   "improvements": [],
@@ -19,5 +19,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/27e118d9-ff90-4593-997b-c3bbd03b51ae/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/27e118d9-ff90-4593-997b-c3bbd03b51ae/0/46bf624a3c1bf4753c07fa37167e2c5286e6c4666e9905157047b5ecccd39123/original.png"
+      }
+    ]
+  }
 }

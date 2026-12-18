@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Caraclaw",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/73f12869-30f2-418c-8f73-f0a503c6d36b/0/c6bf41b5a45e7000645b0f173276495092913a6e7645a664f537f7e74bc1da35/original.png"
   ],
   "speed": {
     "current": 40,
@@ -322,5 +322,15 @@
     "b7e57001-0000-4000-a000-000000000002"
   ],
   "updatedAt": "2026-11-30T16:15:50.843Z",
-  "challenge": 21
+  "challenge": 21,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/73f12869-30f2-418c-8f73-f0a503c6d36b/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/73f12869-30f2-418c-8f73-f0a503c6d36b/0/c6bf41b5a45e7000645b0f173276495092913a6e7645a664f537f7e74bc1da35/original.png"
+      }
+    ]
+  }
 }

@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Dark Priestess",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/b6597350-c86c-4292-9b04-7a817db30d6f/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/b6597350-c86c-4292-9b04-7a817db30d6f/3/a98db9458441dca05de3537e35a3e40dea70e912e606666f76c3f2bcaa1be94e/original.png"
   ],
   "speed": {
     "current": 30,
@@ -356,5 +356,15 @@
     "b7e57001-0000-4000-a000-00000000000a"
   ],
   "updatedAt": "2026-11-30T13:03:46.607Z",
-  "challenge": 53
+  "challenge": 53,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b6597350-c86c-4292-9b04-7a817db30d6f/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b6597350-c86c-4292-9b04-7a817db30d6f/3/a98db9458441dca05de3537e35a3e40dea70e912e606666f76c3f2bcaa1be94e/original.png"
+      }
+    ]
+  }
 }

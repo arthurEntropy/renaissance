@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Mandrake",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/2319483c-3410-47aa-b7f0-94908a3aee66/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/2319483c-3410-47aa-b7f0-94908a3aee66/3/f94a183e0d448a6846e3d1b9ff0145205a186a2a2d5e4a452dc0e70ab52d9220/original.png"
   ],
   "speed": {
     "current": 0,
@@ -273,5 +273,15 @@
     "b7e57001-0000-4000-a000-00000000000d",
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-12-11T15:05:20.098Z"
+  "updatedAt": "2026-12-11T15:05:20.098Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2319483c-3410-47aa-b7f0-94908a3aee66/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2319483c-3410-47aa-b7f0-94908a3aee66/3/f94a183e0d448a6846e3d1b9ff0145205a186a2a2d5e4a452dc0e70ab52d9220/original.png"
+      }
+    ]
+  }
 }

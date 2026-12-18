@@ -4,7 +4,7 @@
   "createdAt": "2025-12-31T00:15:23.069Z",
   "lastModified": "2026-12-11T18:31:26.989Z",
   "name": "Erf's Quickening",
-  "artUrl": "https://cdn.midjourney.com/6c9fe199-7ae4-42f2-922b-87e06c1a49fc/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6c9fe199-7ae4-42f2-922b-87e06c1a49fc/1/b07c5c45f0478394259360c9543f2d60fb430779875b5597afaddec940157956/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Choose one:</p><ul><li><p>Your speed doubles.</p></li><li><p>+1 half action on each of your turns.</p></li><li><p>Your Dexterity rolls are favored.</p></li></ul><p>At the beginning of each of your turns, you lose 1 Endurance for each effect you chose.</p><p>When you cast this spell, roll Lore to see if you trigger any additional effects.</p><p><strong>Describe the spell's effects.</strong></p>",
   "successes": "<p>✨: Choose one additional effect.</p><p>🌞: Choose two additional effects.</p><p>💀: Your heart races wildly. Check two Conditions. You cannot uncheck those Conditions while this spell lasts. At the beginning of each of your turns, you lose an additional 1 Endurance for each effect you chose.</p>",
   "improvements": [
@@ -22,5 +22,15 @@
   "mpCost": 3,
   "xpCost": 15,
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6c9fe199-7ae4-42f2-922b-87e06c1a49fc/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6c9fe199-7ae4-42f2-922b-87e06c1a49fc/1/b07c5c45f0478394259360c9543f2d60fb430779875b5597afaddec940157956/original.png"
+      }
+    ]
+  }
 }

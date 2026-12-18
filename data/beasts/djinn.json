@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Djinn",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/2b022976-9ad3-41f1-9a87-36aaeab19c6d/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/2b022976-9ad3-41f1-9a87-36aaeab19c6d/3/4dcddb58dd455f290e19165df7f83f4bec338f3109f59ef7fa1889b3de3aabfb/original.png"
   ],
   "speed": {
     "current": 40,
@@ -382,5 +382,15 @@
     "b7e57001-0000-4000-a000-000000000008"
   ],
   "updatedAt": "2026-11-30T13:04:02.277Z",
-  "challenge": 102
+  "challenge": 102,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2b022976-9ad3-41f1-9a87-36aaeab19c6d/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2b022976-9ad3-41f1-9a87-36aaeab19c6d/3/4dcddb58dd455f290e19165df7f83f4bec338f3109f59ef7fa1889b3de3aabfb/original.png"
+      }
+    ]
+  }
 }

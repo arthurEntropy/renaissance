@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-08-18T19:44:12.891Z",
   "name": "Shuriken Training",
-  "artUrl": "https://cdn.midjourney.com/69502990-fed8-4aa5-8a36-4132635df194/0_1.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/69502990-fed8-4aa5-8a36-4132635df194/1/9b8077189e8bb1585276851266bdcde86c4d733c91e3b5c2252fa909bf64deaa/original.png",
   "description": "<p>You are trained in the use of Shuriken (small throwing blades), a special weapon type. Making an attack with Shuriken costs a half action instead of an action.</p><p><strong>Describe your technique.</strong></p>",
   "improvements": [
     {
@@ -30,5 +30,15 @@
   "mpCost": null,
   "xpCost": 10,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/69502990-fed8-4aa5-8a36-4132635df194/0_1.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/69502990-fed8-4aa5-8a36-4132635df194/1/9b8077189e8bb1585276851266bdcde86c4d733c91e3b5c2252fa909bf64deaa/original.png"
+      }
+    ]
+  }
 }

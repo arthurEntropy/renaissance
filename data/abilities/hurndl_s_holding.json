@@ -3,7 +3,7 @@
   "createdAt": "2026-04-14T20:13:18.587Z",
   "lastModified": "2026-12-11T18:08:25.509Z",
   "name": "Hurndl's Holding",
-  "artUrl": "https://cdn.midjourney.com/083c7ae4-ee08-43a5-84b2-e5ab71168447/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/083c7ae4-ee08-43a5-84b2-e5ab71168447/3/a1c15a8fc58466f49936e6cc650b464389886a299f32e9408ed03bf567b9f94a/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Roll Lore vs Spirit against a humanoid creature within medium range. On a win, the creature cannot move, speak, or take actions or reactions. The creature automatically loses engagements and attacks against the creature are favored. Your roll result becomes the Difficulty. At the end of each of the creature's turns, it may roll Spirit against the Difficulty to attempt to end the spell.</p><p><strong>Describe how you stop them in their tracks.</strong></p>",
   "successes": "<p>✨: Increase the Difficulty by 2.</p><p>🌞: The spell does not require concentration and lasts the full minute. The creature does not get to attempt to end the spell.</p><p>💀: You become the target of the spell. Check a Condition.</p>",
   "improvements": [
@@ -21,5 +21,15 @@
   "mpCost": 2,
   "xpCost": 10,
   "canBeActive": true,
-  "hasDifficulty": true
+  "hasDifficulty": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/083c7ae4-ee08-43a5-84b2-e5ab71168447/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/083c7ae4-ee08-43a5-84b2-e5ab71168447/3/a1c15a8fc58466f49936e6cc650b464389886a299f32e9408ed03bf567b9f94a/original.png"
+      }
+    ]
+  }
 }

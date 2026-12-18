@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Dueling Shield",
-  "artUrl": "https://cdn.midjourney.com/c6688c90-1df4-4fa1-b5ec-22de9111f4d2/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c6688c90-1df4-4fa1-b5ec-22de9111f4d2/0/b746af4babc55b3c73535541d8799385031ae3034686ac1905bafa24e2aa4bef/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,5 +36,15 @@
   "defenseBonus": 0,
   "id": "eb661209-94d6-42a3-9c72-5a861c847389",
   "createdAt": "2026-10-09T17:31:15.400Z",
-  "lastModified": "2026-11-11T03:10:28.544Z"
+  "lastModified": "2026-11-11T03:10:28.544Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c6688c90-1df4-4fa1-b5ec-22de9111f4d2/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c6688c90-1df4-4fa1-b5ec-22de9111f4d2/0/b746af4babc55b3c73535541d8799385031ae3034686ac1905bafa24e2aa4bef/original.png"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Spontoon",
-  "artUrl": "https://cdn.midjourney.com/29645c62-8b70-4fcb-9b50-f0613eee237e/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/29645c62-8b70-4fcb-9b50-f0613eee237e/0/ea5b2d40a8ed14b4b20e0660c056c1916a6fe67f82c902d8ca336b3da938d819/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "17434492-be61-43d0-a3ab-98641167e453",
   "createdAt": "2026-10-09T17:31:15.467Z",
-  "lastModified": "2026-11-12T00:04:42.853Z"
+  "lastModified": "2026-11-12T00:04:42.853Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/29645c62-8b70-4fcb-9b50-f0613eee237e/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/29645c62-8b70-4fcb-9b50-f0613eee237e/0/ea5b2d40a8ed14b4b20e0660c056c1916a6fe67f82c902d8ca336b3da938d819/original.png"
+      }
+    ]
+  }
 }

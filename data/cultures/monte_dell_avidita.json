@@ -5,10 +5,10 @@
   "description": "<p>The placid surface of Lake Bracchiano reflects the gilt marble facades of the Banking Houses, piled one atop the other like so many heaps of ivory and gold. What began as a pact of cooperation between several neighboring landholding families quickly grew as their shared love of commerce and profit spawned innovations in finance and investment, filling their coffers and drawing borrowers from all corners of the land.</p><p>Today, even as much of the city that has grown up around them remains desperate and dirty, the Banking Houses are veritable shrines of opulence, with wealth pouring from every quarter, and the Bankers now concealing their identities with the ubiquitous \"Usurial Masks,\" even as they spend conspicuously and throw lavish galas, in town or at their country villas in the surrounding hills.</p><p>And while any Banker will tell you that all this wealth is simply the fruit of good business sense and careful bookkeeping, it's common knowledge that an entity simply known as Greed counts many of the heads of the Houses among its supplicants. It is a faith that takes a toll, as evidenced by the facial scarring and coin-vomiting seen among those who have been ejected from it.</p><p>As debts between the Houses rise and transactions become less and less logical, the hand of Greed tightens around the city...</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/2103a7cb-730b-4460-bf52-ca68fd685c11/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/2103a7cb-730b-4460-bf52-ca68fd685c11/2/06e2711b8c4f41699fc2c16dd9e7f7692956f7913f82f2d3eb6cebe418ed857d/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/8a7dd994-f9ac-4695-afa4-4e85e75c748d/0_0.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/a5593763-5ac2-4ba5-9898-6dd161d7f1f6/0_1.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/8a7dd994-f9ac-4695-afa4-4e85e75c748d/0/f566224b1689869d80413eb9acceff1477fa55afb5b8de3cc5b3db1812771e6b/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/a5593763-5ac2-4ba5-9898-6dd161d7f1f6/1/d30ee716922aa80b9248381d5f68223477a2e0e98595dea78211d4122bd98b73/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/monte-dellavidit%C3%A0-opulence/pl.u-06oxeDNuo16LeR?theme=dark\"></iframe>",
@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Banking Houses, The Hall of Ledgers, The Rights Exchange, The Black Steps, The Maskmakers' Quarter, The Temple of Greed, The Golden Arcade, The Debt Square, The Old Counting House, The Lakefront Promenade",
     "floraFauna": "Olive, Cypress, Grapevine, Fig, Pomegranate, Laurel, Rosemary, Chestnut, Artichoke, Saffron Crocus, Wild Boar, Red Deer, Wolf, Golden Eagle, Peregrine Falcon, Mullet, Carp, Eel, Otter, Hare"
   },
-  "lastModified": "2026-11-09T21:18:18.252Z"
+  "lastModified": "2026-11-09T21:18:18.252Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2103a7cb-730b-4460-bf52-ca68fd685c11/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2103a7cb-730b-4460-bf52-ca68fd685c11/2/06e2711b8c4f41699fc2c16dd9e7f7692956f7913f82f2d3eb6cebe418ed857d/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/8a7dd994-f9ac-4695-afa4-4e85e75c748d/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8a7dd994-f9ac-4695-afa4-4e85e75c748d/0/f566224b1689869d80413eb9acceff1477fa55afb5b8de3cc5b3db1812771e6b/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/a5593763-5ac2-4ba5-9898-6dd161d7f1f6/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a5593763-5ac2-4ba5-9898-6dd161d7f1f6/1/d30ee716922aa80b9248381d5f68223477a2e0e98595dea78211d4122bd98b73/original.png"
+      }
+    ]
+  }
 }

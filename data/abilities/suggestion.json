@@ -1,14 +1,14 @@
 {
   "id": "1bd8d9b7-db27-4d2a-baab-316b3b64e56c",
   "createdAt": "2026-04-08T13:52:47.806Z",
-  "lastModified": "2026-10-12T19:22:55.016Z",
+  "lastModified": "2026-12-14T20:44:00.589Z",
   "name": "Suggestion",
-  "artUrl": "https://cdn.midjourney.com/6029ebfa-dfc3-45f2-9c57-6ff10991069a/0_0.png",
-  "description": "<p><em>Concentration, up to 8 hours.</em></p><p>You speak aloud a suggestion for an action or series of actions to a creature within short range that can hear and understand you. Roll Persuade vs Riddle against the creature. On a win, if the suggestion is reasonable will cause the creature no obvious harm, the creature follows the suggestion until it completes it or the spell ends. If your suggestion involves a triggering event, the creature will follow the suggestion if the triggering event occurs before the spell ends.</p><p>If you or any of your allies harm the creature, the spell ends.</p><p><strong>Describe how you deliver your suggestion.</strong></p>",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6029ebfa-dfc3-45f2-9c57-6ff10991069a/0/68cb60f0a8168451c639bdaebac92a4baaa919a6027b93a937763344ad3097dd/original.png",
+  "description": "<p><em>Concentration, up to 8 hours.</em></p><p>You speak aloud a suggestion for an action or series of actions to a creature within short range that can hear and understand you. Roll Persuade vs Riddle against the creature. On a win, the creature is charmed by you. If the suggestion is reasonable and will cause the creature no obvious harm, the creature follows the suggestion until it completes it or the spell ends. If your suggestion requires a triggering event, the creature will follow the suggestion if the triggering event occurs before the spell ends.</p><p><strong>Describe how you deliver your suggestion.</strong></p>",
   "improvements": [
     {
       "name": "Mass Suggestion",
-      "description": "<p>When you cast this spell, you may spend an additional 4 MP to target up to 10 creatures.</p>",
+      "description": "<p>When you cast this spell, you may spend an additional 4 MP to target up to 8 creatures.</p>",
       "xpCost": 30,
       "id": "abdb99f6-00d9-4714-897d-1b6dfae0d455"
     }
@@ -20,5 +20,15 @@
   "mpCost": 2,
   "xpCost": 10,
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6029ebfa-dfc3-45f2-9c57-6ff10991069a/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6029ebfa-dfc3-45f2-9c57-6ff10991069a/0/68cb60f0a8168451c639bdaebac92a4baaa919a6027b93a937763344ad3097dd/original.png"
+      }
+    ]
+  }
 }

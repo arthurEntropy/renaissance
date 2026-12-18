@@ -15,8 +15,9 @@
                     @keydown.enter.self.prevent="selectedBeastId = beast.id"
                     @keydown.space.self.prevent="selectedBeastId = beast.id">
                     <div class="beast-row__art">
-                        <img v-if="beast.featuredArtUrls?.[0]" :src="beast.featuredArtUrls[0]" class="beast-row__img"
-                            alt="" />
+                        <img v-if="beast.featuredArtUrls?.[0]"
+                            :src="getOptimizedImageUrl(beast.featuredArtUrls[0], MIDJOURNEY_IMAGE_CONTEXTS.THUMBNAIL)"
+                            class="beast-row__img" alt="" loading="lazy" decoding="async" />
                         <SparklesIcon v-else class="beast-row__placeholder-icon" />
                     </div>
                     <span class="beast-row__name">{{ beast.name }}</span>
@@ -52,6 +53,8 @@ import { useAuthStore } from '@/stores/authStore'
 import { useCampaignStore } from '@/stores/campaignStore'
 import { createDefaultBeastInstance } from '@shared/types/character'
 import { useConfirm } from '@/composables/useConfirm'
+import { getOptimizedImageUrl } from '@/utils/imageOptimization'
+import { MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'
 
 const emit = defineEmits(['close', 'chosen'])
 

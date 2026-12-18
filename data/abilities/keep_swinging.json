@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-03-17T00:43:45.458Z",
   "name": "Keep Swinging",
-  "artUrl": "https://cdn.midjourney.com/9d9ca727-316f-46a9-a76b-9ab61fecc8dc/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/9d9ca727-316f-46a9-a76b-9ab61fecc8dc/3/4f9f69ea25733261d37dcedf5a971a7f91d797ee4fecce5cf2f58af78cb479e4/original.png",
   "description": "<p>Once per round: Make a melee attack.</p><p><strong>Describe how you strain yourself to take another swing.</strong></p>",
   "source": "1e4131c7-8a6f-422c-998a-5147600c946e",
   "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
   "mpCost": 5,
   "xpCost": 25,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9d9ca727-316f-46a9-a76b-9ab61fecc8dc/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9d9ca727-316f-46a9-a76b-9ab61fecc8dc/3/4f9f69ea25733261d37dcedf5a971a7f91d797ee4fecce5cf2f58af78cb479e4/original.png"
+      }
+    ]
+  }
 }

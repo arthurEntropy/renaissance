@@ -3,10 +3,20 @@
   "name": "Wondrous",
   "description": "",
   "cost": 75,
-  "imageUrl": "https://cdn.midjourney.com/dcc31882-5acf-47a1-9980-eaad77949915/0_0.png",
+  "imageUrl": "https://images.renaissancegame.com/midjourney/v1/dcc31882-5acf-47a1-9980-eaad77949915/0/0c30d3c26ef5bf21096e8e1177b92042e356f239f0f68910ffacfd16316d8fef/original.png",
   "gratuiti": "",
   "isEquipmentOnly": true,
   "isDeleted": false,
   "lastModified": "2026-05-19T15:39:06.429Z",
-  "index": 9
+  "index": 9,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/dcc31882-5acf-47a1-9980-eaad77949915/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/dcc31882-5acf-47a1-9980-eaad77949915/0/0c30d3c26ef5bf21096e8e1177b92042e356f239f0f68910ffacfd16316d8fef/original.png"
+      }
+    ]
+  }
 }

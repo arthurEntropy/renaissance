@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T18:00:53.749Z",
   "lastModified": "2026-08-28T15:39:13.521Z",
   "name": "Mockingbird Gum",
-  "artUrl": "https://cdn.midjourney.com/d4560883-7088-4ccb-8cd9-d6777435fd33/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d4560883-7088-4ccb-8cd9-d6777435fd33/2/4362f64c48dd2f6dfb5b3b245940722b507714cd481aa53e9943c31cf6ccc174/original.png",
   "description": "<p>Packet contains 5 pieces. When chewed, the gum allows the chewer to impersonate the voice of any humanoid whom they have heard speak for at least one minute within the last week. The gum loses its potency after five minutes.</p>",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d4560883-7088-4ccb-8cd9-d6777435fd33/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d4560883-7088-4ccb-8cd9-d6777435fd33/2/4362f64c48dd2f6dfb5b3b245940722b507714cd481aa53e9943c31cf6ccc174/original.png"
+      }
+    ]
+  }
 }

@@ -4,7 +4,7 @@
   "createdAt": "2026-08-03T15:19:27.186Z",
   "lastModified": "2026-08-03T19:59:53.619Z",
   "name": "Wall of Fire",
-  "artUrl": "https://cdn.midjourney.com/116e1b29-c462-4049-850b-5d229ccb3fb2/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/116e1b29-c462-4049-850b-5d229ccb3fb2/3/c902f1ea8de1c6065b74b9167fc410ab506866a9ff628ad642d585b7785f29d1/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>You create a wall of fire within medium range that is 15 ft high, 5 ft thick, and up to 30 ft long or circular with a diameter of short range. Uncheck any number of Conditions and roll Spirit to set the Difficulty.</p><p>Each creature that enters the wall, begins its turn within the wall or is within the wall when it's created must roll Dexterity against the Difficulty. On a failure, the creature takes 1d6+HEART damage. On a pass, it takes half damage and no further effects.</p><p>For each Condition you unchecked (twice for Angry), choose one:</p><ul><li><p>The wall becomes 10 ft longer or taller, or the diameter increases by 10 ft.</p></li><li><p>+1d damage.</p></li><li><p>Whenever you maintain concentration for this spell, you may move the wall or part of the wall an additional 5 ft in any direction you choose.</p></li></ul><p><strong>Describe how you create the wall.</strong></p>",
   "successes": "<p>✨: Whenever a creature takes damage from the wall, it takes an additional 1d6 damage at the start of its next turn.</p><p>🌞: Whenever a creature takes damage from the wall, it also rolls Injury.</p>",
   "improvements": [],
@@ -19,5 +19,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": true,
-  "hasDifficulty": true
+  "hasDifficulty": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/116e1b29-c462-4049-850b-5d229ccb3fb2/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/116e1b29-c462-4049-850b-5d229ccb3fb2/3/c902f1ea8de1c6065b74b9167fc410ab506866a9ff628ad642d585b7785f29d1/original.png"
+      }
+    ]
+  }
 }

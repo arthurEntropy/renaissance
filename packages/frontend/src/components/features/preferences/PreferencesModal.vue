@@ -6,7 +6,8 @@
             <div class="background-options">
                 <div v-for="(background, index) in sortedBackgrounds" :key="background.id" class="background-option"
                     :class="{ selected: isSelected(background.id, index) }" @click="selectBackground(background.id)">
-                    <img :src="background.imageUrl" :alt="`Background`" class="background-thumbnail" />
+                    <img :src="getOptimizedImageUrl(background.imageUrl, MIDJOURNEY_IMAGE_CONTEXTS.SMALL)"
+                        alt="Background" class="background-thumbnail" loading="lazy" decoding="async" />
                     <div v-if="index === 0" class="default-badge">Default</div>
                     <div v-if="isSelected(background.id, index)" class="selected-indicator">✓</div>
                 </div>
@@ -20,6 +21,8 @@ import { ref, computed, onMounted } from 'vue'
 import { useUserStore } from '@/stores/userStore'
 import { useBackgroundImagesStore } from '@/stores/backgroundImagesStore'
 import BaseModal from '@/components/ui/modals/BaseModal.vue'
+import { getOptimizedImageUrl } from '@/utils/imageOptimization'
+import { MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'
 
 const emit = defineEmits(['close'])
 

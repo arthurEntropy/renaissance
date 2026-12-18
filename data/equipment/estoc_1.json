@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:21:51.018Z",
   "name": "Estoc",
-  "artUrl": "https://cdn.midjourney.com/6e3b3c50-9da2-442f-9b38-50fda31a0573/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6e3b3c50-9da2-442f-9b38-50fda31a0573/1/f8b0fb0bbb484a925ccbcdb98220a1fab6ea73c710e74f33d0609bde352fb902/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -33,5 +33,15 @@
   "defenseBonus": 0,
   "id": "adfa9a8b-7318-4512-b876-4bd1d857d287",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6e3b3c50-9da2-442f-9b38-50fda31a0573/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6e3b3c50-9da2-442f-9b38-50fda31a0573/1/f8b0fb0bbb484a925ccbcdb98220a1fab6ea73c710e74f33d0609bde352fb902/original.png"
+      }
+    ]
+  }
 }

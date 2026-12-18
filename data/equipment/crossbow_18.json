@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Crossbow",
-  "artUrl": "https://cdn.midjourney.com/246a9322-e7ab-489b-9a6d-695ee4ad5def/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/246a9322-e7ab-489b-9a6d-695ee4ad5def/2/42b092e95b14c071fcb96807846b9f08175d6d9d6875c7ef29514aa6751439ce/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,5 +32,15 @@
   "defenseBonus": 0,
   "id": "c2907b40-3f27-4cdc-b6ca-f19fd73b5825",
   "createdAt": "2026-10-09T17:31:15.512Z",
-  "lastModified": "2026-11-11T20:56:07.749Z"
+  "lastModified": "2026-11-11T20:56:07.749Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/246a9322-e7ab-489b-9a6d-695ee4ad5def/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/246a9322-e7ab-489b-9a6d-695ee4ad5def/2/42b092e95b14c071fcb96807846b9f08175d6d9d6875c7ef29514aa6751439ce/original.png"
+      }
+    ]
+  }
 }

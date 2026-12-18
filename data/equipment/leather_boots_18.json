@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Leather Boots",
-  "artUrl": "https://cdn.midjourney.com/5bbfca72-e8c0-4ebd-bf67-0f000b42e4a9/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5bbfca72-e8c0-4ebd-bf67-0f000b42e4a9/1/cb5dd1bde753de05cc9fe156a020f56c8d9de7b2880f27287af45f00be7d4334/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 2,
   "id": "4c9b7769-e94e-41ae-9524-4cdee6476b02",
   "createdAt": "2026-10-09T17:31:26.268Z",
-  "lastModified": "2026-11-12T00:08:06.413Z"
+  "lastModified": "2026-11-12T00:08:06.413Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/5bbfca72-e8c0-4ebd-bf67-0f000b42e4a9/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5bbfca72-e8c0-4ebd-bf67-0f000b42e4a9/1/cb5dd1bde753de05cc9fe156a020f56c8d9de7b2880f27287af45f00be7d4334/original.png"
+      }
+    ]
+  }
 }

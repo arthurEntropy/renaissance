@@ -3,9 +3,19 @@
   "name": "Modest",
   "description": "",
   "cost": 1,
-  "imageUrl": "https://cdn.midjourney.com/75f0a538-03b8-4453-97d7-9760cad00870/0_0.jpeg",
+  "imageUrl": "https://images.renaissancegame.com/midjourney/v1/75f0a538-03b8-4453-97d7-9760cad00870/0/0a7c7297ba4a69129ada444395066815c805b039c3a6124d0d6b435e50d6f662/original.png",
   "gratuiti": "Plain clothes, humble food and drink, one simple tool or piece of traveling gear.",
   "isDeleted": false,
   "lastModified": "2026-05-19T15:33:21.518Z",
-  "index": 1
+  "index": 1,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/75f0a538-03b8-4453-97d7-9760cad00870/0_0.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/75f0a538-03b8-4453-97d7-9760cad00870/0/0a7c7297ba4a69129ada444395066815c805b039c3a6124d0d6b435e50d6f662/original.png"
+      }
+    ]
+  }
 }

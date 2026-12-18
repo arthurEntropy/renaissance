@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-07-15T15:25:12.027Z",
   "name": "Death From Above",
-  "artUrl": "https://cdn.midjourney.com/140a7176-6a05-4822-a515-40cbae4b444e/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/140a7176-6a05-4822-a515-40cbae4b444e/1/dbd8ffbdb81eb58a15aac6f25f723c491386ee05c6d9acace96c1f5ef07f824a/original.png",
   "description": "<p>When you hit with a melee attack at the end of a fall, +1d to the attack's damage roll per 10 ft of falling. You still take falling damage as normal, if any.</p><p><strong>Describe your attack.</strong></p>",
   "source": "e10d7d9f-9d93-46b0-9846-d60241031644",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "mpCost": "",
   "xpCost": 10,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/140a7176-6a05-4822-a515-40cbae4b444e/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/140a7176-6a05-4822-a515-40cbae4b444e/1/dbd8ffbdb81eb58a15aac6f25f723c491386ee05c6d9acace96c1f5ef07f824a/original.png"
+      }
+    ]
+  }
 }

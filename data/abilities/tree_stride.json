@@ -3,7 +3,7 @@
   "createdAt": "2026-03-06T18:11:33.793Z",
   "lastModified": "2026-07-16T15:50:36.684Z",
   "name": "Tree Stride",
-  "artUrl": "https://cdn.midjourney.com/1f3311ed-b1d3-48c6-a7fe-8a14c36453c0/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1f3311ed-b1d3-48c6-a7fe-8a14c36453c0/1/e3b4b8316ee93b7f411bf3bea37a905501ca155634e8d38283ca82be3f2965a3/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>You may step into one living tree and emerge from another within far range once per round. Both trees must be alive and larger than you.</p><p>Entering one tree and emerging from the other costs 5 ft of movement in total.</p><p><strong>Describe your movement.</strong></p>",
   "improvements": [
     {
@@ -22,5 +22,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/1f3311ed-b1d3-48c6-a7fe-8a14c36453c0/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1f3311ed-b1d3-48c6-a7fe-8a14c36453c0/1/e3b4b8316ee93b7f411bf3bea37a905501ca155634e8d38283ca82be3f2965a3/original.png"
+      }
+    ]
+  }
 }

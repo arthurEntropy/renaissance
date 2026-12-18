@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Dagger",
-  "artUrl": "https://cdn.midjourney.com/cd73b149-e73c-4d34-8b14-be432411aa93/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/cd73b149-e73c-4d34-8b14-be432411aa93/0/67b89e95193ab0782889be07179ecef88533ed8ba8ee1d13d64a2390c78a76fa/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -34,5 +34,15 @@
   "defenseBonus": 0,
   "id": "228147c1-6ed1-4937-a460-675db8484b6e",
   "createdAt": "2026-10-09T17:31:15.327Z",
-  "lastModified": "2026-11-10T18:57:24.374Z"
+  "lastModified": "2026-11-10T18:57:24.374Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/cd73b149-e73c-4d34-8b14-be432411aa93/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cd73b149-e73c-4d34-8b14-be432411aa93/0/67b89e95193ab0782889be07179ecef88533ed8ba8ee1d13d64a2390c78a76fa/original.png"
+      }
+    ]
+  }
 }

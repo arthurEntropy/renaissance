@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Falchion",
-  "artUrl": "https://cdn.midjourney.com/1d55e62a-0744-4195-a85f-4bf3a57ca4f9/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1d55e62a-0744-4195-a85f-4bf3a57ca4f9/3/cddade6c83122e2e8f14806ce5c9d64bf0a05cebd596b57bd23c5574c0964e14/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "75da3d39-d4a6-4211-8c51-3a32d03a7f48",
   "createdAt": "2026-10-09T17:31:15.395Z",
-  "lastModified": "2026-11-10T18:02:56.950Z"
+  "lastModified": "2026-11-10T18:02:56.950Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/1d55e62a-0744-4195-a85f-4bf3a57ca4f9/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1d55e62a-0744-4195-a85f-4bf3a57ca4f9/3/cddade6c83122e2e8f14806ce5c9d64bf0a05cebd596b57bd23c5574c0964e14/original.png"
+      }
+    ]
+  }
 }

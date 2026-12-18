@@ -4,7 +4,7 @@
   "createdAt": "2026-12-04T17:05:43.300Z",
   "lastModified": "2026-12-10T21:38:10.241Z",
   "name": "Simple Cauldron",
-  "artUrl": "https://cdn.midjourney.com/812d90f1-1f69-4c9b-98c3-ddffec2f445c/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/812d90f1-1f69-4c9b-98c3-ddffec2f445c/2/34ab4153d2f54adb0922526f70841e46a7a745110ea5ea18851ed6d0884441c7/original.png",
   "description": "<p><strong>Cook 2</strong>: plant, animal</p><p><em>Task time: 10 minutes</em></p>",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/812d90f1-1f69-4c9b-98c3-ddffec2f445c/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/812d90f1-1f69-4c9b-98c3-ddffec2f445c/2/34ab4153d2f54adb0922526f70841e46a7a745110ea5ea18851ed6d0884441c7/original.png"
+      }
+    ]
+  }
 }

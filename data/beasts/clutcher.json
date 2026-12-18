@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Clutcher",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/d0e2766c-6552-460f-ba1d-fcc9840816f7/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/d0e2766c-6552-460f-ba1d-fcc9840816f7/1/f7bead9df3076181f677610d495b3fd1c8309d9d4f9a84ad80f49d8d8700ee69/original.png"
   ],
   "speed": {
     "current": 0,
@@ -307,5 +307,15 @@
     "b7e57001-0000-4000-a000-000000000002"
   ],
   "updatedAt": "2026-11-30T13:03:02.144Z",
-  "challenge": 39
+  "challenge": 39,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d0e2766c-6552-460f-ba1d-fcc9840816f7/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d0e2766c-6552-460f-ba1d-fcc9840816f7/1/f7bead9df3076181f677610d495b3fd1c8309d9d4f9a84ad80f49d8d8700ee69/original.png"
+      }
+    ]
+  }
 }

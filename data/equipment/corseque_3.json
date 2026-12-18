@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Corseque",
-  "artUrl": "https://cdn.midjourney.com/9855b6e7-8366-44a4-8f24-363fd12184e9/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/9855b6e7-8366-44a4-8f24-363fd12184e9/0/5ab8b840b136f86536f9672956f1b345fe4e47a6be70619d2497f69be40b4b23/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -37,5 +37,15 @@
   "defenseBonus": 0,
   "id": "46adcb42-e4cb-43ad-b358-cde693741762",
   "createdAt": "2026-10-09T17:31:15.446Z",
-  "lastModified": "2026-11-11T02:48:57.269Z"
+  "lastModified": "2026-11-11T02:48:57.269Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9855b6e7-8366-44a4-8f24-363fd12184e9/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9855b6e7-8366-44a4-8f24-363fd12184e9/0/5ab8b840b136f86536f9672956f1b345fe4e47a6be70619d2497f69be40b4b23/original.png"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Painted Leather Breastplate",
-  "artUrl": "https://cdn.midjourney.com/6d891f80-343a-4bcb-9786-3afaa75512e5/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6d891f80-343a-4bcb-9786-3afaa75512e5/2/a8e1405817b3e11cc95889d55bde7fc430ba21a129bef1bab8d842cde8c3a300/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "633dd154-35e5-42e1-88a9-4b5a8488ee3f",
   "createdAt": "2026-10-09T17:31:15.554Z",
-  "lastModified": "2026-11-10T21:47:02.295Z"
+  "lastModified": "2026-11-10T21:47:02.295Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6d891f80-343a-4bcb-9786-3afaa75512e5/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6d891f80-343a-4bcb-9786-3afaa75512e5/2/a8e1405817b3e11cc95889d55bde7fc430ba21a129bef1bab8d842cde8c3a300/original.png"
+      }
+    ]
+  }
 }

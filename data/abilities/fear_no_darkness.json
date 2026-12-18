@@ -3,10 +3,20 @@
   "createdAt": "2026-02-26T18:50:25.930Z",
   "lastModified": "2026-07-15T13:48:01.866Z",
   "name": "Fear No Darkness",
-  "artUrl": "https://cdn.midjourney.com/8a7bc909-f895-4815-847b-6e1736703a8b/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8a7bc909-f895-4815-847b-6e1736703a8b/3/7c899cf1923dbb64bab20a7e62ab9a9afc049cd1ab985aad0fc74d2279e0a877/original.png",
   "description": "<p><em>Your ancestors fought hard to rise from their dark origins.</em></p><p>Whenever you remove Shadow, remove 1 additional Shadow.</p><p><strong>Describe how you have learned to overcome darkness.</strong></p>",
   "source": "eed942f5-8cc4-446a-8806-b83186098274",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8a7bc909-f895-4815-847b-6e1736703a8b/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8a7bc909-f895-4815-847b-6e1736703a8b/3/7c899cf1923dbb64bab20a7e62ab9a9afc049cd1ab985aad0fc74d2279e0a877/original.png"
+      }
+    ]
+  }
 }

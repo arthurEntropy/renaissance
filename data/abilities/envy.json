@@ -4,7 +4,7 @@
   "createdAt": "2026-01-28T20:37:38.278Z",
   "lastModified": "2026-08-04T01:05:16.957Z",
   "name": "Envy",
-  "artUrl": "https://cdn.midjourney.com/3718509c-c6bb-49ba-b00a-24c03712245f/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3718509c-c6bb-49ba-b00a-24c03712245f/3/0e7843304c37fd5081e3b84ed9dab4f0588aa5134b44cb9a7ab25ba875c57a1f/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Uncheck a Condition. If you did, choose a creature within medium range and choose a skill. The creature takes -1d to rolls for that skill and you gain +1d to rolls for that skill. If the Condition you unchecked was Afraid, choose a second skill, with the same effects.</p><p><strong>Describe your envy.</strong></p>",
   "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
   "isMagical": true,
@@ -13,5 +13,15 @@
   "xpCost": 15,
   "manaCost": "2B",
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3718509c-c6bb-49ba-b00a-24c03712245f/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3718509c-c6bb-49ba-b00a-24c03712245f/3/0e7843304c37fd5081e3b84ed9dab4f0588aa5134b44cb9a7ab25ba875c57a1f/original.png"
+      }
+    ]
+  }
 }

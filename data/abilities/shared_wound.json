@@ -4,7 +4,7 @@
   "createdAt": "2026-01-27T21:35:42.155Z",
   "lastModified": "2026-08-03T22:13:24.029Z",
   "name": "Shared Wound",
-  "artUrl": "https://cdn.midjourney.com/dccd89e2-a3d8-40e0-bc29-af17d669e4c4/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/dccd89e2-a3d8-40e0-bc29-af17d669e4c4/0/8603ffd9988d3afd726933b9a7064dc094f51a37f4b5ab0928ec242a5f23c914/original.png",
   "description": "<p><em>Trigger: A creature within short range rolls Injury.</em></p><p>Redirect half the Injury to yourself.</p><p>Check a Condition. If the Condition you checked was Troubled, half the amount of Injury you take.</p><p><strong>Describe how you magically divide the Injury.</strong></p>",
   "source": "49f10189-9634-4083-933b-fa74c2583b87",
   "isMagical": true,
@@ -14,5 +14,15 @@
   "manaCost": "",
   "canBeActive": false,
   "hasDifficulty": false,
-  "school": null
+  "school": null,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/dccd89e2-a3d8-40e0-bc29-af17d669e4c4/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/dccd89e2-a3d8-40e0-bc29-af17d669e4c4/0/8603ffd9988d3afd726933b9a7064dc094f51a37f4b5ab0928ec242a5f23c914/original.png"
+      }
+    ]
+  }
 }

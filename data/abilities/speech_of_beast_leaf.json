@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-04-24T15:11:13.766Z",
   "name": "Speech of Beast & Leaf",
-  "artUrl": "https://cdn.midjourney.com/84cdefc8-4b4b-4d08-a7df-3c3e1fdcb347/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/84cdefc8-4b4b-4d08-a7df-3c3e1fdcb347/1/ac1843f407938709f3287a2f18c2a3cb314530af053920952237384501460417/original.png",
   "description": "<p><em>You have the ability to communicate in a limited manner with land animals and plants.</em></p><p>Land animals and plants can understand the meaning of your words, though you have no special ability to understand them in return.</p><p><strong>Describe how you communicate with them.</strong></p>",
   "source": "134acec3-0e13-42e1-9d75-7999340d458c",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "mpCost": null,
   "xpCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/84cdefc8-4b4b-4d08-a7df-3c3e1fdcb347/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/84cdefc8-4b4b-4d08-a7df-3c3e1fdcb347/1/ac1843f407938709f3287a2f18c2a3cb314530af053920952237384501460417/original.png"
+      }
+    ]
+  }
 }

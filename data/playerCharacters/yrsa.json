@@ -6,7 +6,7 @@
   "characterType": "playerCharacter",
   "name": "Yrsa",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/288f124b-86d2-4da9-ac21-16f1a8745363/0_3_640_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/288f124b-86d2-4da9-ac21-16f1a8745363/3/d685635d7004bbfb23d701e4b2046313cb46e00977a5ed42c147af0c69f34507/original.png"
   ],
   "speed": {
     "current": 30,
@@ -381,5 +381,15 @@
   "treasure": 1,
   "xp": 8,
   "description": "",
-  "updatedAt": "2026-11-30T16:30:32.857Z"
+  "updatedAt": "2026-11-30T16:30:32.857Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/288f124b-86d2-4da9-ac21-16f1a8745363/0_3_640_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/288f124b-86d2-4da9-ac21-16f1a8745363/3/d685635d7004bbfb23d701e4b2046313cb46e00977a5ed42c147af0c69f34507/original.png"
+      }
+    ]
+  }
 }

@@ -3,9 +3,19 @@
   "name": "Comfortable",
   "description": "",
   "cost": 2,
-  "imageUrl": "https://cdn.midjourney.com/a746f46a-678f-4be1-bc70-44ef8a14d094/0_0_640_N.webp?method=shortest",
+  "imageUrl": "https://images.renaissancegame.com/midjourney/v1/a746f46a-678f-4be1-bc70-44ef8a14d094/0/648d2623f801039319189134afde45389ac392c4ab7dc80c8a0396af443cd475/original.png",
   "gratuiti": "Quality clothing, food and drink. A supply of simple tools and traveling gear.",
   "isDeleted": false,
   "lastModified": "2026-05-19T15:33:21.528Z",
-  "index": 2
+  "index": 2,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a746f46a-678f-4be1-bc70-44ef8a14d094/0_0_640_N.webp?method=shortest",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a746f46a-678f-4be1-bc70-44ef8a14d094/0/648d2623f801039319189134afde45389ac392c4ab7dc80c8a0396af443cd475/original.png"
+      }
+    ]
+  }
 }

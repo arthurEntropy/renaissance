@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:20:04.174Z",
   "name": "Mace",
-  "artUrl": "https://cdn.midjourney.com/b583ef45-d284-4414-b649-bf48976d456d/0_3.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b583ef45-d284-4414-b649-bf48976d456d/3/b8d59468747231953b532519c11ccfcc5cfb6aad02b4f0ee72fb4e7e2053d51f/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "0257b3c0-66c6-4b43-8f60-8377ca9d45fd",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b583ef45-d284-4414-b649-bf48976d456d/0_3.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b583ef45-d284-4414-b649-bf48976d456d/3/b8d59468747231953b532519c11ccfcc5cfb6aad02b4f0ee72fb4e7e2053d51f/original.png"
+      }
+    ]
+  }
 }

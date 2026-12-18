@@ -3,7 +3,7 @@
   "createdAt": "2026-03-10T15:48:11.543Z",
   "lastModified": "2026-10-12T23:37:50.040Z",
   "name": "Tongues",
-  "artUrl": "https://cdn.midjourney.com/c378ce5a-78fa-4741-918c-6c42017d0dd0/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c378ce5a-78fa-4741-918c-6c42017d0dd0/0/6e52dcbf405e8e55c39f0c14dbda6b7a0ef1688cd02e45b3266d8a7cf8cf50c5/original.png",
   "description": "<p>For the next hour, a creature you touch can understand any spoken language it hears, and any creature with a WITS score of 1 or higher can understand it, regardless of what language it's speaking.</p><p><strong>Describe the effects of the spell.</strong></p>",
   "improvements": [
     {
@@ -19,5 +19,15 @@
   "mpCost": 3,
   "xpCost": 15,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c378ce5a-78fa-4741-918c-6c42017d0dd0/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c378ce5a-78fa-4741-918c-6c42017d0dd0/0/6e52dcbf405e8e55c39f0c14dbda6b7a0ef1688cd02e45b3266d8a7cf8cf50c5/original.png"
+      }
+    ]
+  }
 }

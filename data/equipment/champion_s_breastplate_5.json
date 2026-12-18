@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Champion's Breastplate",
-  "artUrl": "https://cdn.midjourney.com/59462851-05e9-4baf-a8c1-ed50a78196bb/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/59462851-05e9-4baf-a8c1-ed50a78196bb/0/74550989127da85171e1158c294701dc7e042f08e262abc7b2fd53805af86243/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 5,
   "id": "ef1e9253-55bd-4af2-89e8-5d57d84d8f80",
   "createdAt": "2026-10-09T17:31:15.584Z",
-  "lastModified": "2026-11-11T20:36:04.949Z"
+  "lastModified": "2026-11-11T20:36:04.949Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/59462851-05e9-4baf-a8c1-ed50a78196bb/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/59462851-05e9-4baf-a8c1-ed50a78196bb/0/74550989127da85171e1158c294701dc7e042f08e262abc7b2fd53805af86243/original.png"
+      }
+    ]
+  }
 }

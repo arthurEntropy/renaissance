@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T12:56:15.727Z",
   "lastModified": "2026-08-04T13:02:48.325Z",
   "name": "Wash",
-  "artUrl": "https://cdn.midjourney.com/54cd1f1d-6701-48a1-9987-a033616a88b0/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/54cd1f1d-6701-48a1-9987-a033616a88b0/3/0dac552c650e2ef4e25c8e71b65be9097539d9904203b3b0d5408287223d3b90/original.png",
   "description": "<p>Once per creature, per day: You touch a creature and choose one effect:</p><ul><li><p>The creature regains HEART Endurance.</p></li><li><p>The creature's current Injury is halved.</p></li><li><p>The creature's Defense is restored to its base.</p></li><li><p>You end one lingering effect on the creature that was caused by an ability with an XP cost no greater than this ability.</p></li></ul><p>Check a Condition. If the Condition you checked was Insecure, choose a second effect.</p>",
   "successes": null,
   "improvements": [],
@@ -19,5 +19,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/54cd1f1d-6701-48a1-9987-a033616a88b0/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/54cd1f1d-6701-48a1-9987-a033616a88b0/3/0dac552c650e2ef4e25c8e71b65be9097539d9904203b3b0d5408287223d3b90/original.png"
+      }
+    ]
+  }
 }

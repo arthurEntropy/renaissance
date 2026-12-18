@@ -5,10 +5,10 @@
   "description": "<p>Mount Ardis looks out of place. It is as if the edge of something great and alien has broken through the earth, pointing threateningly skyward. It glowers over the lesser, gray, crumbling peaks and foothills around it and its uncanny black surface seems to devour the light that falls upon it. It is as magnetic as it is imposing, and maybe that's why the town of Stone's Throw sprang up at its feet.</p><p>Walking its switchbacking streets, among buildings built nearly on top of one another, it is evident that its boom-time has passed. Signs for shops and taverns seem a bit too eager for business and mountain guides now offer only weekly excursions to the summit. The few tourists who do trickle in are set upon from all sides with offers of lodgings, vittles and entertainment, but the greater part of the locals can be seen simply lazing about, as if waiting for something to change the town's fortune.</p><p>The mountain itself, though, is ever-changing. Caves explored once are often found to have changed their course when visited again. Mysterious, sourceless landslides of previously-unknown minerals are found at the mountain's feet. Stream beds are full of ore one day and empty of it the next. And every local will tell you that when you lie in bed at night, there is a great, unceasing grinding below - as of worlds colliding - that you <em>feel</em> more than hear.</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/3b379acc-da2e-4d47-8b55-3cd660c3be91/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/3b379acc-da2e-4d47-8b55-3cd660c3be91/2/6835a7db97bc02ca2415cb72e616005e54f8054785050ff1637a64ef34f08753/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/a51e7739-dfd4-444a-a479-92570a8cbbba/0_0.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/59bf8d98-6a40-4220-b45d-96932f23a497/0_2.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/a51e7739-dfd4-444a-a479-92570a8cbbba/0/e602f5792f20e5fd3cf5078192a673332bda46c811238c9b5efb92c52e130e7f/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/59bf8d98-6a40-4220-b45d-96932f23a497/2/380d2638da852a29643962b8933647f68454102aea22aeb3fd44105cd0fd631b/original.png",
   "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/stones-throw-town/pl.u-MDAW8aDtqD7Gmp?theme=dark\"></iframe>",
@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Sundered Mines, The Listening Stone, Springhouse Hollow, The Broken Road, The Old Jail, Hollowback Falls, Hardhand's Outpost",
     "floraFauna": "Mountain Laurel, Coal Rose, Red Fern, Gravel Vine, Silverleaf Moss, Hollowcap Mushroom, Dust Hare, Ridgeback Goat, Black Vulture, Granite Toad, Burrowing Beetle, Crimson Stoat, Flying Squirrel, Stonefin Trout, Cave Moth"
   },
-  "lastModified": "2026-08-20T12:49:14.209Z"
+  "lastModified": "2026-08-20T12:49:14.209Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3b379acc-da2e-4d47-8b55-3cd660c3be91/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3b379acc-da2e-4d47-8b55-3cd660c3be91/2/6835a7db97bc02ca2415cb72e616005e54f8054785050ff1637a64ef34f08753/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/a51e7739-dfd4-444a-a479-92570a8cbbba/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a51e7739-dfd4-444a-a479-92570a8cbbba/0/e602f5792f20e5fd3cf5078192a673332bda46c811238c9b5efb92c52e130e7f/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/59bf8d98-6a40-4220-b45d-96932f23a497/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/59bf8d98-6a40-4220-b45d-96932f23a497/2/380d2638da852a29643962b8933647f68454102aea22aeb3fd44105cd0fd631b/original.png"
+      }
+    ]
+  }
 }

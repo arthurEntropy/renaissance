@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Leather War Mask",
-  "artUrl": "https://cdn.midjourney.com/003b5557-791d-496c-ae58-f4945ab957cf/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/003b5557-791d-496c-ae58-f4945ab957cf/2/a37a213942ed941cc800af3437804759c8ad55fb0d3f663d645d1564b391ed24/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 2,
   "id": "9a859548-876e-4986-91d9-f6c3236c1a6c",
   "createdAt": "2026-10-09T17:31:26.260Z",
-  "lastModified": "2026-11-11T00:55:24.953Z"
+  "lastModified": "2026-11-11T00:55:24.953Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/003b5557-791d-496c-ae58-f4945ab957cf/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/003b5557-791d-496c-ae58-f4945ab957cf/2/a37a213942ed941cc800af3437804759c8ad55fb0d3f663d645d1564b391ed24/original.png"
+      }
+    ]
+  }
 }

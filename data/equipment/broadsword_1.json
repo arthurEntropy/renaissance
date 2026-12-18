@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:23:20.179Z",
   "name": "Broadsword",
-  "artUrl": "https://cdn.midjourney.com/5c549658-0deb-45bd-b203-745e64172fde/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5c549658-0deb-45bd-b203-745e64172fde/0/5678964821c32cdb13677f2eff8987680d873515f2f7b686e5e5a1994580ce81/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "84239d55-a70b-463e-a8c7-f24d66332816",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/5c549658-0deb-45bd-b203-745e64172fde/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5c549658-0deb-45bd-b203-745e64172fde/0/5678964821c32cdb13677f2eff8987680d873515f2f7b686e5e5a1994580ce81/original.png"
+      }
+    ]
+  }
 }

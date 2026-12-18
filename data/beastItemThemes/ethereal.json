@@ -7,10 +7,25 @@
   "name": "Ethereal",
   "description": "",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/a8a36740-b7d3-4aef-bea3-a95039bec06f/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/a8a36740-b7d3-4aef-bea3-a95039bec06f/2/aa4c0ad919650096bb2c17d4cdd3da0b9961204a27ee237d088f583adc199ba2/original.png"
   ],
   "backgroundImage": "",
-  "cardBackgroundImage": "https://cdn.midjourney.com/b4acb02d-02ab-4fbe-9e4a-09ed999030a1/0_0.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/b4acb02d-02ab-4fbe-9e4a-09ed999030a1/0/dd58360719aab9f671efb5376bf3bf6f61d9422727c65af3b17a178fabaacba4/original.png",
   "expansion": "",
-  "index": 8
+  "index": 8,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a8a36740-b7d3-4aef-bea3-a95039bec06f/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a8a36740-b7d3-4aef-bea3-a95039bec06f/2/aa4c0ad919650096bb2c17d4cdd3da0b9961204a27ee237d088f583adc199ba2/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/b4acb02d-02ab-4fbe-9e4a-09ed999030a1/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b4acb02d-02ab-4fbe-9e4a-09ed999030a1/0/dd58360719aab9f671efb5376bf3bf6f61d9422727c65af3b17a178fabaacba4/original.png"
+      }
+    ]
+  }
 }

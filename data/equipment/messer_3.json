@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Messer",
-  "artUrl": "https://cdn.midjourney.com/7be8b924-1f19-472c-952c-e873d7aab145/0_2_640_N.webp?method=shortest",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7be8b924-1f19-472c-952c-e873d7aab145/2/bcff42f6471b43635a0032e624c051500c40a3a66878d37841aa94bb7158b535/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "0f180e75-8fd2-454a-9abe-99577fbd2928",
   "createdAt": "2026-10-09T17:31:15.396Z",
-  "lastModified": "2026-11-10T23:08:34.076Z"
+  "lastModified": "2026-11-10T23:08:34.076Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/7be8b924-1f19-472c-952c-e873d7aab145/0_2_640_N.webp?method=shortest",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7be8b924-1f19-472c-952c-e873d7aab145/2/bcff42f6471b43635a0032e624c051500c40a3a66878d37841aa94bb7158b535/original.png"
+      }
+    ]
+  }
 }

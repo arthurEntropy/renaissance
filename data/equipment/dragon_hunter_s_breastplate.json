@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Dragon Hunter's Breastplate",
-  "artUrl": "https://cdn.midjourney.com/ed857534-7225-4400-a4fd-33fc8ddc3848/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ed857534-7225-4400-a4fd-33fc8ddc3848/0/fe1937cc6cf2ad3788f28f263f5ce2882df348ce65a8d251b6bd8ae0df1dbfd1/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 5,
   "id": "9df000a0-17d5-4345-8cfa-ca6cc15025e9",
   "createdAt": "2026-10-09T17:31:15.586Z",
-  "lastModified": "2026-11-12T00:23:02.693Z"
+  "lastModified": "2026-11-12T00:23:02.693Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ed857534-7225-4400-a4fd-33fc8ddc3848/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ed857534-7225-4400-a4fd-33fc8ddc3848/0/fe1937cc6cf2ad3788f28f263f5ce2882df348ce65a8d251b6bd8ae0df1dbfd1/original.png"
+      }
+    ]
+  }
 }

@@ -4,7 +4,7 @@
   "createdAt": "2026-11-09T18:42:26.141Z",
   "lastModified": "2026-11-09T18:52:18.543Z",
   "name": "Ancient Trinket",
-  "artUrl": "https://cdn.midjourney.com/0df24a34-aed2-4fef-8d09-48fee2b27551/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0df24a34-aed2-4fef-8d09-48fee2b27551/3/dde9c3981e22c3c7499bbc2e5df717dd9af3aaf9aaa08ec39ed52c22182aca47/original.png",
   "description": "<p><em>You have a small, ancient relic retrieved from the harbor of Agralao.</em></p><p>When you gain this ability, choose one effect:</p><ul><li><p>Once per Quest when you roll Craft, +2d.</p></li><li><p>Once per Quest, you may spent a half action to activate the trinket, which grants you darkvision for one hour.</p></li><li><p>Roll 2d20. The result is the trinket's cost, in treasure.</p></li></ul><p>Your relic is permanently imbued with this effect.</p><p><strong>Describe how you activate the relic.</strong></p><p></p>",
   "successes": null,
   "improvements": [],
@@ -19,5 +19,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0df24a34-aed2-4fef-8d09-48fee2b27551/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0df24a34-aed2-4fef-8d09-48fee2b27551/3/dde9c3981e22c3c7499bbc2e5df717dd9af3aaf9aaa08ec39ed52c22182aca47/original.png"
+      }
+    ]
+  }
 }

@@ -25,7 +25,7 @@
                             <!-- Portrait -->
                             <div class="entry-portrait-wrap">
                                 <img v-if="resolveEntryPortraitUrl(entry)" :src="resolveEntryPortraitUrl(entry)"
-                                    :alt="entry.characterName" class="entry-portrait" />
+                                    :alt="entry.characterName" class="entry-portrait" loading="lazy" decoding="async" />
                                 <span v-else class="entry-portrait entry-portrait--initials"
                                     :style="{ color: tokenBorderColor(entry) }">
                                     {{ initials(entry.characterName) }}
@@ -152,6 +152,8 @@ import InitiativeRollService from '@/services/rolls/initiativeRollService'
 import InjuryRollService from '@/services/rolls/injuryRollService'
 import SkillCheckSuccessPopup from '@/components/features/characterSheet/diceBox/SkillCheckSuccessPopup.vue'
 import { SPECIAL_ROLLS, EMOJI } from '@shared/constants/dice'
+import { getOptimizedImageUrl } from '@/utils/imageOptimization'
+import { MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'
 
 const props = defineProps({
     rollLog: {
@@ -399,9 +401,8 @@ watch(() => displayedRollLog.value[displayedRollLog.value.length - 1]?.id, async
 
 /** Falls back to the characters store when the stored portrait URL is missing. */
 function resolveEntryPortraitUrl(entry) {
-    if (entry.portraitUrl) return entry.portraitUrl
-    const character = resolveCharacterById(entry.characterId)
-    return character?.portraitUrl ?? null
+    const url = entry.portraitUrl || resolveCharacterById(entry.characterId)?.portraitUrl
+    return getOptimizedImageUrl(url, MIDJOURNEY_IMAGE_CONTEXTS.THUMBNAIL) || null
 }
 
 function tokenBorderColor(entry) {

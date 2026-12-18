@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Ahlspeiss",
-  "artUrl": "https://cdn.midjourney.com/bb19ed48-3a68-4a44-9acc-f130b25815e4/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/bb19ed48-3a68-4a44-9acc-f130b25815e4/0/5e4372fc1d644add1c9a09d57a03a8e78e693ee48b7aa39b9bbb16cc6592a717/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -37,5 +37,15 @@
   "defenseBonus": 0,
   "id": "51973171-8d61-4ec1-8a5a-f2132342c2ca",
   "createdAt": "2026-10-09T17:31:15.442Z",
-  "lastModified": "2026-11-11T13:58:02.668Z"
+  "lastModified": "2026-11-11T13:58:02.668Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/bb19ed48-3a68-4a44-9acc-f130b25815e4/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bb19ed48-3a68-4a44-9acc-f130b25815e4/0/5e4372fc1d644add1c9a09d57a03a8e78e693ee48b7aa39b9bbb16cc6592a717/original.png"
+      }
+    ]
+  }
 }

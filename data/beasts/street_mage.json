@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Street Mage",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/663bb087-64bb-4dae-872a-70a97dc64bfe/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/663bb087-64bb-4dae-872a-70a97dc64bfe/3/2f4d851ff24a5671d899ffad36937572d28856be3b9c85b4c9eefab8b8495c44/original.png"
   ],
   "speed": {
     "current": 30,
@@ -348,5 +348,15 @@
     "b7e57001-0000-4000-a000-00000000000a"
   ],
   "updatedAt": "2026-11-19T14:34:29.368Z",
-  "challenge": 31
+  "challenge": 31,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/663bb087-64bb-4dae-872a-70a97dc64bfe/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/663bb087-64bb-4dae-872a-70a97dc64bfe/3/2f4d851ff24a5671d899ffad36937572d28856be3b9c85b4c9eefab8b8495c44/original.png"
+      }
+    ]
+  }
 }

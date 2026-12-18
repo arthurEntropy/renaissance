@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Pike",
-  "artUrl": "https://cdn.midjourney.com/67dac787-1863-4346-93f6-5e8f0dacd3e3/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/67dac787-1863-4346-93f6-5e8f0dacd3e3/0/7fb5aba6a2cf9fe1240dcbfa2b53b92554c2108d93a834c531098f344002889a/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -34,5 +34,15 @@
   "defenseBonus": 0,
   "id": "b4035489-9249-450f-82fa-96c9e0e9d846",
   "createdAt": "2026-10-09T17:31:15.483Z",
-  "lastModified": "2026-11-10T19:15:23.556Z"
+  "lastModified": "2026-11-10T19:15:23.556Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/67dac787-1863-4346-93f6-5e8f0dacd3e3/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/67dac787-1863-4346-93f6-5e8f0dacd3e3/0/7fb5aba6a2cf9fe1240dcbfa2b53b92554c2108d93a834c531098f344002889a/original.png"
+      }
+    ]
+  }
 }

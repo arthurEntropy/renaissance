@@ -17,9 +17,11 @@
     </FilterBar>
 
     <!-- Item Cards -->
-    <MasonryGrid ref="masonryGrid" :gap="20" :row-height="10" class="cards-container" role="list">
-      <slot name="item-cards" :items="props.items"></slot>
-    </MasonryGrid>
+    <ColumnGrid :items="props.items" :gap="20" class="cards-container" role="list">
+      <template #default="{ item }">
+        <slot name="item-card" :item="item"></slot>
+      </template>
+    </ColumnGrid>
 
     <AlphabetRail v-if="alphabetItems.length" :items="alphabetItems" @select="emit('select-letter', $event)" />
 
@@ -35,10 +37,10 @@
 </template>
 
 <script setup>
-import MasonryGrid from '@/components/ui/layouts/MasonryGrid.vue'
+import ColumnGrid from '@/components/ui/layouts/ColumnGrid.vue'
 import FilterBar from '@/components/ui/FilterBar.vue'
 import AlphabetRail from '@/components/ui/AlphabetRail.vue'
-import { computed, ref, useSlots } from 'vue'
+import { computed, useSlots } from 'vue'
 import { useAuthStore } from '@/stores/authStore'
 import { useSourcesStore } from '@/stores/sourcesStore'
 import { SOURCE_COLLECTION_TYPES } from '@/constants/sourceTypes'
@@ -46,7 +48,6 @@ import { SOURCE_COLLECTION_TYPES } from '@/constants/sourceTypes'
 const authStore = useAuthStore()
 const sourcesStore = useSourcesStore()
 const slots = useSlots()
-const masonryGrid = ref(null)
 const isAdmin = computed(() => authStore.isAdmin)
 
 const props = defineProps({
@@ -136,9 +137,6 @@ const createItem = () => {
   emit('create')
 }
 
-defineExpose({
-  updateGridLayout: () => masonryGrid.value?.updateLayoutImmediate(),
-})
 </script>
 
 <style scoped>
@@ -155,7 +153,7 @@ defineExpose({
 
 /*
  * When constrainToColumnWidths is true, the container's max-width snaps to
- * the exact width of the masonry column content at each column-count breakpoint
+ * the exact width of the card columns at each column-count breakpoint
  * (--card-width=350px, gap=20px): 4-col=1460px, 3-col=1090px, 2-col=720px, 1-col=350px.
  * This keeps the FilterBar aligned with the card grid below it.
  *

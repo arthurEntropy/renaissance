@@ -5,10 +5,10 @@
   "description": "<p>Once there was a verdant land amid the arid flats: nearly a perfect circle of green, centered on the Great Geyser, which daily fed the crops that in turn fed thousands. Then came the dragons. Scouring the plains, clearing away every feature, they even stripped it of whatever name it held. Now it known as The Ashlands.</p><p>The surviving displaced peoples founded a settlement on the edge of this wasteland, where they nursed their anger and sharpened their spears. The ensuing years saw the bravery of the people and the wrath of the dragons each wax and wane in turn and in the process Talon's Folly has been destroyed and re-settled innumerable times, as if the gods themselves were bickering over its existence. Tumult is routine here.</p><p>The Great Geyser that once fed orchards is now charged with the crackling bolts of the scaly overlords of The Ashlands, every hill and field boiled clear of life with each eruption. And yet, the bold, the reckless and the hopeful take up the near-suicidal dragon hunt again and again…</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/b64b6e85-0d19-4e8e-a74e-736cf26aefde/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/b64b6e85-0d19-4e8e-a74e-736cf26aefde/2/29e8b9a5388fa2f37d5fffeb8595a45db453098bad29304d0616cb766995b981/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/5f0c1889-04e3-448b-97ed-8b471e3f925c/0_1.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/b5d4cc0d-d93a-4c3e-bd93-e503eb24b89b/0_0.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/5f0c1889-04e3-448b-97ed-8b471e3f925c/1/e74c9e425e76a9910e0bda7ab3083149aab2e17ec158d1d5ba0e6f2729275c56/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/b5d4cc0d-d93a-4c3e-bd93-e503eb24b89b/0/a24708410cfad282fb96f73c9e2fef176703c80582b19a5f4c912682016b163d/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/talons-folly-dragon-hunt/pl.u-yZyV8jAIqRNX7y?theme=dark\"></iframe>",
@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Great Geyser, The Scarred Canyon, Spearmaker's Quarter, The Old Orchard, The Boiling Fields, The Valley of Ruins, Dragonbone Ridge, The Dry Wells, The Last Wall",
     "floraFauna": "Prickly Pear, Agave, Mesquite, Creosote Bush, Date Palm, Pomegranate, Desert Willow, Ocotillo, Saltbush, Golden Barrel Cactus, Horned Lizard, Desert Tortoise, Coyote, Jackrabbit, Roadrunner, Rattlesnake, Mountain Lion, Vulture, Scorpion, Desert Fox"
   },
-  "lastModified": "2026-11-05T17:45:30.193Z"
+  "lastModified": "2026-11-05T17:45:30.193Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b64b6e85-0d19-4e8e-a74e-736cf26aefde/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b64b6e85-0d19-4e8e-a74e-736cf26aefde/2/29e8b9a5388fa2f37d5fffeb8595a45db453098bad29304d0616cb766995b981/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/5f0c1889-04e3-448b-97ed-8b471e3f925c/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5f0c1889-04e3-448b-97ed-8b471e3f925c/1/e74c9e425e76a9910e0bda7ab3083149aab2e17ec158d1d5ba0e6f2729275c56/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/b5d4cc0d-d93a-4c3e-bd93-e503eb24b89b/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b5d4cc0d-d93a-4c3e-bd93-e503eb24b89b/0/a24708410cfad282fb96f73c9e2fef176703c80582b19a5f4c912682016b163d/original.png"
+      }
+    ]
+  }
 }

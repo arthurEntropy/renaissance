@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Light Greaves",
-  "artUrl": "https://cdn.midjourney.com/9a6768df-0727-461b-891a-ac670115236d/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/9a6768df-0727-461b-891a-ac670115236d/0/c88a019f9288b28fe083cde4fec1226eb79ebe648edaa6fc5efc453e05103b74/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "f0112e17-7fa9-4d50-a8a3-b469ec7dedc4",
   "createdAt": "2026-10-09T17:31:26.163Z",
-  "lastModified": "2026-11-10T19:34:52.420Z"
+  "lastModified": "2026-11-10T19:34:52.420Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9a6768df-0727-461b-891a-ac670115236d/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9a6768df-0727-461b-891a-ac670115236d/0/c88a019f9288b28fe083cde4fec1226eb79ebe648edaa6fc5efc453e05103b74/original.png"
+      }
+    ]
+  }
 }

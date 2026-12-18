@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:23:41.660Z",
   "name": "Montante",
-  "artUrl": "https://cdn.midjourney.com/d6c2a29e-21bd-407c-b247-18cbbf44e2b3/0_2.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d6c2a29e-21bd-407c-b247-18cbbf44e2b3/2/728193542a2b6eebe17ff6a652f6ba505109e6e45aaaf68e8ac4356d8448ff22/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "f3e46733-2f71-4f61-9bdc-f159b7c28253",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d6c2a29e-21bd-407c-b247-18cbbf44e2b3/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d6c2a29e-21bd-407c-b247-18cbbf44e2b3/2/728193542a2b6eebe17ff6a652f6ba505109e6e45aaaf68e8ac4356d8448ff22/original.png"
+      }
+    ]
+  }
 }

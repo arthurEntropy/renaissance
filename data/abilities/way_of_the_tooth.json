@@ -3,7 +3,7 @@
   "createdAt": "2026-03-06T20:46:40.608Z",
   "lastModified": "2026-12-10T15:56:56.775Z",
   "name": "Way of the Tooth",
-  "artUrl": "https://cdn.midjourney.com/96e96eaf-246d-437c-b625-86dd23137148/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/96e96eaf-246d-437c-b625-86dd23137148/2/0c7bf21c514b8793c0111f11bf228ddf64068e346d9c2a985b09f95299782a45/original.png",
   "description": "<p>You have access to all <em>Way of the Tooth</em> abilities.</p><p>You take on the aspect of a predatory animal: your canine teeth and fingernails grow long and sharp, your pupils become vertical slits and your hair grows thicker and in more places on your body. This change grants you these benefits:</p><ul><li><p>Your Awe rolls are favored.</p></li><li><p>You may roll Spirit instead of Strength to make unarmed melee attacks, dealing 1d6+BODY damage on a hit.</p></li></ul><p><strong>Describe your new appearance.</strong></p>",
   "improvements": [
     {
@@ -27,5 +27,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/96e96eaf-246d-437c-b625-86dd23137148/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/96e96eaf-246d-437c-b625-86dd23137148/2/0c7bf21c514b8793c0111f11bf228ddf64068e346d9c2a985b09f95299782a45/original.png"
+      }
+    ]
+  }
 }

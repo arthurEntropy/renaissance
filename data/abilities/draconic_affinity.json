@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-04-24T13:38:55.964Z",
   "name": "Draconic Affinity",
-  "artUrl": "https://cdn.midjourney.com/c4cb5e8d-dd71-42d3-850d-eab4ca55c7e2/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c4cb5e8d-dd71-42d3-850d-eab4ca55c7e2/2/095dfbbb41328ebb8d833cc31f1cf6656b052cb674c9311124ce0e69123f42e0/original.png",
   "description": "<p><em>Like the dragons you're descended from, your body produces something dangerous and you are immune to its effects.</em></p><p>Choose a volatile energy or substance like fire, ice, lightning, acid, etc. Your draconic ancestry protects you from any damage that energy or substance would deal to you.</p><p><strong>Describe how this manifests in your physiology.</strong></p>",
   "source": "ba7af7ad-54d2-4b45-86ad-71781d4cdb33",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "mpCost": null,
   "xpCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c4cb5e8d-dd71-42d3-850d-eab4ca55c7e2/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c4cb5e8d-dd71-42d3-850d-eab4ca55c7e2/2/095dfbbb41328ebb8d833cc31f1cf6656b052cb674c9311124ce0e69123f42e0/original.png"
+      }
+    ]
+  }
 }

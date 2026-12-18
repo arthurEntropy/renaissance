@@ -4,7 +4,7 @@
   "createdAt": "2026-09-23T18:53:58.274Z",
   "lastModified": "2026-09-25T15:08:48.979Z",
   "name": "Bioluminescence",
-  "artUrl": "https://cdn.midjourney.com/0224bb4f-a1b5-48e1-b4f8-0589152dd43f/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0224bb4f-a1b5-48e1-b4f8-0589152dd43f/1/cf1879f2fa953bd0f2d8f6b647fdec675dc329f56f58c946bec5a0e7ada2dd60/original.png",
   "description": "<p><em>You have allowed bioluminescent organisms to grow into your skin.</em></p><p>Your body casts dim light out to short range.</p><p><strong>Describe the patterns of your bioluminescence.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -19,5 +19,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0224bb4f-a1b5-48e1-b4f8-0589152dd43f/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0224bb4f-a1b5-48e1-b4f8-0589152dd43f/1/cf1879f2fa953bd0f2d8f6b647fdec675dc329f56f58c946bec5a0e7ada2dd60/original.png"
+      }
+    ]
+  }
 }

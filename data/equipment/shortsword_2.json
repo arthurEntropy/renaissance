@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Shortsword",
-  "artUrl": "https://cdn.midjourney.com/64214c3a-6758-45c5-9111-e0e64b780f5c/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/64214c3a-6758-45c5-9111-e0e64b780f5c/0/ee062ce3b2aa926ba9865b86182a8a1601fde2ba070f0b688355699d66abc494/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "1ff39464-89a0-42b3-b422-c9b72e25314d",
   "createdAt": "2026-10-09T17:31:15.394Z",
-  "lastModified": "2026-11-10T19:24:47.834Z"
+  "lastModified": "2026-11-10T19:24:47.834Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/64214c3a-6758-45c5-9111-e0e64b780f5c/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/64214c3a-6758-45c5-9111-e0e64b780f5c/0/ee062ce3b2aa926ba9865b86182a8a1601fde2ba070f0b688355699d66abc494/original.png"
+      }
+    ]
+  }
 }

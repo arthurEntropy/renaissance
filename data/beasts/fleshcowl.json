@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Fleshcowl",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/4c18a4a2-b69d-4d46-85fd-c4e5a0fad6a6/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/4c18a4a2-b69d-4d46-85fd-c4e5a0fad6a6/1/b9fb735735425a2ccc401f64d77713c8f75f0654ee2710b171da3449be3db7e4/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-12-11T15:14:05.919Z"
+  "updatedAt": "2026-12-11T15:14:05.919Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4c18a4a2-b69d-4d46-85fd-c4e5a0fad6a6/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4c18a4a2-b69d-4d46-85fd-c4e5a0fad6a6/1/b9fb735735425a2ccc401f64d77713c8f75f0654ee2710b171da3449be3db7e4/original.png"
+      }
+    ]
+  }
 }

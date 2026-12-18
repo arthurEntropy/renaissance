@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Woven Greaves",
-  "artUrl": "https://cdn.midjourney.com/dc69be8b-b829-44d9-a8e9-d7fbaec41ae4/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/dc69be8b-b829-44d9-a8e9-d7fbaec41ae4/0/323b53d58c8a5a3a86479dd7f7e918efd9aa2571c1b9d7f9e2d7c541b5db30ff/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "4cfebca0-f81d-4958-a2f1-2b4adb22914d",
   "createdAt": "2026-10-09T17:31:26.207Z",
-  "lastModified": "2026-11-11T01:10:13.093Z"
+  "lastModified": "2026-11-11T01:10:13.093Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/dc69be8b-b829-44d9-a8e9-d7fbaec41ae4/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/dc69be8b-b829-44d9-a8e9-d7fbaec41ae4/0/323b53d58c8a5a3a86479dd7f7e918efd9aa2571c1b9d7f9e2d7c541b5db30ff/original.png"
+      }
+    ]
+  }
 }

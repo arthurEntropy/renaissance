@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:26:16.444Z",
   "name": "Partisan",
-  "artUrl": "https://cdn.midjourney.com/aed3225d-e217-4db2-84a2-15d423e250e7/0_2.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/aed3225d-e217-4db2-84a2-15d423e250e7/2/63810e8932316d75c0fbb8445cd91de8082d2e463651c374fa3fbcf196043297/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -37,5 +37,15 @@
   "defenseBonus": 0,
   "id": "93c3c9fc-40e2-444b-ae33-be93273eade5",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/aed3225d-e217-4db2-84a2-15d423e250e7/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/aed3225d-e217-4db2-84a2-15d423e250e7/2/63810e8932316d75c0fbb8445cd91de8082d2e463651c374fa3fbcf196043297/original.png"
+      }
+    ]
+  }
 }

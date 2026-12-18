@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-14T13:01:56.949Z",
   "name": "Flanking",
-  "artUrl": "https://cdn.midjourney.com/f833da99-6422-419e-8144-9ba32695770a/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f833da99-6422-419e-8144-9ba32695770a/1/5116c9c13428fd389d8a546c81233f1f10e315b0f57a6d2c297c9187d4b3e071/original.png",
   "description": "<p>When you and one or more allies are adjacent to the same creature and at least two of you are on opposite sides or corners of the creature's space, you are all flanking the creature, and each of you gains +1d to melee attack rolls against that creature.</p><p><strong>Describe how you surround them.</strong></p>",
   "improvements": [
     {
@@ -24,5 +24,15 @@
   "mpCost": null,
   "xpCost": 15,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f833da99-6422-419e-8144-9ba32695770a/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f833da99-6422-419e-8144-9ba32695770a/1/5116c9c13428fd389d8a546c81233f1f10e315b0f57a6d2c297c9187d4b3e071/original.png"
+      }
+    ]
+  }
 }

@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T11:47:30.923Z",
   "name": "Teak Pole",
-  "artUrl": "https://cdn.midjourney.com/0fe9ccf7-7676-44e0-a7d5-4fd6c54ea887/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0fe9ccf7-7676-44e0-a7d5-4fd6c54ea887/2/e086f375c08bdc4f92cf80407a9146016c87bb6cafd65df5f7a94cb69e5b40f3/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,5 +36,15 @@
   "defenseBonus": 0,
   "id": "a7b4ed60-be56-4a41-891e-7b3cf265fa86",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0fe9ccf7-7676-44e0-a7d5-4fd6c54ea887/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0fe9ccf7-7676-44e0-a7d5-4fd6c54ea887/2/e086f375c08bdc4f92cf80407a9146016c87bb6cafd65df5f7a94cb69e5b40f3/original.png"
+      }
+    ]
+  }
 }

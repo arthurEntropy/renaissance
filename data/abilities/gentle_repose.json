@@ -3,7 +3,7 @@
   "createdAt": "2026-03-11T14:13:00.844Z",
   "lastModified": "2026-03-11T20:43:58.858Z",
   "name": "Gentle Repose",
-  "artUrl": "https://cdn.midjourney.com/185b96ae-d6a7-443d-91f7-b5b74fdfaddb/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/185b96ae-d6a7-443d-91f7-b5b74fdfaddb/0/533832f61fafbf9f2ea4ee29adcccea308cdcf8a1e1a024757a29a04b68188ac/original.png",
   "description": "<p><em>Casting time: 1 minute.</em></p><p>You touch a corpse or other remains. Roll Spirit to set the Difficulty. For the next month, the remains are protected from decay, and any creature other than you that attempts to disturb the remains or target them with a spell must first roll Spirit against the Difficulty and pass before proceeding.</p><p><strong>Describe how you protect the dead.</strong></p>",
   "successes": "<p>✨: The Difficulty increases by 2.</p><p>🌞: The effect lasts indefinitely.</p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
@@ -12,5 +12,15 @@
   "mpCost": 1,
   "xpCost": 5,
   "canBeActive": false,
-  "hasDifficulty": true
+  "hasDifficulty": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/185b96ae-d6a7-443d-91f7-b5b74fdfaddb/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/185b96ae-d6a7-443d-91f7-b5b74fdfaddb/0/533832f61fafbf9f2ea4ee29adcccea308cdcf8a1e1a024757a29a04b68188ac/original.png"
+      }
+    ]
+  }
 }

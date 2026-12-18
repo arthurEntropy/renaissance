@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Kraal Champion",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/d93198d9-1fde-439d-8975-81ad1a91f2f6/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/d93198d9-1fde-439d-8975-81ad1a91f2f6/1/013d1f6c1c1d731ee2bd61f2247971368102234e0eefe43fe4e5f048213ed0cf/original.png"
   ],
   "speed": {
     "current": 0,
@@ -273,5 +273,15 @@
     "b7e57001-0000-4000-a000-000000000002",
     "b7e57001-0000-4000-a000-00000000000a"
   ],
-  "updatedAt": "2026-12-11T15:06:12.681Z"
+  "updatedAt": "2026-12-11T15:06:12.681Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d93198d9-1fde-439d-8975-81ad1a91f2f6/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d93198d9-1fde-439d-8975-81ad1a91f2f6/1/013d1f6c1c1d731ee2bd61f2247971368102234e0eefe43fe4e5f048213ed0cf/original.png"
+      }
+    ]
+  }
 }

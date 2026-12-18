@@ -5,10 +5,10 @@
   "description": "<p>Small in stature and enormous in curiosity, Gnomes are drawn to complexity the way other folk are drawn to warmth. Great meddlers and innovators, their delicate features make them easy to underestimate. While they'll lag behind in any march, they'll race ahead in any test of ingenuity.</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/f57993d7-9d89-46ab-b671-f7d216cce2f2/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/f57993d7-9d89-46ab-b671-f7d216cce2f2/2/81984aa2cdcb51e5582097e99d79525823a0910f2e63e651ad42eb610c596c67/original.png"
   ],
   "backgroundImage": "",
-  "cardBackgroundImage": "https://cdn.midjourney.com/8d4dfe13-3c36-4819-add8-c90e4bffa055/0_2.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/8d4dfe13-3c36-4819-add8-c90e4bffa055/2/4953179aa558248819d86ee1651b45c1a0447aa74021e7e0ca3c6c444d700a2f/original.png",
   "expansion": "",
   "lastModified": "2026-11-10T16:06:26.481Z",
   "physiology": {
@@ -18,5 +18,20 @@
     "weightMax": 75,
     "lifespan": 200,
     "speed": 20
+  },
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f57993d7-9d89-46ab-b671-f7d216cce2f2/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f57993d7-9d89-46ab-b671-f7d216cce2f2/2/81984aa2cdcb51e5582097e99d79525823a0910f2e63e651ad42eb610c596c67/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/8d4dfe13-3c36-4819-add8-c90e4bffa055/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8d4dfe13-3c36-4819-add8-c90e4bffa055/2/4953179aa558248819d86ee1651b45c1a0447aa74021e7e0ca3c6c444d700a2f/original.png"
+      }
+    ]
   }
 }

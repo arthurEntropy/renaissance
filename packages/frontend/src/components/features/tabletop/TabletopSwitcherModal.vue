@@ -30,6 +30,8 @@
 <script setup>
 import BaseModal from '@/components/ui/modals/BaseModal.vue'
 import { computed } from 'vue'
+import { getOptimizedImageUrl } from '@/utils/imageOptimization'
+import { MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'
 
 const props = defineProps({
     tabletops: {
@@ -51,7 +53,7 @@ defineEmits(['close', 'switch-tabletop'])
 const filteredTabletops = computed(() => props.tabletops.filter(t => !t.isWorldMap))
 
 function getPreviewStyle(tabletop) {
-    const url = tabletop.backgroundImage?.url
+    const url = getOptimizedImageUrl(tabletop.backgroundImage?.url, MIDJOURNEY_IMAGE_CONTEXTS.SMALL)
     if (!url) return {}
     return {
         backgroundImage: `url(${url})`,

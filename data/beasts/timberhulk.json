@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Timberhulk",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/55775545-fe7e-4e77-877f-565aec73f6d4/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/55775545-fe7e-4e77-877f-565aec73f6d4/3/a6df1a2b393ecb20e2764927a12359b3cfbc9b09b3f23f1e441d68e4ecf94c18/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000004"
   ],
-  "updatedAt": "2026-12-11T14:56:32.160Z"
+  "updatedAt": "2026-12-11T14:56:32.160Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/55775545-fe7e-4e77-877f-565aec73f6d4/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/55775545-fe7e-4e77-877f-565aec73f6d4/3/a6df1a2b393ecb20e2764927a12359b3cfbc9b09b3f23f1e441d68e4ecf94c18/original.png"
+      }
+    ]
+  }
 }

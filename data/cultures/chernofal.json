@@ -5,10 +5,10 @@
   "description": "<p>Travelers and traders moving through the Commonwealth of Chernofal face an ever-changing patchwork of local and regional laws as the Democracy Pits churn out newfangled ideas, seemingly by the hour. Goods dearly bought in one town might be confiscated in another, having just been banned at the local Pit meeting the night before. Despite this messiness, the many towns remain united by their oft-stated commitments to Democracy, mining and agriculture.</p><p>However, the products of their work are increasingly demanded by the new capitol, Sila City, to support its explosive growth. In that place rises an ever-growing, ever-changing \"Cathedral of Ideas,\" its innumerable towers, buttresses and various other agglomerations (their practical uses absent or long-forgotten) a chaotic testament to design by committee, and the increasingly unruly city growing around it swelled each year by more newcomers attracted by the Commonwealth's reputation for legal flexibility.</p><p>As the wild city grows amid the patchwork of principled country towns, the Chernofalan democratic experiment is increasingly tested. Will the spirit of cooperation and compromise persist?</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/fa3515eb-27bf-4510-973d-f6a84cdfa3db/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/fa3515eb-27bf-4510-973d-f6a84cdfa3db/1/696015b4474204399fcd66f923510ef7af96e246542f16f0078f5dc595aed878/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/1af124f1-136c-4f21-87f7-b94f4b5c59e9/0_1.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/713ca3be-8022-48d1-8456-cd56ec91f28b/0_1.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/1af124f1-136c-4f21-87f7-b94f4b5c59e9/1/b7a63bc7c7146e3d9bba11d1543419bc53571172af340b5eaef1be61edd60517/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/713ca3be-8022-48d1-8456-cd56ec91f28b/1/743a6f67336a20c2c23a2e4d1474750d3e2dea0913bda550516d29246aced2f8/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/chernofal-towns-countryside/pl.u-qxylgqBIGkb7Kv?theme=dark\"></iframe>",
@@ -52,5 +52,25 @@
     "pointsOfInterest": "The Democracy Pits, The Cathedral of Ideas, The Hall of Revisions, Monument to the First Vote, Road of Ten Tolls, Fountain of Equality",
     "floraFauna": "Birch, Oak, Scots Pine, Black Pine, Steppe Sage, Pomegranate, Apricot, Mulberry, Sunflower, Rye, Red Poppy, Gray Wolf, Herding Dog, Brown Bear, Horse, Wild Boar, Red-Tailed Hawk, Saiga Antelope, Lynx, Lemming, White Stork"
   },
-  "lastModified": "2026-11-10T00:19:12.308Z"
+  "lastModified": "2026-11-10T00:19:12.308Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/fa3515eb-27bf-4510-973d-f6a84cdfa3db/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fa3515eb-27bf-4510-973d-f6a84cdfa3db/1/696015b4474204399fcd66f923510ef7af96e246542f16f0078f5dc595aed878/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/1af124f1-136c-4f21-87f7-b94f4b5c59e9/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1af124f1-136c-4f21-87f7-b94f4b5c59e9/1/b7a63bc7c7146e3d9bba11d1543419bc53571172af340b5eaef1be61edd60517/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/713ca3be-8022-48d1-8456-cd56ec91f28b/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/713ca3be-8022-48d1-8456-cd56ec91f28b/1/743a6f67336a20c2c23a2e4d1474750d3e2dea0913bda550516d29246aced2f8/original.png"
+      }
+    ]
+  }
 }

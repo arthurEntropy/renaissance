@@ -3,7 +3,7 @@
   "createdAt": "2026-03-09T17:42:23.132Z",
   "lastModified": "2026-12-10T02:09:08.910Z",
   "name": "Way of the Hive",
-  "artUrl": "https://cdn.midjourney.com/6dcedb2d-7ec1-43c9-a9fe-35fc0a34f799/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6dcedb2d-7ec1-43c9-a9fe-35fc0a34f799/0/1883bf50944ed14920a16814ad38752c47bf7a8e809c4c4e2033cd65d95601a8/original.png",
   "description": "<p>A Colony of insects lives on your body and in your clothing, granting you access to all <em>Way of the Hive</em> abilities.</p><p>The presence of your Colony is off-putting to foes who come near you. Any time you would enter engagement, first roll Spirit vs Fortitude against your opponent. On a win, you automatically win the engagement, no rolls required.</p><p><strong>Describe your Colony.</strong></p>",
   "successes": "<p>✨: On a win, the opponent checks a Condition.</p><p>🌞: Win or loss, the opponent's attack may not proceed.</p>",
   "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
@@ -19,5 +19,15 @@
     "cold"
   ],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6dcedb2d-7ec1-43c9-a9fe-35fc0a34f799/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6dcedb2d-7ec1-43c9-a9fe-35fc0a34f799/0/1883bf50944ed14920a16814ad38752c47bf7a8e809c4c4e2033cd65d95601a8/original.png"
+      }
+    ]
+  }
 }

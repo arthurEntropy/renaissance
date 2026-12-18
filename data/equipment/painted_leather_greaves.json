@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Painted Leather Greaves",
-  "artUrl": "https://cdn.midjourney.com/e67cf426-10fb-4b57-8006-bf7c964360f1/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e67cf426-10fb-4b57-8006-bf7c964360f1/2/e406f6a4dfbb0fa17e12aff9bdbb87396ccdce58caf9a78d40d927b9b2a4e58d/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "3ae199f7-8bf5-4bc7-81d0-f7d1321b387e",
   "createdAt": "2026-10-09T17:31:26.151Z",
-  "lastModified": "2026-11-10T21:47:05.934Z"
+  "lastModified": "2026-11-10T21:47:05.934Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e67cf426-10fb-4b57-8006-bf7c964360f1/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e67cf426-10fb-4b57-8006-bf7c964360f1/2/e406f6a4dfbb0fa17e12aff9bdbb87396ccdce58caf9a78d40d927b9b2a4e58d/original.png"
+      }
+    ]
+  }
 }

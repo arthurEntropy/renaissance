@@ -3,7 +3,7 @@
   "createdAt": "2026-04-23T12:58:19.839Z",
   "lastModified": "2026-12-11T18:12:46.218Z",
   "name": "Ekkl's Shattering",
-  "artUrl": "https://cdn.midjourney.com/29ad2152-1175-405c-a4d5-8e77104dccd3/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/29ad2152-1175-405c-a4d5-8e77104dccd3/1/4740240f13a78464f69f40942710ff24b7cfefa8868b59592f897ff8f0c1601f/original.png",
   "description": "<p>Choose a point within medium range. You create an explosive concussion of force centered on that point.</p><p>Roll Lore vs Fortitude against each creature within short range of the point. On each win, the creature takes 1d8 damage. On each loss, half damage. Either way, if the creature is made inorganic material such as stone or metal, double the damage. Mundane objects within the area automatically take the damage. Magical objects within the area automatically take half damage.</p><p><strong>Describe the sound.</strong></p>",
   "successes": "<p>✨: +1d damage.</p><p>🌞: On each win, the creature is knocked prone and deafened for 1 minute.</p><p>💀: The explosion causes you to lose your hearing for 10 minutes.</p>",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
@@ -14,5 +14,15 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "school": "0341bd63-648c-48c2-ba5d-ce92322e5a09",
-  "mpCost": 2
+  "mpCost": 2,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/29ad2152-1175-405c-a4d5-8e77104dccd3/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/29ad2152-1175-405c-a4d5-8e77104dccd3/1/4740240f13a78464f69f40942710ff24b7cfefa8868b59592f897ff8f0c1601f/original.png"
+      }
+    ]
+  }
 }

@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-15T13:39:58.207Z",
   "name": "Orbcraft",
-  "artUrl": "https://cdn.midjourney.com/3f94476d-07ba-4ec5-9583-262b99647850/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3f94476d-07ba-4ec5-9583-262b99647850/0/6e9921e324519bfe2220304715c6763ae8dbc89f29769a2d45face74d8ccb2d5/original.png",
   "description": "<p><em>Casting time: 1 hour.</em></p><p>You meditate over a small object, wrapping it in leather, cloth, or another flexible material until it forms a sphere roughly the size of your head. The ritual attunes the orb to you.</p><p>An orb you craft has a Difficulty equal to 10 plus the core object's weight, in pounds, plus its Keeping's cost, in Treasure.</p><p>The core object may be any small object of personal significance, or any equipment item that can reasonably fit within the wrappings of the orb.</p><p>While wielding the orb, you may activate or benefit from the object's effects, if any, as if you were wielding, carrying or wearing it, and when you attack with the orb, you may activate any of the object's effects as if the object were being used to make the attack.</p><p>When you break attunement with the orb, it becomes mundane, but the core object retains its intrinsic properties, if any.</p><p><strong>Describe your orb.</strong></p>",
   "source": "a07490af-2d77-4968-9adc-0a2a7c84ef70",
   "isMagical": true,
@@ -11,5 +11,15 @@
   "mpCost": null,
   "xpCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3f94476d-07ba-4ec5-9583-262b99647850/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3f94476d-07ba-4ec5-9583-262b99647850/0/6e9921e324519bfe2220304715c6763ae8dbc89f29769a2d45face74d8ccb2d5/original.png"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Steel Bracers",
-  "artUrl": "https://cdn.midjourney.com/2fd3762e-fca1-4a5f-a55d-d1ef9de3e179/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2fd3762e-fca1-4a5f-a55d-d1ef9de3e179/0/e610351f70f7024bf90e6993afcaddf4ec2e66ae5910231d015a0175e62161e3/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 4,
   "id": "ec975d85-9ad6-45b5-a2ec-5401a521a5b3",
   "createdAt": "2026-10-09T17:31:26.330Z",
-  "lastModified": "2026-11-11T13:51:05.174Z"
+  "lastModified": "2026-11-11T13:51:05.174Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2fd3762e-fca1-4a5f-a55d-d1ef9de3e179/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2fd3762e-fca1-4a5f-a55d-d1ef9de3e179/0/e610351f70f7024bf90e6993afcaddf4ec2e66ae5910231d015a0175e62161e3/original.png"
+      }
+    ]
+  }
 }

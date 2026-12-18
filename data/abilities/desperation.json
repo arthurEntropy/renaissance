@@ -4,7 +4,7 @@
   "createdAt": "2026-01-28T19:54:38.757Z",
   "lastModified": "2026-08-04T00:22:51.549Z",
   "name": "Desperation",
-  "artUrl": "https://cdn.midjourney.com/a83669e3-c9f6-4749-be99-a70f557e8c3e/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a83669e3-c9f6-4749-be99-a70f557e8c3e/0/9bc041770158fbb786e9fa8dbd09ff265e28516194db75c876465de4a7b9d115/original.png",
   "description": "<p>You gain +1 action this turn. You lose BODY Endurance.</p><p>Check 2 Conditions. If one of the Conditions you checked was Afraid, you instead lose 1 Endurance.</p><p><strong>Describe your desperation.</strong></p>",
   "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
   "isMagical": true,
@@ -13,5 +13,15 @@
   "xpCost": 10,
   "manaCost": "1B",
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a83669e3-c9f6-4749-be99-a70f557e8c3e/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a83669e3-c9f6-4749-be99-a70f557e8c3e/0/9bc041770158fbb786e9fa8dbd09ff265e28516194db75c876465de4a7b9d115/original.png"
+      }
+    ]
+  }
 }

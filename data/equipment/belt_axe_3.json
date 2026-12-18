@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Belt Axe",
-  "artUrl": "https://cdn.midjourney.com/e7603e13-59b5-481c-be92-5123d2659da3/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e7603e13-59b5-481c-be92-5123d2659da3/1/1559bafc6bfcfcf67e58889517cd73339d9873b51c13cfc6c8ac58542c4b123c/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -34,5 +34,15 @@
   "defenseBonus": 0,
   "id": "fda5205d-6ba4-4393-b58c-ba09efb49bda",
   "createdAt": "2026-10-09T17:31:15.346Z",
-  "lastModified": "2026-11-10T19:52:16.550Z"
+  "lastModified": "2026-11-10T19:52:16.550Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e7603e13-59b5-481c-be92-5123d2659da3/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e7603e13-59b5-481c-be92-5123d2659da3/1/1559bafc6bfcfcf67e58889517cd73339d9873b51c13cfc6c8ac58542c4b123c/original.png"
+      }
+    ]
+  }
 }

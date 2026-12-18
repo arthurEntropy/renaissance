@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:17:16.094Z",
   "name": "Stiletto",
-  "artUrl": "https://cdn.midjourney.com/556642c3-ef51-49d3-a3d3-0908e2f16995/0_1.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/556642c3-ef51-49d3-a3d3-0908e2f16995/1/8b9af4b1211a01d691b4ae01c79e2cedf1a89d7158bf29a8cbb5667dff3bc903/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -31,5 +31,15 @@
   "defenseBonus": 0,
   "id": "b72fe341-9d6f-4745-ad68-ee7d00b8f6ba",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/556642c3-ef51-49d3-a3d3-0908e2f16995/0_1.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/556642c3-ef51-49d3-a3d3-0908e2f16995/1/8b9af4b1211a01d691b4ae01c79e2cedf1a89d7158bf29a8cbb5667dff3bc903/original.png"
+      }
+    ]
+  }
 }

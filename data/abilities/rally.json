@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-21T17:42:20.169Z",
   "name": "Rally",
-  "artUrl": "https://cdn.midjourney.com/d292ae2f-7bdc-4a50-adb7-cebf3ff56804/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d292ae2f-7bdc-4a50-adb7-cebf3ff56804/3/ff7374971029cc8a2ae2a63b10777a08e74f1888ec5a961285eafe162cf97ab7/original.png",
   "description": "<p>Once per rest: If your current Endurance is less than half of your base Endurance, regain Endurance equal to twice your BODY score.</p><p><strong>Describe how you find a reserve of strength.</strong></p>",
   "improvements": [
     {
@@ -30,5 +30,15 @@
   "mpCost": "",
   "xpCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d292ae2f-7bdc-4a50-adb7-cebf3ff56804/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d292ae2f-7bdc-4a50-adb7-cebf3ff56804/3/ff7374971029cc8a2ae2a63b10777a08e74f1888ec5a961285eafe162cf97ab7/original.png"
+      }
+    ]
+  }
 }

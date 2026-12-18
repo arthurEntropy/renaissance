@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Morningstar",
-  "artUrl": "https://cdn.midjourney.com/a67681c8-51b0-4ca3-8f92-155680bd9762/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a67681c8-51b0-4ca3-8f92-155680bd9762/1/bd572396eb4f8845748bc649cd4d64be1331edc363d899a57f32fe0d772e1e1b/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,5 +39,15 @@
   "defenseBonus": 0,
   "id": "03164f38-bb48-4a86-a4c4-8a16a0525b6c",
   "createdAt": "2026-10-09T17:31:15.402Z",
-  "lastModified": "2026-11-11T20:44:37.660Z"
+  "lastModified": "2026-11-11T20:44:37.660Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a67681c8-51b0-4ca3-8f92-155680bd9762/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a67681c8-51b0-4ca3-8f92-155680bd9762/1/bd572396eb4f8845748bc649cd4d64be1331edc363d899a57f32fe0d772e1e1b/original.png"
+      }
+    ]
+  }
 }

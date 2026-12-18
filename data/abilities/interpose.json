@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-07-21T17:39:55.508Z",
   "name": "Interpose",
-  "artUrl": "https://cdn.midjourney.com/56af1ecc-b26a-4152-b7c6-130bbff0ba33/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/56af1ecc-b26a-4152-b7c6-130bbff0ba33/1/f4819b8a44bc0f57e57bf6de6e878cf3d6206a836154619b915b147af8f7451b/original.png",
   "description": "<p>Choose an adjacent creature you have attacked and hit this combat. For the next minute:</p><ul><li><p>Any time the chosen creature would attack a creature other than you while you are adjacent to it, you become the target of the attack.</p></li><li><p>Any time you make an opportunity attack against the chosen creature and land a hit, you may spend 1 MP to shift around the creature to any space adjacent to it, and you regain 1 reaction.</p></li></ul><p>These effects end if you attack a creature other than the chosen creature, or if the chosen creature becomes further than medium range from you.</p><p><strong>Describe how you keep their attention.</strong></p>",
   "source": "d4dce5e2-e767-464d-91f0-c40b47f788b3",
   "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
   "mpCost": 1,
   "xpCost": 5,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/56af1ecc-b26a-4152-b7c6-130bbff0ba33/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/56af1ecc-b26a-4152-b7c6-130bbff0ba33/1/f4819b8a44bc0f57e57bf6de6e878cf3d6206a836154619b915b147af8f7451b/original.png"
+      }
+    ]
+  }
 }

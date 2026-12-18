@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Hide Bracers",
-  "artUrl": "https://cdn.midjourney.com/ff81d9a8-ed5e-45e4-b24e-6b39dd6c7948/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ff81d9a8-ed5e-45e4-b24e-6b39dd6c7948/0/cb565214119e0ba59cff9033a01bb9a498ec8c05d395a074a74e165dfa916ba1/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "fcec6822-170a-4ec9-975f-4f26185a8d74",
   "createdAt": "2026-10-09T17:31:26.156Z",
-  "lastModified": "2026-11-10T21:52:47.623Z"
+  "lastModified": "2026-11-10T21:52:47.623Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ff81d9a8-ed5e-45e4-b24e-6b39dd6c7948/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ff81d9a8-ed5e-45e4-b24e-6b39dd6c7948/0/cb565214119e0ba59cff9033a01bb9a498ec8c05d395a074a74e165dfa916ba1/original.png"
+      }
+    ]
+  }
 }

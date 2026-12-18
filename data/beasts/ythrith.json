@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Ythrith",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/3b0a54f9-6cd7-4d46-9c07-98a1d3c5e233/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/3b0a54f9-6cd7-4d46-9c07-98a1d3c5e233/2/6456b0eb9ccbf2cf74d4929169b8a22e3d5abf63d08d0bf3507326fbfd9331f5/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-12-11T14:55:24.141Z"
+  "updatedAt": "2026-12-11T14:55:24.141Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3b0a54f9-6cd7-4d46-9c07-98a1d3c5e233/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3b0a54f9-6cd7-4d46-9c07-98a1d3c5e233/2/6456b0eb9ccbf2cf74d4929169b8a22e3d5abf63d08d0bf3507326fbfd9331f5/original.png"
+      }
+    ]
+  }
 }

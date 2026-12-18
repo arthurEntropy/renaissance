@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-05-15T17:25:01.232Z",
   "name": "Antennae",
-  "artUrl": "https://cdn.midjourney.com/aa895194-c9ae-4207-bb71-fcddbce70f62/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/aa895194-c9ae-4207-bb71-fcddbce70f62/2/0bbac02237987c25db8082c893b826bf539b65b7af143dd61573997fd0d6473e/original.png",
   "description": "<p><em>Your antennae grant you extra-sensory perception.</em></p><p>Once per rest: For the next minute, you perceive your surroundings without sight and sense the surface emotions of creatures within short range. You cannot use this ability if your antennae are covered.</p><p><strong>Describe how you experience this sense and how it appears to others.</strong></p>",
   "source": "d7578278-c801-410b-b194-12b555042f29",
   "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
   "mpCost": null,
   "xpCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/aa895194-c9ae-4207-bb71-fcddbce70f62/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/aa895194-c9ae-4207-bb71-fcddbce70f62/2/0bbac02237987c25db8082c893b826bf539b65b7af143dd61573997fd0d6473e/original.png"
+      }
+    ]
+  }
 }

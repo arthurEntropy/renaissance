@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Saddler's Greaves",
-  "artUrl": "https://cdn.midjourney.com/8928cc9f-9f4d-4120-9d4d-13482ce6644b/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8928cc9f-9f4d-4120-9d4d-13482ce6644b/1/550307056544dbb13f5dd0469fd9db5f093164987bfca794eb614d5c8199a9db/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "edfaee82-afba-4516-82e0-688fb76eed61",
   "createdAt": "2026-10-09T17:31:26.176Z",
-  "lastModified": "2026-11-10T18:44:50.579Z"
+  "lastModified": "2026-11-10T18:44:50.579Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8928cc9f-9f4d-4120-9d4d-13482ce6644b/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8928cc9f-9f4d-4120-9d4d-13482ce6644b/1/550307056544dbb13f5dd0469fd9db5f093164987bfca794eb614d5c8199a9db/original.png"
+      }
+    ]
+  }
 }

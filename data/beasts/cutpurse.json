@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Cutpurse",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/fc06517b-c6cb-4d18-b75f-c067a731338c/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/fc06517b-c6cb-4d18-b75f-c067a731338c/2/1fd73e6ef74998c8ae1cbd25d4149805056a199d665b253a55c50f3e3c1b92e9/original.png"
   ],
   "speed": {
     "current": 35,
@@ -302,5 +302,15 @@
     "b7e57001-0000-4000-a000-00000000000a"
   ],
   "updatedAt": "2026-11-30T13:03:09.339Z",
-  "challenge": 18
+  "challenge": 18,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/fc06517b-c6cb-4d18-b75f-c067a731338c/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fc06517b-c6cb-4d18-b75f-c067a731338c/2/1fd73e6ef74998c8ae1cbd25d4149805056a199d665b253a55c50f3e3c1b92e9/original.png"
+      }
+    ]
+  }
 }

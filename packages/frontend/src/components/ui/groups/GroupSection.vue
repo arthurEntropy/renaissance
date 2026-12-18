@@ -9,19 +9,18 @@
             </span>
         </h3>
         <div v-if="!group.collapsed" class="group-content">
-            <MasonryGrid :gap="gap" :row-height="rowHeight" :justify-content="justifyContent" ref="masonryGridRef">
-                <div v-for="item in group.items" :key="item.id" class="masonry-item-wrapper">
-                    <slot name="items" :items="[item]" />
-                </div>
-            </MasonryGrid>
+            <ColumnGrid :items="group.items" :gap="gap" :justify-content="justifyContent">
+                <template #default="{ item }">
+                    <slot name="item" :item="item" />
+                </template>
+            </ColumnGrid>
         </div>
     </div>
 </template>
 
 <script setup>
-import { ref } from 'vue'
 import { ChevronRightIcon, ChevronDownIcon } from '@heroicons/vue/24/outline'
-import MasonryGrid from '@/components/ui/layouts/MasonryGrid.vue'
+import ColumnGrid from '@/components/ui/layouts/ColumnGrid.vue'
 
 defineProps({
     group: {
@@ -35,10 +34,6 @@ defineProps({
         type: Number,
         default: 15
     },
-    rowHeight: {
-        type: Number,
-        default: 10
-    },
     justifyContent: {
         type: String,
         default: 'center'
@@ -47,16 +42,6 @@ defineProps({
 
 defineEmits(['toggle-collapse'])
 
-const masonryGridRef = ref(null)
-
-// Expose updateLayout for parent components to trigger recalculation
-const updateLayout = () => {
-    if (masonryGridRef.value?.updateLayout) {
-        masonryGridRef.value.updateLayout()
-    }
-}
-
-defineExpose({ updateLayout })
 </script>
 
 <style scoped>
@@ -108,8 +93,4 @@ defineExpose({ updateLayout })
     width: 100%;
 }
 
-.masonry-item-wrapper {
-    position: relative;
-    width: 100%;
-}
 </style>

@@ -4,7 +4,7 @@
   "createdAt": "2026-01-13T01:43:13.790Z",
   "lastModified": "2026-08-03T23:51:22.332Z",
   "name": "Vortex",
-  "artUrl": "https://cdn.midjourney.com/0feb8a86-9eb2-4a7e-8daf-fec6905eb010/0_2.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0feb8a86-9eb2-4a7e-8daf-fec6905eb010/2/39349ffb522eff4087917fb86fcda5987617195d8bc16dfa0c3898cde3fe1ba5/original.png",
   "description": "<p>Uncheck a Condition. If you did, roll Spirit vs Strength against a creature within medium range. On a win, their speed is reduced to 0 for 1 round. On a loss, same as on a win, but the creature may spend a half action to end the effect.</p><p>If the Condition you unchecked was Troubled, you may instead target a creature within long range, and on a loss, the creature must spend an action to end the effect.</p><p><strong>Describe the vortex you create.</strong></p>",
   "successes": "<p>✨: The target cannot make attacks or cast spells that require physical movement.</p><p>✨: The target drops an object it's wielding, chosen at random.</p><p><strong>🌞:</strong> On a win, at the end of the round, repeat the roll against the same target. On a win, reapply the effect. On a loss, the effect ends. Repeat this each round until the spell ends.</p>",
   "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
@@ -14,5 +14,15 @@
   "xpCost": 20,
   "manaCost": "2WW",
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0feb8a86-9eb2-4a7e-8daf-fec6905eb010/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0feb8a86-9eb2-4a7e-8daf-fec6905eb010/2/39349ffb522eff4087917fb86fcda5987617195d8bc16dfa0c3898cde3fe1ba5/original.png"
+      }
+    ]
+  }
 }

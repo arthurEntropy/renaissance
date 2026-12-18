@@ -4,7 +4,7 @@
   "createdAt": "2026-01-28T15:20:38.529Z",
   "lastModified": "2026-08-03T22:09:12.083Z",
   "name": "Uplift",
-  "artUrl": "https://cdn.midjourney.com/6ce82b45-eb1a-4c03-9e3e-441f3dbc3c08/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6ce82b45-eb1a-4c03-9e3e-441f3dbc3c08/0/acf69f057c8c5f576ce02d9aa452f7655997d3033f0722066c410e47dd567022/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Choose a creature within short range. That creature's Load score is temporarily halved.</p><p>Check a Condition.</p><p><strong>Describe how you share the load.</strong></p>",
   "source": "49f10189-9634-4083-933b-fa74c2583b87",
   "isMagical": true,
@@ -14,5 +14,15 @@
   "manaCost": "",
   "canBeActive": true,
   "hasDifficulty": false,
-  "school": null
+  "school": null,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6ce82b45-eb1a-4c03-9e3e-441f3dbc3c08/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6ce82b45-eb1a-4c03-9e3e-441f3dbc3c08/0/acf69f057c8c5f576ce02d9aa452f7655997d3033f0722066c410e47dd567022/original.png"
+      }
+    ]
+  }
 }

@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Ivlyn",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/3f287b72-bd0d-4ece-b87e-1bb3933ac4f4/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/3f287b72-bd0d-4ece-b87e-1bb3933ac4f4/0/0b5c569b8f85574edc26425b587476b6c096873a69cb3506f5a9387cfb0e6686/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-12-11T15:06:33.459Z"
+  "updatedAt": "2026-12-11T15:06:33.459Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3f287b72-bd0d-4ece-b87e-1bb3933ac4f4/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3f287b72-bd0d-4ece-b87e-1bb3933ac4f4/0/0b5c569b8f85574edc26425b587476b6c096873a69cb3506f5a9387cfb0e6686/original.png"
+      }
+    ]
+  }
 }

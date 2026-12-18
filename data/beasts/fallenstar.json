@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Fallenstar",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/f4eea746-4b66-4fff-ab14-49391cb5fcae/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/f4eea746-4b66-4fff-ab14-49391cb5fcae/3/1dc68302f98b5440c263f8c5589814a86b3050d282083525c06685bdb64a027f/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-12-11T15:08:04.784Z"
+  "updatedAt": "2026-12-11T15:08:04.784Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f4eea746-4b66-4fff-ab14-49391cb5fcae/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f4eea746-4b66-4fff-ab14-49391cb5fcae/3/1dc68302f98b5440c263f8c5589814a86b3050d282083525c06685bdb64a027f/original.png"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Reinforced Shield",
-  "artUrl": "https://cdn.midjourney.com/44f25433-8b64-4358-ab93-e2c670efd2b7/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/44f25433-8b64-4358-ab93-e2c670efd2b7/0/a84bbe17e76f14319c3287b14ba44760a26b4d42d27addc5ebcca639120ed38c/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 3,
   "id": "007b15e9-1cb6-401f-9586-fa0e4cd0308c",
   "createdAt": "2026-10-09T17:31:26.282Z",
-  "lastModified": "2026-11-11T13:47:54.287Z"
+  "lastModified": "2026-11-11T13:47:54.287Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/44f25433-8b64-4358-ab93-e2c670efd2b7/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/44f25433-8b64-4358-ab93-e2c670efd2b7/0/a84bbe17e76f14319c3287b14ba44760a26b4d42d27addc5ebcca639120ed38c/original.png"
+      }
+    ]
+  }
 }

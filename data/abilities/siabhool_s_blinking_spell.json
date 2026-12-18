@@ -4,7 +4,7 @@
   "createdAt": "2025-12-30T02:07:35.079Z",
   "lastModified": "2026-12-11T17:56:13.772Z",
   "name": "Siabhool's Blinking Spell",
-  "artUrl": "https://cdn.midjourney.com/d3bafc19-ca01-480c-be0c-0f6882b622b5/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d3bafc19-ca01-480c-be0c-0f6882b622b5/2/b034958a12f0fb7ed562108c0230cc3da52710dbba4fb939b6ddd92f4da9ed58/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Roll a fate die at the end of each of your turns:</p><ul><li><p>On a 1-5, nothing happens.</p></li><li><p>On a 6-10, you phase out for 1 round.</p></li><li><p>On 🌞, you no longer need to roll each turn and may phase in or out once each turn as a free action.</p></li><li><p>On 💀, you phase out for the next minute, regardless of concentration. Check a Condition.</p></li></ul><p><strong>Describe how you disappear and reappear.</strong></p>",
   "improvements": [],
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
@@ -14,5 +14,15 @@
   "mpCost": 3,
   "xpCost": 15,
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d3bafc19-ca01-480c-be0c-0f6882b622b5/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d3bafc19-ca01-480c-be0c-0f6882b622b5/2/b034958a12f0fb7ed562108c0230cc3da52710dbba4fb939b6ddd92f4da9ed58/original.png"
+      }
+    ]
+  }
 }

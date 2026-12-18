@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Hide Helm",
-  "artUrl": "https://cdn.midjourney.com/17dc47ed-1e71-47f7-bf90-c94314a639fb/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/17dc47ed-1e71-47f7-bf90-c94314a639fb/0/579de0ac40407a68ef1059f2d9e3657061c3d89b775abfa01d12624ef5920c81/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "a98f828c-cd36-4812-8d8d-ab6a1ef73b85",
   "createdAt": "2026-10-09T17:31:26.158Z",
-  "lastModified": "2026-11-10T21:53:28.482Z"
+  "lastModified": "2026-11-10T21:53:28.482Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/17dc47ed-1e71-47f7-bf90-c94314a639fb/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/17dc47ed-1e71-47f7-bf90-c94314a639fb/0/579de0ac40407a68ef1059f2d9e3657061c3d89b775abfa01d12624ef5920c81/original.png"
+      }
+    ]
+  }
 }

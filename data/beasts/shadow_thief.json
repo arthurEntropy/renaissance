@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Shadow Thief",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/b66c6037-d8ce-46ff-84f6-309195ea5029/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/b66c6037-d8ce-46ff-84f6-309195ea5029/1/f7195ed99a3a76cd8af1c0f67e2ac8b34aae506cd24db2c1b24ae77220c4a5d7/original.png"
   ],
   "speed": {
     "current": 0,
@@ -273,5 +273,15 @@
     "b7e57001-0000-4000-a000-00000000000a",
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-11-17T21:50:56.298Z"
+  "updatedAt": "2026-11-17T21:50:56.298Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b66c6037-d8ce-46ff-84f6-309195ea5029/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b66c6037-d8ce-46ff-84f6-309195ea5029/1/f7195ed99a3a76cd8af1c0f67e2ac8b34aae506cd24db2c1b24ae77220c4a5d7/original.png"
+      }
+    ]
+  }
 }

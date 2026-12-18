@@ -4,7 +4,7 @@
   "createdAt": "2026-02-03T17:30:31.824Z",
   "lastModified": "2026-08-17T15:09:46.520Z",
   "name": "Set Trap",
-  "artUrl": "https://cdn.midjourney.com/ed7df680-f07f-428a-a9d2-a6614f6aa98a/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ed7df680-f07f-428a-a9d2-a6614f6aa98a/3/717d93c362dd87caeaef4896732a238e6e174666fb8f6b3ec5b8fa913b210b92/original.png",
   "description": "<p>You place and conceal one of your traps in an unoccupied adjacent space. Roll Craft to set the trap's Difficulty.</p><p>When you set the trap, each creature within short range that can see you learns the location of the trap, unless you roll Stealth vs Awareness against them. On each win, that creature does not learn the location of the trap.</p><p>When a creature enters the trap's space, the trap springs and the creature rolls Awareness against the Difficulty. On a failure, choose two different trap effects (defined in the <em>Trapper </em>ability). On a pass, choose one trap effect.</p><p><strong>Describe how you set your trap.</strong></p>",
   "source": "10f46ecd-e6f5-4d3b-b510-d4035ab24f56",
   "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
@@ -20,5 +20,15 @@
       "xpCost": 10,
       "id": "c8334c07-f7de-47f6-b6c3-4fe4746efaa9"
     }
-  ]
+  ],
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ed7df680-f07f-428a-a9d2-a6614f6aa98a/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ed7df680-f07f-428a-a9d2-a6614f6aa98a/3/717d93c362dd87caeaef4896732a238e6e174666fb8f6b3ec5b8fa913b210b92/original.png"
+      }
+    ]
+  }
 }

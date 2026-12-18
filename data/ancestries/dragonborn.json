@@ -5,10 +5,10 @@
   "description": "<p>Born of some ancient, improbable union lost to living knowledge, the Dragonborn bear the strength of dragons within the frame of a humanoid form. Some cultivate these unusual gifts and wield them with pride. Others see them as a burden to be overcome. All stand out in a crowd - typically tall and imposing, with scales and horns of many colors.</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/d36b8637-3c46-48f3-9a7b-b98750195974/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/d36b8637-3c46-48f3-9a7b-b98750195974/2/79b48e87586a90cd57529c7caf4966f4080615c8e39ad655841837a4bfef9a00/original.png"
   ],
   "backgroundImage": "",
-  "cardBackgroundImage": "https://cdn.midjourney.com/4e604789-ad6d-4c05-a936-e411407b5838/0_0.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/4e604789-ad6d-4c05-a936-e411407b5838/0/5739ea5ef3ddb920e97b695c9025f2fa07a1a0b8e268996ce92bd4413eec5076/original.png",
   "expansion": "",
   "lastModified": "2026-08-11T18:31:08.186Z",
   "physiology": {
@@ -19,5 +19,25 @@
     "lifespan": 90,
     "speed": 30
   },
-  "expansionLogoUrl": "https://cdn.midjourney.com/a74946da-ccb3-4540-89e9-751411b6bb7c/0_1.png"
+  "expansionLogoUrl": "https://images.renaissancegame.com/midjourney/v1/a74946da-ccb3-4540-89e9-751411b6bb7c/1/da5086fe2297f245a5cfbf481ef3d982585085549725f0fb92a053526b147b8c/original.png",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d36b8637-3c46-48f3-9a7b-b98750195974/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d36b8637-3c46-48f3-9a7b-b98750195974/2/79b48e87586a90cd57529c7caf4966f4080615c8e39ad655841837a4bfef9a00/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/4e604789-ad6d-4c05-a936-e411407b5838/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4e604789-ad6d-4c05-a936-e411407b5838/0/5739ea5ef3ddb920e97b695c9025f2fa07a1a0b8e268996ce92bd4413eec5076/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/a74946da-ccb3-4540-89e9-751411b6bb7c/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a74946da-ccb3-4540-89e9-751411b6bb7c/1/da5086fe2297f245a5cfbf481ef3d982585085549725f0fb92a053526b147b8c/original.png"
+      }
+    ]
+  }
 }

@@ -4,7 +4,7 @@
   "createdAt": "2026-08-05T00:27:34.149Z",
   "lastModified": "2026-12-11T18:32:57.746Z",
   "name": "Rifiro's Water Walking",
-  "artUrl": "https://cdn.midjourney.com/0d3be430-c540-4c97-a83a-f020b27d783f/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0d3be430-c540-4c97-a83a-f020b27d783f/0/15f81fd2a61e7c9c6ed0aa5467919cdbe9eada38101308df0f48eafb46f3c01f/original.png",
   "description": "<p>Choose up to 10 willing creatures within short range. For the next hour, the chosen creatures can walk across liquid surfaces as if they were solid.</p><p>The creatures are not protected from any harm that may come from being in contact with a dangerous liquid, such as acid or lava. If you target a creature that is submerged in a liquid, it moves to the surface of the liquid at a rate of 60 ft per turn.</p>",
   "successes": null,
   "improvements": [],
@@ -19,5 +19,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0d3be430-c540-4c97-a83a-f020b27d783f/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0d3be430-c540-4c97-a83a-f020b27d783f/0/15f81fd2a61e7c9c6ed0aa5467919cdbe9eada38101308df0f48eafb46f3c01f/original.png"
+      }
+    ]
+  }
 }

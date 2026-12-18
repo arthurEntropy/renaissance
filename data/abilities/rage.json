@@ -4,7 +4,7 @@
   "createdAt": "2026-01-22T15:59:31.881Z",
   "lastModified": "2026-08-03T17:53:46.403Z",
   "name": "Rage",
-  "artUrl": "https://cdn.midjourney.com/1181ceaf-04cd-4567-a4b5-ca71208575b9/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1181ceaf-04cd-4567-a4b5-ca71208575b9/0/d977e865eaf8f081badf3c5482f60b67b330a5b6511ca145dd0f15c2a6e80760/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Choose a creature within short range. It takes +1d to its damage rolls, -2 temporary Defense, and damage rolls for attacks targeting it take -1d.</p><p>Check a Condition. If the Condition you checked was Angry, the creature's attack rolls are favored.</p><p><strong>Describe the rage.</strong></p>",
   "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
   "isMagical": true,
@@ -13,5 +13,15 @@
   "xpCost": 15,
   "manaCost": "2R",
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/1181ceaf-04cd-4567-a4b5-ca71208575b9/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1181ceaf-04cd-4567-a4b5-ca71208575b9/0/d977e865eaf8f081badf3c5482f60b67b330a5b6511ca145dd0f15c2a6e80760/original.png"
+      }
+    ]
+  }
 }

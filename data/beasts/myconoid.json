@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Myconoid",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/1981f3be-8de5-4457-9d0f-da52943eb68c/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/1981f3be-8de5-4457-9d0f-da52943eb68c/0/3bf5cd1ced7e8ca085a9cd5618751ea43c7799e6649076cdbf40233004e237bb/original.png"
   ],
   "speed": {
     "current": 0,
@@ -274,5 +274,15 @@
     "b7e57001-0000-4000-a000-00000000000a",
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-11-29T20:36:39.095Z"
+  "updatedAt": "2026-11-29T20:36:39.095Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/1981f3be-8de5-4457-9d0f-da52943eb68c/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1981f3be-8de5-4457-9d0f-da52943eb68c/0/3bf5cd1ced7e8ca085a9cd5618751ea43c7799e6649076cdbf40233004e237bb/original.png"
+      }
+    ]
+  }
 }

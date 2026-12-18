@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-08-26T12:51:57.577Z",
   "name": "Fists Up",
-  "artUrl": "https://cdn.midjourney.com/e5d5231e-2d99-47b2-aa1d-b3dc4970239d/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e5d5231e-2d99-47b2-aa1d-b3dc4970239d/3/97427389c3f6d3c029a65dd8f370ed8d439ca098570a0b62a684d02b50b30716/original.png",
   "description": "<p>Whenever you spend an action to make an unarmed melee attack on your turn, you may make one attack per free hand. If both attacks are made against the same creature, use the engagement result for the first attack for both attacks.</p><p>When you make an unarmed melee attack or make a melee attack with an improvised object, roll Strength vs Defense as normal, but deal 1d6 + BODY damage on a hit.</p><p>These effects are suspended while you are wearing armor of martial grade or higher.</p><p><strong>Describe how your stripped-down style delivers a brutal blow.</strong></p>",
   "improvements": [
     {
@@ -24,5 +24,15 @@
   "mpCost": null,
   "xpCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e5d5231e-2d99-47b2-aa1d-b3dc4970239d/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e5d5231e-2d99-47b2-aa1d-b3dc4970239d/3/97427389c3f6d3c029a65dd8f370ed8d439ca098570a0b62a684d02b50b30716/original.png"
+      }
+    ]
+  }
 }

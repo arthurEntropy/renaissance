@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Flesh Reaver",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/9c5c83dc-32e9-4501-aa45-1334a3c28c7b/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/9c5c83dc-32e9-4501-aa45-1334a3c28c7b/0/418c72ad7343836c9bddc4466bc8b80afcb356a976df0c7a0ad336e645c78bfc/original.png"
   ],
   "speed": {
     "current": 0,
@@ -328,5 +328,15 @@
     "b7e57001-0000-4000-a000-000000000002"
   ],
   "updatedAt": "2026-12-11T14:53:45.823Z",
-  "challenge": 19
+  "challenge": 19,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9c5c83dc-32e9-4501-aa45-1334a3c28c7b/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9c5c83dc-32e9-4501-aa45-1334a3c28c7b/0/418c72ad7343836c9bddc4466bc8b80afcb356a976df0c7a0ad336e645c78bfc/original.png"
+      }
+    ]
+  }
 }

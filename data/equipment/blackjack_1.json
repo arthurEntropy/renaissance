@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:19:03.261Z",
   "name": "Blackjack",
-  "artUrl": "https://cdn.midjourney.com/4eb42625-255a-496f-b9e2-1820003cd866/0_2.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4eb42625-255a-496f-b9e2-1820003cd866/2/972e2a88bd5bea1dbf0912389d1f424bbf7b059f41408e8cf9305f3e0667dd24/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -35,5 +35,15 @@
   "defenseBonus": 0,
   "id": "f4109b72-644d-4d21-9449-22b22a814899",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4eb42625-255a-496f-b9e2-1820003cd866/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4eb42625-255a-496f-b9e2-1820003cd866/2/972e2a88bd5bea1dbf0912389d1f424bbf7b059f41408e8cf9305f3e0667dd24/original.png"
+      }
+    ]
+  }
 }

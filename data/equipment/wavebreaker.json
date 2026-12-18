@@ -4,7 +4,7 @@
   "createdAt": "2026-08-20T20:35:09.973Z",
   "lastModified": "2026-08-20T20:41:43.284Z",
   "name": "Wavebreaker",
-  "artUrl": "https://cdn.midjourney.com/6cccb84b-aba3-4e0e-99c1-e2ac2cf56410/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6cccb84b-aba3-4e0e-99c1-e2ac2cf56410/1/c783e41168e097076231c76c53faec989bf4edd8719f0a613871ef2f0e433314/original.png",
   "description": "<p><em>Requires attunement.</em></p><p>Whenever you deal damage to a creature with Wavebreaker, roll Spirit vs Spirit. On a win, if the creature is attuned to any items, choose one of those items at random. The creature's attunement with that item is broken.</p>",
   "successes": "<p>✨: On a win, choose one additional attuned item. The creature's attunement with that item is also broken.</p><p>🌞: On a win, all the creature's current attunements are broken.</p>",
   "improvements": [],
@@ -39,5 +39,15 @@
     "e1f2a3b4-c5d6-47e8-f9a0-b1c2d3e4f5a6",
     "f6a7b8c9-d0e1-42f3-a4b5-c6d7e8f9a0b1"
   ],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6cccb84b-aba3-4e0e-99c1-e2ac2cf56410/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6cccb84b-aba3-4e0e-99c1-e2ac2cf56410/1/c783e41168e097076231c76c53faec989bf4edd8719f0a613871ef2f0e433314/original.png"
+      }
+    ]
+  }
 }

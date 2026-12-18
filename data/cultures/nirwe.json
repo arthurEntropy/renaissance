@@ -5,10 +5,10 @@
   "description": "<p>Oppression. Rebellion. The complicated aftermath.</p><p>When the Chthonic Subcommittee came into power, their first act was to throw up walls around their Citadel spanning the Great Chasm: the miles-long scar in the earth that gave the city its name. From this stronghold their cruel edicts were issued unopposed, and through their bureaucrats and mechanical Enforcers they regulated and oppressed the use of magic throughout the land. A sad, desperate, dirty, chaotic city grew outside the walls, and with it a rising discontent.</p><p>Then came the Rising of the Bards. Through song, they spurred the people to throw down the gates and storm the Citadel. The rebels found it hastily abandoned, the Subcommittee itself having fled deep into the Chasm. Then all chambers were thrown open, and many dear friends and enchanted things long-missed were found.</p><p>So began a merry and prosperous time: an age of free magic, of discovery and joy. Without the Subcommittee to choke the curiosity of the people, magic flowed from every fingertip in every corner of the land and for every purpose, great and humble.</p><p>But the unity of the rebels was brief. Factions quickly formed and each district of the city fell under the control of gang leaders who meted out their own justice. Today, the city is a tumult of alliances, power grabs, betrayals and assassination plots.</p><p>Though the abandoned Citadel appears empty and lifeless by day, by night it seems more and more to reawaken: strange lights are seen within the walls, shapes of wandering darkness roam the edges of the Chasm and the rusting bodies of the Enforcers are seen in one place one day and found elsewhere the next. Are all these things moved by some lingering magic of the Subcommittee, by some new evil taking root there, or by some ancient power creeping back in?</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/2c054bfd-b221-46fb-b11a-2174cfee3765/0_0_640_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/2c054bfd-b221-46fb-b11a-2174cfee3765/0/f85bb235ed8a6f5f194ac9b78f4e55fe50387256f90d51261e6fe54468684cc6/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/23a92b1b-0f93-41dc-a7eb-d0962b1affd9/0_3.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/230eb35d-3aaa-4210-87b1-8fd7c1d3b038/0_3.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/23a92b1b-0f93-41dc-a7eb-d0962b1affd9/3/cb5de4d4b56cda45baf393502af287b6589d969167eceb0e7187753ff9f6adc7/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/230eb35d-3aaa-4210-87b1-8fd7c1d3b038/3/74537ff02e1db61300c91f56acf8e68f3963ba937a9308ee8484ebfcebed7d8d/original.png",
   "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/n%C3%AFrwe-calm/pl.u-MDAW8J6IqD7Gmp?theme=dark\"></iframe>",
@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Empty Citadel, The Chasm Mouth, The Broken Gate, The Red Pillar Courtyard, Dealmaker's Corner, The Mudflat Harbor, Cutthroat Alley, The Gunpowder Market",
     "floraFauna": "Dust Lily, Ironroot, Ghost Cactus, Wind Thistle, Red Mallow, Sand Ivy, Wild Dog, Owlbat, Crater Beetle, Rag Cat, Pale Vulture, Chasm Swallow, Lungfish, Tunnel Ferret"
   },
-  "lastModified": "2026-11-05T20:56:22.255Z"
+  "lastModified": "2026-11-05T20:56:22.255Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2c054bfd-b221-46fb-b11a-2174cfee3765/0_0_640_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2c054bfd-b221-46fb-b11a-2174cfee3765/0/f85bb235ed8a6f5f194ac9b78f4e55fe50387256f90d51261e6fe54468684cc6/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/23a92b1b-0f93-41dc-a7eb-d0962b1affd9/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/23a92b1b-0f93-41dc-a7eb-d0962b1affd9/3/cb5de4d4b56cda45baf393502af287b6589d969167eceb0e7187753ff9f6adc7/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/230eb35d-3aaa-4210-87b1-8fd7c1d3b038/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/230eb35d-3aaa-4210-87b1-8fd7c1d3b038/3/74537ff02e1db61300c91f56acf8e68f3963ba937a9308ee8484ebfcebed7d8d/original.png"
+      }
+    ]
+  }
 }

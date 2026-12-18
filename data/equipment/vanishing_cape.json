@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T14:35:01.975Z",
   "lastModified": "2026-08-28T15:42:00.732Z",
   "name": "Vanishing Cape",
-  "artUrl": "https://cdn.midjourney.com/e1c8b2ed-a212-49e0-ace8-d2a9cab9e6da/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e1c8b2ed-a212-49e0-ace8-d2a9cab9e6da/2/df6e9fe4642b9847e9f1a92d8991ab62bbaeb551647e86fe16b3b1b6e25f3a67/original.png",
   "description": "<p>Once per day, the wearer may fling the cape over themselves and shout \"Vanish!\" The wearer vanishes and reappears in a space they choose, 30 feet away. The cape falls empty to the ground.</p>",
   "successes": "",
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": ""
+  "defenseBonus": "",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e1c8b2ed-a212-49e0-ace8-d2a9cab9e6da/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e1c8b2ed-a212-49e0-ace8-d2a9cab9e6da/2/df6e9fe4642b9847e9f1a92d8991ab62bbaeb551647e86fe16b3b1b6e25f3a67/original.png"
+      }
+    ]
+  }
 }

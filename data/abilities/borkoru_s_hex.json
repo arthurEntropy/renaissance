@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T18:41:14.764Z",
   "lastModified": "2026-12-11T18:25:14.176Z",
   "name": "Borkoru's Hex",
-  "artUrl": "https://cdn.midjourney.com/b810c92a-eef7-4e6f-9844-4232e1672f5f/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b810c92a-eef7-4e6f-9844-4232e1672f5f/0/c5795213f1aa3a3ce36bc91a235815095bd27ce5cc8cb73ef0ecf424085ed4cf/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Roll Lore vs Spirit against a creature you touch. On a win, choose a curse effect:</p><ul><li><p>Choose a skill. The creature's rolls for that skill are ill-favored.</p></li><li><p>All the creature's attack rolls against you are ill-favored.</p></li><li><p>The creature takes -1 half action.</p></li><li><p>All your attacks against the target deal an additional 1d8 damage.</p></li></ul><p>The creature knows you are the one who cursed it.</p><p><strong>Describe the curse's effects.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -19,5 +19,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b810c92a-eef7-4e6f-9844-4232e1672f5f/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b810c92a-eef7-4e6f-9844-4232e1672f5f/0/c5795213f1aa3a3ce36bc91a235815095bd27ce5cc8cb73ef0ecf424085ed4cf/original.png"
+      }
+    ]
+  }
 }

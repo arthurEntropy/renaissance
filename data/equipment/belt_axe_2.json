@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:11:29.471Z",
   "name": "Belt Axe",
-  "artUrl": "https://cdn.midjourney.com/8c8de4fc-8795-4ba5-a521-305bf73eff88/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8c8de4fc-8795-4ba5-a521-305bf73eff88/3/e1535ed459a7b6677463a8bed0e448e185b16129fce481c9212c6ce07102e336/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -33,5 +33,15 @@
   "defenseBonus": 0,
   "id": "12440c5a-2b7d-4481-98ac-6f7c5caaa3bc",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8c8de4fc-8795-4ba5-a521-305bf73eff88/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8c8de4fc-8795-4ba5-a521-305bf73eff88/3/e1535ed459a7b6677463a8bed0e448e185b16129fce481c9212c6ce07102e336/original.png"
+      }
+    ]
+  }
 }

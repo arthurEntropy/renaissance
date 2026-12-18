@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-07-15T19:59:04.378Z",
   "name": "Pull One",
-  "artUrl": "https://cdn.midjourney.com/2c0eb2bb-562d-4135-895e-e64a5a78acf9/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2c0eb2bb-562d-4135-895e-e64a5a78acf9/1/0f38c90e897cfa1fda68c3dcb3415112443408c3f03831d29bb98e406803dd44/original.png",
   "description": "<p>Draw one card from your Cartomancy deck.</p><p><strong>Describe your technique.</strong></p>",
   "source": "96e062f8-646e-49f4-8eec-d92bd5fb77c4",
   "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
   "mpCost": null,
   "xpCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2c0eb2bb-562d-4135-895e-e64a5a78acf9/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2c0eb2bb-562d-4135-895e-e64a5a78acf9/1/0f38c90e897cfa1fda68c3dcb3415112443408c3f03831d29bb98e406803dd44/original.png"
+      }
+    ]
+  }
 }

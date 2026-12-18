@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-03-17T12:53:26.583Z",
   "name": "Call The Retreat",
-  "artUrl": "https://cdn.midjourney.com/8d7e46d8-c30e-4e32-9baf-53409369992b/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8d7e46d8-c30e-4e32-9baf-53409369992b/1/9a1ab8617bd350f41524443ad7e6c6c7a50c4aef803e1ee4ff7d1f92bedba51d/original.png",
   "description": "<p>For the next round, whenever an ally within medium range of you would be subject to an opportunity attack, the attack roll is ill-favored.</p><p><strong>Describe how you pull your allies back.</strong></p>",
   "source": "d4dce5e2-e767-464d-91f0-c40b47f788b3",
   "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
   "mpCost": 1,
   "xpCost": 10,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8d7e46d8-c30e-4e32-9baf-53409369992b/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8d7e46d8-c30e-4e32-9baf-53409369992b/1/9a1ab8617bd350f41524443ad7e6c6c7a50c4aef803e1ee4ff7d1f92bedba51d/original.png"
+      }
+    ]
+  }
 }

@@ -4,7 +4,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2025-12-26T19:33:32.910Z",
   "name": "Truncheon",
-  "artUrl": "https://cdn.midjourney.com/93e27417-8e78-4ec0-b457-5bf47c678e0d/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/93e27417-8e78-4ec0-b457-5bf47c678e0d/0/a39f500ed48e25c0099867785e8b9e065cdd727c12fd80b689bb9a6ab25a9da8/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -35,5 +35,15 @@
   ],
   "defenseBonus": 0,
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/93e27417-8e78-4ec0-b457-5bf47c678e0d/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/93e27417-8e78-4ec0-b457-5bf47c678e0d/0/a39f500ed48e25c0099867785e8b9e065cdd727c12fd80b689bb9a6ab25a9da8/original.png"
+      }
+    ]
+  }
 }

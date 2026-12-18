@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Club",
-  "artUrl": "https://cdn.midjourney.com/dd927e73-1fd5-40b3-babb-22945c5b1ae9/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/dd927e73-1fd5-40b3-babb-22945c5b1ae9/0/1d2f8d7d1730568bb04f0e61032874c2447f07c704aa17d526e5d2d71dece236/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,5 +36,15 @@
   "defenseBonus": 0,
   "id": "a389f39f-7fa8-43d6-8b5f-dd6ecc3c01db",
   "createdAt": "2026-10-09T17:31:15.359Z",
-  "lastModified": "2026-11-10T21:59:32.961Z"
+  "lastModified": "2026-11-10T21:59:32.961Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/dd927e73-1fd5-40b3-babb-22945c5b1ae9/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/dd927e73-1fd5-40b3-babb-22945c5b1ae9/0/1d2f8d7d1730568bb04f0e61032874c2447f07c704aa17d526e5d2d71dece236/original.png"
+      }
+    ]
+  }
 }

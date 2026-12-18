@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Vitriolith",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/9c259ae7-b08d-4425-9d46-aa31d204ff29/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/9c259ae7-b08d-4425-9d46-aa31d204ff29/1/154b5800b7a5260d58d74970eaa501dd70c6c8ba21c578ed6d2852702130feb3/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-12-11T15:10:21.502Z"
+  "updatedAt": "2026-12-11T15:10:21.502Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9c259ae7-b08d-4425-9d46-aa31d204ff29/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9c259ae7-b08d-4425-9d46-aa31d204ff29/1/154b5800b7a5260d58d74970eaa501dd70c6c8ba21c578ed6d2852702130feb3/original.png"
+      }
+    ]
+  }
 }

@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Thug",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/a7abe0db-386d-4f10-bfd5-8b9d359657e0/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/a7abe0db-386d-4f10-bfd5-8b9d359657e0/0/595a2d7c34a08d19c9e5649bcad456fe47cb5b69b596037003ee21fdaf7dbda9/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-00000000000a"
   ],
-  "updatedAt": "2026-11-16T21:32:35.984Z"
+  "updatedAt": "2026-11-16T21:32:35.984Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a7abe0db-386d-4f10-bfd5-8b9d359657e0/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a7abe0db-386d-4f10-bfd5-8b9d359657e0/0/595a2d7c34a08d19c9e5649bcad456fe47cb5b69b596037003ee21fdaf7dbda9/original.png"
+      }
+    ]
+  }
 }

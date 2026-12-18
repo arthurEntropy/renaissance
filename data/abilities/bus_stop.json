@@ -3,12 +3,22 @@
   "createdAt": "2026-03-02T16:17:06.956Z",
   "lastModified": "2026-03-17T01:33:46.097Z",
   "name": "Bus Stop",
-  "artUrl": "https://cdn.midjourney.com/f0a189b2-ece8-4b7f-99de-65b8f9489a33/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f0a189b2-ece8-4b7f-99de-65b8f9489a33/2/b4829e07f29656edeb4144426a5070fd2330f1ca43b8a8c7fb2674a921f44f76/original.png",
   "description": "<p><em>Concentration, up to 1 round.</em></p><p>You slam your orb to the ground and hold it there as it begins to pulsate with energy.</p><p>At the start of your next turn, if you have maintained concentration, used no other abilities and are touching the orb, it releases all stored MP in a blast of energy, sparing only creatures touching it.</p><p>Each creature within the orb's range that is not touching it rolls Dexterity against the orb's Difficulty. The orb deals its damage to each creature that fails. Add +1d for each 1 MP released and for each creature other than you that is touching the orb. Each creature that passes takes half damage.</p><p><strong>Describe the blast of energy.</strong></p>",
   "source": "a07490af-2d77-4968-9adc-0a2a7c84ef70",
   "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
   "mpCost": 3,
   "xpCost": 15,
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f0a189b2-ece8-4b7f-99de-65b8f9489a33/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f0a189b2-ece8-4b7f-99de-65b8f9489a33/2/b4829e07f29656edeb4144426a5070fd2330f1ca43b8a8c7fb2674a921f44f76/original.png"
+      }
+    ]
+  }
 }

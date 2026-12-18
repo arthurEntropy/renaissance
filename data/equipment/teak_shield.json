@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Teak Shield",
-  "artUrl": "https://cdn.midjourney.com/3908ac5e-6fd2-4fe4-a871-1b2b57a16668/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3908ac5e-6fd2-4fe4-a871-1b2b57a16668/1/3a625e5358569e056671d4f28b0b87f262652d5b588d0bc16991cbed01cc79a8/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "ae0a49c1-f6b0-4896-b1e1-7729627d36e5",
   "createdAt": "2026-10-09T17:31:26.172Z",
-  "lastModified": "2026-11-11T13:35:52.954Z"
+  "lastModified": "2026-11-11T13:35:52.954Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3908ac5e-6fd2-4fe4-a871-1b2b57a16668/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3908ac5e-6fd2-4fe4-a871-1b2b57a16668/1/3a625e5358569e056671d4f28b0b87f262652d5b588d0bc16991cbed01cc79a8/original.png"
+      }
+    ]
+  }
 }

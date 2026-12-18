@@ -13,9 +13,19 @@
   "reach": 0,
   "id": "a4da50a7-460d-455c-b3bd-76f7148ad428",
   "source": "be62ac3d-7168-4779-8274-e60574a2fd27",
-  "artUrl": "https://cdn.midjourney.com/30932d91-62c6-48f1-9952-56c82d4b9539/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/30932d91-62c6-48f1-9952-56c82d4b9539/1/b933798080ba04fe7645e370a0641970d54ba2b474516a8ed23b20fea6056438/original.png",
   "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
   "hasDifficulty": false,
   "projectile": false,
-  "engagementSuccesses": []
+  "engagementSuccesses": [],
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/30932d91-62c6-48f1-9952-56c82d4b9539/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/30932d91-62c6-48f1-9952-56c82d4b9539/1/b933798080ba04fe7645e370a0641970d54ba2b474516a8ed23b20fea6056438/original.png"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Steel Breastplate",
-  "artUrl": "https://cdn.midjourney.com/372375a6-98d3-4224-8d68-37c6d7efea7a/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/372375a6-98d3-4224-8d68-37c6d7efea7a/3/0215ba6aa90ce8b4f07279898192f75bd636e2a47c32f17c73ae226d649f14dc/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 4,
   "id": "39ec0b2a-a237-4061-b7bc-26f5f54c592b",
   "createdAt": "2026-10-09T17:31:15.579Z",
-  "lastModified": "2026-11-11T13:51:08.327Z"
+  "lastModified": "2026-11-11T13:51:08.327Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/372375a6-98d3-4224-8d68-37c6d7efea7a/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/372375a6-98d3-4224-8d68-37c6d7efea7a/3/0215ba6aa90ce8b4f07279898192f75bd636e2a47c32f17c73ae226d649f14dc/original.png"
+      }
+    ]
+  }
 }

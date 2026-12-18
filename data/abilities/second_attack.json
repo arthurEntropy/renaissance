@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-16T13:10:42.941Z",
   "name": "Second Attack",
-  "artUrl": "https://cdn.midjourney.com/c291dbdd-7d12-4dc2-939d-83ba5213dff6/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c291dbdd-7d12-4dc2-939d-83ba5213dff6/0/84ac60016916a7950855851e76db5c9e695769e6ea4bce1cd966f0e891d24fcc/original.png",
   "description": "<p>Whenever you use an action on your turn to make a melee attack, you may instead make two attacks, rolling engagement for each attack.</p><p><strong>Describe your technique.</strong></p>",
   "improvements": [
     {
@@ -18,5 +18,15 @@
   "mpCost": null,
   "xpCost": 20,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c291dbdd-7d12-4dc2-939d-83ba5213dff6/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c291dbdd-7d12-4dc2-939d-83ba5213dff6/0/84ac60016916a7950855851e76db5c9e695769e6ea4bce1cd966f0e891d24fcc/original.png"
+      }
+    ]
+  }
 }

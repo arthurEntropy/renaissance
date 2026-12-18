@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:28:19.540Z",
   "name": "Blowpipe",
-  "artUrl": "https://cdn.midjourney.com/c35afdb8-93c8-4601-9a66-2e77c25b23f8/0_1.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c35afdb8-93c8-4601-9a66-2e77c25b23f8/1/3307473b938552aafef0fbdee227c685e7431ce80560808179fcae5edeb32902/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -31,5 +31,15 @@
   "defenseBonus": 0,
   "id": "8cf4a3ea-70d6-45fa-8e02-7404b5ce5a80",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c35afdb8-93c8-4601-9a66-2e77c25b23f8/0_1.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c35afdb8-93c8-4601-9a66-2e77c25b23f8/1/3307473b938552aafef0fbdee227c685e7431ce80560808179fcae5edeb32902/original.png"
+      }
+    ]
+  }
 }

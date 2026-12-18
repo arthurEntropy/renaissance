@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:32:29.974Z",
   "name": "Hand Crossbow",
-  "artUrl": "https://cdn.midjourney.com/35089805-2b8c-46f2-8a8c-f2913f07d5b1/0_1.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/35089805-2b8c-46f2-8a8c-f2913f07d5b1/1/0079c240c008db130b8a7391818803a2ce04b00058ffa50a2eef9bef1235210c/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -31,5 +31,15 @@
   "defenseBonus": 0,
   "id": "11b264df-b2b4-4faa-8c95-6d8ad1a284aa",
   "hasDifficulty": false,
-  "projectile": true
+  "projectile": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/35089805-2b8c-46f2-8a8c-f2913f07d5b1/0_1.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/35089805-2b8c-46f2-8a8c-f2913f07d5b1/1/0079c240c008db130b8a7391818803a2ce04b00058ffa50a2eef9bef1235210c/original.png"
+      }
+    ]
+  }
 }

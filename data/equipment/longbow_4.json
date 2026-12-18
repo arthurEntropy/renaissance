@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-07-19T14:15:15.319Z",
   "name": "Longbow",
-  "artUrl": "https://cdn.midjourney.com/51029798-820d-431e-9e64-e849241be2c2/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/51029798-820d-431e-9e64-e849241be2c2/1/9625cd40d936565a0b7de9f31eaed707451545679b10e86ed9648144b6bb8f5e/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -31,5 +31,15 @@
   "defenseBonus": 0,
   "id": "94ab23e3-12ac-4190-bf88-59f465b4d285",
   "hasDifficulty": false,
-  "projectile": true
+  "projectile": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/51029798-820d-431e-9e64-e849241be2c2/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/51029798-820d-431e-9e64-e849241be2c2/1/9625cd40d936565a0b7de9f31eaed707451545679b10e86ed9648144b6bb8f5e/original.png"
+      }
+    ]
+  }
 }

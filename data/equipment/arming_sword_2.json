@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Arming Sword",
-  "artUrl": "https://cdn.midjourney.com/b5594249-f6c1-4f06-8981-5c38bab9bf49/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b5594249-f6c1-4f06-8981-5c38bab9bf49/0/40e82192a63bdf91d26845d68b9758f9d4e2135c45075f9216bb256ea265ebba/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "21537567-b66f-49c3-bb80-ea86930c106c",
   "createdAt": "2026-10-09T17:31:15.394Z",
-  "lastModified": "2026-11-10T21:57:28.953Z"
+  "lastModified": "2026-11-10T21:57:28.953Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b5594249-f6c1-4f06-8981-5c38bab9bf49/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b5594249-f6c1-4f06-8981-5c38bab9bf49/0/40e82192a63bdf91d26845d68b9758f9d4e2135c45075f9216bb256ea265ebba/original.png"
+      }
+    ]
+  }
 }

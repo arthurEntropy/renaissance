@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-17T13:33:27.846Z",
   "name": "Pressure Point Training",
-  "artUrl": "https://cdn.midjourney.com/2349ffb5-01f4-448f-a93e-ff1f992c0d72/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2349ffb5-01f4-448f-a93e-ff1f992c0d72/1/d8ee6b14981fafe9c42b920a5f7e3474c14878b9f6ab0943393b525a5ee2420d/original.png",
   "description": "<p>You are trained in special pressure point techniques. You may spend a half action to make a pressure point attack: Roll Dexterity against an adjacent creature's Defense. On a pass, choose one:</p><ul><li><p>The creature takes -1 Defense for 1 round.</p></li><li><p>The creature's speed is reduced by 5 ft for 1 round.</p></li><li><p>The creature takes -1d to all rolls under BODY for 1 round.</p></li><li><p>The creature cannot spend reactions for 1 round.</p></li></ul><p>You may make multiple pressure point attacks each turn, and may choose each effect any number of times. The effects are cumulative.</p><p><strong>Describe your technique.</strong></p>",
   "improvements": [
     {
@@ -25,5 +25,15 @@
   "xpCost": 10,
   "canBeActive": false,
   "hasDifficulty": false,
-  "successes": "<p>✨: Choose one additional effect.</p><p>🌞: Choose two additional effects.</p>"
+  "successes": "<p>✨: Choose one additional effect.</p><p>🌞: Choose two additional effects.</p>",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2349ffb5-01f4-448f-a93e-ff1f992c0d72/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2349ffb5-01f4-448f-a93e-ff1f992c0d72/1/d8ee6b14981fafe9c42b920a5f7e3474c14878b9f6ab0943393b525a5ee2420d/original.png"
+      }
+    ]
+  }
 }

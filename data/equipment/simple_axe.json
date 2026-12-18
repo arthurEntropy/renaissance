@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T15:34:44.836Z",
   "lastModified": "2026-12-10T21:18:08.406Z",
   "name": "Simple Axe",
-  "artUrl": "https://cdn.midjourney.com/e2afc5a7-8cc1-45a5-86bd-73a7f0c9c1f2/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e2afc5a7-8cc1-45a5-86bd-73a7f0c9c1f2/1/6450d019f8c2e48279684685369d87240b92dbf33313bd54ebe34f302ffef02c/original.png",
   "description": "<p>When you Gather with this tool, roll 1d6.</p>",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e2afc5a7-8cc1-45a5-86bd-73a7f0c9c1f2/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e2afc5a7-8cc1-45a5-86bd-73a7f0c9c1f2/1/6450d019f8c2e48279684685369d87240b92dbf33313bd54ebe34f302ffef02c/original.png"
+      }
+    ]
+  }
 }

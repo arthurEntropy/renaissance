@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-04-24T14:30:31.044Z",
   "name": "Made Of Tougher Stuff",
-  "artUrl": "https://cdn.midjourney.com/d64d5273-0493-45c8-8e5b-7d2c7f639516/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d64d5273-0493-45c8-8e5b-7d2c7f639516/0/8f16548e1e1a36989ac53559c30a85a2733e5fe23980789686e8b085dd5a700d/original.png",
   "description": "<p><em>Your rigid form is difficult to damage.</em></p><p>You gain +2 to your base Defense.</p><p>Additionally, you may integrate armor into your body. To do so, you must spend an hour affixing it carefully. After doing so, while you are conscious, that piece of armor can't be removed from your body against your will.</p><p><strong>Describe how your armor alters your appearance.</strong></p>",
   "source": "cfd7bf18-3a9a-4b4e-a9a9-c7069dd822c3",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "mpCost": null,
   "xpCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d64d5273-0493-45c8-8e5b-7d2c7f639516/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d64d5273-0493-45c8-8e5b-7d2c7f639516/0/8f16548e1e1a36989ac53559c30a85a2733e5fe23980789686e8b085dd5a700d/original.png"
+      }
+    ]
+  }
 }

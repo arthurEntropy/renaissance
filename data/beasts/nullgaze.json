@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Nullgaze",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/fe709dbb-cac8-4726-bd9c-d20052e447aa/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/fe709dbb-cac8-4726-bd9c-d20052e447aa/2/1a511145a2205701a1f2b7ba7fab67108e346127e6e12afd473dd4055f0c47bc/original.png"
   ],
   "speed": {
     "current": 0,
@@ -278,5 +278,15 @@
     "b7e57001-0000-4000-a000-000000000008",
     "b7e57001-0000-4000-a000-00000000000e"
   ],
-  "updatedAt": "2026-11-18T19:56:28.231Z"
+  "updatedAt": "2026-11-18T19:56:28.231Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/fe709dbb-cac8-4726-bd9c-d20052e447aa/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fe709dbb-cac8-4726-bd9c-d20052e447aa/2/1a511145a2205701a1f2b7ba7fab67108e346127e6e12afd473dd4055f0c47bc/original.png"
+      }
+    ]
+  }
 }

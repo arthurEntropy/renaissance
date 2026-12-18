@@ -1,11 +1,11 @@
 {
   "id": "f5671930-9378-4600-bf1b-b6f45ad1081f",
   "createdAt": "2026-04-04T21:29:19.896Z",
-  "lastModified": "2026-09-13T10:01:47.034Z",
+  "lastModified": "2026-12-14T21:37:07.429Z",
   "name": "Bane",
-  "artUrl": "https://cdn.midjourney.com/17e3c380-6ace-4ab5-864f-647c5565db74/0_1.png",
-  "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Your presence becomes fearful to your foes. Roll Awe vs Spirit against up to 3 creatures within medium range. On each win, the creature takes -1d to all attack rolls and contests.</p><p><strong>Describe how you instill fear.</strong></p>",
-  "successes": "<p>✨: You may target one additional creature within medium range.</p><p>🌞: On each win, the creature instead takes -2d to all attack rolls and contests. On each loss, the creature checks a Condition.</p>",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/17e3c380-6ace-4ab5-864f-647c5565db74/1/e42a93036326883fc3861234b04e448e4a7f92b4d5c2880e3f06eace43307381/original.png",
+  "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Your presence becomes fearful to your foes. Roll Awe vs Spirit against each creature within short range. On each win, the creature takes -1d to all attack rolls and contests.</p><p><strong>Describe how you instill fear.</strong></p>",
+  "successes": "<p>✨: +Range.</p><p>🌞: On each win, the creature instead takes -2d to all attack rolls and contests. On each loss, the creature checks a Condition.</p>",
   "source": "dab3e414-0118-49be-9779-4e3018cdba71",
   "school": "fcf1aa58-1d97-4950-82ba-8807f46de194",
   "isMagical": true,
@@ -13,5 +13,15 @@
   "mpCost": 1,
   "xpCost": 5,
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/17e3c380-6ace-4ab5-864f-647c5565db74/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/17e3c380-6ace-4ab5-864f-647c5565db74/1/e42a93036326883fc3861234b04e448e4a7f92b4d5c2880e3f06eace43307381/original.png"
+      }
+    ]
+  }
 }

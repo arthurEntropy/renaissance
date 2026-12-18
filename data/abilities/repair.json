@@ -4,7 +4,7 @@
   "createdAt": "2026-12-08T14:35:33.665Z",
   "lastModified": "2026-12-09T14:46:19.565Z",
   "name": "Repair",
-  "artUrl": "https://cdn.midjourney.com/34b7af59-c7ea-41a0-9c3d-ae59e6e07ca6/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/34b7af59-c7ea-41a0-9c3d-ae59e6e07ca6/0/ec810a83806755912ed2f1cbe4162e26c36e235bc766e542ad2f3db55e437ca9/original.png",
   "description": "<p><em>Preparation time: the task time of the workbench you're using.</em></p><p>You expend materials to repair an item you created or a non-magical item you did not create. You must expend half the materials called for by the item's type's form, rounded up. The materials must have an average Keeping meeting or exceeding the item's Keeping.</p><p>Roll Craft against a difficulty equal to 10 plus the item's Keeping. On a pass, the item is repaired. If the item is a tinker's tool, double its current Difficulty, to a maximum equalling three times its Keeping. If the item is a workbench, halve its Difficulty. Pass or fail, the materials are expended.</p><p>The workbench you're using indicates the maximum Keeping of items it can repair. <em>For example, a workbench with \"</em>Repair 3\"<em> can repair broken items of Keeping 3 or less.</em></p><p><strong>Describe your process.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -19,5 +19,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/34b7af59-c7ea-41a0-9c3d-ae59e6e07ca6/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/34b7af59-c7ea-41a0-9c3d-ae59e6e07ca6/0/ec810a83806755912ed2f1cbe4162e26c36e235bc766e542ad2f3db55e437ca9/original.png"
+      }
+    ]
+  }
 }

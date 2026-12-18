@@ -3,10 +3,20 @@
   "createdAt": "2026-03-16T23:29:37.865Z",
   "lastModified": "2026-03-16T23:55:22.001Z",
   "name": "Strange Fixation",
-  "artUrl": "https://cdn.midjourney.com/48377b31-8388-49fd-bca8-bfccffa24545/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/48377b31-8388-49fd-bca8-bfccffa24545/3/b80c16f2160909f3ca72f0047cc104175d6fb75874d2dbdadb640ed882976f93/original.png",
   "description": "<p>You have a strange, hateful fixation on a certain type of harmless inanimate object - dolls, telescopes, clocks, windmills or the like - something neither omnipresent nor rare, and which represents no real threat in and of itself.</p><p>Catching sight of one of these objects causes you to check a Condition. Every minute you knowingly spend within medium range of these objects causes you to check another Condition. Touching one causes you to check two Conditions. Destroying one of these objects clears all your Conditions.</p><p><strong>Describe your fixation.</strong></p>",
   "source": "45ca935d-938b-4974-961c-4171cc388904",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/48377b31-8388-49fd-bca8-bfccffa24545/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/48377b31-8388-49fd-bca8-bfccffa24545/3/b80c16f2160909f3ca72f0047cc104175d6fb75874d2dbdadb640ed882976f93/original.png"
+      }
+    ]
+  }
 }

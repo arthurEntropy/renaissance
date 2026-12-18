@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Cloth Helmet",
-  "artUrl": "https://cdn.midjourney.com/5e7ba714-3e1e-48aa-b288-fd2aa9252259/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5e7ba714-3e1e-48aa-b288-fd2aa9252259/1/c055ce6c2ab7f933ee8f1b17eb65ee8ff1cce58ea44a1b425610f9c3f0e5cbdc/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "c2911ffc-763f-47c2-9dc0-a60295ab8a13",
   "createdAt": "2026-10-09T17:31:26.196Z",
-  "lastModified": "2026-11-11T00:51:09.412Z"
+  "lastModified": "2026-11-11T00:51:09.412Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/5e7ba714-3e1e-48aa-b288-fd2aa9252259/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5e7ba714-3e1e-48aa-b288-fd2aa9252259/1/c055ce6c2ab7f933ee8f1b17eb65ee8ff1cce58ea44a1b425610f9c3f0e5cbdc/original.png"
+      }
+    ]
+  }
 }

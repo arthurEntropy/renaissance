@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Gabbro",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/f4c07276-03fc-40ca-ba71-db3c37fe669d/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/f4c07276-03fc-40ca-ba71-db3c37fe669d/3/6c6a510c19f0ffe004c1693e7f5fdcf3274d21399e4a7bcc157934f62626911b/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-12-11T15:07:13.749Z"
+  "updatedAt": "2026-12-11T15:07:13.749Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f4c07276-03fc-40ca-ba71-db3c37fe669d/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f4c07276-03fc-40ca-ba71-db3c37fe669d/3/6c6a510c19f0ffe004c1693e7f5fdcf3274d21399e4a7bcc157934f62626911b/original.png"
+      }
+    ]
+  }
 }

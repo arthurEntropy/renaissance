@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Wooden Helm",
-  "artUrl": "https://cdn.midjourney.com/ebb31c53-ce1a-4aff-aa4b-418470c453b0/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ebb31c53-ce1a-4aff-aa4b-418470c453b0/0/90dcdfb754b008f983521f838c26d95ee3c7536fc362afa032697b8165081136/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 4,
   "id": "17e6eea8-022f-4825-8e9e-01e0caae619c",
   "createdAt": "2026-10-09T17:31:26.368Z",
-  "lastModified": "2026-11-11T16:22:30.858Z"
+  "lastModified": "2026-11-11T16:22:30.858Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ebb31c53-ce1a-4aff-aa4b-418470c453b0/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ebb31c53-ce1a-4aff-aa4b-418470c453b0/0/90dcdfb754b008f983521f838c26d95ee3c7536fc362afa032697b8165081136/original.png"
+      }
+    ]
+  }
 }

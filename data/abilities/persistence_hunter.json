@@ -4,7 +4,7 @@
   "createdAt": "2026-09-23T18:53:30.523Z",
   "lastModified": "2026-09-30T14:10:17.304Z",
   "name": "Persistence Hunter",
-  "artUrl": "https://cdn.midjourney.com/3943d278-fe74-4633-90fe-c9c2d8225490/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3943d278-fe74-4633-90fe-c9c2d8225490/0/54c8bcebd5361d6d657b4ee062102e9276586db4c1a7694194068e9e9938fef3/original.png",
   "description": "<p><em>You have covered long distances to run down your quarry.</em></p><p>You can comfortably sprint a number of feet equal to 400 times your BODY score.</p><p>You can comfortably jog a number of miles equal to twice your BODY score.</p><p><strong>Describe how you pace yourself.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -19,5 +19,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3943d278-fe74-4633-90fe-c9c2d8225490/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3943d278-fe74-4633-90fe-c9c2d8225490/0/54c8bcebd5361d6d657b4ee062102e9276586db4c1a7694194068e9e9938fef3/original.png"
+      }
+    ]
+  }
 }

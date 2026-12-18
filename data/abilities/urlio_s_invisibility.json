@@ -4,7 +4,7 @@
   "createdAt": "2026-01-01T00:56:23.722Z",
   "lastModified": "2026-12-11T18:17:06.487Z",
   "name": "Urlio's Invisibility",
-  "artUrl": "https://cdn.midjourney.com/3a0911ec-fc11-42ce-86ee-cf281ffea3b0/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3a0911ec-fc11-42ce-86ee-cf281ffea3b0/1/293f09c54989f307379431ed2550e45be1d5de08da80fcafcc6be263ed50b978/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>A creature you touch becomes invisible until the spell ends. Anything it is wearing or carrying is invisible as long as it continues to wear or carry it. The spell ends if the creature attacks or casts a spell.</p><p>Roll Lore to see if you trigger any additional effects.</p><p><strong>Describe how they vanish.</strong></p>",
   "successes": "<p>✨: If the creature attacks, the spell only ends if the attack hits.</p><p>🌞: The spell does not end if the creature attacks or casts a spell.</p><p>💀: The spell fails to make the creature invisible. Instead, a random object they are wearing or carrying becomes permanently invisible. Check a Condition.</p>",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
@@ -14,5 +14,15 @@
   "mpCost": 2,
   "xpCost": 10,
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3a0911ec-fc11-42ce-86ee-cf281ffea3b0/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3a0911ec-fc11-42ce-86ee-cf281ffea3b0/1/293f09c54989f307379431ed2550e45be1d5de08da80fcafcc6be263ed50b978/original.png"
+      }
+    ]
+  }
 }

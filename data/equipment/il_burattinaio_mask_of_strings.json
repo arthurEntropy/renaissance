@@ -2,10 +2,10 @@
   "id": "d7b8a4bf-649e-4ce5-8d6b-488755d7cc09",
   "isDeleted": false,
   "createdAt": "2026-04-03T14:45:51.632Z",
-  "lastModified": "2026-05-21T13:32:09.230Z",
+  "lastModified": "2026-12-15T16:24:58.376Z",
   "name": "Il Burattinaio, Mask of Strings",
-  "artUrl": "https://cdn.midjourney.com/2d61e2a2-6031-4528-947a-f2e48f187ba6/0_2.png",
-  "description": "<p>Discovery Skill: Persuade</p><p>The domain of this mask is <em>Control</em>. Its techniques include hypnotism, magnetic passes, confession, suggestion, and other methods of guiding thought, behavior, and will.</p><p>While wearing this mask, when you roll Persuade, +1d.</p>",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2d61e2a2-6031-4528-947a-f2e48f187ba6/2/8b0e9dbaec95c60c208187d48ea574aac21753021457f03901d58787182cf04e/original.png",
+  "description": "<p>Discovery Skill: Persuade</p><p>The domain of this mask is <em>control</em>. Its techniques include hypnotism, magnetic passes, confession, suggestion, and other methods of guiding thought, behavior, and will.</p><p>While wearing this mask, when you roll Persuade, +1d.</p>",
   "successes": null,
   "improvements": [],
   "source": "dab3e414-0118-49be-9779-4e3018cdba71",
@@ -16,7 +16,7 @@
   "isMagical": true,
   "type": "1571c2a7-1abb-45df-b703-a051868486a8",
   "subtype": "d9dd4c74-670e-49d5-a3a7-11150203f262",
-  "grade": "ad30b114-3c19-413f-aad2-5f270bd95684",
+  "grade": "",
   "weight": 0,
   "reach": 0,
   "range": null,
@@ -29,5 +29,15 @@
   "engagementSuccesses": [],
   "defenseBonus": 0,
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2d61e2a2-6031-4528-947a-f2e48f187ba6/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2d61e2a2-6031-4528-947a-f2e48f187ba6/2/8b0e9dbaec95c60c208187d48ea574aac21753021457f03901d58787182cf04e/original.png"
+      }
+    ]
+  }
 }

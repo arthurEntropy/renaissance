@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:25:46.286Z",
   "name": "Military Fork",
-  "artUrl": "https://cdn.midjourney.com/5f27fe85-ddbc-4cde-ab43-43c7d2cb2d34/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5f27fe85-ddbc-4cde-ab43-43c7d2cb2d34/1/4091314f96ee23d17109882eebd84e959d564bed18ae6347f379e51b4f0b23d6/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,5 +36,15 @@
   "defenseBonus": 0,
   "id": "0c438124-e716-4ebe-8eb2-f1b6bf93a41b",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/5f27fe85-ddbc-4cde-ab43-43c7d2cb2d34/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5f27fe85-ddbc-4cde-ab43-43c7d2cb2d34/1/4091314f96ee23d17109882eebd84e959d564bed18ae6347f379e51b4f0b23d6/original.png"
+      }
+    ]
+  }
 }

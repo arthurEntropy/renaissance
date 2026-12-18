@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Taluubus",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/608aa57e-e634-4833-b996-1298290a5055/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/608aa57e-e634-4833-b996-1298290a5055/1/c942e1c30e7edce165e2fb6d14066505c0990c8d4ebbe1a747c58860fc956770/original.png"
   ],
   "speed": {
     "current": 0,
@@ -273,5 +273,15 @@
     "b7e57001-0000-4000-a000-000000000008",
     "b7e57001-0000-4000-a000-00000000000e"
   ],
-  "updatedAt": "2026-12-11T14:59:18.405Z"
+  "updatedAt": "2026-12-11T14:59:18.405Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/608aa57e-e634-4833-b996-1298290a5055/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/608aa57e-e634-4833-b996-1298290a5055/1/c942e1c30e7edce165e2fb6d14066505c0990c8d4ebbe1a747c58860fc956770/original.png"
+      }
+    ]
+  }
 }

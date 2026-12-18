@@ -6,7 +6,7 @@
   "campaignId": "f6d702d9-5f46-4ca5-b5c1-f6aca2fca9cd",
   "name": "New Tabletop",
   "backgroundImage": {
-    "url": "https://cdn.midjourney.com/fcdc6f1d-ba3c-4c6f-9c27-cd9043440f26/0_2.jpeg",
+    "url": "https://images.renaissancegame.com/midjourney/v1/fcdc6f1d-ba3c-4c6f-9c27-cd9043440f26/2/721c8d7f41b4abed86b6c7a8107aeb96b42c6380f2b50ba237681977fb3d8044/original.jpg",
     "naturalWidth": 1456,
     "naturalHeight": 816
   },
@@ -27,5 +27,15 @@
   "pixelsPerMile": 40,
   "characterTokenSize": 40,
   "cultureTokenSize": 60,
-  "cultureTokensLocked": false
+  "cultureTokensLocked": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/fcdc6f1d-ba3c-4c6f-9c27-cd9043440f26/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fcdc6f1d-ba3c-4c6f-9c27-cd9043440f26/2/721c8d7f41b4abed86b6c7a8107aeb96b42c6380f2b50ba237681977fb3d8044/original.jpg"
+      }
+    ]
+  }
 }

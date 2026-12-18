@@ -4,7 +4,7 @@
   "createdAt": "2026-12-08T14:35:23.384Z",
   "lastModified": "2026-12-09T16:40:24.829Z",
   "name": "Enchant",
-  "artUrl": "https://cdn.midjourney.com/19255890-27a0-4ef2-99c6-f6fc426c8839/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/19255890-27a0-4ef2-99c6-f6fc426c8839/3/9d70ba47cf3c2a248eeef384c24492592f3bedd2cba0e79f61508080c6fb3230/original.png",
   "description": "<p><em>Preparation time: the task time of the workbench you're using.</em></p><p>You expend 1 unit of precious material and apply a randomly-chosen enchantment to one non-magical item of any type. To determine which enchantment is applied, roll on the enchantment table for the item's type, using the die indicated by the workbench you're using. The item becomes magical and permanently gains the enchantment.</p><p><strong>Describe your process.</strong></p>",
   "successes": null,
   "improvements": [
@@ -26,5 +26,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/19255890-27a0-4ef2-99c6-f6fc426c8839/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/19255890-27a0-4ef2-99c6-f6fc426c8839/3/9d70ba47cf3c2a248eeef384c24492592f3bedd2cba0e79f61508080c6fb3230/original.png"
+      }
+    ]
+  }
 }

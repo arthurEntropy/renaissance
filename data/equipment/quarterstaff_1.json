@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:22:00.970Z",
   "name": "Quarterstaff",
-  "artUrl": "https://cdn.midjourney.com/32c0e436-ddea-41db-8b4a-dedaddecb3f0/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/32c0e436-ddea-41db-8b4a-dedaddecb3f0/1/b8389c0e176076cffa8732eb7bbf16bc9a9d23716f505ac62fc3f22e823af2f2/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -35,5 +35,15 @@
   "defenseBonus": 0,
   "id": "6356c024-f6f5-4310-92e0-aa77d8121dde",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/32c0e436-ddea-41db-8b4a-dedaddecb3f0/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/32c0e436-ddea-41db-8b4a-dedaddecb3f0/1/b8389c0e176076cffa8732eb7bbf16bc9a9d23716f505ac62fc3f22e823af2f2/original.png"
+      }
+    ]
+  }
 }

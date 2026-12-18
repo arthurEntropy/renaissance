@@ -4,7 +4,7 @@
   "createdAt": "2026-01-28T15:10:11.604Z",
   "lastModified": "2026-08-03T22:13:33.257Z",
   "name": "Blade Guardian",
-  "artUrl": "https://cdn.midjourney.com/821f89d8-7e4d-4955-98bd-b75aae5814fa/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/821f89d8-7e4d-4955-98bd-b75aae5814fa/0/45ccb0274cc98440484eebee5b4059795b8a524ba90d3bcd1a69e5d283973729/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>You create a magical floating blade that protects a creature you choose within short range. The blade provides the creature a number of temporary d4 Engagement dice equal to your HEART score.</p><p>Check a Condition. If the Condition you checked was Troubled, they also gain access to the Parry engagement success effect.</p><p><strong>Describe the blade.</strong></p>",
   "source": "49f10189-9634-4083-933b-fa74c2583b87",
   "isMagical": true,
@@ -14,5 +14,15 @@
   "manaCost": "",
   "canBeActive": true,
   "hasDifficulty": false,
-  "school": null
+  "school": null,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/821f89d8-7e4d-4955-98bd-b75aae5814fa/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/821f89d8-7e4d-4955-98bd-b75aae5814fa/0/45ccb0274cc98440484eebee5b4059795b8a524ba90d3bcd1a69e5d283973729/original.png"
+      }
+    ]
+  }
 }

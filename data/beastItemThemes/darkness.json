@@ -1,9 +1,19 @@
 {
   "name": "Darkness",
-  "cardBackgroundImage": "https://cdn.midjourney.com/9da63399-052a-4367-bf94-63f1f54c3d17/0_0.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/9da63399-052a-4367-bf94-63f1f54c3d17/0/11dc911c59d9d2a33b88f5f91e42b62b36fdbe3b6a051646ca6e79b1fe01319a/original.png",
   "index": 5,
   "conceptType": "BEAST_ITEM_THEME",
   "id": "26d227ef-9dfb-4a8c-ae91-65764541888a",
   "createdAt": "2026-07-22T01:53:36.017Z",
-  "lastModified": "2026-07-22T01:53:46.288Z"
+  "lastModified": "2026-07-22T01:53:46.288Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9da63399-052a-4367-bf94-63f1f54c3d17/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9da63399-052a-4367-bf94-63f1f54c3d17/0/11dc911c59d9d2a33b88f5f91e42b62b36fdbe3b6a051646ca6e79b1fe01319a/original.png"
+      }
+    ]
+  }
 }

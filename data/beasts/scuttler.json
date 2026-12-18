@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Scuttler",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/956306df-c4b1-482f-9bc5-13c6c5cc4a8a/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/956306df-c4b1-482f-9bc5-13c6c5cc4a8a/2/4aae18f0e58b270a9051783f116c1998030c82fa2019a448e897012890f045f4/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-12-11T15:00:57.495Z"
+  "updatedAt": "2026-12-11T15:00:57.495Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/956306df-c4b1-482f-9bc5-13c6c5cc4a8a/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/956306df-c4b1-482f-9bc5-13c6c5cc4a8a/2/4aae18f0e58b270a9051783f116c1998030c82fa2019a448e897012890f045f4/original.png"
+      }
+    ]
+  }
 }

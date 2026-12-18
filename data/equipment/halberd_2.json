@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Halberd",
-  "artUrl": "https://cdn.midjourney.com/21aabd60-ce64-49df-a9b9-4dd1e8129f2a/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/21aabd60-ce64-49df-a9b9-4dd1e8129f2a/1/2efe75469d71f5578bc267d85fe935cbdd6251446d2c5be1b6ac345a8b07105a/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -41,5 +41,15 @@
   "defenseBonus": 0,
   "id": "6b0c8194-77c7-46e9-ba43-7ee064560529",
   "createdAt": "2026-10-09T17:31:15.460Z",
-  "lastModified": "2026-11-11T18:57:11.046Z"
+  "lastModified": "2026-11-11T18:57:11.046Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/21aabd60-ce64-49df-a9b9-4dd1e8129f2a/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/21aabd60-ce64-49df-a9b9-4dd1e8129f2a/1/2efe75469d71f5578bc267d85fe935cbdd6251446d2c5be1b6ac345a8b07105a/original.png"
+      }
+    ]
+  }
 }

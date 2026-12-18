@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T00:06:55.423Z",
   "name": "Rapier",
-  "artUrl": "https://cdn.midjourney.com/8fc76a10-f49f-4355-ac35-1a64aa754996/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8fc76a10-f49f-4355-ac35-1a64aa754996/3/852a9267e90cd30a8e4b314cb6a21fb2e6157fbf8e29122b45eb415f983c69a6/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -37,5 +37,15 @@
   "defenseBonus": 0,
   "id": "a15bd153-dd45-457a-b4c4-87be91ce1d52",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8fc76a10-f49f-4355-ac35-1a64aa754996/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8fc76a10-f49f-4355-ac35-1a64aa754996/3/852a9267e90cd30a8e4b314cb6a21fb2e6157fbf8e29122b45eb415f983c69a6/original.png"
+      }
+    ]
+  }
 }

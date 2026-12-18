@@ -4,7 +4,7 @@
   "createdAt": "2026-12-04T17:07:42.714Z",
   "lastModified": "2026-12-10T22:00:10.219Z",
   "name": "Sublime Grimoire",
-  "artUrl": "https://cdn.midjourney.com/75c32e3c-51a4-4c65-a9e3-5d6afee3e70a/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/75c32e3c-51a4-4c65-a9e3-5d6afee3e70a/3/01e9e8bbf635e1edec90a716780e3baa0fecd227b7c6419efb8861b13b7fbc80/original.png",
   "description": "<p><strong>Enchant</strong>: d20</p><p><em>Task time: 1 action</em></p>",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/75c32e3c-51a4-4c65-a9e3-5d6afee3e70a/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/75c32e3c-51a4-4c65-a9e3-5d6afee3e70a/3/01e9e8bbf635e1edec90a716780e3baa0fecd227b7c6419efb8861b13b7fbc80/original.png"
+      }
+    ]
+  }
 }

@@ -3,7 +3,7 @@
   "createdAt": "2026-03-04T18:16:18.038Z",
   "lastModified": "2026-12-10T01:55:38.976Z",
   "name": "Barkskin",
-  "artUrl": "https://cdn.midjourney.com/3c431db4-4a6a-4ddf-aba0-fc668b70a470/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3c431db4-4a6a-4ddf-aba0-fc668b70a470/0/d8523d0ed35c0521c2f6056cfdf353313fea714c237165ce4be53101d91057d2/original.png",
   "description": "<p><em>Concentration, up to 1 hour.</em></p><p>You touch a creature. That creature's skin thickens and takes on a rough, bark-like appearance, granting it +5 temporary Defense.</p><p><strong>Describe the change.</strong></p>",
   "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
   "school": "f8572abf-975d-4007-b007-4cbe9bfdec01",
@@ -14,5 +14,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3c431db4-4a6a-4ddf-aba0-fc668b70a470/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3c431db4-4a6a-4ddf-aba0-fc668b70a470/0/d8523d0ed35c0521c2f6056cfdf353313fea714c237165ce4be53101d91057d2/original.png"
+      }
+    ]
+  }
 }

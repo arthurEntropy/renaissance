@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Dragon Hunter's Helm",
-  "artUrl": "https://cdn.midjourney.com/4ada312f-c664-45f3-9b9c-fbcd2bf3d382/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4ada312f-c664-45f3-9b9c-fbcd2bf3d382/3/6ef3cb4e67cf1d5e0a107d18bdb2271ae74e2fae31526fabb5416b1e7200a09a/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 5,
   "id": "f3bf1c8d-961d-4bfa-be58-468eab5b207c",
   "createdAt": "2026-10-09T17:31:26.411Z",
-  "lastModified": "2026-11-12T00:21:57.190Z"
+  "lastModified": "2026-11-12T00:21:57.190Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4ada312f-c664-45f3-9b9c-fbcd2bf3d382/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4ada312f-c664-45f3-9b9c-fbcd2bf3d382/3/6ef3cb4e67cf1d5e0a107d18bdb2271ae74e2fae31526fabb5416b1e7200a09a/original.png"
+      }
+    ]
+  }
 }

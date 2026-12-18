@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T15:11:46.909Z",
   "lastModified": "2026-08-28T15:38:52.208Z",
   "name": "Bound Bones",
-  "artUrl": "https://cdn.midjourney.com/4aeff5ed-3f9d-44d4-bbdc-7e71fb89721a/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4aeff5ed-3f9d-44d4-bbdc-7e71fb89721a/3/092bbe169c2346243cd7eaab58103b8d06aa126a23912002a112cda86b858110/original.png",
   "description": "<p>Pair of small, brittle bones, bound together by a magical link. When one bone is broken, the other simultaneously breaks, regardless of the distance between them.</p>",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4aeff5ed-3f9d-44d4-bbdc-7e71fb89721a/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4aeff5ed-3f9d-44d4-bbdc-7e71fb89721a/3/092bbe169c2346243cd7eaab58103b8d06aa126a23912002a112cda86b858110/original.png"
+      }
+    ]
+  }
 }

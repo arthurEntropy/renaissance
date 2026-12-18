@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Lance",
-  "artUrl": "https://cdn.midjourney.com/ae07443b-1f18-4dbc-bb82-2aad99651ae1/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ae07443b-1f18-4dbc-bb82-2aad99651ae1/0/8cd22e4232663093e914fe0e942abb037d606ce1f175ba193cb3d2f2bc8206f2/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -37,5 +37,15 @@
   "defenseBonus": 0,
   "id": "34b23abe-6381-4166-9605-f4863f8fca57",
   "createdAt": "2026-10-09T17:31:15.447Z",
-  "lastModified": "2026-11-11T03:14:50.789Z"
+  "lastModified": "2026-11-11T03:14:50.789Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ae07443b-1f18-4dbc-bb82-2aad99651ae1/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ae07443b-1f18-4dbc-bb82-2aad99651ae1/0/8cd22e4232663093e914fe0e942abb037d606ce1f175ba193cb3d2f2bc8206f2/original.png"
+      }
+    ]
+  }
 }

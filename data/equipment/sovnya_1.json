@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:26:20.211Z",
   "name": "Sovnya",
-  "artUrl": "https://cdn.midjourney.com/0e63c722-57be-49da-a2e0-a929f5adb7ff/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0e63c722-57be-49da-a2e0-a929f5adb7ff/3/1a004f845cd3408dc3d4f6f75c28c824fcaf24359e886a51bd0f3d9b814c88b3/original.png",
   "description": "Weight: 4-6. Length: 6-9",
   "successes": null,
   "improvements": [],
@@ -37,5 +37,15 @@
   "defenseBonus": 0,
   "id": "a929f257-b506-42d3-abf8-e2cc46ea9164",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0e63c722-57be-49da-a2e0-a929f5adb7ff/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0e63c722-57be-49da-a2e0-a929f5adb7ff/3/1a004f845cd3408dc3d4f6f75c28c824fcaf24359e886a51bd0f3d9b814c88b3/original.png"
+      }
+    ]
+  }
 }

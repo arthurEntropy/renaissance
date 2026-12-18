@@ -6,7 +6,7 @@
   "characterType": "beastInstance",
   "name": "Skeleton 🅜",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/38d41c47-c917-4004-9849-1889abfc5f6c/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/38d41c47-c917-4004-9849-1889abfc5f6c/0/e3e1124c1b3f71a5859f0e4f80cc55c72e51d00878a018a96fd66b93335748ff/original.png"
   ],
   "speed": {
     "current": 30,
@@ -340,5 +340,15 @@
   ],
   "updatedAt": "2026-08-27T14:52:26.119Z",
   "challenge": 7,
-  "templateId": "785562af-0611-4d1f-817b-9888b379dd4d"
+  "templateId": "785562af-0611-4d1f-817b-9888b379dd4d",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/38d41c47-c917-4004-9849-1889abfc5f6c/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/38d41c47-c917-4004-9849-1889abfc5f6c/0/e3e1124c1b3f71a5859f0e4f80cc55c72e51d00878a018a96fd66b93335748ff/original.png"
+      }
+    ]
+  }
 }

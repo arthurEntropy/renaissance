@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T14:13:21.265Z",
   "lastModified": "2026-08-16T00:00:00.000Z",
   "name": "Ring of Voluntary Experimental Research",
-  "artUrl": "https://cdn.midjourney.com/a9cf1798-cfef-4b40-8a87-8d2eb7bdbab6/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a9cf1798-cfef-4b40-8a87-8d2eb7bdbab6/2/27b460c39f855e3df55f44f813e631822728756f815ffe513f36ceadf719debd/original.png",
   "description": "<p>This ring may be imbued with a single charge of any Arcanist spell which they do not know but for which they have any prerequisites. Imbuing it takes one hour and must be done in the presence of a written copy of the spell.</p><p>When the spell is discharged, a set of scrolls and a quill appear before the caster. The scrolls must be filled out in triplicate, explaining the effects of the spell, why the wearer wishes to cast it, whether it is for business or pleasure, and so on. This process takes five minutes for every 1 MP the spell costs to cast.</p><p>Upon completion, the scrolls and quill disappear, and the spell may be cast immediately or within the next minute, otherwise the charge is returned to the ring and the paperwork must be completed again before the spell can be cast.</p>",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a9cf1798-cfef-4b40-8a87-8d2eb7bdbab6/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a9cf1798-cfef-4b40-8a87-8d2eb7bdbab6/2/27b460c39f855e3df55f44f813e631822728756f815ffe513f36ceadf719debd/original.png"
+      }
+    ]
+  }
 }

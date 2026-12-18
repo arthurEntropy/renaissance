@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:16:52.641Z",
   "name": "Dirk",
-  "artUrl": "https://cdn.midjourney.com/fe775259-035d-416e-868b-ececa5f496b4/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/fe775259-035d-416e-868b-ececa5f496b4/2/d6069926e02fd82ea737234c5f47be420c42d0f0a120659bbdf3d9d30eca9957/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -33,5 +33,15 @@
   "defenseBonus": 0,
   "id": "084a8e36-537d-4489-bb25-23ba58c4e411",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/fe775259-035d-416e-868b-ececa5f496b4/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fe775259-035d-416e-868b-ececa5f496b4/2/d6069926e02fd82ea737234c5f47be420c42d0f0a120659bbdf3d9d30eca9957/original.png"
+      }
+    ]
+  }
 }

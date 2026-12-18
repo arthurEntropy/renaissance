@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Iron Helm",
-  "artUrl": "https://cdn.midjourney.com/27cc119d-a941-4c49-8d2c-dfb79357b12f/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/27cc119d-a941-4c49-8d2c-dfb79357b12f/3/76a9bfe514f9135126c2e376b3c4f7831f6e54519456ff977812fe55ae4fe031/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 4,
   "id": "ba699c73-e488-4222-83bb-8936f50af654",
   "createdAt": "2026-10-09T17:31:26.349Z",
-  "lastModified": "2026-11-11T17:05:15.016Z"
+  "lastModified": "2026-11-11T17:05:15.016Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/27cc119d-a941-4c49-8d2c-dfb79357b12f/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/27cc119d-a941-4c49-8d2c-dfb79357b12f/3/76a9bfe514f9135126c2e376b3c4f7831f6e54519456ff977812fe55ae4fe031/original.png"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "name": "Savanna",
   "description": "A tropical grassland dotted with scattered trees, shaped by a pronounced wet-dry seasonal cycle and frequent wildfires.",
-  "artUrl": "https://cdn.midjourney.com/79120c64-a901-4b5d-acac-509cdea01d57/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/79120c64-a901-4b5d-acac-509cdea01d57/0/a373bfb543167ad0d32d1b66da3e8ecc0e992d840e156c9a4dbd3608d5a9f493/original.png",
   "tags": [
     "forest",
     "plains",
@@ -10,5 +10,15 @@
   "index": 30,
   "id": "822ad943-22be-4597-9c97-36e58dbbf93a",
   "createdAt": "2026-03-04T13:54:37.411Z",
-  "lastModified": "2026-03-04T15:08:48.691Z"
+  "lastModified": "2026-03-04T15:08:48.691Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/79120c64-a901-4b5d-acac-509cdea01d57/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/79120c64-a901-4b5d-acac-509cdea01d57/0/a373bfb543167ad0d32d1b66da3e8ecc0e992d840e156c9a4dbd3608d5a9f493/original.png"
+      }
+    ]
+  }
 }

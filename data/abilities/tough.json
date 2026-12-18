@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-16T15:37:23.015Z",
   "name": "Tough",
-  "artUrl": "https://cdn.midjourney.com/126d9d4d-00de-4181-b446-b48192667554/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/126d9d4d-00de-4181-b446-b48192667554/1/4d67a9de4ecb8ce09a812bb75077bf58e47e1c3822212a22a04805ce11fb4de0/original.png",
   "description": "<p>Multiply your BODY score by 6 instead of 5 when calculating your base Endurance.</p><p>At any time during combat, as a free action, you may spend 2 Endurance to gain 1 MP.</p><p><strong>Describe how you throw yourself into battle.</strong></p>",
   "improvements": [
     {
@@ -24,5 +24,15 @@
   "mpCost": null,
   "xpCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/126d9d4d-00de-4181-b446-b48192667554/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/126d9d4d-00de-4181-b446-b48192667554/1/4d67a9de4ecb8ce09a812bb75077bf58e47e1c3822212a22a04805ce11fb4de0/original.png"
+      }
+    ]
+  }
 }

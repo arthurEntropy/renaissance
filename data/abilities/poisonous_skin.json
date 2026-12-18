@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-08-28T18:17:48.956Z",
   "name": "Poisonous Skin",
-  "artUrl": "https://cdn.midjourney.com/1451268a-8d6c-4664-aa8d-6bfd2cd9dd15/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1451268a-8d6c-4664-aa8d-6bfd2cd9dd15/3/fb285cbb97f6f023dc8dead3d04eeaa0082e6a8743d56f1d3e5403b55f27b65b/original.png",
   "description": "<p><em>Your skin secretes poison.</em></p><p>When any non-Ranagenti creature comes into direct contact with your skin, it takes 1d4 damage. On a 4, it also takes 1 Injury.</p><p><strong>Describe the poison and its effects.</strong></p>",
   "source": "9250fcc5-9bc9-4724-815d-4411e79d403c",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "mpCost": null,
   "xpCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/1451268a-8d6c-4664-aa8d-6bfd2cd9dd15/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1451268a-8d6c-4664-aa8d-6bfd2cd9dd15/3/fb285cbb97f6f023dc8dead3d04eeaa0082e6a8743d56f1d3e5403b55f27b65b/original.png"
+      }
+    ]
+  }
 }

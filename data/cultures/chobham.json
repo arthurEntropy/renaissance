@@ -5,10 +5,10 @@
   "description": "<p>In days when the open practice of magic was forbidden, freethinking families sent their gifted offspring to a humble farmhouse deep in the woods, where they could cultivate their craft in safety and obscurity.</p><p>Some of those students chose to stick around, building their own hideaways along tracks between the trees. As the settlement grew, the inevitable friends and hangers-on accumulated. Soon the forest tracks were paved with cobbles and lined with taverns and shops, while the edge of the forest was pushed back to make way for vineyards and orchards.</p><p>Other centers of learning have since overtaken Chobham in prominence, but it remains a destination for the young, the bohemian, and those who'd like to feel young and bohemian for a day. There are those who say that the borders between our world and other worlds have been \"worn thin\" from the long years of arcane study and practice here, and you can hardly turn around without bumping into a fortune teller, soothsayer or impromptu seance.</p><p>Indeed, when the sun goes down, the ancient forest and its fecund darkness seems to reach toward the town, and in the morning seems a bit closer than perhaps it was the day before. Is the air here thick with magic because of the people who came here, or did the people come here because the air is thick with magic?</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/fd526181-9eae-4259-822a-4301470598c8/0_3.jpeg"
+    "https://images.renaissancegame.com/midjourney/v1/fd526181-9eae-4259-822a-4301470598c8/3/1ee60f2de5dd7075adfa99b3e31795f75e6a3b4804bcadb9604b8e389165440c/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/99e115de-f144-4459-a481-9f0090f2c511/0_3.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/9b26f278-964b-4415-bdad-8481a528d9ef/0_2.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/99e115de-f144-4459-a481-9f0090f2c511/3/204e669fd16f5d627f6ff545a28bfea98529db0d8406fc7c6cb13280cd00429c/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/9b26f278-964b-4415-bdad-8481a528d9ef/2/adca7f8c49ff1bae0a8ad8673f28b5c3269a78e50bd082e08b3210acbe886613/original.png",
   "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/chobham-daytime/pl.u-zPyLvoPuxaR5Xr?theme=dark\"></iframe>",
@@ -43,5 +43,25 @@
     "pointsOfInterest": "The Magic Waxworks, Busker's Corner, The Riverbank, The Roastfruit Orchards, The Terrace Cellars, The Spellcasting Stump, Soothsayer's Row, The Dueling Grounds",
     "floraFauna": "Apple Tree, Pear Tree, Roastfruit Tree, Blackberry Vine, Elderflower, Nightshade, Honeysuckle, Rowan Tree, Chokevine, White Stag, Barn Owl, Red Fox, Luna Moth, Green Woodpecker, Hedge Viper"
   },
-  "lastModified": "2026-11-05T18:52:45.533Z"
+  "lastModified": "2026-11-05T18:52:45.533Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/fd526181-9eae-4259-822a-4301470598c8/0_3.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fd526181-9eae-4259-822a-4301470598c8/3/1ee60f2de5dd7075adfa99b3e31795f75e6a3b4804bcadb9604b8e389165440c/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/99e115de-f144-4459-a481-9f0090f2c511/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/99e115de-f144-4459-a481-9f0090f2c511/3/204e669fd16f5d627f6ff545a28bfea98529db0d8406fc7c6cb13280cd00429c/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/9b26f278-964b-4415-bdad-8481a528d9ef/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9b26f278-964b-4415-bdad-8481a528d9ef/2/adca7f8c49ff1bae0a8ad8673f28b5c3269a78e50bd082e08b3210acbe886613/original.png"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Shortbow",
-  "artUrl": "https://cdn.midjourney.com/684b2c83-5cbc-424f-81a1-efbb68fd56ea/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/684b2c83-5cbc-424f-81a1-efbb68fd56ea/2/18b437ba306cae401b62c4b4a97ffa9e7a43897f9112f33f512b7424ab8e082f/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,5 +32,15 @@
   "defenseBonus": 0,
   "id": "3dc45201-5b3b-430e-85f8-fb8264d7adee",
   "createdAt": "2026-10-09T17:31:15.522Z",
-  "lastModified": "2026-11-10T19:22:47.622Z"
+  "lastModified": "2026-11-10T19:22:47.622Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/684b2c83-5cbc-424f-81a1-efbb68fd56ea/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/684b2c83-5cbc-424f-81a1-efbb68fd56ea/2/18b437ba306cae401b62c4b4a97ffa9e7a43897f9112f33f512b7424ab8e082f/original.png"
+      }
+    ]
+  }
 }

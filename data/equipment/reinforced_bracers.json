@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Reinforced Bracers",
-  "artUrl": "https://cdn.midjourney.com/b2b26c1d-0a09-49e5-ad4a-03f50149f658/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b2b26c1d-0a09-49e5-ad4a-03f50149f658/0/2a62db05c3491fef52e276606551e48b0ddf54314f3fcb7d1e8ea27b6bd029d7/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 3,
   "id": "4e3bc625-9418-47f2-88d3-30b2dc54137c",
   "createdAt": "2026-10-09T17:31:26.292Z",
-  "lastModified": "2026-11-10T19:46:10.508Z"
+  "lastModified": "2026-11-10T19:46:10.508Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b2b26c1d-0a09-49e5-ad4a-03f50149f658/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b2b26c1d-0a09-49e5-ad4a-03f50149f658/0/2a62db05c3491fef52e276606551e48b0ddf54314f3fcb7d1e8ea27b6bd029d7/original.png"
+      }
+    ]
+  }
 }

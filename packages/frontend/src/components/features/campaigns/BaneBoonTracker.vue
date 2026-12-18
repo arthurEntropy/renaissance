@@ -1,6 +1,6 @@
 <template>
     <div ref="trackerRef" class="bane-boon-tracker" @mousedown.prevent.stop="handleMousedown">
-        <img :src="BG_IMAGE_URL" class="bane-boon-bg" alt="" draggable="false" />
+        <img :src="optimizedBackgroundUrl" class="bane-boon-bg" alt="" draggable="false" />
         <div class="bane-boon-indicator" :style="indicatorStyle" />
     </div>
 </template>
@@ -8,8 +8,11 @@
 <script setup>
 import { ref, computed, onUnmounted } from 'vue'
 import { useCampaignStore } from '@/stores/campaignStore'
+import { getOptimizedImageUrl } from '@/utils/imageOptimization'
+import { MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'
 
-const BG_IMAGE_URL = 'https://cdn.midjourney.com/620642b1-2018-4893-8891-865056e5478c/0_0.png'
+const BG_IMAGE_URL = 'https://images.renaissancegame.com/midjourney/v1/620642b1-2018-4893-8891-865056e5478c/0/7b2222f05f55acbb3ac17891d07a439772bb818d3b4022e4964b92121deede71/original.png'
+const optimizedBackgroundUrl = getOptimizedImageUrl(BG_IMAGE_URL, MIDJOURNEY_IMAGE_CONTEXTS.LARGE)
 
 const campaignStore = useCampaignStore()
 

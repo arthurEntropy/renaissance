@@ -3,7 +3,7 @@
   "createdAt": "2026-04-14T15:41:39.359Z",
   "lastModified": "2026-12-11T18:36:27.910Z",
   "name": "Jaitho's Reversal",
-  "artUrl": "https://cdn.midjourney.com/9287c164-8791-4e46-bddb-d2f02a29a0d0/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/9287c164-8791-4e46-bddb-d2f02a29a0d0/3/8ee7d06bd2ac41ac9467d667fbd52744d52e70adc7a17ddcdda431898c970e8c/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Choose a point within long range. You create a sphere with a radius of medium range, within which gravity becomes reversed. Roll Lore to see determine any additional effects.</p><p>All unsecured creatures and objects in the sphere fall upward. If they reach the surface of the sphere, they stop and remain there, oscillating slightly. If a creatures strikes a large obstacle, it takes falling damage as normal. The GM may allow creatures to make skill checks to attempt to gain a handhold and stop falling.</p><p>When the spell ends, objects and creatures in the sphere fall back down as normal.</p><p><strong>Describe the effects.</strong></p>",
   "successes": "<p>✨: You may extend the radius of the sphere by 10 ft.</p><p>🌞: Twice while you sustain the effect, you may restore or reverse gravity.</p><p>💀: Gravity is instead reversed for you exclusively. You fall upward until you reach medium range from your starting point, at which point the effect ends and you fall as normal. Check a Condition.</p>",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
@@ -13,5 +13,15 @@
   "mpCost": 7,
   "xpCost": 25,
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9287c164-8791-4e46-bddb-d2f02a29a0d0/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9287c164-8791-4e46-bddb-d2f02a29a0d0/3/8ee7d06bd2ac41ac9467d667fbd52744d52e70adc7a17ddcdda431898c970e8c/original.png"
+      }
+    ]
+  }
 }

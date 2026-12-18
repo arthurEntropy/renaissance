@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-08-28T15:36:05.797Z",
   "name": "Lantern Shield",
-  "artUrl": "https://cdn.midjourney.com/4626c200-b046-4e9b-b316-1bb62129a81c/0_1.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4626c200-b046-4e9b-b316-1bb62129a81c/1/3e96c0a4367131e99a714cc7fbfb7de1f4de58b0624beb91509197a22816e36e/original.png",
   "description": "<p>Counts as both a melee weapon and a shield.</p><p>When a lit candle is placed inside, it projects light out to short range.</p>",
   "successes": null,
   "improvements": [],
@@ -37,5 +37,15 @@
   "defenseBonus": 3,
   "id": "5c461fe0-4ad1-470b-9edd-7c3094190e79",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4626c200-b046-4e9b-b316-1bb62129a81c/0_1.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4626c200-b046-4e9b-b316-1bb62129a81c/1/3e96c0a4367131e99a714cc7fbfb7de1f4de58b0624beb91509197a22816e36e/original.png"
+      }
+    ]
+  }
 }

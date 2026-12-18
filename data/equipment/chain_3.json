@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:11:04.879Z",
   "name": "Chain",
-  "artUrl": "https://cdn.midjourney.com/21922bec-9a6e-4845-a430-642990e1b039/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/21922bec-9a6e-4845-a430-642990e1b039/2/296e13bf1c60c7054ae505c33befaa5313a88ab4370baeb4ecc667a95309a303/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,5 +36,15 @@
   "defenseBonus": 0,
   "id": "a0f09d3f-3e9d-4116-8d12-3afc6af53663",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/21922bec-9a6e-4845-a430-642990e1b039/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/21922bec-9a6e-4845-a430-642990e1b039/2/296e13bf1c60c7054ae505c33befaa5313a88ab4370baeb4ecc667a95309a303/original.png"
+      }
+    ]
+  }
 }

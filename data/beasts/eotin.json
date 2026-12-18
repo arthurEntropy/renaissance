@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Eotin",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/7b609c13-bc74-482b-9a8e-7b9a9e4a30ce/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/7b609c13-bc74-482b-9a8e-7b9a9e4a30ce/0/e0dcf797babc1ba393945beb015d211351875f858091c668b8932521f523428b/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-00000000000a"
   ],
-  "updatedAt": "2026-11-16T21:50:26.384Z"
+  "updatedAt": "2026-11-16T21:50:26.384Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/7b609c13-bc74-482b-9a8e-7b9a9e4a30ce/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7b609c13-bc74-482b-9a8e-7b9a9e4a30ce/0/e0dcf797babc1ba393945beb015d211351875f858091c668b8932521f523428b/original.png"
+      }
+    ]
+  }
 }

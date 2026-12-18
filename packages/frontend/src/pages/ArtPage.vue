@@ -5,11 +5,8 @@
             :totalCount="filteredArt.length" :faceCount="faceCount" :placeCount="placeCount" :mapCount="mapCount"
             @add="handleOpenAddModal" />
 
-        <ArtGrid :paginatedArt="paginatedArt" :groupedArt="groupedArt" :gridSize="gridSize"
+        <ArtGrid :art="filteredArt" :groupedArt="groupedArt" :gridSize="gridSize"
             :selectedItems="selectedItems" @cardClick="handleCardClick" @add="handleOpenAddModal" />
-
-        <!-- Hidden trigger for infinite scroll observer -->
-        <div v-if="hasMore && !groupBy" ref="loadingIndicatorRef" style="height: 1px;"></div>
 
         <EditMultipleBar :selectedCount="selectedItems.length" @edit="openMultiEditModal"
             @delete-multiple="handleDeleteMultiple" @clear="clearSelection" />
@@ -24,8 +21,6 @@
 import { onMounted } from 'vue'
 import { useArtStore } from '@/stores/artStore'
 import { useSourcesStore } from '@/stores/sourcesStore'
-import { useInfiniteScroll } from '@/composables/useInfiniteScroll'
-import { useInfiniteScrollObserver } from '@/composables/useInfiniteScrollObserver'
 import { useArtFilters } from '@/components/features/artLibrary/composables/useArtFilters'
 import { useArtModal } from '@/components/features/artLibrary/composables/useArtModal'
 import { useArtMultiSelect } from '@/components/features/artLibrary/composables/useArtMultiSelect'
@@ -88,14 +83,6 @@ const {
     deleteArt,
 } = useArtCrud(artStore)
 
-// Infinite scroll
-const { paginatedItems: paginatedArt, loadMore, hasMore } = useInfiniteScroll(filteredArt, 50)
-const { observerRef: loadingIndicatorRef, setup: setupIntersectionObserver } = useInfiniteScrollObserver(
-    loadMore,
-    hasMore,
-    groupBy
-)
-
 // Multi-select behavior
 const handleCardClick = (event, artItem) => {
     if (event.shiftKey) {
@@ -155,7 +142,6 @@ onMounted(async () => {
         artStore.fetch(),
         sourcesStore.fetchSources()
     ])
-    setupIntersectionObserver()
 })
 </script>
 

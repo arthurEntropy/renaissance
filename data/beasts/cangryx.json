@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Cangryx",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/4a060ff6-220b-43e8-a794-7ea7d962290e/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/4a060ff6-220b-43e8-a794-7ea7d962290e/0/b063568cd339a9ed9cffa34b7152d81e230641b46ac3c1f94b8bc862644cfde4/original.png"
   ],
   "speed": {
     "current": 20,
@@ -388,5 +388,15 @@
     "b7e57001-0000-4000-a000-000000000002"
   ],
   "updatedAt": "2026-11-30T13:02:23.728Z",
-  "challenge": 69
+  "challenge": 69,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4a060ff6-220b-43e8-a794-7ea7d962290e/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4a060ff6-220b-43e8-a794-7ea7d962290e/0/b063568cd339a9ed9cffa34b7152d81e230641b46ac3c1f94b8bc862644cfde4/original.png"
+      }
+    ]
+  }
 }

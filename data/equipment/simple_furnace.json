@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T16:36:37.465Z",
   "lastModified": "2026-12-10T21:53:54.862Z",
   "name": "Simple Furnace",
-  "artUrl": "https://cdn.midjourney.com/a49970fe-f8e4-4846-9324-bf2a8c5d81fe/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a49970fe-f8e4-4846-9324-bf2a8c5d81fe/2/b616dbe1d4a52556867c424604298268bcadff572d93ff0ce73eae5442e807d4/original.png",
   "description": "<p><strong>Cook 3</strong>: metal, stone, earth</p><p><strong>Scrap 2</strong>: metal, precious</p><p><em>Task time: 10 minutes</em></p>",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a49970fe-f8e4-4846-9324-bf2a8c5d81fe/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a49970fe-f8e4-4846-9324-bf2a8c5d81fe/2/b616dbe1d4a52556867c424604298268bcadff572d93ff0ce73eae5442e807d4/original.png"
+      }
+    ]
+  }
 }

@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-03-17T00:32:26.653Z",
   "name": "Heavy Strike",
-  "artUrl": "https://cdn.midjourney.com/d4445702-664a-4619-8204-84852b11813f/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d4445702-664a-4619-8204-84852b11813f/2/6f451bdc357b4da0c942b91c5033542e4db6054da1599ffc68d0f51b20550872/original.png",
   "description": "<p>Choose one:</p><ul><li><p>You gain +1d to your next attack roll this turn.</p></li><li><p>You gain +1d to your next damage roll this turn.</p></li></ul><p><strong>Describe how you lean into your attack.</strong></p>",
   "source": "1e4131c7-8a6f-422c-998a-5147600c946e",
   "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
   "mpCost": 1,
   "xpCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d4445702-664a-4619-8204-84852b11813f/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d4445702-664a-4619-8204-84852b11813f/2/6f451bdc357b4da0c942b91c5033542e4db6054da1599ffc68d0f51b20550872/original.png"
+      }
+    ]
+  }
 }

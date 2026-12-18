@@ -4,7 +4,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2025-12-26T19:12:02.130Z",
   "name": "Mace",
-  "artUrl": "https://cdn.midjourney.com/7a1b7a61-01d6-4dbf-baa7-ae392bd25fb5/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7a1b7a61-01d6-4dbf-baa7-ae392bd25fb5/1/6bbe656d14291b2845eb0f77d95252be930f1e822a355225ac15ce9bb719bd30/original.png",
   "description": "Weight: 2-4. Length: 2-3",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   ],
   "defenseBonus": 0,
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/7a1b7a61-01d6-4dbf-baa7-ae392bd25fb5/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7a1b7a61-01d6-4dbf-baa7-ae392bd25fb5/1/6bbe656d14291b2845eb0f77d95252be930f1e822a355225ac15ce9bb719bd30/original.png"
+      }
+    ]
+  }
 }

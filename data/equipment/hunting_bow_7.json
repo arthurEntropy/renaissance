@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Hunting Bow",
-  "artUrl": "https://cdn.midjourney.com/185a5628-75b8-42e6-820d-ea67cbcd836f/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/185a5628-75b8-42e6-820d-ea67cbcd836f/1/3b3f1e3b0d574714a6f9d7556c8508100931cb00904ec4dfd6b1a28df4001072/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,5 +32,15 @@
   "defenseBonus": 0,
   "id": "9ea805fe-578c-424b-ba02-21351a98ca2c",
   "createdAt": "2026-10-09T17:31:15.498Z",
-  "lastModified": "2026-11-10T19:57:12.498Z"
+  "lastModified": "2026-11-10T19:57:12.498Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/185a5628-75b8-42e6-820d-ea67cbcd836f/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/185a5628-75b8-42e6-820d-ea67cbcd836f/1/3b3f1e3b0d574714a6f9d7556c8508100931cb00904ec4dfd6b1a28df4001072/original.png"
+      }
+    ]
+  }
 }

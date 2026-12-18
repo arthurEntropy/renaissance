@@ -4,7 +4,7 @@
   "createdAt": "2026-08-02T02:16:25.999Z",
   "lastModified": "2026-08-02T02:38:15.248Z",
   "name": "Pyroclastic Flow",
-  "artUrl": "https://cdn.midjourney.com/a105ec89-34fe-4c83-a121-83c7b12389ad/0_1.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a105ec89-34fe-4c83-a121-83c7b12389ad/1/9b4d91cac33a1400053c40663ec61adde865433536b633adbae3d90a0edac9ed/original.png",
   "description": "<p>You create a fast-moving cloud of smoke and superheated debris. Roll Spirit to set the Difficulty and uncheck any number of Conditions. For each Condition you unchecked (twice for Anger and Guilty):</p><ul><li><p>The cloud's radius increases by 5 ft.</p></li><li><p>The cloud's Speed increases by 20 ft.</p></li><li><p>Whenever the cloud deals damage, it deals an additional 2d6 damage.</p></li><li><p>The cloud persists for 1 additional round.</p></li></ul><p>The cloud appears centered on a point within medium range and moves away from you up to its Speed at the start of each of your turns, moving downhill or - if on flat terrain - continuously in a direction you choose.</p><p>When the cloud appears, each creature within it must roll Dexterity against the Difficulty. On each failure, the cloud deals its damage to the creature. On each pass, half damage.</p><p>Each creature that enters the cloud or begins its turn inside the cloud must roll against the Difficulty, as above. The cloud automatically deals its damage to objects within it, and ignites anything flammable within it.</p><p><strong>Describe the destruction.</strong></p>",
   "successes": "<p>✨: +1d damage.</p><p>🌞: For each Condition you unchecked (twice for Anger and Guilty), choose one additional effect.</p>",
   "improvements": [],
@@ -19,5 +19,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a105ec89-34fe-4c83-a121-83c7b12389ad/0_1.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a105ec89-34fe-4c83-a121-83c7b12389ad/1/9b4d91cac33a1400053c40663ec61adde865433536b633adbae3d90a0edac9ed/original.png"
+      }
+    ]
+  }
 }

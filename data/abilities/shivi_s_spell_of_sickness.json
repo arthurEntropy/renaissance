@@ -3,7 +3,7 @@
   "createdAt": "2026-04-14T20:41:57.746Z",
   "lastModified": "2026-12-11T18:24:50.128Z",
   "name": "Shivi's Spell of Sickness",
-  "artUrl": "https://cdn.midjourney.com/ac7d709c-69a3-4ea4-9a5c-fdd8bc5d87b9/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ac7d709c-69a3-4ea4-9a5c-fdd8bc5d87b9/2/0979af8f4104467782898f6e18f13d9093e5f655718226cd56354edb012aa6a9/original.png",
   "description": "<p>You project a ray of sickening greenish energy at a creature within medium range. Roll Lore vs Fortitude against the creature. On a win, the creature becomes Weary for the next minute.</p><p><strong>Describe the sickness.</strong></p>",
   "successes": "<p>✨: The creature takes 1d4 damage.</p><p>🌞: The creature rolls Injury.</p><p>💀: You become the target of the spell.</p>",
   "improvements": [
@@ -21,5 +21,15 @@
   "mpCost": 1,
   "xpCost": 5,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ac7d709c-69a3-4ea4-9a5c-fdd8bc5d87b9/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ac7d709c-69a3-4ea4-9a5c-fdd8bc5d87b9/2/0979af8f4104467782898f6e18f13d9093e5f655718226cd56354edb012aa6a9/original.png"
+      }
+    ]
+  }
 }

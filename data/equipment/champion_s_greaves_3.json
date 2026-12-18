@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Champion's Greaves",
-  "artUrl": "https://cdn.midjourney.com/57035a95-b7c2-40b0-a393-40908d5f7360/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/57035a95-b7c2-40b0-a393-40908d5f7360/0/ca0dc8c70cbeeeba9dc86e100a6c2a58fe424b7f3d7b7357685af64e822cbbc9/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 5,
   "id": "4921a234-4029-4d52-ab46-486be0ad8a91",
   "createdAt": "2026-10-09T17:31:26.383Z",
-  "lastModified": "2026-11-11T13:55:14.261Z"
+  "lastModified": "2026-11-11T13:55:14.261Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/57035a95-b7c2-40b0-a393-40908d5f7360/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/57035a95-b7c2-40b0-a393-40908d5f7360/0/ca0dc8c70cbeeeba9dc86e100a6c2a58fe424b7f3d7b7357685af64e822cbbc9/original.png"
+      }
+    ]
+  }
 }

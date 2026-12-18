@@ -4,7 +4,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-07-30T14:29:42.688Z",
   "name": "Zweihänder",
-  "artUrl": "https://cdn.midjourney.com/eb579f55-8327-4384-a574-cf25711f2a04/0_0.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/eb579f55-8327-4384-a574-cf25711f2a04/0/a147e06a3765efc0435f0935931df4921bd90e99d4867bc958abd2e6faa604bb/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   ],
   "defenseBonus": 0,
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/eb579f55-8327-4384-a574-cf25711f2a04/0_0.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/eb579f55-8327-4384-a574-cf25711f2a04/0/a147e06a3765efc0435f0935931df4921bd90e99d4867bc958abd2e6faa604bb/original.png"
+      }
+    ]
+  }
 }

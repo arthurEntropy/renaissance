@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Cloth Greaves",
-  "artUrl": "https://cdn.midjourney.com/e06714b3-1de9-4e89-a289-4155e4cafe59/0_0.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e06714b3-1de9-4e89-a289-4155e4cafe59/0/2732d8351d5eda6de7a80277cc12e03a06a75c4601e5f985c977b1e76c4fdb17/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "d59882bc-6871-4860-9962-5a2528fa03f7",
   "createdAt": "2026-10-09T17:31:26.195Z",
-  "lastModified": "2026-11-11T00:47:59.699Z"
+  "lastModified": "2026-11-11T00:47:59.699Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e06714b3-1de9-4e89-a289-4155e4cafe59/0_0.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e06714b3-1de9-4e89-a289-4155e4cafe59/0/2732d8351d5eda6de7a80277cc12e03a06a75c4601e5f985c977b1e76c4fdb17/original.png"
+      }
+    ]
+  }
 }

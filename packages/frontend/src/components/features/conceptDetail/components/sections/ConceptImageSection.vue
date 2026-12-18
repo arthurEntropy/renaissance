@@ -8,7 +8,7 @@
 <template>
     <ConceptSection :title="showTitle ? title : ''" :has-content="hasImages" :is-edit-mode="isEditMode"
         :empty-message="`No ${title.toLowerCase()} added yet.`">
-        <ImageGallery :images="computedImages" :editable="isEditMode" :mode="mode" :auto-source-type="autoSourceType"
+        <ImageGallery :images="computedImages" :editable="isEditMode" :lazy="showTitle" :mode="mode" :auto-source-type="autoSourceType"
             :auto-source-id="computedAutoSourceId" :exclude-urls="computedExcludeUrls"
             @update:images="handleImagesUpdate" />
     </ConceptSection>

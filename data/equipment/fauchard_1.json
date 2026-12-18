@@ -4,7 +4,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2025-12-26T18:25:55.859Z",
   "name": "Fauchard",
-  "artUrl": "https://cdn.midjourney.com/7551f8b0-d6c7-4d86-99a6-e30cde285e06/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7551f8b0-d6c7-4d86-99a6-e30cde285e06/0/7447e8ce7e24ef7bd0f5bb80186feef7880464e571a8ad5efe53d1417f3c9a99/original.png",
   "description": "<p>Weight: 4-6. Length: 6-9</p>",
   "successes": null,
   "improvements": [],
@@ -39,5 +39,15 @@
   ],
   "defenseBonus": 0,
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/7551f8b0-d6c7-4d86-99a6-e30cde285e06/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7551f8b0-d6c7-4d86-99a6-e30cde285e06/0/7447e8ce7e24ef7bd0f5bb80186feef7880464e571a8ad5efe53d1417f3c9a99/original.png"
+      }
+    ]
+  }
 }

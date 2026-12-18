@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Mossmaw",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/c4084ccd-4885-4c51-8bff-84d212110159/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/c4084ccd-4885-4c51-8bff-84d212110159/2/faddb9cd7ade95a0fab2705f26d79453cf030710db0aa4b5828ed3901dc28de4/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-12-11T15:04:43.299Z"
+  "updatedAt": "2026-12-11T15:04:43.299Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c4084ccd-4885-4c51-8bff-84d212110159/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c4084ccd-4885-4c51-8bff-84d212110159/2/faddb9cd7ade95a0fab2705f26d79453cf030710db0aa4b5828ed3901dc28de4/original.png"
+      }
+    ]
+  }
 }

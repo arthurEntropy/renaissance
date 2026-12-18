@@ -4,7 +4,7 @@
   "createdAt": "2026-10-09T21:11:51.559Z",
   "lastModified": "2026-10-15T00:13:46.745Z",
   "name": "Rigel's Sword",
-  "artUrl": "https://cdn.midjourney.com/9856ed3c-21da-4277-8337-560f65ac5e49/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/9856ed3c-21da-4277-8337-560f65ac5e49/1/3f62b7cccc438ed4d4491b44380eedc17c670445eec30710a1ef3f7414c8b4e9/original.png",
   "description": "<p>This sword is perpetually wreathed in magical flame.</p>",
   "successes": "<p>✨: On a hit, +1d damage.</p><p>🌞: On a hit, +2d damage, and the creature catches on fire, taking 1d4 damage at the beginning of each of its turns until it spends an action to put the fire out.</p>",
   "improvements": [],
@@ -45,5 +45,15 @@
     "a3b4c5d6-e7f8-49a0-b1c2-d3e4f5a6b7c8",
     "b4c5d6e7-f8a9-40b1-c2d3-e4f5a6b7c8d9"
   ],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9856ed3c-21da-4277-8337-560f65ac5e49/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9856ed3c-21da-4277-8337-560f65ac5e49/1/3f62b7cccc438ed4d4491b44380eedc17c670445eec30710a1ef3f7414c8b4e9/original.png"
+      }
+    ]
+  }
 }

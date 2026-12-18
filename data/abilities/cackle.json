@@ -4,7 +4,7 @@
   "createdAt": "2026-02-04T23:42:44.234Z",
   "lastModified": "2026-07-12T23:57:02.309Z",
   "name": "Cackle",
-  "artUrl": "https://cdn.midjourney.com/02804a4d-a776-4fe8-9ac0-33c13be58b8a/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/02804a4d-a776-4fe8-9ac0-33c13be58b8a/3/34cacd0a6501590cd9da12ce6bd103dacf862e19c114604c6a3e274462076df5/original.png",
   "description": "<p>Once per round: Roll Spirit vs Spirit against any number of creatures within medium range. On each win, the creature checks a Condition.</p><p><strong>Describe your cackle.</strong></p>",
   "successes": "<p>✨: On each win, for 1 round, the creature must use its movement to get as far away from you as it can.</p><p>🌞: On each win, the creature gains 1 Shadow.</p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
@@ -13,5 +13,15 @@
   "xpCost": 5,
   "manaCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/02804a4d-a776-4fe8-9ac0-33c13be58b8a/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/02804a4d-a776-4fe8-9ac0-33c13be58b8a/3/34cacd0a6501590cd9da12ce6bd103dacf862e19c114604c6a3e274462076df5/original.png"
+      }
+    ]
+  }
 }

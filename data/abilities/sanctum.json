@@ -4,7 +4,7 @@
   "createdAt": "2026-02-04T02:43:33.417Z",
   "lastModified": "2026-04-08T13:06:36.082Z",
   "name": "Sanctum",
-  "artUrl": "https://cdn.midjourney.com/976941c4-4463-4c61-9ddb-553710a7e15a/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/976941c4-4463-4c61-9ddb-553710a7e15a/3/1aa51699be48519685062da150228ea8b6660fb715fe3b4a9fe27bd9aba730a5/original.png",
   "description": "<p><em>Casting time: 8 hours</em></p><p>You transform a place where you have completed a long rest into your Sanctum. If the location is owned or inhabited, you must have the owner’s permission. You define the Sanctum’s boundaries, which must be small enough that you could walk its perimeter within one hour.</p><p>After the Sanctum has existed for at least 7 days, your presence wards it against magical and spiritual intrusion. Sound cannot cross its boundary, and the boundary appears dark, fog-shrouded, or otherwise obscured, preventing sight through it. Magical sensors cannot appear within the Sanctum or pass through its perimeter, creatures inside cannot be targeted by effects that read or influence their minds or senses, and nothing may teleport into or out of the area, or pass into or out of it while phased out.</p><p>You may only maintain one Sanctum at a time. Creating a new one causes the old Sanctum to go dormant. Restoring a dormant Sanctum requires another 8 hours of work and 7 days to regain its full protections.</p><p><strong>Describe your sanctum.</strong></p>",
   "improvements": [
     {
@@ -27,5 +27,15 @@
   "xpCost": 35,
   "manaCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/976941c4-4463-4c61-9ddb-553710a7e15a/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/976941c4-4463-4c61-9ddb-553710a7e15a/3/1aa51699be48519685062da150228ea8b6660fb715fe3b4a9fe27bd9aba730a5/original.png"
+      }
+    ]
+  }
 }

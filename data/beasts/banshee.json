@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Banshee",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/2c3a08ae-00ce-4adc-82a3-c4406135f442/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/2c3a08ae-00ce-4adc-82a3-c4406135f442/0/6cbb9fa277908724d1f6c78046b0ef5babd48be1aecd1545edd21f61353899ea/original.png"
   ],
   "speed": {
     "current": 0,
@@ -320,5 +320,15 @@
     "b7e57001-0000-4000-a000-000000000008"
   ],
   "updatedAt": "2026-12-01T17:01:19.976Z",
-  "challenge": 37
+  "challenge": 37,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2c3a08ae-00ce-4adc-82a3-c4406135f442/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2c3a08ae-00ce-4adc-82a3-c4406135f442/0/6cbb9fa277908724d1f6c78046b0ef5babd48be1aecd1545edd21f61353899ea/original.png"
+      }
+    ]
+  }
 }

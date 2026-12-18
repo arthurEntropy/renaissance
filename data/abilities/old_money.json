@@ -6,5 +6,15 @@
   "name": "Old Money",
   "description": "<p><em>You come from a family with a long history of having deep pockets.</em></p><p>When establishing your starting Treasure, double the number of d10s you roll.</p><p>At the end of each Quest, pay 10% of the Treasure you gained during the Quest - rounded up - to your family. Then you gain 1d10 Treasure.</p><p><strong>Describe how you and your family handle money.</strong></p>",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
-  "artUrl": "https://cdn.midjourney.com/4ae32b46-40fd-46ae-bb49-1813b3b96789/0_3.png"
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4ae32b46-40fd-46ae-bb49-1813b3b96789/3/35da2218317b80cfca1e6741b4d543c6992f9a656bfce39beba51e9c82d02036/original.png",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4ae32b46-40fd-46ae-bb49-1813b3b96789/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4ae32b46-40fd-46ae-bb49-1813b3b96789/3/35da2218317b80cfca1e6741b4d543c6992f9a656bfce39beba51e9c82d02036/original.png"
+      }
+    ]
+  }
 }

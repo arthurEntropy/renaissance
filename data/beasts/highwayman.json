@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Highwayman",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/aae7db03-9723-4dc5-ba35-8668ef2f5550/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/aae7db03-9723-4dc5-ba35-8668ef2f5550/3/f12e8d45e286d6d99ddf5d11dc83c0fb89e5263d03b650b2a58c8784f6011588/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-00000000000a"
   ],
-  "updatedAt": "2026-11-16T21:29:23.307Z"
+  "updatedAt": "2026-11-16T21:29:23.307Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/aae7db03-9723-4dc5-ba35-8668ef2f5550/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/aae7db03-9723-4dc5-ba35-8668ef2f5550/3/f12e8d45e286d6d99ddf5d11dc83c0fb89e5263d03b650b2a58c8784f6011588/original.png"
+      }
+    ]
+  }
 }

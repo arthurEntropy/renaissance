@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-08T19:56:03.508Z",
   "name": "Cudgel",
-  "artUrl": "https://cdn.midjourney.com/5d438e55-acc0-4113-9a18-57622f21e2bc/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5d438e55-acc0-4113-9a18-57622f21e2bc/2/06f947f916c44f20bce75119f5332c0194b41d64997cfb177c6b56951913a7fa/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -35,5 +35,15 @@
   "defenseBonus": 0,
   "id": "ea792283-7b98-48db-8edc-e1161eefff65",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/5d438e55-acc0-4113-9a18-57622f21e2bc/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5d438e55-acc0-4113-9a18-57622f21e2bc/2/06f947f916c44f20bce75119f5332c0194b41d64997cfb177c6b56951913a7fa/original.png"
+      }
+    ]
+  }
 }

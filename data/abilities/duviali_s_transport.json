@@ -4,7 +4,7 @@
   "createdAt": "2025-12-30T16:00:26.505Z",
   "lastModified": "2026-12-11T18:41:08.132Z",
   "name": "Duviali's Transport",
-  "artUrl": "https://cdn.midjourney.com/4f38e832-7400-483f-ac68-e97885186506/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4f38e832-7400-483f-ac68-e97885186506/0/f7ae7227666130069ac73f297e3b65414bc93933ee311fe3db6dd073209efe1b/original.png",
   "description": "<p>You teleport yourself from your current location to another location within 500 ft of you that you can see or describe. Any objects you're wearing or carrying are transported with you. Roll Lore to determine any additional effects. If the destination is a location you cannot see, the roll is ill-favored.</p><p><strong>Describe how you teleport.</strong></p>",
   "successes": "<p>✨: You get a momentary, silent vision of the destination as you cast the spell. You may choose to abort the spell, regaining half of its MP cost if you do.</p><p>🌞: After you teleport, for the next minute, you may spend an action to teleport back to your original location.</p><p>💀: You miscalculate and arrive in a space already occupied by an object or creature. You and any creature traveling with you each take 4d6 damage, are returned to your original location, and are knocked prone. You each check a Condition.</p>",
   "improvements": [
@@ -22,5 +22,15 @@
   "mpCost": 4,
   "xpCost": 20,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4f38e832-7400-483f-ac68-e97885186506/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4f38e832-7400-483f-ac68-e97885186506/0/f7ae7227666130069ac73f297e3b65414bc93933ee311fe3db6dd073209efe1b/original.png"
+      }
+    ]
+  }
 }

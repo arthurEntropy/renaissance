@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Arquebus",
-  "artUrl": "https://cdn.midjourney.com/f732f6ad-0fb3-45e5-88b3-ea312b924ee7/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f732f6ad-0fb3-45e5-88b3-ea312b924ee7/0/e67dc806b6a1aff6aa7c68df9d1b7b22f877b55efeb82fb91fb43ba81563a5fe/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,5 +32,15 @@
   "defenseBonus": 0,
   "id": "ceff995b-50c9-4f2d-957c-932ca0a09158",
   "createdAt": "2026-10-09T17:31:15.308Z",
-  "lastModified": "2026-11-11T14:55:07.149Z"
+  "lastModified": "2026-11-11T14:55:07.149Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f732f6ad-0fb3-45e5-88b3-ea312b924ee7/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f732f6ad-0fb3-45e5-88b3-ea312b924ee7/0/e67dc806b6a1aff6aa7c68df9d1b7b22f877b55efeb82fb91fb43ba81563a5fe/original.png"
+      }
+    ]
+  }
 }

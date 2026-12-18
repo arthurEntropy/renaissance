@@ -1,6 +1,6 @@
 <template>
   <!-- Flat/Ungrouped view using ItemCardsLayout -->
-  <ItemCardsLayout v-if="!groupByOption" ref="cardsLayoutRef" v-model:searchQuery="searchQuery"
+  <ItemCardsLayout v-if="!groupByOption" v-model:searchQuery="searchQuery"
     v-model:tagFilters="abilityTagFilters" v-model:groupBy="groupByOption" v-model:sortOption="sortOption"
     v-bind="layoutProps" @create="createAbility" :alphabet-items="allFilteredAbilities" @load-more="loadMore"
     @select-letter="jumpToLetter">
@@ -21,8 +21,8 @@
     </template>
 
     <!-- Item cards slot -->
-    <template #item-cards="{ items }">
-      <AbilityCard v-for="ability in items" :key="ability.id" :ability="ability"
+    <template #item-card="{ item: ability }">
+      <AbilityCard :ability="ability"
         :data-alpha-letter="letterAnchorById.get(ability.id)" :editable="isAdmin" :sources="sources"
         :duplicatable="isAdmin" :collapsible="false" :showImprovements="getAbilityShowImprovements(ability.id)"
         @delete="deleteAbility(ability)" @update="handleUpdate" @edit="openEditAbilityModal(ability)"
@@ -72,7 +72,7 @@
     </FilterBar>
 
     <!-- School Grouped view -->
-    <GroupedMasonryGrid v-if="groupByOption === 'school'" :gap="20" :row-height="10" justify-content="center"
+    <GroupedColumnGrid v-if="groupByOption === 'school'" :gap="20" justify-content="center"
       :grouped-items="schoolGroupedAbilities" :persistence-key="`abilities-school-groups`" class="cards-container">
       <template #default="{ item }">
         <AbilityCard :ability="item" :editable="isAdmin" :sources="sources" :duplicatable="isAdmin" :collapsible="false"
@@ -83,10 +83,10 @@
           @update:showSuccesses="updateAbilityShowSuccesses(item.id, $event)" @update="handleUpdate"
           @delete="deleteAbility(item)" />
       </template>
-    </GroupedMasonryGrid>
+    </GroupedColumnGrid>
 
     <!-- Mana Color Grouped view -->
-    <GroupedMasonryGrid v-else-if="groupByOption === 'mana-color'" :gap="20" :row-height="10" justify-content="center"
+    <GroupedColumnGrid v-else-if="groupByOption === 'mana-color'" :gap="20" justify-content="center"
       :grouped-items="manaColorGroupedAbilities" :persistence-key="`abilities-mana-color-groups`"
       class="cards-container">
       <template #default="{ item }">
@@ -98,10 +98,10 @@
           @update:showSuccesses="updateAbilityShowSuccesses(item.id, $event)" @update="handleUpdate"
           @delete="deleteAbility(item)" />
       </template>
-    </GroupedMasonryGrid>
+    </GroupedColumnGrid>
 
     <!-- Source Grouped view -->
-    <GroupedMasonryGrid v-else-if="groupByOption === 'source'" :gap="20" :row-height="10" justify-content="center"
+    <GroupedColumnGrid v-else-if="groupByOption === 'source'" :gap="20" justify-content="center"
       :grouped-items="sourceGroupedAbilities" :persistence-key="`abilities-source-groups`" class="cards-container">
       <template #default="{ item }">
         <AbilityCard :ability="item" :editable="isAdmin" :sources="sources" :duplicatable="isAdmin" :collapsible="false"
@@ -112,10 +112,10 @@
           @update:showSuccesses="updateAbilityShowSuccesses(item.id, $event)" @update="handleUpdate"
           @delete="deleteAbility(item)" />
       </template>
-    </GroupedMasonryGrid>
+    </GroupedColumnGrid>
 
     <!-- Action Type Grouped view -->
-    <GroupedMasonryGrid v-else-if="groupByOption === 'action-type'" :gap="20" :row-height="10" justify-content="center"
+    <GroupedColumnGrid v-else-if="groupByOption === 'action-type'" :gap="20" justify-content="center"
       :grouped-items="actionTypeGroupedAbilities" :persistence-key="`abilities-action-type-groups`"
       class="cards-container">
       <template #default="{ item }">
@@ -127,7 +127,7 @@
           @update:showSuccesses="updateAbilityShowSuccesses(item.id, $event)" @update="handleUpdate"
           @delete="deleteAbility(item)" />
       </template>
-    </GroupedMasonryGrid>
+    </GroupedColumnGrid>
 
     <!-- Modals -->
     <EditAbilityModal v-if="showEditAbilityModal" :ability="abilityToEdit" :sources="sources"
@@ -154,7 +154,7 @@ import AbilityCard from '@/components/ui/cards/item/AbilityCard.vue'
 import EditAbilityModal from '@/components/editModals/EditAbilityModal.vue'
 import ItemCardsLayout from '@/components/ui/layouts/ItemCardsLayout.vue'
 import FilterBar from '@/components/ui/FilterBar.vue'
-import GroupedMasonryGrid from '@/components/ui/layouts/GroupedMasonryGrid.vue'
+import GroupedColumnGrid from '@/components/ui/layouts/GroupedColumnGrid.vue'
 import { getManaCostColors } from '@/utils/calculateManaCost'
 import { SOURCE_COLLECTION_TYPES } from '@/constants/sourceTypes'
 import {
@@ -193,7 +193,6 @@ const searchQuery = ref('')
 const abilityTagFilters = ref([])
 const improvementVisibility = ref(new Map())
 const successesVisibility = ref(new Map())
-const cardsLayoutRef = ref(null)
 const isLoadingMore = ref(false)
 const showBeastAbilities = ref(false)
 const beastAbilitiesOnly = ref(false)
@@ -452,8 +451,6 @@ const jumpToLetter = async (letter) => {
   const itemIndex = allFilteredAbilities.value.findIndex((ability) => getAlphabetLetter(ability.name) === letter)
   if (itemIndex < 0) return
   revealThroughIndex(itemIndex)
-  await nextTick()
-  cardsLayoutRef.value?.updateGridLayout()
   await nextTick()
   document.querySelector(`.item-cards-layout [data-alpha-letter="${letter}"]`)
     ?.scrollIntoView({ behavior: 'instant', block: 'start' })

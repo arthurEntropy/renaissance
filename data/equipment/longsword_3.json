@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Longsword",
-  "artUrl": "https://cdn.midjourney.com/529ddb78-771d-4b24-938a-6efe372e58f2/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/529ddb78-771d-4b24-938a-6efe372e58f2/2/3e505b6307fd89edd5da50cb8c02200da7a6d4148f659b7c5794bd24067ced7a/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,5 +39,15 @@
   "defenseBonus": 0,
   "id": "28e82496-88be-4a5a-afc7-62aba908b630",
   "createdAt": "2026-10-09T17:31:15.427Z",
-  "lastModified": "2026-11-11T23:59:45.617Z"
+  "lastModified": "2026-11-11T23:59:45.617Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/529ddb78-771d-4b24-938a-6efe372e58f2/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/529ddb78-771d-4b24-938a-6efe372e58f2/2/3e505b6307fd89edd5da50cb8c02200da7a6d4148f659b7c5794bd24067ced7a/original.png"
+      }
+    ]
+  }
 }

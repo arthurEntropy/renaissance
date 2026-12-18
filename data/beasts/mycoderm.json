@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Mycoderm",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/bc03c0dc-311f-4ed9-b409-31402b2d0f69/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/bc03c0dc-311f-4ed9-b409-31402b2d0f69/2/b54a8c71bae4cbbee1b8ecb356c41adae1682d45adb7b47f279793c874032c90/original.png"
   ],
   "speed": {
     "current": 30,
@@ -302,5 +302,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002",
     "b7e57001-0000-4000-a000-00000000000d"
-  ]
+  ],
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/bc03c0dc-311f-4ed9-b409-31402b2d0f69/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bc03c0dc-311f-4ed9-b409-31402b2d0f69/2/b54a8c71bae4cbbee1b8ecb356c41adae1682d45adb7b47f279793c874032c90/original.png"
+      }
+    ]
+  }
 }

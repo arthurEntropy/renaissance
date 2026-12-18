@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Military Fork",
-  "artUrl": "https://cdn.midjourney.com/f7e7e770-818f-4213-a177-ac37caa7ed96/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f7e7e770-818f-4213-a177-ac37caa7ed96/0/a6eff3d4f84a4d361b8d9327a7c00617c0c852ef2ef41efe20caaf17f9d17a89/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -37,5 +37,15 @@
   "defenseBonus": 0,
   "id": "da00377b-5371-41ad-a0fa-43b33ec913d6",
   "createdAt": "2026-10-09T17:31:15.471Z",
-  "lastModified": "2026-11-11T13:04:28.254Z"
+  "lastModified": "2026-11-11T13:04:28.254Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f7e7e770-818f-4213-a177-ac37caa7ed96/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f7e7e770-818f-4213-a177-ac37caa7ed96/0/a6eff3d4f84a4d361b8d9327a7c00617c0c852ef2ef41efe20caaf17f9d17a89/original.png"
+      }
+    ]
+  }
 }

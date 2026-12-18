@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:18:42.113Z",
   "name": "Backsword",
-  "artUrl": "https://cdn.midjourney.com/26897510-34fc-4526-82a7-f07fbfb75af6/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/26897510-34fc-4526-82a7-f07fbfb75af6/3/9be0d0a0d2d2b9f88362a159844092f4dd3cfed2f0352b0967298b482e8aea01/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -37,5 +37,15 @@
   "defenseBonus": 0,
   "id": "f6e2a3ed-9bdf-4a34-9607-f79c20dc5ede",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/26897510-34fc-4526-82a7-f07fbfb75af6/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/26897510-34fc-4526-82a7-f07fbfb75af6/3/9be0d0a0d2d2b9f88362a159844092f4dd3cfed2f0352b0967298b482e8aea01/original.png"
+      }
+    ]
+  }
 }

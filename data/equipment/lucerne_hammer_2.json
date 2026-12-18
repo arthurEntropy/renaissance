@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Lucerne Hammer",
-  "artUrl": "https://cdn.midjourney.com/132d60e3-6079-4f13-b88c-9a2703fa35ca/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/132d60e3-6079-4f13-b88c-9a2703fa35ca/0/2b345e630371d06bb070b8a0a9381c96f1598978246fcd115b65a211fcd33143/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -41,5 +41,15 @@
   "defenseBonus": 0,
   "id": "5ea467ff-12f2-46b8-9ea8-20fac72a76ab",
   "createdAt": "2026-10-09T17:31:15.458Z",
-  "lastModified": "2026-11-11T20:46:10.513Z"
+  "lastModified": "2026-11-11T20:46:10.513Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/132d60e3-6079-4f13-b88c-9a2703fa35ca/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/132d60e3-6079-4f13-b88c-9a2703fa35ca/0/2b345e630371d06bb070b8a0a9381c96f1598978246fcd115b65a211fcd33143/original.png"
+      }
+    ]
+  }
 }

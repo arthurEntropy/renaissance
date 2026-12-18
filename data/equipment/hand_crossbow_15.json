@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Hand Crossbow",
-  "artUrl": "https://cdn.midjourney.com/2ea1f843-03ba-47be-9b32-d3cc250cce99/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2ea1f843-03ba-47be-9b32-d3cc250cce99/0/f4988ba458c1ddbecde7c9efc29c6004aa21dbd2be17a72d0ccb88a0ff16af19/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,5 +32,15 @@
   "defenseBonus": 0,
   "id": "99d104fd-bdb2-48b8-8e14-e856c7425060",
   "createdAt": "2026-10-09T17:31:15.497Z",
-  "lastModified": "2026-11-11T16:05:01.559Z"
+  "lastModified": "2026-11-11T16:05:01.559Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2ea1f843-03ba-47be-9b32-d3cc250cce99/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2ea1f843-03ba-47be-9b32-d3cc250cce99/0/f4988ba458c1ddbecde7c9efc29c6004aa21dbd2be17a72d0ccb88a0ff16af19/original.png"
+      }
+    ]
+  }
 }

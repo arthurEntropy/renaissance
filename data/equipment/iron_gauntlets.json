@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Iron Gauntlets",
-  "artUrl": "https://cdn.midjourney.com/a8068ee4-8667-4717-8530-4de7f1febf54/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a8068ee4-8667-4717-8530-4de7f1febf54/3/cd5a305849026c3e41c825e8e22cf2ccd67199ae2d1d572f95baef5fb89de738/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 4,
   "id": "24673099-5da0-48dc-8d0f-e2ee136cb270",
   "createdAt": "2026-10-09T17:31:26.346Z",
-  "lastModified": "2026-11-11T17:05:08.451Z"
+  "lastModified": "2026-11-11T17:05:08.451Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a8068ee4-8667-4717-8530-4de7f1febf54/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a8068ee4-8667-4717-8530-4de7f1febf54/3/cd5a305849026c3e41c825e8e22cf2ccd67199ae2d1d572f95baef5fb89de738/original.png"
+      }
+    ]
+  }
 }

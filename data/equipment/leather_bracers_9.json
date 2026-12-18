@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Leather Bracers",
-  "artUrl": "https://cdn.midjourney.com/95148a22-baef-4127-80f8-814a643dd169/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/95148a22-baef-4127-80f8-814a643dd169/3/fb137b5550d1ba3f31beec10d728117b3814a214d7ce6ff072bad8869daad85e/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 2,
   "id": "b19f5306-302d-4836-82d4-433dd74dbde5",
   "createdAt": "2026-10-09T17:31:26.240Z",
-  "lastModified": "2026-11-10T19:30:40.629Z"
+  "lastModified": "2026-11-10T19:30:40.629Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/95148a22-baef-4127-80f8-814a643dd169/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/95148a22-baef-4127-80f8-814a643dd169/3/fb137b5550d1ba3f31beec10d728117b3814a214d7ce6ff072bad8869daad85e/original.png"
+      }
+    ]
+  }
 }

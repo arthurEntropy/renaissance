@@ -5,10 +5,10 @@
   "description": "<p><em>You see the blow coming and move your head just in time so that the guard's fist smashes into the face of the soldier restraining you. You feel the grip loosen on your arms and you break free, jabbing an elbow behind you and rolling to your feet two paces away. You survey the chairs around the tavern table, choose the sturdiest-looking one, and raise it above your head with a shout, charging back toward the guard. At the last moment you pivot, swinging it instead at the soldier, who is knocked to the ground as the chair shatters around them. The guard raises their sword to strike you, but suddenly you dive for their legs. Why? Because your friend is coming at them from behind with a tackle, and knees are more likely to break if you brace them against the direction of the blow. A smile spreads across your face as you anticipate the impact, already formulating how you'll tell the tale at the pub tonight or - if things don't go well - to the other inmates.</em></p><p>Brawlers love a good fight - the messier the better. Blows given and blows taken are all part of the fun. Of course, any hot-tempered brute could take joy in violence, but you've elevated it to an art. What might look like chaos to an outsider is actually an intricate dance of anticipation, reaction, clever maneuvering and - when you're having a good day - a healthy sense of humor. Those brave enough to fight alongside you will find that their own attacks land more often and harder the wilder things get.</p><p>The Brawler mestiere uses the chaos of a battle as a resource. With the <em>Embrace The Chaos</em> ability, you accumulate MP as violence erupts around you, and you may spend it to empower your own attacks or the attacks of the allies at your back. You're the best in the game at fighting unarmed and with improvised objects, and you get two attacks per turn from day one. All this comes with some challenging personality quirks that are part and parcel to the discipline: impatience, a short temper and a <em>Mistrust of Magic </em>which drives you to break things. You are untrained in any weapons or armor: your best defense is offense.</p><p>Brawler is a mestiere that will have you out in front but keeping a level head even as you take hits. It rewards recklessness and combative creativity, but also requires tactical thinking and teamwork.</p><h3>Play a Brawler if you want to:</h3><ul><li><p><strong>Thrive in the thick of it</strong>, drawing power from chaos and violence and helping your friends make the most of the mayhem.</p></li><li><p><strong>Fight with your fists and whatever's near at hand</strong>, treating weapons and spells as unnecessary ornament to a good, straight-ahead fight.</p></li><li><p><strong>Get hit, keep going, and hit back harder</strong>, turning your own desperation into a source of power as things get rough.</p></li></ul><h3>Questions to consider when making a Brawler:</h3><ul><li><p>Where did they learn—or develop—their fighting style? A rough upbringing? Tavern brawls? A pit-fighting circuit? Training in a punishing martial discipline?</p></li><li><p>How do they feel about their impatience? Is it something they've accepted, something they're working on, or something they actively lean into as a statement about how the world works?</p></li><li><p>Do they have a code—rules about who they fight, how hard, and when they stop—or do they decide each time from scratch?</p></li><li><p>What's their relationship with magic? Wary suspicion, outright contempt, fearful avoidance, or a conviction that you can't trust anything you can't punch?</p></li><li><p>What's the fight that made them who they are? Did they win it?</p></li></ul>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/579f1913-10e8-438c-9d1d-949151eb171c/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/579f1913-10e8-438c-9d1d-949151eb171c/0/8501a5c40c07b1de16d4762c473360d676dad9ab3c3167470ba726364ab66d94/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/b377ad72-f0f8-4d1a-b64d-9c1ed00cdb59/0_1.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/eb0dfd29-5c13-4761-a198-0cf7a021a03f/0_0.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/b377ad72-f0f8-4d1a-b64d-9c1ed00cdb59/1/366620da6deca24d6ce6d8af8c2029a3de9a71d90072d66c7f7c19bc3b72485b/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/eb0dfd29-5c13-4761-a198-0cf7a021a03f/0/af75fd435577381f7f4fa89ab042bee0b721e073ce9bdd048f5ad88b054eb273/original.png",
   "expansion": "",
   "novizio": {
     "description": "<p>You have extensive experience defending yourself with your bare hands, and have been known to pick a fight now and then. You have made some clever observations about how to \"read\" a fight, which sets you apart.</p>",
@@ -52,5 +52,25 @@
   },
   "lastModified": "2026-08-05T13:31:39.852Z",
   "hooks": [],
-  "playlists": []
+  "playlists": [],
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/579f1913-10e8-438c-9d1d-949151eb171c/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/579f1913-10e8-438c-9d1d-949151eb171c/0/8501a5c40c07b1de16d4762c473360d676dad9ab3c3167470ba726364ab66d94/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/b377ad72-f0f8-4d1a-b64d-9c1ed00cdb59/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b377ad72-f0f8-4d1a-b64d-9c1ed00cdb59/1/366620da6deca24d6ce6d8af8c2029a3de9a71d90072d66c7f7c19bc3b72485b/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/eb0dfd29-5c13-4761-a198-0cf7a021a03f/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/eb0dfd29-5c13-4761-a198-0cf7a021a03f/0/af75fd435577381f7f4fa89ab042bee0b721e073ce9bdd048f5ad88b054eb273/original.png"
+      }
+    ]
+  }
 }

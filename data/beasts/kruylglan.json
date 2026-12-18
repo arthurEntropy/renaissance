@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Kruylglan",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/020e6eee-d154-4bf5-90c6-b8192c4b6742/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/020e6eee-d154-4bf5-90c6-b8192c4b6742/2/5d4f6828fc5ada4ea1baacd74fa25f85ff34b19d2ecff2aed554f32b92ed27a9/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-12-11T15:05:54.621Z"
+  "updatedAt": "2026-12-11T15:05:54.621Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/020e6eee-d154-4bf5-90c6-b8192c4b6742/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/020e6eee-d154-4bf5-90c6-b8192c4b6742/2/5d4f6828fc5ada4ea1baacd74fa25f85ff34b19d2ecff2aed554f32b92ed27a9/original.png"
+      }
+    ]
+  }
 }

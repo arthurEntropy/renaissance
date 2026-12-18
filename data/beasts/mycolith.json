@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Mycolith",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/2eb66535-1634-4a76-85f6-226ea624397e/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/2eb66535-1634-4a76-85f6-226ea624397e/1/ee278aed83d56a31ca7e97ab47685109aeb3da865b098e479a1e0ad71b960aca/original.png"
   ],
   "speed": {
     "current": 0,
@@ -311,5 +311,15 @@
     "b7e57001-0000-4000-a000-00000000000d"
   ],
   "updatedAt": "2026-11-29T20:38:01.414Z",
-  "challenge": 15
+  "challenge": 15,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2eb66535-1634-4a76-85f6-226ea624397e/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2eb66535-1634-4a76-85f6-226ea624397e/1/ee278aed83d56a31ca7e97ab47685109aeb3da865b098e479a1e0ad71b960aca/original.png"
+      }
+    ]
+  }
 }

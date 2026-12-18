@@ -3,7 +3,7 @@
   "createdAt": "2026-03-09T21:21:00.127Z",
   "lastModified": "2026-12-09T21:11:25.972Z",
   "name": "Wild Shape",
-  "artUrl": "https://cdn.midjourney.com/cb45f1a6-bc21-4584-a635-593fe7581e2f/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/cb45f1a6-bc21-4584-a635-593fe7581e2f/1/e887866d42a8fb484914d0eda9366779636798ce94efc4fd22b6408468eb4595/original.png",
   "description": "<p><em>Concentration, up to 1 hour</em></p><p>Once per rest, you transform into an animal of Challenge 5 or less that you have seen. You may not choose an animal that can fly or breathe underwater.</p><p>While transformed, you use the animal’s stats instead of your own, but retain your intellect and memories: you may opt to use your own stats when rolling skills under HEART and WITS. You cannot use your own abilities while in this form, except the ability to end concentration for this spell.</p><p>When you transform, you start with the animal's base Endurance. When the animal form is reduced to 0 Endurance, the spell ends and you revert to your natural form, subtracting any leftover damage from your own Endurance.</p><p>Also when you transform, anything you are wearing merges into your animal form. Anything you are carrying may either merge into the form or fall to the ground. your choice.</p><p><strong>Describe your transformation.</strong></p>",
   "improvements": [
     {
@@ -21,5 +21,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/cb45f1a6-bc21-4584-a635-593fe7581e2f/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cb45f1a6-bc21-4584-a635-593fe7581e2f/1/e887866d42a8fb484914d0eda9366779636798ce94efc4fd22b6408468eb4595/original.png"
+      }
+    ]
+  }
 }

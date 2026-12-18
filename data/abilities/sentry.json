@@ -4,7 +4,7 @@
   "createdAt": "2026-09-23T18:46:18.626Z",
   "lastModified": "2026-09-25T13:43:19.734Z",
   "name": "Sentry",
-  "artUrl": "https://cdn.midjourney.com/f53f2a5b-8085-4935-9004-d60fd10abb9d/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f53f2a5b-8085-4935-9004-d60fd10abb9d/3/2bb15bc0ff4b8d896e6bc9f09e91d6fee59c3b7964991f5ddc91c9914c0b9a01/original.png",
   "description": "<p><em>You've stood guard in the wars of Macchia Ferro.</em></p><p>Whenever you roll Stealth, if you are standing still, +2d.</p><p><strong>Describe how you blend in.</strong></p>",
   "successes": null,
   "improvements": [],
@@ -19,5 +19,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f53f2a5b-8085-4935-9004-d60fd10abb9d/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f53f2a5b-8085-4935-9004-d60fd10abb9d/3/2bb15bc0ff4b8d896e6bc9f09e91d6fee59c3b7964991f5ddc91c9914c0b9a01/original.png"
+      }
+    ]
+  }
 }

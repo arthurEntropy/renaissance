@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Blackjack",
-  "artUrl": "https://cdn.midjourney.com/2ef7fab7-fcbe-42d2-82f9-c87bb60bdc0f/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2ef7fab7-fcbe-42d2-82f9-c87bb60bdc0f/0/49d3df12efa63078c73778b90b92a97460a7da04011d666656759b520aed6cc2/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,5 +36,15 @@
   "defenseBonus": 0,
   "id": "1a25c41e-421a-4555-b772-eca1e888ea04",
   "createdAt": "2026-10-09T17:31:15.362Z",
-  "lastModified": "2026-11-11T14:54:44.749Z"
+  "lastModified": "2026-11-11T14:54:44.749Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2ef7fab7-fcbe-42d2-82f9-c87bb60bdc0f/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2ef7fab7-fcbe-42d2-82f9-c87bb60bdc0f/0/49d3df12efa63078c73778b90b92a97460a7da04011d666656759b520aed6cc2/original.png"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Nunchaku",
-  "artUrl": "https://cdn.midjourney.com/4f314408-f52c-444e-a24c-dd38021e897d/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4f314408-f52c-444e-a24c-dd38021e897d/1/d5ca6c495b556872c04d3691e9cb3a00507d508136cd821ee786adab38f5ef09/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -35,5 +35,15 @@
   "defenseBonus": 0,
   "id": "4787632a-b688-4bad-9aae-85a5f4271bc9",
   "createdAt": "2026-10-09T17:31:15.534Z",
-  "lastModified": "2026-11-11T13:17:45.172Z"
+  "lastModified": "2026-11-11T13:17:45.172Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4f314408-f52c-444e-a24c-dd38021e897d/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4f314408-f52c-444e-a24c-dd38021e897d/1/d5ca6c495b556872c04d3691e9cb3a00507d508136cd821ee786adab38f5ef09/original.png"
+      }
+    ]
+  }
 }

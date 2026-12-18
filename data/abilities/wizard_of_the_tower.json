@@ -3,7 +3,7 @@
   "createdAt": "2026-04-10T14:54:49.093Z",
   "lastModified": "2026-12-11T17:31:51.087Z",
   "name": "Wizard of the Tower",
-  "artUrl": "https://cdn.midjourney.com/bf2deb73-6552-45f2-a400-6bc9f8b68d3a/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/bf2deb73-6552-45f2-a400-6bc9f8b68d3a/2/58eb783617a53a10b454eca17c82064730bf64e32f61a37b5fa0183078ce2396/original.png",
   "description": "<p><em>Arcane Focus: A wand, rod or staff, provided by the institution you belong to.</em></p><p>You are an initiate in a powerful, established institution of arcane learning, which grants you access to valuable resources but comes with limitations.</p><p>You bear a magic ring, amulet or other worn item given to you by the institution. While worn, it grants you a reserve of additional MP equal to your WITS score, which is replenished each sunrise. Once per Quest, you may speak into the item and spend an action to replenish this reserve at-will. Whenever you cast a spell while wearing the item, the institution is able to detect your location and which spell you cast. The institution can detect if you remove the item.</p><p>You must follow a prescribed course of magical study. When you gain this ability, choose and gain for free one ability from each school of magic that has the lowest XP cost (or is tied for lowest) in that school. To gain subsequent abilities, you must pay their XP costs as normal, and you may not gain an ability unless you have already gained all other abilities with a lower XP cost in that school.</p><p><strong>Describe the institution and how you earned membership in it.</strong></p>",
   "improvements": [
     {
@@ -22,5 +22,15 @@
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/bf2deb73-6552-45f2-a400-6bc9f8b68d3a/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bf2deb73-6552-45f2-a400-6bc9f8b68d3a/2/58eb783617a53a10b454eca17c82064730bf64e32f61a37b5fa0183078ce2396/original.png"
+      }
+    ]
+  }
 }

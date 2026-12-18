@@ -4,7 +4,7 @@
   "createdAt": "2025-12-30T14:52:32.421Z",
   "lastModified": "2026-12-11T18:02:12.907Z",
   "name": "Akimora's Demiplane",
-  "artUrl": "https://cdn.midjourney.com/ecb9d70a-d171-4810-ab54-faa8060b336f/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ecb9d70a-d171-4810-ab54-faa8060b336f/1/c536116ed837381e1ffe75a442c374effa635fffffbe544f962b119babc11d75/original.png",
   "description": "<p>You conjure a magical door upon a flat surface within medium range. This door opens into a demiplane of your design, formed from stable, harmless materials of your choosing.</p><p>Roll Lore. The result determines the total number of feet that may be divided between the doorway’s height and width, as well as the maximum size, in feet, of the demiplane in any single dimension.</p><p>The door persists for one hour, or until you dismiss it. When the door vanishes, any creatures or objects within the demiplane remain there.</p><p>Each time you cast this spell, you may either create a new demiplane, access a demiplane you have previously created, or access a demiplane created by another caster, provided you have personally been within it before.</p><p><strong>Describe the door and the demiplane.</strong></p>",
   "successes": "<p>✨: Double your roll result for the purposes of determining maximum dimensions of the door and demiplane.</p><p>🌞: For the next hour, you may spend an action to cause the door to disappear or reappear in the same location as many times as you choose.</p><p>💀: The door to the demiplane is unstable. Check a Condition. Each time a creature passes through the door, roll 1d8. On a 1, the door collapses. The creature takes 6d6 damage and is pushed out of the demiplane.</p>",
   "source": "9633d8e1-88a6-44f1-9e8c-50b3732b4ffa",
@@ -14,5 +14,15 @@
   "mpCost": 8,
   "xpCost": 40,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ecb9d70a-d171-4810-ab54-faa8060b336f/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ecb9d70a-d171-4810-ab54-faa8060b336f/1/c536116ed837381e1ffe75a442c374effa635fffffbe544f962b119babc11d75/original.png"
+      }
+    ]
+  }
 }

@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T17:41:51.229Z",
   "lastModified": "2026-08-28T15:38:35.107Z",
   "name": "Arcane Atlatl",
-  "artUrl": "https://cdn.midjourney.com/f5a6e2b5-5577-4dbe-ba4c-186682cfce72/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f5a6e2b5-5577-4dbe-ba4c-186682cfce72/3/cb5f5a1b9e84d63b156c409738ea90295f12ad7a3522f12721e98db78ada8752/original.png",
   "description": "<p>When used to throw a javelin, harpoon or similar thrown ranged weapon, double the weapon's range.</p><p>Once per day, you may spend a half action to touch the runes on the atlatl, activating its magical properties. For the next minute, the first attack you make with it carries magical force with it. On a hit, the thrown weapon deals an additional 1d4 damage and the target is knocked prone.</p>",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f5a6e2b5-5577-4dbe-ba4c-186682cfce72/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f5a6e2b5-5577-4dbe-ba4c-186682cfce72/3/cb5f5a1b9e84d63b156c409738ea90295f12ad7a3522f12721e98db78ada8752/original.png"
+      }
+    ]
+  }
 }

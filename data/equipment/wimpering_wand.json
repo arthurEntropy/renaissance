@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T15:01:53.899Z",
   "lastModified": "2026-08-28T15:40:28.014Z",
   "name": "Wimpering Wand",
-  "artUrl": "https://cdn.midjourney.com/f896de8c-0847-4ad2-8440-3037d0966ded/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f896de8c-0847-4ad2-8440-3037d0966ded/0/7225a45a0d5eede720220e629b6a1ee9d000a20345a251d242633a371f2ed1ed/original.png",
   "description": "<p>Once per day, the user may activate the wand by reciting, “Whimpering Wand, Whimpering Wand, tell me if frightful things lie beyond.” For the next hour, the wand is aware of any threatening creatures within far range and will whimper in accordance with the severity of the threat and/or the number of the foes: A single, minor foe at the edge of the range will cause it to emit a barely audible whimper, while many fearsome foes close at hand will cause it to emit frightened shouts. The wand may be commanded to silence at any time by the same person who activated it.</p>",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f896de8c-0847-4ad2-8440-3037d0966ded/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f896de8c-0847-4ad2-8440-3037d0966ded/0/7225a45a0d5eede720220e629b6a1ee9d000a20345a251d242633a371f2ed1ed/original.png"
+      }
+    ]
+  }
 }

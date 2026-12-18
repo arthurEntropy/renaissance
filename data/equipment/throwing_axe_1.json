@@ -4,7 +4,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2025-12-26T19:46:47.810Z",
   "name": "Throwing Axe",
-  "artUrl": "https://cdn.midjourney.com/df4be445-8991-4a3e-8bf5-8e61606cfcc9/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/df4be445-8991-4a3e-8bf5-8e61606cfcc9/0/2acfdfb8d3342c4206027abace8ddd36312426b099e422be868f17c6ab7cd834/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -33,5 +33,15 @@
   ],
   "defenseBonus": 0,
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/df4be445-8991-4a3e-8bf5-8e61606cfcc9/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/df4be445-8991-4a3e-8bf5-8e61606cfcc9/0/2acfdfb8d3342c4206027abace8ddd36312426b099e422be868f17c6ab7cd834/original.png"
+      }
+    ]
+  }
 }

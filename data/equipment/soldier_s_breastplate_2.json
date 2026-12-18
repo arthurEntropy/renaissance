@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Soldier's Breastplate",
-  "artUrl": "https://cdn.midjourney.com/c3a535c8-8b30-4581-8c24-755eefbda255/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c3a535c8-8b30-4581-8c24-755eefbda255/1/dff423a4b90968ca59663b5dd969813a8d3f040b317d97f0544301ed36d310e0/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 3,
   "id": "9ea7f6e3-ee92-4919-8b43-9f533111a4aa",
   "createdAt": "2026-10-09T17:31:15.576Z",
-  "lastModified": "2026-11-10T18:41:03.643Z"
+  "lastModified": "2026-11-10T18:41:03.643Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c3a535c8-8b30-4581-8c24-755eefbda255/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c3a535c8-8b30-4581-8c24-755eefbda255/1/dff423a4b90968ca59663b5dd969813a8d3f040b317d97f0544301ed36d310e0/original.png"
+      }
+    ]
+  }
 }

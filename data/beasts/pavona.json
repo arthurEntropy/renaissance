@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Pavona",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/a7542f12-4762-4aa8-b9a1-60b2c7d3662a/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/a7542f12-4762-4aa8-b9a1-60b2c7d3662a/0/73d61e5d62f6eb67c6b7e476de6cd3c1ce8d16c62a71bb1d9f1b24f902da0982/original.png"
   ],
   "speed": {
     "current": 0,
@@ -278,5 +278,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-11-12T21:20:10.675Z"
+  "updatedAt": "2026-11-12T21:20:10.675Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a7542f12-4762-4aa8-b9a1-60b2c7d3662a/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a7542f12-4762-4aa8-b9a1-60b2c7d3662a/0/73d61e5d62f6eb67c6b7e476de6cd3c1ce8d16c62a71bb1d9f1b24f902da0982/original.png"
+      }
+    ]
+  }
 }

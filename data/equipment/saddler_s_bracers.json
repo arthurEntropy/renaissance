@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Saddler's Bracers",
-  "artUrl": "https://cdn.midjourney.com/6ad1d991-b958-4b12-bf93-afe462a53257/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6ad1d991-b958-4b12-bf93-afe462a53257/0/21d17efad4bb62942ebae8fba7abc98b402c7f7c89605e5add673172abdf0c54/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "a84dd57c-e0df-4c96-a44c-66037b38eb50",
   "createdAt": "2026-10-09T17:31:26.175Z",
-  "lastModified": "2026-11-10T18:45:05.112Z"
+  "lastModified": "2026-11-10T18:45:05.112Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6ad1d991-b958-4b12-bf93-afe462a53257/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6ad1d991-b958-4b12-bf93-afe462a53257/0/21d17efad4bb62942ebae8fba7abc98b402c7f7c89605e5add673172abdf0c54/original.png"
+      }
+    ]
+  }
 }

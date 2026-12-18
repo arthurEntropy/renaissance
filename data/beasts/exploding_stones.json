@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Exploding Stones",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/f80d304b-7d86-4d2f-8f71-adf4b9f2534a/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/f80d304b-7d86-4d2f-8f71-adf4b9f2534a/1/120db26bb1d3ca0d60f4ca8169db75ebe92bc20866805a2397a615e83aabfb32/original.png"
   ],
   "speed": {
     "current": 25,
@@ -317,5 +317,15 @@
     "b7e57001-0000-4000-a000-000000000008"
   ],
   "updatedAt": "2026-11-30T13:24:36.359Z",
-  "challenge": 18
+  "challenge": 18,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f80d304b-7d86-4d2f-8f71-adf4b9f2534a/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f80d304b-7d86-4d2f-8f71-adf4b9f2534a/1/120db26bb1d3ca0d60f4ca8169db75ebe92bc20866805a2397a615e83aabfb32/original.png"
+      }
+    ]
+  }
 }

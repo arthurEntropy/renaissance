@@ -5,6 +5,16 @@
   "lastModified": "2026-07-16T14:40:01.395Z",
   "name": "Stronger Together",
   "description": "<p><em>The great reconciliation of the Elves and the Orcs at Highlake has taught you the strength of diversity.</em></p><p>At the start of each Quest, for each member of the Quest that shares no Ancestry or Cultures with you, add 2 Compagnia to the Quest.</p><p><strong>Describe how you find strength in differences.</strong></p><p></p>",
-  "artUrl": "https://cdn.midjourney.com/bc92a767-a338-4cea-a030-8eb798ad0402/0_1.png",
-  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1"
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/bc92a767-a338-4cea-a030-8eb798ad0402/1/d6d130dde02b0f2713978d521f55da44b58f4947c571b849c34617e44c76f07d/original.png",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/bc92a767-a338-4cea-a030-8eb798ad0402/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bc92a767-a338-4cea-a030-8eb798ad0402/1/d6d130dde02b0f2713978d521f55da44b58f4947c571b849c34617e44c76f07d/original.png"
+      }
+    ]
+  }
 }

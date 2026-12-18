@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Light Breastplate",
-  "artUrl": "https://cdn.midjourney.com/4f429fff-d31b-43af-946c-0ea1e128a7cd/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4f429fff-d31b-43af-946c-0ea1e128a7cd/2/2d7d6a6b53d00470699192f236f73757436c9dcd2066bc28a733ac5989aa58a1/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 1,
   "id": "ded661cf-17a8-478a-88ea-db7a643482de",
   "createdAt": "2026-10-09T17:31:15.556Z",
-  "lastModified": "2026-11-10T19:35:26.666Z"
+  "lastModified": "2026-11-10T19:35:26.666Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4f429fff-d31b-43af-946c-0ea1e128a7cd/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4f429fff-d31b-43af-946c-0ea1e128a7cd/2/2d7d6a6b53d00470699192f236f73757436c9dcd2066bc28a733ac5989aa58a1/original.png"
+      }
+    ]
+  }
 }

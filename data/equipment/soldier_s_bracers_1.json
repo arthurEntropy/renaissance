@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Soldier's Bracers",
-  "artUrl": "https://cdn.midjourney.com/fbb4490c-39ba-4288-9ecb-9249ed1be4f2/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/fbb4490c-39ba-4288-9ecb-9249ed1be4f2/2/9a5d70b0032c9709b3f2425f96fd7fa5fd12e40ad2338ae95bbfc4946164e81f/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 3,
   "id": "c7324fc4-daab-4d0d-a1b9-661eddef98ae",
   "createdAt": "2026-10-09T17:31:26.302Z",
-  "lastModified": "2026-11-10T18:41:00.246Z"
+  "lastModified": "2026-11-10T18:41:00.246Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/fbb4490c-39ba-4288-9ecb-9249ed1be4f2/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fbb4490c-39ba-4288-9ecb-9249ed1be4f2/2/9a5d70b0032c9709b3f2425f96fd7fa5fd12e40ad2338ae95bbfc4946164e81f/original.png"
+      }
+    ]
+  }
 }

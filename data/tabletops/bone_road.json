@@ -6,7 +6,7 @@
   "campaignId": "f6d702d9-5f46-4ca5-b5c1-f6aca2fca9cd",
   "name": "Bone Road",
   "backgroundImage": {
-    "url": "https://cdn.midjourney.com/25eb94f8-e86d-49e0-9e7f-fab3c4c07aa0/0_1_2048_N.webp",
+    "url": "https://images.renaissancegame.com/midjourney/v1/25eb94f8-e86d-49e0-9e7f-fab3c4c07aa0/1/27644adb7354850296a82964cbcb5dfe0a7f75d45fde5a926e2d37647411af59/original.png",
     "naturalWidth": 1456,
     "naturalHeight": 816
   },
@@ -27,5 +27,15 @@
   "pixelsPerMile": 40,
   "characterTokenSize": 40,
   "cultureTokenSize": 60,
-  "cultureTokensLocked": false
+  "cultureTokensLocked": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/25eb94f8-e86d-49e0-9e7f-fab3c4c07aa0/0_1_2048_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/25eb94f8-e86d-49e0-9e7f-fab3c4c07aa0/1/27644adb7354850296a82964cbcb5dfe0a7f75d45fde5a926e2d37647411af59/original.png"
+      }
+    ]
+  }
 }

@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Champion's Boots",
-  "artUrl": "https://cdn.midjourney.com/b1398ebf-714a-4540-8f4c-01831d262435/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b1398ebf-714a-4540-8f4c-01831d262435/1/2966712440119872b6d5068e8e75b4e39938c827076fb00cd71ffaf2ba50c7ab/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 5,
   "id": "3a20cd18-93ad-40cb-a182-fe73d74240b2",
   "createdAt": "2026-10-09T17:31:26.380Z",
-  "lastModified": "2026-11-11T13:55:04.658Z"
+  "lastModified": "2026-11-11T13:55:04.658Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b1398ebf-714a-4540-8f4c-01831d262435/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b1398ebf-714a-4540-8f4c-01831d262435/1/2966712440119872b6d5068e8e75b4e39938c827076fb00cd71ffaf2ba50c7ab/original.png"
+      }
+    ]
+  }
 }

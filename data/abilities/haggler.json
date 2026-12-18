@@ -11,5 +11,15 @@
   "canBeActive": false,
   "hasDifficulty": false,
   "school": null,
-  "artUrl": "https://cdn.midjourney.com/804e3ebf-a9f7-4a7e-90bd-d6a631b1d4a4/0_0.png"
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/804e3ebf-a9f7-4a7e-90bd-d6a631b1d4a4/0/c16d9981a2788b4364f7739003c41db8078813e73ec3f1ec94b41b391eb2797b/original.png",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/804e3ebf-a9f7-4a7e-90bd-d6a631b1d4a4/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/804e3ebf-a9f7-4a7e-90bd-d6a631b1d4a4/0/c16d9981a2788b4364f7739003c41db8078813e73ec3f1ec94b41b391eb2797b/original.png"
+      }
+    ]
+  }
 }

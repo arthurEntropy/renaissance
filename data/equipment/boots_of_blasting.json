@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T14:35:01.975Z",
   "lastModified": "2026-08-28T15:40:37.583Z",
   "name": "Boots of Blasting",
-  "artUrl": "https://cdn.midjourney.com/d6112c38-880c-4319-9966-e842abe1a890/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d6112c38-880c-4319-9966-e842abe1a890/3/6e717d3601f9c0eda3d3596f615a0503e336f4988ff9a730e6296ec88b8a00c7/original.png",
   "description": "<p>When a creature puts on the boots for the first time, reset the Difficulty of the boots to 15.</p><p>Once per day, the wearer may tap the heels together to activate the boots. Five seconds after activating, the boots discharge a burst of flame downward from the heels, propelling the wearer 30 ft. The wearer must roll Dexterity against the Difficulty. On a success, the wearer is propelled in a direction of their choice. On a failure, they are propelled in a random direction.</p>",
   "successes": "<p>✨: Reduce the Difficulty by 1.</p><p>🌞: Reduce the Difficulty by 3.</p>",
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 1
+  "defenseBonus": 1,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d6112c38-880c-4319-9966-e842abe1a890/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d6112c38-880c-4319-9966-e842abe1a890/3/6e717d3601f9c0eda3d3596f615a0503e336f4988ff9a730e6296ec88b8a00c7/original.png"
+      }
+    ]
+  }
 }

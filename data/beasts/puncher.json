@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Puncher",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/15eabd76-0e10-4e9a-9b7d-2ee606a7a3a5/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/15eabd76-0e10-4e9a-9b7d-2ee606a7a3a5/1/b021042648fba1a80b2f8b19c5b097413d17026148ec5e85895cfc1ecbfd9cd0/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-00000000000a"
   ],
-  "updatedAt": "2026-12-11T15:05:01.126Z"
+  "updatedAt": "2026-12-11T15:05:01.126Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/15eabd76-0e10-4e9a-9b7d-2ee606a7a3a5/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/15eabd76-0e10-4e9a-9b7d-2ee606a7a3a5/1/b021042648fba1a80b2f8b19c5b097413d17026148ec5e85895cfc1ecbfd9cd0/original.png"
+      }
+    ]
+  }
 }

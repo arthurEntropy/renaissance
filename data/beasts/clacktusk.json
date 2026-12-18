@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Clacktusk",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/7f08f0ee-b9f4-452d-b232-c95c2b1163de/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/7f08f0ee-b9f4-452d-b232-c95c2b1163de/2/5548b622575680e15eafc7f020088337279b074c75942ca485761d32289478cf/original.png"
   ],
   "speed": {
     "current": 30,
@@ -309,5 +309,15 @@
     "b7e57001-0000-4000-a000-000000000002"
   ],
   "updatedAt": "2026-11-30T13:02:34.900Z",
-  "challenge": 31
+  "challenge": 31,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/7f08f0ee-b9f4-452d-b232-c95c2b1163de/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7f08f0ee-b9f4-452d-b232-c95c2b1163de/2/5548b622575680e15eafc7f020088337279b074c75942ca485761d32289478cf/original.png"
+      }
+    ]
+  }
 }

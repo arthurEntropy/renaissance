@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Zweihänder",
-  "artUrl": "https://cdn.midjourney.com/2d8d535c-7dc2-4a4e-964c-37bca5d25eac/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2d8d535c-7dc2-4a4e-964c-37bca5d25eac/3/b58919bf853d06182826d55932f6bd7dd30827052696d23881dbb2709695d792/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -39,5 +39,15 @@
   "defenseBonus": 0,
   "id": "1bee89ed-2329-43ff-986f-b1e1dab23cdf",
   "createdAt": "2026-10-09T17:31:15.423Z",
-  "lastModified": "2026-11-11T18:47:03.446Z"
+  "lastModified": "2026-11-11T18:47:03.446Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2d8d535c-7dc2-4a4e-964c-37bca5d25eac/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2d8d535c-7dc2-4a4e-964c-37bca5d25eac/3/b58919bf853d06182826d55932f6bd7dd30827052696d23881dbb2709695d792/original.png"
+      }
+    ]
+  }
 }

@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-11-09T15:44:18.696Z",
   "name": "Flametouched",
-  "artUrl": "https://cdn.midjourney.com/115ebd84-ff99-4b31-a9ea-05f5ec82476f/0_2.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/115ebd84-ff99-4b31-a9ea-05f5ec82476f/2/61fa2943f10406039e1c8d2ea72c6c50bcafa5fa0b3975101c3bd3967804faca/original.png",
   "description": "<p><em>Like the trees of the Rau</em>ð<em>korna, you have taken on the aspect of flame.</em></p><p>You can conjure, manipulate and snuff out flames up to the size of a campfire at-will. Your eyes glow like embers and your body emits faint smoke whenever you do this.</p><p>Once per rest, when you hit with a melee attack, you may augment the hit with a burst of fire: add 1d4 to the damage roll.</p><p><strong>Describe your power over fire.</strong></p>",
   "source": "34ea8807-b404-435c-a860-704b4a40df8f",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "mpCost": null,
   "xpCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/115ebd84-ff99-4b31-a9ea-05f5ec82476f/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/115ebd84-ff99-4b31-a9ea-05f5ec82476f/2/61fa2943f10406039e1c8d2ea72c6c50bcafa5fa0b3975101c3bd3967804faca/original.png"
+      }
+    ]
+  }
 }

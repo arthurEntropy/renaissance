@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Fox",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/42110070-a6fb-44f9-a33a-d7b30daf26bc/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/42110070-a6fb-44f9-a33a-d7b30daf26bc/0/1c45a5c37f0f3f1f8b4ac6d54487c6a78ca5797f9577949cfb9902103b7479fa/original.png"
   ],
   "speed": {
     "current": 30,
@@ -302,5 +302,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "challenge": 3
+  "challenge": 3,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/42110070-a6fb-44f9-a33a-d7b30daf26bc/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/42110070-a6fb-44f9-a33a-d7b30daf26bc/0/1c45a5c37f0f3f1f8b4ac6d54487c6a78ca5797f9577949cfb9902103b7479fa/original.png"
+      }
+    ]
+  }
 }

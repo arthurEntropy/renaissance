@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Throwing Axe",
-  "artUrl": "https://cdn.midjourney.com/e60e4a34-0520-49cb-afd1-340ef10dc4fa/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e60e4a34-0520-49cb-afd1-340ef10dc4fa/3/0193f6af23b3cd5bcad0067756ac321768207869916b231f3e44dd6665179fb3/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -34,5 +34,15 @@
   "defenseBonus": 0,
   "id": "3d29a768-e8ee-47a5-9945-e8344d2d6f24",
   "createdAt": "2026-10-09T17:31:15.345Z",
-  "lastModified": "2026-11-11T14:27:43.090Z"
+  "lastModified": "2026-11-11T14:27:43.090Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e60e4a34-0520-49cb-afd1-340ef10dc4fa/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e60e4a34-0520-49cb-afd1-340ef10dc4fa/3/0193f6af23b3cd5bcad0067756ac321768207869916b231f3e44dd6665179fb3/original.png"
+      }
+    ]
+  }
 }

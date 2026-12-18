@@ -4,7 +4,7 @@
   "createdAt": "2026-02-03T21:18:18.268Z",
   "lastModified": "2026-07-11T03:16:04.694Z",
   "name": "Ranger",
-  "artUrl": "https://cdn.midjourney.com/9fe1eb22-9249-4425-bbf7-e290848f3f5d/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/9fe1eb22-9249-4425-bbf7-e290848f3f5d/3/268231ce557b8425fce7cb699232054e4f07664aff0130907f4dfb13f9a8ee23/original.png",
   "description": "<p>You are an expert in certain types of terrain. Choose two from among:</p><p><strong>Forest, Plains, Mountain, Desert, Wetland, Water, Underground.</strong></p><p>While in a biome that includes one of the chosen terrain types, your base MP is doubled. Your current MP increases and decreases by the same amount whenever you enter or exit such a biome.</p><p><strong>Describe your knowledge of the land.</strong></p>",
   "source": "10f46ecd-e6f5-4d3b-b510-d4035ab24f56",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
@@ -20,5 +20,15 @@
       "xpCost": 15,
       "id": "d1539847-3691-4e62-a606-58e1835311c7"
     }
-  ]
+  ],
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9fe1eb22-9249-4425-bbf7-e290848f3f5d/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9fe1eb22-9249-4425-bbf7-e290848f3f5d/3/268231ce557b8425fce7cb699232054e4f07664aff0130907f4dfb13f9a8ee23/original.png"
+      }
+    ]
+  }
 }

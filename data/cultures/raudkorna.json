@@ -5,10 +5,10 @@
   "description": "<p>A strange affliction has descended upon the forests. Although the trees do not die outright, the leaves now seem to burn continually with the color of flame. The entire landscape seems newly alive with elemental energy. Every year the blight seems to creep a few miles outward, and more residents find the power of flame within themselves.</p><p>A cult of worship of The Unknown, an entity vaguely credited with the change, has arisen quickly among the hamlets and vills of the region, spreading like wildfire to the edges of the tree-turning, and now grasping beyond. The Cult initially served to hold communities together as the world changed around them, but now it binds them in arcane duties, with tithing and with missionary work quotas.</p><p>Perhaps due to those latter efforts or perhaps due to some magnetism of the area itself, newcomers have flocked into the region, settling in the flametouched recesses of what is now known as the Rauðkorna, or red horn, and begin to notice changes in themselves...</p><h3>Determining the nature of The Unknown</h3><p>When a player character gains the <em>Cultist </em>or <em>Pray to the Unknown </em>ability, you must determine the nature of The Unknown for your campaign. Choose a player to be the keeper of this knowledge. That player flips a coin:</p><ul><li><p><strong>Tails</strong> means that The Unknown does not exist, and the Cult of The Unknown is founded on a lie. The goals and actions of The Cult - its members and leadership - are entirely their own.</p></li><li><p><strong>Heads</strong> means that The Unknown does exist. The player who flipped the coin must answer these questions: What is The Unknown? What is the source of its power? What are its goals?</p></li></ul><p>The player who performed the coin flip is responsible for recording this information in secret and sharing it with each GM who runs a Quest that includes the player character with the the <em>Cultist </em>or <em>Pray to the Unknown </em>ability.</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/646c83b8-0d6e-4976-9da3-3905a3178221/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/646c83b8-0d6e-4976-9da3-3905a3178221/2/fec727096d773ae1758407ea723024c3453af6895b4c3b83599c9e298ed1c448/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/cca9d9b5-c403-478b-9dde-b462bf5eb231/0_2.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/26ebe844-3120-4826-8916-ea58f7f3aab2/0_3.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/cca9d9b5-c403-478b-9dde-b462bf5eb231/2/af7e7d3a43010c63d0a4e4c8900f36cb05e12cc9705ae6421be824940264f47c/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/26ebe844-3120-4826-8916-ea58f7f3aab2/3/ba8a72ee1868457a3e2000b22041de1ec201a391942690b73173199888a142b3/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/raudkorna-hills-vills/pl.u-06oxeNyso16LeR?theme=dark\"></iframe>",
@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Flametouched Wood, Stone of the Unknown, The Burning Bridge, The Ember Road, The Tithe House, Mission Hall, The Flame Wells, The Broken Pass",
     "floraFauna": "Flameleaf Oak, Red Maple, Mountain Laurel, Rhododendron, Birch, Juniper, Ramp, Goldenrod, Elderberry, Wild Grape, Black Bear, White-tailed Deer, Mountain Goat, Cooper's Hawk, Red Fox, Wild Turkey, Timber Wolf, Marmot, Elk, Copperhead Snake"
   },
-  "lastModified": "2026-11-09T15:39:09.112Z"
+  "lastModified": "2026-11-09T15:39:09.112Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/646c83b8-0d6e-4976-9da3-3905a3178221/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/646c83b8-0d6e-4976-9da3-3905a3178221/2/fec727096d773ae1758407ea723024c3453af6895b4c3b83599c9e298ed1c448/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/cca9d9b5-c403-478b-9dde-b462bf5eb231/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cca9d9b5-c403-478b-9dde-b462bf5eb231/2/af7e7d3a43010c63d0a4e4c8900f36cb05e12cc9705ae6421be824940264f47c/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/26ebe844-3120-4826-8916-ea58f7f3aab2/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/26ebe844-3120-4826-8916-ea58f7f3aab2/3/ba8a72ee1868457a3e2000b22041de1ec201a391942690b73173199888a142b3/original.png"
+      }
+    ]
+  }
 }

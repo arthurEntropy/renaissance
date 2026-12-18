@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T15:34:44.836Z",
   "lastModified": "2026-12-10T21:34:30.047Z",
   "name": "Sublime Shovel",
-  "artUrl": "https://cdn.midjourney.com/c13bcebc-a504-4b14-9426-e541b8afa3bb/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c13bcebc-a504-4b14-9426-e541b8afa3bb/2/dbf1d2b33f558f99f747901f6072334ce384c6b967367a6bd0f64d50f838812b/original.png",
   "description": "<p>When you Gather with this tool, roll 1d10.</p>",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c13bcebc-a504-4b14-9426-e541b8afa3bb/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c13bcebc-a504-4b14-9426-e541b8afa3bb/2/dbf1d2b33f558f99f747901f6072334ce384c6b967367a6bd0f64d50f838812b/original.png"
+      }
+    ]
+  }
 }

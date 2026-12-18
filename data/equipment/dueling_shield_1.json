@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-07-21T02:33:31.898Z",
   "name": "Dueling Shield",
-  "artUrl": "https://cdn.midjourney.com/64a0cb23-e1c1-4df1-b4ab-74cf539d6641/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/64a0cb23-e1c1-4df1-b4ab-74cf539d6641/1/f63c3b2f738f001482d6d92d4ab36ec57f8cb78d6d4fa8083220dfc7cd893718/original.png",
   "description": "<p>Also counts as a melee weapon.</p>",
   "successes": null,
   "improvements": [],
@@ -35,5 +35,15 @@
   "defenseBonus": 2,
   "id": "c990a71d-6b5b-4ca8-8afa-4cd1373b4ea6",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/64a0cb23-e1c1-4df1-b4ab-74cf539d6641/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/64a0cb23-e1c1-4df1-b4ab-74cf539d6641/1/f63c3b2f738f001482d6d92d4ab36ec57f8cb78d6d4fa8083220dfc7cd893718/original.png"
+      }
+    ]
+  }
 }

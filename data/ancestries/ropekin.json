@@ -5,10 +5,10 @@
   "description": "<p>The Ropekin are, somehow, made of rope. Braided, knotted, coiled where a torso ought to be — they are humanoid in every functional respect and entirely inexplicable in material. Legend has it that a sailor fell in love with their ship that they attempted to bring it to life, but only succeeded in imbuing the ship's rigging with vitality. The Ropekin themselves are largely unbothered by the mystery.</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/1f42e7e8-da85-44ac-8046-f92d3e42e178/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/1f42e7e8-da85-44ac-8046-f92d3e42e178/0/e6f93e5b54798340ff0c72ccfe15a6f95dda2980ddd1968a62fb22f34c8a34db/original.png"
   ],
   "backgroundImage": "",
-  "cardBackgroundImage": "https://cdn.midjourney.com/e0db5657-f547-4d14-9fe8-9238f0d91125/0_0.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/e0db5657-f547-4d14-9fe8-9238f0d91125/0/ff44721e064a65b3333dd624d70d1672af04ca48005c7fa1f80374ea303385c9/original.png",
   "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "lastModified": "2026-02-25T19:30:44.290Z",
   "physiology": {
@@ -18,5 +18,20 @@
     "weightMax": 175,
     "lifespan": 0,
     "speed": 30
+  },
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/1f42e7e8-da85-44ac-8046-f92d3e42e178/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1f42e7e8-da85-44ac-8046-f92d3e42e178/0/e6f93e5b54798340ff0c72ccfe15a6f95dda2980ddd1968a62fb22f34c8a34db/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/e0db5657-f547-4d14-9fe8-9238f0d91125/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e0db5657-f547-4d14-9fe8-9238f0d91125/0/ff44721e064a65b3333dd624d70d1672af04ca48005c7fa1f80374ea303385c9/original.png"
+      }
+    ]
   }
 }

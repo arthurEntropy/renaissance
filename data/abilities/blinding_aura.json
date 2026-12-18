@@ -4,7 +4,7 @@
   "createdAt": "2026-01-28T16:14:18.931Z",
   "lastModified": "2026-08-03T22:11:49.757Z",
   "name": "Blinding Aura",
-  "artUrl": "https://cdn.midjourney.com/893d784d-0edc-4a08-8c8c-f3832f27e8de/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/893d784d-0edc-4a08-8c8c-f3832f27e8de/2/8d66e30d1b8b4a02a6af807fde5dbe2b3104254bbce12744b50814790e6df786/original.png",
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Uncheck a Condition. If you did, choose a creature within short range. That creature is surrounded by an aura of blinding light. Attacks against the creature are ill-favored.</p><p>Additionally, whenever an attack targets the creature, roll Spirit vs Spirit against the attacker. If the Condition you unchecked was Troubled, your roll is favored. On a win, the attacker must choose a different target.</p><p><strong>Describe the light.</strong></p>",
   "successes": "<p>✨: Win or lose, the attacker must move 10 ft away from the creature if they are able before their attack may proceed.</p><p>🌞: The attack fails entirely with no effect. Costs paid for the attack are still consumed.</p>",
   "source": "49f10189-9634-4083-933b-fa74c2583b87",
@@ -15,5 +15,15 @@
   "manaCost": "",
   "canBeActive": true,
   "hasDifficulty": false,
-  "school": null
+  "school": null,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/893d784d-0edc-4a08-8c8c-f3832f27e8de/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/893d784d-0edc-4a08-8c8c-f3832f27e8de/2/8d66e30d1b8b4a02a6af807fde5dbe2b3104254bbce12744b50814790e6df786/original.png"
+      }
+    ]
+  }
 }

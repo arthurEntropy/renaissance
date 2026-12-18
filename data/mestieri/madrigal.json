@@ -5,14 +5,14 @@
   "description": "<p>FLAVOR:</p><ul><li><p>Bard but good</p></li><li><p>Three paths: song, verse, tones</p></li></ul><p>WEAPONS:</p><ul><li><p>none</p></li></ul><p>ENGAGEMENT:</p><ul><li><p>none</p></li></ul><p>ABILITIES:</p><ul><li><p>Song: chain together verse, chorus, prechorus, bridge, etc. for cumulative effects.</p><ul><li><p>Maybe can sustain same section with half action?</p></li><li><p>Learn/write new song with new effects</p></li></ul></li><li><p>Tones: Colin's cool dice idea, more dice with advancements</p></li><li><p>Verse: poetry, oratory, comedy: other players rating system</p></li><li><p>Different instruments do different things</p></li></ul><p>OLD NOTES:</p><ul><li><p>Analogous to Bard, but this is a class for actual music nerds to play.</p></li><li><p>Effects should be cumulative, verse-chorus-verse-bridge-chorus, etc.</p></li><li><p>Ask Colin to come up with something based on I, IV, V, VII thing.</p></li><li><p>Maybe advancements get you more complicated chords.</p></li><li><p>The thing that sucks about Bard, though, is having to keep track of and remind people of the various benefits you’re granting them. How about because you’re making music everyone on the battlefield can hear, the effects you produce are generally area-based. So you’re shaping the nature of the battle as you shape your song.</p></li></ul>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/977aa60a-1bd9-4c67-b654-aceb6249248f/0_3.png",
-    "https://cdn.midjourney.com/4c33efed-1edd-4c83-a90b-9ad9e7628062/0_2.jpeg",
-    "https://cdn.midjourney.com/e76783a7-96d0-492f-89de-cc303bb10385/0_0.jpeg",
-    "https://cdn.midjourney.com/975d0c02-345e-449f-bd67-f733795ad61a/0_0.jpeg",
-    "https://cdn.midjourney.com/222b3e07-3e80-4a9f-a183-4d74c3a8ab87/0_3.jpeg"
+    "https://images.renaissancegame.com/midjourney/v1/977aa60a-1bd9-4c67-b654-aceb6249248f/3/f3b2bed8d7db147a41edc4ef88b5b6ac173b886d86b8afcce62358e2b7f12605/original.png",
+    "https://images.renaissancegame.com/midjourney/v1/4c33efed-1edd-4c83-a90b-9ad9e7628062/2/4d4bb21bb094f929462153daa942a1402ce738fe3239cdf988fea85850d0585e/original.png",
+    "https://images.renaissancegame.com/midjourney/v1/e76783a7-96d0-492f-89de-cc303bb10385/0/a1f97ebb28d011888fd036115789d25d2fc879150744044bd803a2796b611758/original.jpg",
+    "https://images.renaissancegame.com/midjourney/v1/975d0c02-345e-449f-bd67-f733795ad61a/0/48ea7e791a2946229fbad10241e71627251c8f9e1f796c877d53184bd28027e6/original.png",
+    "https://images.renaissancegame.com/midjourney/v1/222b3e07-3e80-4a9f-a183-4d74c3a8ab87/3/f3a8b8b1e383a469d08cfc58264d397709636343bca8d48082d304e9dec7335e/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/d838e7af-7014-4bde-86e6-2bb98de64006/0_0.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/5673581c-a3c2-42a5-8120-fcbb8cb39a25/0_1.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/d838e7af-7014-4bde-86e6-2bb98de64006/0/1f0108d967b39e9ad51eefdff1694cb233a22c7457b24e7be78f8fdf34b84195/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/5673581c-a3c2-42a5-8120-fcbb8cb39a25/1/40d4e9b65f7e30eb94b2b5e927bc88ce8a48eb91efdda17c38bbab0950441238/original.png",
   "expansion": "43887543-9783-44fd-b784-1b7ea909d564",
   "novizio": {
     "description": "<p>Morbi vel pulvinar metus. Integer cursus purus mauris, in tempus libero porta interdum. Phasellus sagittis dolor ut nisi fringilla molestie. Quisque sapien lectus, consectetur eu nisi non, laoreet commodo lacus. Maecenas dictum purus quis libero pharetra, id porta libero tincidunt.</p>",
@@ -35,5 +35,45 @@
   },
   "lastModified": "2026-09-25T17:25:14.903Z",
   "hooks": [],
-  "playlists": []
+  "playlists": [],
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/977aa60a-1bd9-4c67-b654-aceb6249248f/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/977aa60a-1bd9-4c67-b654-aceb6249248f/3/f3b2bed8d7db147a41edc4ef88b5b6ac173b886d86b8afcce62358e2b7f12605/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/4c33efed-1edd-4c83-a90b-9ad9e7628062/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4c33efed-1edd-4c83-a90b-9ad9e7628062/2/4d4bb21bb094f929462153daa942a1402ce738fe3239cdf988fea85850d0585e/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/e76783a7-96d0-492f-89de-cc303bb10385/0_0.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e76783a7-96d0-492f-89de-cc303bb10385/0/a1f97ebb28d011888fd036115789d25d2fc879150744044bd803a2796b611758/original.jpg"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/975d0c02-345e-449f-bd67-f733795ad61a/0_0.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/975d0c02-345e-449f-bd67-f733795ad61a/0/48ea7e791a2946229fbad10241e71627251c8f9e1f796c877d53184bd28027e6/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/222b3e07-3e80-4a9f-a183-4d74c3a8ab87/0_3.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/222b3e07-3e80-4a9f-a183-4d74c3a8ab87/3/f3a8b8b1e383a469d08cfc58264d397709636343bca8d48082d304e9dec7335e/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/d838e7af-7014-4bde-86e6-2bb98de64006/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d838e7af-7014-4bde-86e6-2bb98de64006/0/1f0108d967b39e9ad51eefdff1694cb233a22c7457b24e7be78f8fdf34b84195/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/5673581c-a3c2-42a5-8120-fcbb8cb39a25/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5673581c-a3c2-42a5-8120-fcbb8cb39a25/1/40d4e9b65f7e30eb94b2b5e927bc88ce8a48eb91efdda17c38bbab0950441238/original.png"
+      }
+    ]
+  }
 }

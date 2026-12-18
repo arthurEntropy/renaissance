@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Moulnth",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/a5bc5270-5619-4e49-9bc2-69bec5d2745a/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/a5bc5270-5619-4e49-9bc2-69bec5d2745a/3/f9fba32dcb602f708e50b086c1e93cbf45929cd030a7fcf1b8340232b3bae716/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-12-11T15:04:24.425Z"
+  "updatedAt": "2026-12-11T15:04:24.425Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a5bc5270-5619-4e49-9bc2-69bec5d2745a/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a5bc5270-5619-4e49-9bc2-69bec5d2745a/3/f9fba32dcb602f708e50b086c1e93cbf45929cd030a7fcf1b8340232b3bae716/original.png"
+      }
+    ]
+  }
 }

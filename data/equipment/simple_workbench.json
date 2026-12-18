@@ -4,7 +4,7 @@
   "createdAt": "2026-12-03T16:36:37.465Z",
   "lastModified": "2026-12-10T22:04:51.981Z",
   "name": "Simple Workbench",
-  "artUrl": "https://cdn.midjourney.com/541bfa3c-c00d-40d5-8c0d-f0de18792618/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/541bfa3c-c00d-40d5-8c0d-f0de18792618/1/a49bff4684b177599d2f3e80aa7370d5c16043a8614f24125ecfe5b8339519b5/original.png",
   "description": "<p><strong>Craft 3</strong>: Tinker's Tools, Workbenches. Light and common melee, polearm and ranged weapons. Light and common armor/shields.</p><p><strong>Repair 2</strong></p><p><em>Task time: 10 minutes</em></p>",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/541bfa3c-c00d-40d5-8c0d-f0de18792618/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/541bfa3c-c00d-40d5-8c0d-f0de18792618/1/a49bff4684b177599d2f3e80aa7370d5c16043a8614f24125ecfe5b8339519b5/original.png"
+      }
+    ]
+  }
 }

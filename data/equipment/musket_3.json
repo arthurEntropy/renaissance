@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:09:39.989Z",
   "name": "Musket",
-  "artUrl": "https://cdn.midjourney.com/39e217ff-f005-45eb-b315-e21a68217eab/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/39e217ff-f005-45eb-b315-e21a68217eab/0/dd8d63cd6f23766ac1f5c0e62870839a219f21d8e2dbb9971b6c8b510ec1a485/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -31,5 +31,15 @@
   "defenseBonus": 0,
   "id": "02b6b12c-e465-4ebd-a7cc-57a3149ed669",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/39e217ff-f005-45eb-b315-e21a68217eab/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/39e217ff-f005-45eb-b315-e21a68217eab/0/dd8d63cd6f23766ac1f5c0e62870839a219f21d8e2dbb9971b6c8b510ec1a485/original.png"
+      }
+    ]
+  }
 }

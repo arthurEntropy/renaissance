@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Spriggan",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/36971a0c-3720-4f90-9416-e22b30c67549/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/36971a0c-3720-4f90-9416-e22b30c67549/0/b46044669e8f338e8b3331eadfe79684cc6f6ed90bbb859e0821a8c3adfc9643/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-12-11T14:59:46.260Z"
+  "updatedAt": "2026-12-11T14:59:46.260Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/36971a0c-3720-4f90-9416-e22b30c67549/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/36971a0c-3720-4f90-9416-e22b30c67549/0/b46044669e8f338e8b3331eadfe79684cc6f6ed90bbb859e0821a8c3adfc9643/original.png"
+      }
+    ]
+  }
 }

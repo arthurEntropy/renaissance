@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Gallohide",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/f41782e7-63f7-40bb-8d7e-d39215308e1c/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/f41782e7-63f7-40bb-8d7e-d39215308e1c/0/e40ccad5100fd876d7e2a63e32e51d3ba6a9a5510021947a7e249ae62b7f957d/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
   ],
-  "updatedAt": "2026-12-11T15:07:04.417Z"
+  "updatedAt": "2026-12-11T15:07:04.417Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f41782e7-63f7-40bb-8d7e-d39215308e1c/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f41782e7-63f7-40bb-8d7e-d39215308e1c/0/e40ccad5100fd876d7e2a63e32e51d3ba6a9a5510021947a7e249ae62b7f957d/original.png"
+      }
+    ]
+  }
 }

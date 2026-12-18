@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Bear Spear",
-  "artUrl": "https://cdn.midjourney.com/dee6bff5-07d1-437f-aa07-2cf942b3e1ea/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/dee6bff5-07d1-437f-aa07-2cf942b3e1ea/0/a577dd8953b5c0a97c28a26a12a1dff080b78b7bb515e68f7f2acf9396d320fe/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -36,5 +36,15 @@
   "defenseBonus": 0,
   "id": "fbe02ec8-b5ae-4414-9768-107b8612c14d",
   "createdAt": "2026-10-09T17:31:15.441Z",
-  "lastModified": "2026-11-11T12:51:49.916Z"
+  "lastModified": "2026-11-11T12:51:49.916Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/dee6bff5-07d1-437f-aa07-2cf942b3e1ea/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/dee6bff5-07d1-437f-aa07-2cf942b3e1ea/0/a577dd8953b5c0a97c28a26a12a1dff080b78b7bb515e68f7f2acf9396d320fe/original.png"
+      }
+    ]
+  }
 }

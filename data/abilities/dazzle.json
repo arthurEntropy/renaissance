@@ -1,11 +1,11 @@
 {
   "id": "db4d3c08-997a-4dea-8e58-d1ff0abd1a1d",
   "createdAt": "2026-04-06T19:11:34.718Z",
-  "lastModified": "2026-04-09T12:18:51.222Z",
+  "lastModified": "2026-12-14T20:58:11.371Z",
   "name": "Dazzle",
-  "artUrl": "https://cdn.midjourney.com/44db9d55-e4c9-45e7-9bac-96aa56d401c2/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/44db9d55-e4c9-45e7-9bac-96aa56d401c2/3/c404c92cb409164f47d85a80fb36e520eff4f3b21347b299944a1d419b06d42c/original.png",
   "description": "<p>You create a dazzling illusion around yourself. Roll Insight vs Awareness against each creature within short range. On each win, the creature is blinded for 1 round.</p><p><strong>Describe the illusion.</strong></p>",
-  "successes": "<p>✨: On each win, the creature also checks a Condition.</p><p>🌞: On each win, the creature is blinded for 1 additional round. On each loss, the creature checks a Condition.</p>",
+  "successes": "<p>✨: On each win, the creature checks a Condition.</p><p>🌞: On each win, the creature is blinded for 1 additional round. On each loss, the creature checks a Condition.</p>",
   "improvements": [
     {
       "name": "Dazzling Blast",
@@ -21,5 +21,15 @@
   "mpCost": 1,
   "xpCost": 5,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/44db9d55-e4c9-45e7-9bac-96aa56d401c2/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/44db9d55-e4c9-45e7-9bac-96aa56d401c2/3/c404c92cb409164f47d85a80fb36e520eff4f3b21347b299944a1d419b06d42c/original.png"
+      }
+    ]
+  }
 }

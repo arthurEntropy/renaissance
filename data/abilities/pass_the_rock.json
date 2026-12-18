@@ -3,7 +3,7 @@
   "isDeleted": false,
   "lastModified": "2026-07-16T19:34:56.110Z",
   "name": "Pass The Rock",
-  "artUrl": "https://cdn.midjourney.com/39df27d4-5f3b-449d-a820-64b4d019ab4a/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/39df27d4-5f3b-449d-a820-64b4d019ab4a/0/92cbc44ad6d08047360d3360292f06f2bd2fe2543d528207435a69817fef37d1/original.png",
   "description": "<p>You throw your orb to an ally. Both of you roll Dexterity against the orb's Difficulty</p><p>If one or both of you fail, the orb loses all its charges of MP and falls to the ground at the ally's feet.</p><p>If you both pass, the ally catches the orb. For the next round, while the ally is holding the orb with at least one hand, they may use any MP stored in the orb as if it were their own MP. At the end of the round, the orb loses all its charges of MP and teleports back to you.</p><p><strong>Describe your teamwork.</strong></p>",
   "successes": "<p>✨: The effects last for 2 rounds.</p><p>🌞: The ally also has access to all of your Orbmancer abilities and is considered attuned to the orb for the next round.</p>",
   "source": "a07490af-2d77-4968-9adc-0a2a7c84ef70",
@@ -11,5 +11,15 @@
   "mpCost": 2,
   "xpCost": 15,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/39df27d4-5f3b-449d-a820-64b4d019ab4a/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/39df27d4-5f3b-449d-a820-64b4d019ab4a/0/92cbc44ad6d08047360d3360292f06f2bd2fe2543d528207435a69817fef37d1/original.png"
+      }
+    ]
+  }
 }

@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-07-30T15:58:45.691Z",
   "name": "Net",
-  "artUrl": "https://cdn.midjourney.com/d57b1cc6-c52a-4e4f-bd4f-0ca83de58164/0_0.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d57b1cc6-c52a-4e4f-bd4f-0ca83de58164/0/28bb161b23b16a899ea9d0abfeb91e915247aab53d9cd452f16fd6ab07e20a48/original.png",
   "description": "<p><strong>Ensnare</strong> <em>(If you land a hit with this weapon, your attack roll result becomes the Difficulty and the hit creature becomes grappled. If the creature attempts to escape the grapple, they roll against the Difficulty.)</em></p>",
   "successes": null,
   "improvements": [],
@@ -35,5 +35,15 @@
   "defenseBonus": 0,
   "id": "5b6862d4-1c2c-4aa4-bdb6-c02e0f8308cb",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d57b1cc6-c52a-4e4f-bd4f-0ca83de58164/0_0.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d57b1cc6-c52a-4e4f-bd4f-0ca83de58164/0/28bb161b23b16a899ea9d0abfeb91e915247aab53d9cd452f16fd6ab07e20a48/original.png"
+      }
+    ]
+  }
 }

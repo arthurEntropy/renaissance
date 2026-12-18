@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Squalosuolo",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/79e01599-88ea-4472-bb5d-1c4cc7b6a8b1/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/79e01599-88ea-4472-bb5d-1c4cc7b6a8b1/0/339807c0e2d57977313bc2e8bedc383a411d1fad42616a3083a4afc1c9cae942/original.png"
   ],
   "speed": {
     "current": 0,
@@ -270,5 +270,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "beastTypeIds": [],
-  "updatedAt": "2026-12-11T14:59:37.448Z"
+  "updatedAt": "2026-12-11T14:59:37.448Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/79e01599-88ea-4472-bb5d-1c4cc7b6a8b1/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/79e01599-88ea-4472-bb5d-1c4cc7b6a8b1/0/339807c0e2d57977313bc2e8bedc383a411d1fad42616a3083a4afc1c9cae942/original.png"
+      }
+    ]
+  }
 }

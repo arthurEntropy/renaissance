@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Lochaber Axe",
-  "artUrl": "https://cdn.midjourney.com/049f5287-244f-44f7-88af-02f91fb8166e/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/049f5287-244f-44f7-88af-02f91fb8166e/0/7f6d47d968f84c42d655fcc236660e163e0da43e9422de29e5ef962e9ff64518/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "906f6055-3b3d-4fce-ba23-e52506f40529",
   "createdAt": "2026-10-09T17:31:15.451Z",
-  "lastModified": "2026-11-11T13:01:33.590Z"
+  "lastModified": "2026-11-11T13:01:33.590Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/049f5287-244f-44f7-88af-02f91fb8166e/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/049f5287-244f-44f7-88af-02f91fb8166e/0/7f6d47d968f84c42d655fcc236660e163e0da43e9422de29e5ef962e9ff64518/original.png"
+      }
+    ]
+  }
 }

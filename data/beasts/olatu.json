@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Olatu",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/f7d0f82e-83f5-41d7-ba23-3c21a158f2a5/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/f7d0f82e-83f5-41d7-ba23-3c21a158f2a5/3/934b96e54b2e281f7362773b15dbc2f0eec0f782baf3d7eb11a80e93182e8b90/original.png"
   ],
   "speed": {
     "current": 0,
@@ -272,5 +272,15 @@
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000008"
   ],
-  "updatedAt": "2026-12-11T14:59:07.621Z"
+  "updatedAt": "2026-12-11T14:59:07.621Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f7d0f82e-83f5-41d7-ba23-3c21a158f2a5/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f7d0f82e-83f5-41d7-ba23-3c21a158f2a5/3/934b96e54b2e281f7362773b15dbc2f0eec0f782baf3d7eb11a80e93182e8b90/original.png"
+      }
+    ]
+  }
 }

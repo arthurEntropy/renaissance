@@ -4,7 +4,7 @@
   "createdAt": "2026-02-04T13:52:12.966Z",
   "lastModified": "2026-10-12T23:14:49.699Z",
   "name": "Hallow",
-  "artUrl": "https://cdn.midjourney.com/46faf9b4-6c78-4e21-a4ad-7d36ed295638/0_1.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/46faf9b4-6c78-4e21-a4ad-7d36ed295638/1/0c5f4606261bee24e3ff0e8347abb4e4c6348a8a63e914abb2aeb380eb116480/original.png",
   "description": "<p><em>Casting time: 1 day, or 1 hour if you are within your Sanctum.</em></p><p>You perform a ritual that marks an area with a radius of up to medium range as a place of power. The ritual must incorporate some meaningful feature of the place—a boundary, monument, grave, hearth, altar, tree, or other permanent feature—which becomes the focus of the magic. Choose one of the following manifestations:</p><ul><li><p><strong>Valor:</strong> Creatures you designate within the area cannot be compelled to flee and cannot be forced to check Conditions while they remain there.</p></li><li><p><strong>Veil:</strong> You fill the area with magical darkness or illumination. You determine its appearance and intensity.</p></li><li><p><strong>Rest:</strong> Dead creatures laid to rest within the area are protected from disturbance. Their remains cannot be unearthed, damaged, or returned to life by magic.</p></li><li><p><strong>Dread:</strong> When creatures you designate enter the area, and again after each minute they remain there, they check a Condition.</p></li><li><p><strong>Truce:</strong> All attack rolls made within the area are ill-favored, and damage dealt there is halved.</p></li><li><p><strong>Concord:</strong> Creatures within the area can understand one another regardless of the languages they speak.</p></li><li><p><strong>Closed Ways:</strong> The boundaries of the area cannot be crossed by magical movement or by creatures or objects that are phased out.</p></li><li><p><strong>Hidden Place:</strong> The area is concealed from magical observation. Magical sensors cannot perceive anything within it, and creatures inside cannot be targeted by magic that reads their thoughts or senses.</p></li></ul><p>The manifestation remains until the magic is dispelled. A creature can overcome the manifestation only if its Challenge is greater than the spell's XP cost. A spell can overcome or dispel the manifestation only if its XP cost is greater than this spell's.</p><p><strong>Describe the ritual you perform, the feature you make its focus, and how the place changes when the magic takes hold.</strong></p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
   "isMagical": true,
@@ -13,5 +13,15 @@
   "xpCost": 25,
   "manaCost": null,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/46faf9b4-6c78-4e21-a4ad-7d36ed295638/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/46faf9b4-6c78-4e21-a4ad-7d36ed295638/1/0c5f4606261bee24e3ff0e8347abb4e4c6348a8a63e914abb2aeb380eb116480/original.png"
+      }
+    ]
+  }
 }

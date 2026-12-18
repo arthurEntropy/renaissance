@@ -4,7 +4,7 @@
   "createdAt": "2026-08-04T15:17:52.307Z",
   "lastModified": "2026-08-28T15:40:56.618Z",
   "name": "Jar of Bees",
-  "artUrl": "https://cdn.midjourney.com/36f6376a-507b-4e08-afbe-a3ae65d62a7b/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/36f6376a-507b-4e08-afbe-a3ae65d62a7b/2/e284a24681af4869430de617a344659027bff741687c52da261fc2b1b1b8c2f2/original.png",
   "description": "<p>A glass jar filled with bees, kept perpetually alive and angry by magic. The Difficulty starts at 0.</p><p>When the jar is opened, the bees will fly in a straight line out of the top of the jar until they meet a creature, which they will swarm. If the jar is broken, the bees will swarm the nearest creature.</p><p>When the bees swarm a creature, it takes 1d4 damage, checks a Condition, and must roll Fortitude against the Difficulty. On a pass, the bees relent. On a failure, repeat this effect at the start of the creature's next turn.</p><p>A creature holding the bees' jar may attempt to call them back to it, rolling Persuade against the Difficulty. On a pass, the bees return to the jar and the Difficulty increases by 2. On a failure, the bees swarm the creature holding the jar as above, then fly away.</p>",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "damageDice": [],
   "engagementDice": [],
   "engagementSuccesses": [],
-  "defenseBonus": 0
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/36f6376a-507b-4e08-afbe-a3ae65d62a7b/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/36f6376a-507b-4e08-afbe-a3ae65d62a7b/2/e284a24681af4869430de617a344659027bff741687c52da261fc2b1b1b8c2f2/original.png"
+      }
+    ]
+  }
 }

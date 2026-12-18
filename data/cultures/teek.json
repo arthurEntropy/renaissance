@@ -5,10 +5,10 @@
   "description": "<p>Teek is where a river goes to die. Having carved an improbable course into the heart of the desert, it at last spreads itself out into a wide lake and fades into the sand. It is around this strange place-of-ending that the wealthy have gathered for centuries, and it is where they now confront their own decline.</p><p>Palaces and mansions crowd about the shore: some in elegant shapes and subtle colors like the surrounding sands, others ornate with tiles of lapis and garnet. Yet others are like great glass pyramids. The \"Great Families\" are still the nominal owners and residents of these halls, but the real power rests with the Butlers.</p><p>The title of \"Butler\" has long since been generalized to mean \"employed\" or \"knowledgeable\" or \"cunning\" - someone who holds keys and knows secrets. A Butler comes into their own when they receive their glass key from the Keymaker, who calls lightning down upon the dunes and shapes the resultant fulgurites into ornate keys - keys whose forms seem to follow patterns within Buttling families. When a Butler takes up office in a mansion, the locks are changed to fit their key.</p><p>Vastly outnumbered and in truth subservient to their servants, the Great Families carry on with their pageantry: the expensive import of goods, the acquisition of rare birds of great size, extravagant parties - but the careful observer may notice that the Families' plates seem piled less and less high as time wears on, while their appetite for \"gifting\" fine goods and gold to their Butlers seems to grow...</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/2475c64d-94ce-4713-b5b9-a80833eda76c/0_1_640_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/2475c64d-94ce-4713-b5b9-a80833eda76c/1/0b2e5c668097863a85c2fe41eebcec4ad36868df95d7788d25cfad23d8203515/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/4626a90e-b344-4fb8-b7c2-d7a0c23bd80f/0_3.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/4e0e3570-f3c7-450e-847b-7c1a217c3983/0_0.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/4626a90e-b344-4fb8-b7c2-d7a0c23bd80f/3/ac5620413c923f9723dfaa0ebbef2d504c6519937af398a827d88aaaafef590b/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/4e0e3570-f3c7-450e-847b-7c1a217c3983/0/64825dd11ec7a544ca9246ab483a807888b2c6407a2a272c5562874224332da6/original.png",
   "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/teek-calm-opulence/pl.u-r2yBalGsj1Wkpv?theme=dark\"></iframe>",
@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Reflecting Court, The Hanging Gardens, The Wind Temple Ruin, The Sulphur Bathhouse, The Dune Haven, The Trysting Reeds, The Gate Market, The Long Beach, The Boat Hangar",
     "floraFauna": "Papyrus, Desert Myrrh, Tamarisk, Date Palm, Giant Lily, Jasmine, Crocodile, Golden Ibis, Sand Beetle, River Jackal, Frilled Lizard, Barbed Tortoise, Scorpion Owl, Flamingo, Glassfish"
   },
-  "lastModified": "2026-11-10T02:54:45.852Z"
+  "lastModified": "2026-11-10T02:54:45.852Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2475c64d-94ce-4713-b5b9-a80833eda76c/0_1_640_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2475c64d-94ce-4713-b5b9-a80833eda76c/1/0b2e5c668097863a85c2fe41eebcec4ad36868df95d7788d25cfad23d8203515/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/4626a90e-b344-4fb8-b7c2-d7a0c23bd80f/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4626a90e-b344-4fb8-b7c2-d7a0c23bd80f/3/ac5620413c923f9723dfaa0ebbef2d504c6519937af398a827d88aaaafef590b/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/4e0e3570-f3c7-450e-847b-7c1a217c3983/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4e0e3570-f3c7-450e-847b-7c1a217c3983/0/64825dd11ec7a544ca9246ab483a807888b2c6407a2a272c5562874224332da6/original.png"
+      }
+    ]
+  }
 }

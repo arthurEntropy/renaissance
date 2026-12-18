@@ -3,7 +3,7 @@
   "createdAt": "2026-03-04T18:21:43.269Z",
   "lastModified": "2026-12-11T14:46:22.346Z",
   "name": "Blight",
-  "artUrl": "https://cdn.midjourney.com/82672e90-63da-404c-b2f0-c4da3585274e/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/82672e90-63da-404c-b2f0-c4da3585274e/3/87884c1ca7dad8ab3f36f564e7de149d8c39801fc40c5a3558d8c08aa67855dd/original.png",
   "description": "<p>Your Symbiotes exude a stream of spores that rapidly pull moisture out of a creature. Roll Spirit vs Fortitude against a creature within short range. If the creature is a plant, its roll is ill-favored. On a win, the creature takes 2d10+HEART damage. On a loss, half damage.</p><p><strong>Describe the blight.</strong></p>",
   "successes": "<p>✨: +1d damage.</p><p>🌞: You regain Endurance equal to half the damage dealt.</p>",
   "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
@@ -24,5 +24,15 @@
     "enchanted"
   ],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/82672e90-63da-404c-b2f0-c4da3585274e/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/82672e90-63da-404c-b2f0-c4da3585274e/3/87884c1ca7dad8ab3f36f564e7de149d8c39801fc40c5a3558d8c08aa67855dd/original.png"
+      }
+    ]
+  }
 }

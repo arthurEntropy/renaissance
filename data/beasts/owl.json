@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Owl",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/23ac3e2d-5e41-466e-b8b5-1d14a7093858/0_0.png"
+    "https://images.renaissancegame.com/midjourney/v1/23ac3e2d-5e41-466e-b8b5-1d14a7093858/0/ef82cc790f5530c7fe89de786b6b497f3d376c89f8f4819a9cf6176de0b08007/original.png"
   ],
   "speed": {
     "current": 5,
@@ -306,5 +306,15 @@
   ],
   "beastTypeIds": [
     "b7e57001-0000-4000-a000-000000000002"
-  ]
+  ],
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/23ac3e2d-5e41-466e-b8b5-1d14a7093858/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/23ac3e2d-5e41-466e-b8b5-1d14a7093858/0/ef82cc790f5530c7fe89de786b6b497f3d376c89f8f4819a9cf6176de0b08007/original.png"
+      }
+    ]
+  }
 }

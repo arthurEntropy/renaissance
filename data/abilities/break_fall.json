@@ -3,7 +3,7 @@
   "createdAt": "2026-03-06T20:04:24.253Z",
   "lastModified": "2026-12-11T15:52:50.255Z",
   "name": "Break Fall",
-  "artUrl": "https://cdn.midjourney.com/196e3246-5dea-4f64-b96a-5e70edcaea49/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/196e3246-5dea-4f64-b96a-5e70edcaea49/0/2c8e29637d202b35f4b0064e9a121608dcd3fb6e8bb6c4b72eaec6665d4fabeb/original.png",
   "description": "<p><em>Trigger: You would take damage from a fall.</em></p><p>Once per rest: Your Ward Plant extends tendrils as you fall, slowing and softening your landing. Prevent all falling damage from a single fall.</p><p><strong>Describe how your Ward Plant saves you.</strong></p>",
   "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
   "school": "f8572abf-975d-4007-b007-4cbe9bfdec01",
@@ -14,5 +14,15 @@
   "biomeTagsAugment": [],
   "biomeTagsInhibit": [],
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/196e3246-5dea-4f64-b96a-5e70edcaea49/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/196e3246-5dea-4f64-b96a-5e70edcaea49/0/2c8e29637d202b35f4b0064e9a121608dcd3fb6e8bb6c4b72eaec6665d4fabeb/original.png"
+      }
+    ]
+  }
 }

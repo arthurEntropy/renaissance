@@ -1,9 +1,19 @@
 {
   "name": "Acid",
-  "cardBackgroundImage": "https://cdn.midjourney.com/360e13b9-ed70-4938-8645-8bfde405af02/0_1.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/360e13b9-ed70-4938-8645-8bfde405af02/1/2a18c7c0aba77795f537c31d490b3541c7e66c4463b8b06263b64fedecd871e3/original.png",
   "index": 2,
   "conceptType": "BEAST_ITEM_THEME",
   "id": "97adb8c8-3812-401d-b324-60320679ea81",
   "createdAt": "2026-07-22T01:51:17.149Z",
-  "lastModified": "2026-07-22T01:51:32.303Z"
+  "lastModified": "2026-07-22T01:51:32.303Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/360e13b9-ed70-4938-8645-8bfde405af02/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/360e13b9-ed70-4938-8645-8bfde405af02/1/2a18c7c0aba77795f537c31d490b3541c7e66c4463b8b06263b64fedecd871e3/original.png"
+      }
+    ]
+  }
 }

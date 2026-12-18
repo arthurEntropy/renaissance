@@ -5,10 +5,10 @@
   "description": "<p>The Great Spire stands alone visible from great distances across the wide, frostbitten tundra. An ill power and a darkness seem to emanate from it. It is fearful from afar, but as one approaches, the blasted land gives way to signs of life, and the Spire seems to exude a warmth down onto the lands at its feet, giving life as the sun has here failed to do, or perhaps has been prevented from doing.</p><p>The Goblins that appeared in First Home long ago maintain that they emerged from the Spire itself, and that a trio of powerful entities once resided at its pinnacle. The identity and nature of these three - \"The Missing Ones\" - is either long forgotten or well-hidden by the Priesthood of the Spire, who today are chiefly occupied with officiating the innumerable wild bouts of bloodsport, commenced thrice-daily in honor of the Spire and its absent tenants.</p><p>Even as the fiercest fighters gather from all lands to sharpen their teeth in the arenas, outcast scholars and aspirant warlords skulk about the feet of the spire, wondering whether the legend of the Missing Ones represents an absence or a <em>vacancy...</em></p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/3e937aa2-4e14-4c13-a215-8419ffdd8a5d/0_2_640_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/3e937aa2-4e14-4c13-a215-8419ffdd8a5d/2/e29e487ab4b7ffaccee32ee4201b66efed488f535277156e774ed3dbd799c1b3/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/5e83f3cf-b42a-4058-ab0c-ff5c59963980/0_0.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/27785f5b-8051-4559-84c3-20abd533297d/0_2.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/5e83f3cf-b42a-4058-ab0c-ff5c59963980/0/9c42e408b3704215ee173e4070f40f07b7aec3351d007d5c6dce57a4939f1034/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/27785f5b-8051-4559-84c3-20abd533297d/2/db163a49c4c12ef24cdeeb9d521588b093876792cce9869548f7990aeac6dde3/original.png",
   "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/first-home-carousing/pl.u-r2yBaNETj1Wkpv?theme=dark\"></iframe>",
@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Great Spire, The Shrine of the Missing Ones, The Blood Pits, The Warmfoot, The Priest's Stair, The Bone Market, The Black Snowfield, The Hearth Caves, The Unlit Gate",
     "floraFauna": "Frostroot, Black Lichen, Spire Moss, Snow Thistle, Bloodberry, Devil Pine, Ice Grass, Snow Elk, Tusked Hare, Pale Bear, Whitefang Wolf, Horned Mammoth, Iceback Tortoise, Giant Raven, Cave Lynx, Frost Serpent, Six-Legged Marmot"
   },
-  "lastModified": "2026-11-05T21:27:04.541Z"
+  "lastModified": "2026-11-05T21:27:04.541Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3e937aa2-4e14-4c13-a215-8419ffdd8a5d/0_2_640_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3e937aa2-4e14-4c13-a215-8419ffdd8a5d/2/e29e487ab4b7ffaccee32ee4201b66efed488f535277156e774ed3dbd799c1b3/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/5e83f3cf-b42a-4058-ab0c-ff5c59963980/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5e83f3cf-b42a-4058-ab0c-ff5c59963980/0/9c42e408b3704215ee173e4070f40f07b7aec3351d007d5c6dce57a4939f1034/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/27785f5b-8051-4559-84c3-20abd533297d/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/27785f5b-8051-4559-84c3-20abd533297d/2/db163a49c4c12ef24cdeeb9d521588b093876792cce9869548f7990aeac6dde3/original.png"
+      }
+    ]
+  }
 }

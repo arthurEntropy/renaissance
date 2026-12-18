@@ -6,7 +6,7 @@
   "characterType": "beastInstance",
   "name": "Owlbear 🅩",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/84742b7f-d0e3-4f7b-a76c-7c0472c33b9e/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/84742b7f-d0e3-4f7b-a76c-7c0472c33b9e/2/c7a8c8f42105cc62640ea00a608070ac3c66167763e0d5f5d90a6dfc7a655a09/original.png"
   ],
   "speed": {
     "current": 40,
@@ -330,5 +330,15 @@
   ],
   "updatedAt": "2026-08-26T18:25:13.506Z",
   "challenge": 15,
-  "templateId": "dfd4a7d0-10d5-49c7-8ee2-1de1d1ad4093"
+  "templateId": "dfd4a7d0-10d5-49c7-8ee2-1de1d1ad4093",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/84742b7f-d0e3-4f7b-a76c-7c0472c33b9e/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/84742b7f-d0e3-4f7b-a76c-7c0472c33b9e/2/c7a8c8f42105cc62640ea00a608070ac3c66167763e0d5f5d90a6dfc7a655a09/original.png"
+      }
+    ]
+  }
 }

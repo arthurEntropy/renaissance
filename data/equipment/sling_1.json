@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:31:26.621Z",
   "name": "Sling",
-  "artUrl": "https://cdn.midjourney.com/5bf8d0e7-49cb-4cd8-abeb-12481d8ecaf1/0_0.jpeg",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5bf8d0e7-49cb-4cd8-abeb-12481d8ecaf1/0/2d7fa864d3e26537edd925da1356372a13f002abb22da211d0171d0d7a324df7/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -31,5 +31,15 @@
   "defenseBonus": 0,
   "id": "00ad1931-51ec-4400-bf63-ea88ad6d5c11",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/5bf8d0e7-49cb-4cd8-abeb-12481d8ecaf1/0_0.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5bf8d0e7-49cb-4cd8-abeb-12481d8ecaf1/0/2d7fa864d3e26537edd925da1356372a13f002abb22da211d0171d0d7a324df7/original.png"
+      }
+    ]
+  }
 }

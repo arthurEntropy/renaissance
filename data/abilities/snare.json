@@ -4,7 +4,7 @@
   "createdAt": "2026-02-03T15:53:23.168Z",
   "lastModified": "2026-07-16T13:44:34.296Z",
   "name": "Snare",
-  "artUrl": "https://cdn.midjourney.com/a3009816-278d-403c-905d-9a9465d51df2/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a3009816-278d-403c-905d-9a9465d51df2/0/d7a8c7d5e84182c77dbaf1ce2f4a115075606a2c2a9eb27a8b0f61f6e9358ebe/original.png",
   "description": "<p><em>Preparation time: Variable.</em></p><p>You prepare a concealed trap that occupies one 5ft x 5ft square for each minute you spend preparing it, up to no more than short range in any dimension. Roll Craft to set the Difficulty.</p><p>When a creature enters or begins its turn in the trap area, the trap springs and the creature rolls Awareness against the Difficulty. On a failure, the creature’s Speed becomes 0. On a pass, the creature's Speed is halved.</p><p>Either way, on each of its turns, a trapped creature may spend an action to roll Strength against the Difficulty. On a pass, it escapes and its Speed is restored.</p><p><strong>Describe your snare.</strong></p>",
   "successes": "<p>✨: The creature must use Dexterity instead of Strength to roll against the Difficulty. Additionally, it must pass one additional time before it can escape.</p><p>🌞: The creature is strangled by the snare and cannot breathe while it remains trapped.</p>",
   "source": "10f46ecd-e6f5-4d3b-b510-d4035ab24f56",
@@ -13,5 +13,15 @@
   "xpCost": 15,
   "manaCost": null,
   "canBeActive": false,
-  "hasDifficulty": true
+  "hasDifficulty": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a3009816-278d-403c-905d-9a9465d51df2/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a3009816-278d-403c-905d-9a9465d51df2/0/d7a8c7d5e84182c77dbaf1ce2f4a115075606a2c2a9eb27a8b0f61f6e9358ebe/original.png"
+      }
+    ]
+  }
 }

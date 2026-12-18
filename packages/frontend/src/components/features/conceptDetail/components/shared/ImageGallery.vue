@@ -1,5 +1,5 @@
 <template>
-  <div class="image-gallery">
+  <div ref="galleryElement" class="image-gallery">
 
     <!-- Main image with navigation controls and edit button -->
     <div v-if="displayImages.length > 0" class="enlarged-image-wrapper edit-hover-area" @mouseenter="showNav = true"
@@ -14,6 +14,7 @@
 
       <!-- Image -->
       <img :src="optimizedMainImage" :alt="`Image ${selectedIndex + 1}`" class="enlarged-image"
+        :loading="lazy ? 'lazy' : 'eager'" decoding="async"
         @click="handleImageClick" />
 
       <!-- Edit button - only in manual mode -->
@@ -46,7 +47,7 @@
                     <FloatingActionButton :variant="FAB_TYPES.DRAG" :size="FAB_SIZES.SMALL"
                       :visibility="FAB_VISIBILITIES.ON_HOVER" class="thumb-drag-handle" />
                     <img :src="optimizedThumbnails[globalIndex(index)]" :alt="`Thumbnail ${globalIndex(index) + 1}`"
-                      class="thumb-image" @click="selectImage(globalIndex(index))" />
+                      class="thumb-image" loading="lazy" decoding="async" @click="selectImage(globalIndex(index))" />
                     <div v-if="selectedIndex === globalIndex(index)" class="thumb-selected-overlay"></div>
                   </div>
                 </template>
@@ -68,7 +69,7 @@
               <div v-for="(img, localIdx) in pagedDisplayImages" :key="img + globalIndex(localIdx)"
                 class="thumb-wrapper" @click="selectImage(globalIndex(localIdx))">
                 <img :src="optimizedThumbnails[globalIndex(localIdx)]" :alt="`Thumbnail ${globalIndex(localIdx) + 1}`"
-                  class="thumb-image" />
+                  class="thumb-image" loading="lazy" decoding="async" />
                 <div v-if="selectedIndex === globalIndex(localIdx)" class="thumb-selected-overlay"></div>
               </div>
 
@@ -141,6 +142,7 @@ import { useArtStore } from '@/stores/artStore'
 import { ART_TYPES, IMAGE_GALLERY_MODES, MIDJOURNEY_IMAGE_CONTEXTS } from '@shared/constants/artConstants.js'
 import { useOptimizedImage, useOptimizedImages } from '@/composables/useOptimizedImage'
 import { useImagePreloader } from '@/composables/useImagePreloader'
+import { useNearViewport } from '@/composables/useNearViewport'
 import { getOptimizedImageUrl } from '@/utils/imageOptimization'
 import { useConfirm } from '@/composables/useConfirm'
 
@@ -152,6 +154,10 @@ const props = defineProps({
   editable: {
     type: Boolean,
     default: false,
+  },
+  lazy: {
+    type: Boolean,
+    default: false
   },
   mode: {
     type: String,
@@ -213,8 +219,10 @@ const optimizedMainImage = useOptimizedImage(
 )
 const optimizedThumbnails = useOptimizedImages(displayImages, MIDJOURNEY_IMAGE_CONTEXTS.THUMBNAIL)
 
-// Preload adjacent images for instant navigation
-useImagePreloader(displayImages, selectedIndex, MIDJOURNEY_IMAGE_CONTEXTS.MEDIUM, getOptimizedImageUrl)
+const galleryElement = ref(null)
+const isNearViewport = useNearViewport(galleryElement)
+const preloadImages = computed(() => isNearViewport.value ? displayImages.value : [])
+useImagePreloader(preloadImages, selectedIndex, MIDJOURNEY_IMAGE_CONTEXTS.MEDIUM, getOptimizedImageUrl)
 const showNav = ref(false)
 const editModalOpen = ref(false)
 const addModalOpen = ref(false)

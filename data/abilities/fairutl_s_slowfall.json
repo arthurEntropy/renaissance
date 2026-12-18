@@ -4,7 +4,7 @@
   "createdAt": "2025-12-31T02:40:02.823Z",
   "lastModified": "2026-12-11T18:25:43.985Z",
   "name": "Fairutl's Slowfall",
-  "artUrl": "https://cdn.midjourney.com/0d8d2f7b-2ab0-454a-b853-366ab56aa55c/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0d8d2f7b-2ab0-454a-b853-366ab56aa55c/0/6e2cd60071531aa6f59a9452e1408b85288b788bfe1abd19fdcbf8369f58c1e5/original.png",
   "description": "<p>Choose up to five falling creatures within medium range. Roll Lore against a difficulty of 10 + the number of chosen creatures.</p><p>On a pass, each chosen creature’s descent slows to a controlled pace, allowing them to land safely and on their feet. This effect lasts for one minute.</p><p>On a failure, their fall is only partially slowed. If a creature lands before the spell ends, it takes half the normal falling damage.</p><p><strong>Describe how you slow the fall.</strong></p>",
   "successes": "<p>✨: Each chosen creature is able to guide its movement as it falls, moving up to 5 ft horizontally for every 10 ft fallen.</p><p>🌞: Each chosen creature stops falling immediately. While the spell lasts, it may move through the air in any direction it chooses except upward.</p><p>💀: The spell misfires: it does not slow falling at all and pushes each chosen creature 15 feet away from you. Check a Condition.</p>",
   "improvements": [
@@ -22,5 +22,15 @@
   "mpCost": 1,
   "xpCost": 5,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0d8d2f7b-2ab0-454a-b853-366ab56aa55c/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0d8d2f7b-2ab0-454a-b853-366ab56aa55c/0/6e2cd60071531aa6f59a9452e1408b85288b788bfe1abd19fdcbf8369f58c1e5/original.png"
+      }
+    ]
+  }
 }

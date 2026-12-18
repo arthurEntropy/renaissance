@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Sabre",
-  "artUrl": "https://cdn.midjourney.com/f97fdc9e-4d89-4feb-9d66-9a958d1ac79b/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f97fdc9e-4d89-4feb-9d66-9a958d1ac79b/3/29646e6da9c8dcbf5abfeb23ffc4de99fc6eee970db611e7c560ecbf26cdaf1b/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "1e5ca1fb-4abe-4207-aea4-426bcd990120",
   "createdAt": "2026-10-09T17:31:15.397Z",
-  "lastModified": "2026-11-11T03:21:58.097Z"
+  "lastModified": "2026-11-11T03:21:58.097Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f97fdc9e-4d89-4feb-9d66-9a958d1ac79b/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f97fdc9e-4d89-4feb-9d66-9a958d1ac79b/3/29646e6da9c8dcbf5abfeb23ffc4de99fc6eee970db611e7c560ecbf26cdaf1b/original.png"
+      }
+    ]
+  }
 }

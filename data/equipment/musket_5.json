@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Musket",
-  "artUrl": "https://cdn.midjourney.com/f95ac343-4624-41b1-8907-41bc141c9aca/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f95ac343-4624-41b1-8907-41bc141c9aca/3/e15bfd01e31b149ed620fbcb62aaa8d045ca0d3aac34a6b802f9df245bd4e014/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,5 +32,15 @@
   "defenseBonus": 0,
   "id": "a64e155b-e7d2-4c4f-8e6e-fcdb1f12b4e6",
   "createdAt": "2026-10-09T17:31:15.310Z",
-  "lastModified": "2026-11-10T21:10:42.502Z"
+  "lastModified": "2026-11-10T21:10:42.502Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f95ac343-4624-41b1-8907-41bc141c9aca/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f95ac343-4624-41b1-8907-41bc141c9aca/3/e15bfd01e31b149ed620fbcb62aaa8d045ca0d3aac34a6b802f9df245bd4e014/original.png"
+      }
+    ]
+  }
 }

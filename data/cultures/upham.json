@@ -5,10 +5,10 @@
   "description": "<p>Perched in a high pass where a cloven falls becomes the source of two rivers in two separate valleys, Upham began as a mere wayside resting place for travelers and grew into a bustling center of trade for trappers and for merchants moving goods over the mountains.</p><p>The Upham General, its eight precarious stories of outfitters, smiths, taverns and lodgings embedded into the steep, crumbling mountainside, is the great hub of activity, with lesser establishments lining the roadway on either side. Squat, sturdy frames and broad roofs are shields that deflect the frequent falling boulders safely to either side and into the gorge below. Although travelers, merchants and other passers-through comprise the vast majority of souls in the town at any given time, a hardy and eclectic population of locals accumulates steadily year after year, their lives finding footholds amid the swift current of travelers.<br><br>A further population of trappers, trackers, hunters and explorers radiate out from Upham into the surrounding mountains. You'll see them in town, selling the spoils of their adventures and - often as not - spending the entirety of their gains that same night in the tavern at the General before trudging off into the wild again the next morning. If you can catch them during one of their brief sojourns, though, they will tell you of the strange and ancient shrines that dot the ridges and gorges of the mountains, how the whole region is teeming with spirits - some say gods - long forgotten but still powerful.</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/4cda2189-9f1d-4c60-a782-7101b5d88e4f/0_3_2048_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/4cda2189-9f1d-4c60-a782-7101b5d88e4f/3/87dee4fa36e547dcabdc7637878eaf0cf2d2c84e3833167e3aafbf74b78f35fd/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/c3f606e2-898b-442a-9217-47333549a1ba/0_3.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/77f3e650-17c0-48ce-8b03-37e682bb98be/0_3.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/c3f606e2-898b-442a-9217-47333549a1ba/3/3ccd55db37af980e55ef3abd96b5d287eb34448591494de9ebd88faea90e0e7e/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/77f3e650-17c0-48ce-8b03-37e682bb98be/3/a6c10e11db1b7252d7c5d8e4f480968cc7f9107f69c8da57cd62e942a7dfbf0d/original.png",
   "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/upham-city/pl.u-55D6GWyCVRap4d?theme=dark\"></iframe>",
@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Twin Falls, The Old Pelt Market, The Broken Anvil, The Mossy Steps, The Pool Of The Gods, The Orb Porters",
     "floraFauna": "Pine, Juniper, Edelweiss, Alpine Rose, Wild Thyme, Scholar Tree, Shiuli Flower, Brown Bear, Red Deer, Mountain Goat, Pine Marten, Wolf, Golden Eagle, Trout, Otter, Fishing Cat"
   },
-  "lastModified": "2026-08-28T15:10:51.124Z"
+  "lastModified": "2026-08-28T15:10:51.124Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4cda2189-9f1d-4c60-a782-7101b5d88e4f/0_3_2048_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4cda2189-9f1d-4c60-a782-7101b5d88e4f/3/87dee4fa36e547dcabdc7637878eaf0cf2d2c84e3833167e3aafbf74b78f35fd/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/c3f606e2-898b-442a-9217-47333549a1ba/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c3f606e2-898b-442a-9217-47333549a1ba/3/3ccd55db37af980e55ef3abd96b5d287eb34448591494de9ebd88faea90e0e7e/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/77f3e650-17c0-48ce-8b03-37e682bb98be/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/77f3e650-17c0-48ce-8b03-37e682bb98be/3/a6c10e11db1b7252d7c5d8e4f480968cc7f9107f69c8da57cd62e942a7dfbf0d/original.png"
+      }
+    ]
+  }
 }

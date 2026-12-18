@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Pellet Crossbow",
-  "artUrl": "https://cdn.midjourney.com/07f759e7-2127-4205-beca-37b6e6db0574/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/07f759e7-2127-4205-beca-37b6e6db0574/0/0322f7ba0958125decc86b3a4ca8e2c2563b752050e0b74b1eea31b2aab3cc3d/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -32,5 +32,15 @@
   "defenseBonus": 0,
   "id": "cc1d5c3b-890e-43a1-90c9-ba39c81c7113",
   "createdAt": "2026-10-09T17:31:15.489Z",
-  "lastModified": "2026-11-10T21:15:23.941Z"
+  "lastModified": "2026-11-10T21:15:23.941Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/07f759e7-2127-4205-beca-37b6e6db0574/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/07f759e7-2127-4205-beca-37b6e6db0574/0/0322f7ba0958125decc86b3a4ca8e2c2563b752050e0b74b1eea31b2aab3cc3d/original.png"
+      }
+    ]
+  }
 }

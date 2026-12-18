@@ -3,7 +3,7 @@
   "createdAt": "2026-05-06T17:55:10.305Z",
   "lastModified": "2026-06-24T14:23:06.941Z",
   "name": "Bastard Sword",
-  "artUrl": "https://cdn.midjourney.com/244a9cc7-1d75-486c-8b54-27ef82ca20e0/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/244a9cc7-1d75-486c-8b54-27ef82ca20e0/0/21ceab90fa5a1629be08c7073211622e4fa9de4689e3c1d66a83df9342e8f148/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "839024c9-4cda-4795-935e-0551fe214b6e",
   "hasDifficulty": false,
-  "projectile": false
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/244a9cc7-1d75-486c-8b54-27ef82ca20e0/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/244a9cc7-1d75-486c-8b54-27ef82ca20e0/0/21ceab90fa5a1629be08c7073211622e4fa9de4689e3c1d66a83df9342e8f148/original.png"
+      }
+    ]
+  }
 }

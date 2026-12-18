@@ -3,12 +3,22 @@
   "isDeleted": false,
   "lastModified": "2026-07-11T00:25:12.420Z",
   "name": "Mistrust Of Magic",
-  "artUrl": "https://cdn.midjourney.com/a330c024-1130-437d-922d-bbe0bc74f127/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a330c024-1130-437d-922d-bbe0bc74f127/3/4f809ba4c5c5f55ba93e310a81715138c03a6202a936c99bb3bdcb3f9da59483/original.png",
   "description": "<p>Whenever you begin carrying, wearing or wielding a magic item, check a Condition, and you cannot clear that Condition, except by dropping or removing the magic item.</p><p>Additionally, once per rest, when you break a magic item, you gain XP equal to its cost, in Treasure.</p><p><strong>Describe what makes you suspicious of magic.</strong></p>",
   "source": "e0a69b6f-38f9-4fa5-a1ef-5e5777299e82",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "mpCost": null,
   "xpCost": 10,
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a330c024-1130-437d-922d-bbe0bc74f127/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a330c024-1130-437d-922d-bbe0bc74f127/3/4f809ba4c5c5f55ba93e310a81715138c03a6202a936c99bb3bdcb3f9da59483/original.png"
+      }
+    ]
+  }
 }

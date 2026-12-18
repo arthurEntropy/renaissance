@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Champion's Shield",
-  "artUrl": "https://cdn.midjourney.com/264fd31c-a922-4d52-85e5-03852e5dceb5/0_3.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/264fd31c-a922-4d52-85e5-03852e5dceb5/3/10693ce428f00edddd720cd74144c174a6f8c4639ace3059068ddee3bf612c38/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -30,5 +30,15 @@
   "defenseBonus": 5,
   "id": "2da28a5d-8cfd-4e8f-bc78-e0c1692692b8",
   "createdAt": "2026-10-09T17:31:26.393Z",
-  "lastModified": "2026-11-11T20:36:15.027Z"
+  "lastModified": "2026-11-11T20:36:15.027Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/264fd31c-a922-4d52-85e5-03852e5dceb5/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/264fd31c-a922-4d52-85e5-03852e5dceb5/3/10693ce428f00edddd720cd74144c174a6f8c4639ace3059068ddee3bf612c38/original.png"
+      }
+    ]
+  }
 }

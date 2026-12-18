@@ -8,18 +8,14 @@
                     <ChevronDownIcon v-else class="chevron-icon" />
                     <span>{{ group.name }} <span class="group-count">({{ group.items.length }})</span></span>
                 </h3>
-                <div v-if="!collapsedGroups[group.name]" class="art-grid" :class="`grid-size-${gridSize}`">
-                    <ArtCard v-for="artItem in group.items" :key="artItem.id" :art="artItem"
-                        :isSelected="selectedItems.includes(artItem.id)" @click="handleCardClick" />
-                </div>
+                <VirtualArtGrid v-if="!collapsedGroups[group.name]" :items="group.items" :grid-size="gridSize"
+                    :selected-ids="selectedIds" @card-click="handleCardClick" />
             </div>
         </div>
 
         <!-- Standard Display (no grouping) -->
-        <div v-else-if="paginatedArt.length > 0" class="art-grid" :class="`grid-size-${gridSize}`">
-            <ArtCard v-for="artItem in paginatedArt" :key="artItem.id" :art="artItem"
-                :isSelected="selectedItems.includes(artItem.id)" @click="handleCardClick" />
-        </div>
+        <VirtualArtGrid v-else-if="art.length > 0" :items="art" :grid-size="gridSize"
+            :selected-ids="selectedIds" @card-click="handleCardClick" />
 
         <!-- Empty State -->
         <div v-else class="empty-state">
@@ -30,14 +26,14 @@
 </template>
 
 <script setup>
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
 import { ChevronRightIcon, ChevronDownIcon } from '@heroicons/vue/24/outline'
-import ArtCard from './ArtCard.vue'
+import VirtualArtGrid from './VirtualArtGrid.vue'
 import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import { useFilterPersistence } from '@/composables/useFilterPersistence'
 
-defineProps({
-    paginatedArt: {
+const props = defineProps({
+    art: {
         type: Array,
         required: true
     },
@@ -56,6 +52,7 @@ defineProps({
 })
 
 const emit = defineEmits(['cardClick', 'add'])
+const selectedIds = computed(() => new Set(props.selectedItems))
 
 // Track collapsed state for each group by name (persisted across page views)
 const collapsedGroups = ref({})
@@ -118,94 +115,6 @@ const handleCardClick = (event, art) => {
     font-size: var(--font-size-16);
     font-weight: var(--font-weight-normal);
     color: var(--color-text-secondary);
-}
-
-/* Large Grid (default) */
-.art-grid.grid-size-large {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: var(--space-lg);
-}
-
-@media (min-width: 1400px) {
-    .art-grid.grid-size-large {
-        grid-template-columns: repeat(4, 1fr);
-    }
-}
-
-@media (max-width: 1100px) {
-    .art-grid.grid-size-large {
-        grid-template-columns: repeat(3, 1fr);
-    }
-}
-
-@media (max-width: 768px) {
-    .art-grid.grid-size-large {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 480px) {
-    .art-grid.grid-size-large {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* Small Grid (1/4 size - 8 columns) */
-.art-grid.grid-size-small {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
-    gap: var(--space-md);
-}
-
-@media (min-width: 1400px) {
-    .art-grid.grid-size-small {
-        grid-template-columns: repeat(8, 1fr);
-    }
-}
-
-@media (max-width: 1100px) {
-    .art-grid.grid-size-small {
-        grid-template-columns: repeat(6, 1fr);
-    }
-}
-
-@media (max-width: 768px) {
-    .art-grid.grid-size-small {
-        grid-template-columns: repeat(4, 1fr);
-    }
-}
-
-@media (max-width: 480px) {
-    .art-grid.grid-size-small {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-/* Small size adjustments */
-.art-grid.grid-size-small :deep(.art-card) {
-    border-radius: var(--radius-5);
-}
-
-.art-grid.grid-size-small :deep(.art-image) {
-    aspect-ratio: 1;
-}
-
-.art-grid.grid-size-small :deep(.art-info) {
-    padding: var(--space-xs);
-}
-
-.art-grid.grid-size-small :deep(.art-tags) {
-    gap: 2px;
-}
-
-.art-grid.grid-size-small :deep(.art-type) {
-    padding: 2px 4px;
-}
-
-.art-grid.grid-size-small :deep(.chip) {
-    padding: 2px 4px;
-    font-size: var(--font-size-10);
 }
 
 /* Empty State */

@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Devourer",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/be359087-7f3e-4b41-aff2-e39c96832912/0_3.png"
+    "https://images.renaissancegame.com/midjourney/v1/be359087-7f3e-4b41-aff2-e39c96832912/3/d01c7e8f5b0504abab9e1952b108744a94aad8b4f9abc3d29f77911f1592c258/original.png"
   ],
   "speed": {
     "current": 10,
@@ -300,5 +300,15 @@
     "b7e57001-0000-4000-a000-000000000002"
   ],
   "updatedAt": "2026-12-01T17:15:06.134Z",
-  "challenge": 9
+  "challenge": 9,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/be359087-7f3e-4b41-aff2-e39c96832912/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/be359087-7f3e-4b41-aff2-e39c96832912/3/d01c7e8f5b0504abab9e1952b108744a94aad8b4f9abc3d29f77911f1592c258/original.png"
+      }
+    ]
+  }
 }

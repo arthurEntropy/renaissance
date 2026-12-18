@@ -3,10 +3,20 @@
   "createdAt": "2026-02-26T18:40:01.921Z",
   "lastModified": "2026-05-15T18:26:07.038Z",
   "name": "Clever Hands",
-  "artUrl": "https://cdn.midjourney.com/bff07cab-a492-4996-9ecb-127d7f05e9ec/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/bff07cab-a492-4996-9ecb-127d7f05e9ec/0/841c664b755cd37d370b5e2063eae44168c0379bc9fb0385564891fb6bad9354/original.png",
   "description": "<p><em>Your fine features make you good with your hands.</em></p><p>Whenever you roll Dexterity, +1d.</p><p><strong>Describe your dexterousness.</strong></p>",
   "source": "b6f7cc3e-f689-4cd9-a8ed-73bf5e7f0fef",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/bff07cab-a492-4996-9ecb-127d7f05e9ec/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bff07cab-a492-4996-9ecb-127d7f05e9ec/0/841c664b755cd37d370b5e2063eae44168c0379bc9fb0385564891fb6bad9354/original.png"
+      }
+    ]
+  }
 }

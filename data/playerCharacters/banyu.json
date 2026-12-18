@@ -6,7 +6,7 @@
   "characterType": "playerCharacter",
   "name": "Banyu",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/37c85f2e-a750-4a1c-b873-45873380c874/1/a4d2e312718d6fa2ee94fbbf09edf8696d32f2474bd20af34f54f423dbe11d09/original.png"
   ],
   "speed": {
     "current": 30,
@@ -377,5 +377,15 @@
   "treasure": 1,
   "xp": 8,
   "updatedAt": "2026-11-30T16:02:56.133Z",
-  "description": ""
+  "description": "",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/37c85f2e-a750-4a1c-b873-45873380c874/0_1_640_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/37c85f2e-a750-4a1c-b873-45873380c874/1/a4d2e312718d6fa2ee94fbbf09edf8696d32f2474bd20af34f54f423dbe11d09/original.png"
+      }
+    ]
+  }
 }

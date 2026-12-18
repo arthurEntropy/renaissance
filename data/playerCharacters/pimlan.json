@@ -6,7 +6,7 @@
   "characterType": "playerCharacter",
   "name": "Pimlan",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/cbaeac9c-8720-44f8-b904-bc79ab523e7d/0_3_2048_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/cbaeac9c-8720-44f8-b904-bc79ab523e7d/3/e3aa3e123ab571a74344ca0ade68b44a9be4c0b1847d2a2f843a6f4180dba6c6/original.png"
   ],
   "speed": {
     "current": 50,
@@ -337,5 +337,15 @@
   "treasure": 8,
   "xp": 2,
   "description": "",
-  "updatedAt": "2026-08-26T18:13:47.232Z"
+  "updatedAt": "2026-08-26T18:13:47.232Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/cbaeac9c-8720-44f8-b904-bc79ab523e7d/0_3_2048_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cbaeac9c-8720-44f8-b904-bc79ab523e7d/3/e3aa3e123ab571a74344ca0ade68b44a9be4c0b1847d2a2f843a6f4180dba6c6/original.png"
+      }
+    ]
+  }
 }

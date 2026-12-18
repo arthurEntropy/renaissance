@@ -6,7 +6,7 @@
   "characterType": "beast",
   "name": "Briarwight",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/461011fb-33aa-4531-86cb-192f3f707514/0_2.png"
+    "https://images.renaissancegame.com/midjourney/v1/461011fb-33aa-4531-86cb-192f3f707514/2/29d3a33fc8e53d85c4fa07535c9520e386f8e252b4fcb8677c815c85df016798/original.png"
   ],
   "speed": {
     "current": 30,
@@ -312,5 +312,15 @@
     "b7e57001-0000-4000-a000-00000000000e"
   ],
   "updatedAt": "2026-12-01T17:01:57.557Z",
-  "challenge": 38
+  "challenge": 38,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/461011fb-33aa-4531-86cb-192f3f707514/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/461011fb-33aa-4531-86cb-192f3f707514/2/29d3a33fc8e53d85c4fa07535c9520e386f8e252b4fcb8677c815c85df016798/original.png"
+      }
+    ]
+  }
 }

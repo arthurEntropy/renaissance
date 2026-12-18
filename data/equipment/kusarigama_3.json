@@ -1,7 +1,7 @@
 {
   "isDeleted": false,
   "name": "Kusarigama",
-  "artUrl": "https://cdn.midjourney.com/944686db-a8f1-4f72-b2f7-becc15a12642/0_0.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/944686db-a8f1-4f72-b2f7-becc15a12642/0/89e1369e9ce9ecd8483420a5d972482d70a57166cc165b201f0b1062ced219a7/original.png",
   "description": "",
   "successes": null,
   "improvements": [],
@@ -38,5 +38,15 @@
   "defenseBonus": 0,
   "id": "89aff05d-becd-4f6a-a247-6e390bc9ddcd",
   "createdAt": "2026-10-09T17:31:15.542Z",
-  "lastModified": "2026-11-10T21:09:04.557Z"
+  "lastModified": "2026-11-10T21:09:04.557Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/944686db-a8f1-4f72-b2f7-becc15a12642/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/944686db-a8f1-4f72-b2f7-becc15a12642/0/89e1369e9ce9ecd8483420a5d972482d70a57166cc165b201f0b1062ced219a7/original.png"
+      }
+    ]
+  }
 }

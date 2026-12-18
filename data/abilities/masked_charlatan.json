@@ -1,12 +1,30 @@
 {
   "id": "18263712-9083-4dc8-a693-8eff7ab9548d",
   "createdAt": "2026-04-03T13:30:42.123Z",
-  "lastModified": "2026-07-15T12:13:41.574Z",
+  "lastModified": "2026-12-14T20:57:18.619Z",
   "name": "Masked Charlatan",
-  "artUrl": "https://cdn.midjourney.com/d667e060-f2e2-4b4a-bbca-4c5d2e96c710/0_0.png",
-  "description": "<p>You are able to wear Mesmer’s Masks, a special equipment type. While worn, a Mask magically adheres to your face and cannot be removed except by you. Putting on or removing a Mask costs a half action.</p><p>When you put on a Mask for the first time, roll the Mask’s Discovery Skill to set its Discovery Number. Once per day per Mask, you may re-roll its Discovery Skill to set a new Discovery Number.</p><p>You may attempt to discover a Mask’s abilities using <em>Mesmerize</em>. Once gained, Mesmer abilities may be used while wearing any Mesmer’s Mask.</p><p><strong>Describe how you wear your Masks.</strong></p>",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d667e060-f2e2-4b4a-bbca-4c5d2e96c710/0/f67db4d989f565d314636f080de4dfb5fe33af474b1ad8bbaba175d44e5582d3/original.png",
+  "description": "<p>You are able to wear Mesmer’s Masks, a special equipment type. While worn, a Mask magically adheres to your face and cannot be removed except by you. Putting on or removing a Mask costs a half action.</p><p>When you put on a new Mask for the first time, roll the Mask’s Discovery Skill to set its Discovery Number. Once per day per Mask, you may meditate over it for 10 minutes to re-roll its Discovery Skill to set a new Discovery Number.</p><p>You may attempt to discover a Mask’s abilities using <em>Mesmerize</em>. Once gained, Mesmer abilities may be used while wearing any Mesmer’s Mask.</p><p><strong>Describe how you wear your Masks.</strong></p>",
   "source": "dab3e414-0118-49be-9779-4e3018cdba71",
   "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
   "canBeActive": false,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "improvements": [
+    {
+      "name": "Master of Masks",
+      "description": "<p>Your base MP increases by your HEART score. Recalculate this increase as your HEART score changes.</p>",
+      "xpCost": 30,
+      "id": "d3588cca-bb6c-44c1-b6fe-15890413ecb4"
+    }
+  ],
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d667e060-f2e2-4b4a-bbca-4c5d2e96c710/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d667e060-f2e2-4b4a-bbca-4c5d2e96c710/0/f67db4d989f565d314636f080de4dfb5fe33af474b1ad8bbaba175d44e5582d3/original.png"
+      }
+    ]
+  }
 }

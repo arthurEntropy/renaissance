@@ -7,9 +7,29 @@
   "name": "Tierney's Magic Nifty Trinkets",
   "description": "<p>If you choose to use this world module, in practically every city and town of this world, Our Heroes find the same gaudy, multicolored shop tent. There is a hand-painted sign that reads \"Tierney's Magic Nifty Trinkets\" and the faint pulse of music from inside invites them in. There is a rush of air and noise, and a brief feeling of nausea as Our Heroes cross the threshold. Inside they find a dizzying panoply of strange and wonderful wares, arrayed on magically levitating spiral shelves which disappear in the hazy darkness of the upper reaches of the tent.</p><p>From behind the counter appears an affable little man with a snow white beard, rosy cheeks, and a brightly colored cloak that shifts as he moves. He is an enthusiastic salesman, taking great pride in his wares - which he claims to have crafted himself - and great interest in Our Heroes, who (he will cheerily explain) are his first customers in \"some centuries!\"</p><p>He has no memory of when or how he came be in this tent, and he cannot leave it. He has an obvious talent for crafting unusual magic items, but he's not sure when, where or how he developed such a talent. Despite his apparent entrapment, he seems content to make the most of it, and his store of good cheer seems inexhaustable.</p><p>Should our heroes inquire of others about Tierney's tent, they will find that they are the only ones who can see it. Tierney also has no idea why this is so.</p><p>Who is Tierney? How did he become trapped in this tent? Why can Our Heroes see him? These are questions to ponder while perusing his prolific output of unusual - and occasionally even useful - works.</p>",
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/b34d581a-c8a8-4ce7-ae9f-865c84bc3536/0_1_640_N.webp"
+    "https://images.renaissancegame.com/midjourney/v1/b34d581a-c8a8-4ce7-ae9f-865c84bc3536/1/a5f47d1b71ab665eebc306a0b2d94bab595beb2ce829d6c2cfd17a2bedb9908f/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/73a4a3ad-0b64-40d0-ae40-a30a78f50eff/0_3.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/af27a2a3-0296-497d-8046-93954509492b/0_1.png",
-  "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b"
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/73a4a3ad-0b64-40d0-ae40-a30a78f50eff/3/d6285b2a0847e02d5fbdbcca52eb388ae7943935c718ce1b58df427b4b651958/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/af27a2a3-0296-497d-8046-93954509492b/1/615d5a8aa94bb8c0c51494fad85652528d1be5da39d0043aef115b5dcbc612a4/original.png",
+  "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b34d581a-c8a8-4ce7-ae9f-865c84bc3536/0_1_640_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b34d581a-c8a8-4ce7-ae9f-865c84bc3536/1/a5f47d1b71ab665eebc306a0b2d94bab595beb2ce829d6c2cfd17a2bedb9908f/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/73a4a3ad-0b64-40d0-ae40-a30a78f50eff/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/73a4a3ad-0b64-40d0-ae40-a30a78f50eff/3/d6285b2a0847e02d5fbdbcca52eb388ae7943935c718ce1b58df427b4b651958/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/af27a2a3-0296-497d-8046-93954509492b/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/af27a2a3-0296-497d-8046-93954509492b/1/615d5a8aa94bb8c0c51494fad85652528d1be5da39d0043aef115b5dcbc612a4/original.png"
+      }
+    ]
+  }
 }

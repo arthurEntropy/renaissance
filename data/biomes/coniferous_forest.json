@@ -1,7 +1,7 @@
 {
   "name": "Coniferous Forest",
   "description": "Dense stands of cone-bearing evergreen trees such as spruce, fir, and pine, adapted to cool climates and thin, acidic soils.",
-  "artUrl": "https://cdn.midjourney.com/82afe4d4-a4b4-4d22-85b8-8993c9827122/0_2.png",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/82afe4d4-a4b4-4d22-85b8-8993c9827122/2/e0de08c70b3a013c411aff53cf02d89f0427c18c58ae015e1ee2b0cc5b83daa7/original.png",
   "tags": [
     "forest",
     "cold"
@@ -9,5 +9,15 @@
   "index": 6,
   "id": "6bb4d641-6345-49af-85ce-e0902b9b3348",
   "createdAt": "2026-03-04T13:54:37.411Z",
-  "lastModified": "2026-03-04T15:10:43.480Z"
+  "lastModified": "2026-03-04T15:10:43.480Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/82afe4d4-a4b4-4d22-85b8-8993c9827122/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/82afe4d4-a4b4-4d22-85b8-8993c9827122/2/e0de08c70b3a013c411aff53cf02d89f0427c18c58ae015e1ee2b0cc5b83daa7/original.png"
+      }
+    ]
+  }
 }

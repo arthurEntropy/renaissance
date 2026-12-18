@@ -1,10 +1,10 @@
 {
   "id": "a066761b-bab3-410a-90bf-399ef93e143b",
   "createdAt": "2026-04-03T15:26:14.646Z",
-  "lastModified": "2026-10-12T17:48:50.240Z",
+  "lastModified": "2026-12-15T16:19:34.251Z",
   "name": "Arcane Eye",
-  "artUrl": "https://cdn.midjourney.com/93c0025f-52eb-41fe-b6e9-059984f16437/0_2.png",
-  "description": "<p><em>Concentration, up to 1 hour.</em></p><p>You create an invisible magical sensor at a point you choose within short range. The sensor hovers in the air, has the same vision as you, and can look in every direction. You see through the sensor in addition to your own natural sight.</p><p>You may spend an action to move the sensor up to short range from its current location in any direction. The sensor cannot pass through openings smaller than 1 inch in diameter.</p><p><strong>Describe how you experience this sense.</strong></p>",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/93c0025f-52eb-41fe-b6e9-059984f16437/2/dd1070ea41c8b68d18090041217bd0be00a00919c6ff507ba321d87f75625d1e/original.png",
+  "description": "<p><em>Concentration, up to 1 hour.</em></p><p>You create an invisible magical sensor at a point you choose within short range. The sensor hovers in the air, has the same vision as you, and can look in every direction. You see through the sensor in addition to your own natural sight.</p><p>You may spend an action to move the sensor up to short range from its current location in any direction. The sensor cannot pass through openings smaller than 1 inch in diameter.</p><p><strong>Describe your arcane sight.</strong></p>",
   "improvements": [
     {
       "name": "Arcane Ear",
@@ -26,5 +26,15 @@
   "mpCost": 4,
   "xpCost": 20,
   "canBeActive": true,
-  "hasDifficulty": false
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/93c0025f-52eb-41fe-b6e9-059984f16437/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/93c0025f-52eb-41fe-b6e9-059984f16437/2/dd1070ea41c8b68d18090041217bd0be00a00919c6ff507ba321d87f75625d1e/original.png"
+      }
+    ]
+  }
 }

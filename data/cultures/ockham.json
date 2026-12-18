@@ -5,10 +5,10 @@
   "description": "<p>This is a town that gets burnt to the ground. Your story can start before it happens or after it happens, but it happens.</p><p>Before it happens, it's the center of trade for a broad, green, bread-basket region that includes the outlying hamlets of Eashing, Wattle and Send. There is a different festival nearly every week, each drawing a different patchwork of folk from the surrounding fields and hills. The land is plentiful and life is thundering blissful towards death.</p><p>After it happens - and it's up to you when and why and how it happens - it is a place agape, newly awake to the full depth of cruelty and horror that this world contains. There is a wandering time, a casting-about for meaning. But as the people begin to dig through the charred ruin of their former lives, they pick out the nails from the ashes. What will they do with their anger? What will they become?</p>",
   "isDeleted": false,
   "featuredArtUrls": [
-    "https://cdn.midjourney.com/278d2797-a260-43db-87e8-5639df48152e/0_1.png"
+    "https://images.renaissancegame.com/midjourney/v1/278d2797-a260-43db-87e8-5639df48152e/1/0c92fcf3be601802581d40e2a58fce5f7a8efafd71078df4800c0f65cb9270ea/original.png"
   ],
-  "backgroundImage": "https://cdn.midjourney.com/308a2b3a-4b13-43b8-b089-71a57bc1364b/0_2_2048_N.png",
-  "cardBackgroundImage": "https://cdn.midjourney.com/077407d0-f6fb-4245-81ae-07c31bbce5d9/0_1.png",
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/308a2b3a-4b13-43b8-b089-71a57bc1364b/2/6633e0c222391aa7e84894e0afb0eb9e0745dcf55f67a9920b9fde6c0fc40ef0/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/077407d0-f6fb-4245-81ae-07c31bbce5d9/1/0860a717feee1b218b422417e9612be96130bc2bf3bdf43f0ad642da7de8826c/original.png",
   "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
   "playlists": [
     "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/ockham-before/pl.u-yZyVjgLCqRNX7y?theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark\"></iframe>",
@@ -45,5 +45,25 @@
     "pointsOfInterest": "The Festival Square, The Grand Fountain, The Exchange House, The Tithing Barn, The Hollow Tree, Cheese Hill, Ledgeward's Clover Farm, The Falls At Ottershaw",
     "floraFauna": "Oak, Willow, Beech, Elderberry, Wild Garlic, Nettles, Foxglove, Crow, Hedgehog, Vole, Red Deer, Silver Minnow, Screech Owl, Toad, Lark"
   },
-  "lastModified": "2026-11-09T17:04:18.356Z"
+  "lastModified": "2026-11-09T17:04:18.356Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/278d2797-a260-43db-87e8-5639df48152e/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/278d2797-a260-43db-87e8-5639df48152e/1/0c92fcf3be601802581d40e2a58fce5f7a8efafd71078df4800c0f65cb9270ea/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/308a2b3a-4b13-43b8-b089-71a57bc1364b/0_2_2048_N.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/308a2b3a-4b13-43b8-b089-71a57bc1364b/2/6633e0c222391aa7e84894e0afb0eb9e0745dcf55f67a9920b9fde6c0fc40ef0/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/077407d0-f6fb-4245-81ae-07c31bbce5d9/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/077407d0-f6fb-4245-81ae-07c31bbce5d9/1/0860a717feee1b218b422417e9612be96130bc2bf3bdf43f0ad642da7de8826c/original.png"
+      }
+    ]
+  }
 }
