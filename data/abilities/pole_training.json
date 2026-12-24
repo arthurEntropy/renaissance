@@ -1,27 +1,27 @@
 {
   "id": "c2d5d451-32de-401f-bed5-572f2b33b474",
   "isDeleted": false,
-  "lastModified": "2026-12-15T21:22:08.595Z",
+  "lastModified": "2026-12-21T20:49:06.664Z",
   "name": "Pole Training",
   "artUrl": "https://images.renaissancegame.com/midjourney/v1/1f75eb74-4472-430d-8a27-9fff352bbed3/3/87c17e71445cce8b2660a8bb5786f192a5f4e0c9ac216a8de00fe05eb6701687/original.png",
-  "description": "<p>You gain martial training in all grades of the Acrobat's Pole, a special weapon type.</p><p>Whenever you make an attack with an Acrobat's Pole, you may either make one attack against one creature or two attacks against two different creatures.</p><p><strong>Describe your technique.</strong></p>",
+  "description": "<p>You gain martial training in the Acrobat's Pole, a special weapon type.</p><p>Whenever you make an attack with an Acrobat's Pole, you may either make one attack against one creature or two attacks against two different creatures.</p><p><strong>Describe your technique.</strong></p>",
   "improvements": [
     {
       "name": "Vault",
-      "description": "<p>Once per round, you may use your Acrobat's Pole to enhance your movement. Choose one:</p><ul><li><p>Your jump distance is doubled for your next jump this turn.</p></li><li><p>Your jump height is doubled for your next jump this turn.</p></li><li><p>You negate 10 ft of falling damage.</p></li></ul><p>In either case, the increase does not cost you additional movement.</p>",
+      "description": "<p>Once per round, you may use your Acrobat's Pole to enhance your movement. Choose one:</p><ul><li><p>Your jump distance is doubled for your next jump this turn.</p></li><li><p>Your jump height is doubled for your next jump this turn.</p></li><li><p>You negate 10 ft of falling damage.</p></li></ul><p></p>",
       "xpCost": 5,
       "id": "760035e3-1fef-5572-b37a-3ce81e5a1fe9"
     },
     {
       "name": "Moulinette",
-      "description": "<p>When you make a melee attack with an Acrobat's Pole and land a hit, you may spend 1 additional action to attack all creatures within reach simultaneously with the same single attack roll, skipping Engagement.</p>",
-      "xpCost": 5,
+      "description": "<p>When you make a melee attack with an Acrobat's Pole and land a hit, you may spend an additional action to attack each creature adjacent to you simultaneously with the same single attack roll, skipping Engagement.</p>",
+      "xpCost": 15,
       "id": "19a4a68e-f275-56f3-9b3e-5e968dd31c9f"
     },
     {
       "name": "Sweep The Leg",
       "description": "<p>When you make a melee attack with an Acrobat's Pole and land a hit, you may spend an additional action to roll Dexterity vs Dexterity against the creature you hit. On a win, the creature is knocked prone, and if the hit was part of a Moulinette attack, you may repeat the Dexterity vs Dexterity roll against each subsequent target of this attack until you lose.</p>",
-      "xpCost": 5,
+      "xpCost": 10,
       "id": "890e9d98-2642-5a4b-912c-653892fc4d2d"
     }
   ],

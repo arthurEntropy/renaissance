@@ -1,0 +1,44 @@
+{
+  "id": "d9dc19e0-c767-47ec-b1cd-d147c48a8f82",
+  "isDeleted": false,
+  "createdAt": "2026-12-04T17:05:43.300Z",
+  "lastModified": "2026-12-10T21:37:57.650Z",
+  "name": "Crude Cauldron",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/25538cef-0659-4ade-ad72-9c70adace951/2/415e9f8f2339e709e3d79216fa241c5051a444169b72f0d6fc4c0d43a2d99fcd/original.png",
+  "description": "<p><strong>Cook 1</strong>: plant, animal</p><p><em>Task time: 1 hour</em></p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": false,
+  "type": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "subtype": "d32e0571-54c4-434f-b5fd-d75d3d4bbfe9",
+  "grade": null,
+  "weight": 0,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/25538cef-0659-4ade-ad72-9c70adace951/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/25538cef-0659-4ade-ad72-9c70adace951/2/415e9f8f2339e709e3d79216fa241c5051a444169b72f0d6fc4c0d43a2d99fcd/original.png"
+      }
+    ]
+  }
+}

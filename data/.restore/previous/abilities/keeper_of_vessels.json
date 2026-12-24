@@ -1,0 +1,34 @@
+{
+  "id": "c59e50f9-4063-4066-bc80-c634b3b5aacf",
+  "isDeleted": false,
+  "createdAt": "2026-02-02T20:54:44.191Z",
+  "lastModified": "2026-07-15T01:30:31.486Z",
+  "name": "Keeper of Vessels",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/12c351aa-b953-4bc9-8ec5-aebb51f67e6e/3/61070b2f0a440ad4afc0b36581c79ffcd61c7c417b7877cd1f4539615913e248/original.png",
+  "description": "<p>Each rest, choose up to 3 vessels you are carrying. These become your active vessels, which can be used for your <em>Summon</em> ability. Any previously active vessels that you don't choose become inactive.</p><p>Also, at the end of each rest, each creature in one of your vessels (active or not) regains Endurance equal to its its BODY score, plus the Keeping of the vessel.</p><p><strong>Describe how you carry your vessels.</strong></p>",
+  "improvements": [
+    {
+      "name": "The Very Best",
+      "description": "<p>You may choose up to 6 active vessels instead.</p>",
+      "xpCost": 30,
+      "id": "3e948b42-5cb6-4672-a8fa-c218b5412cd9"
+    }
+  ],
+  "source": "558abd15-f90f-40d7-80d8-df73a37f977c",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": null,
+  "manaCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/12c351aa-b953-4bc9-8ec5-aebb51f67e6e/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/12c351aa-b953-4bc9-8ec5-aebb51f67e6e/3/61070b2f0a440ad4afc0b36581c79ffcd61c7c417b7877cd1f4539615913e248/original.png"
+      }
+    ]
+  }
+}

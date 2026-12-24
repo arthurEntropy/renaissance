@@ -1,0 +1,44 @@
+{
+  "id": "55e9b8e1-04fe-4871-9316-acdbcda0302a",
+  "isDeleted": false,
+  "createdAt": "2026-12-03T15:34:44.836Z",
+  "lastModified": "2026-12-10T21:16:11.223Z",
+  "name": "Crude Axe",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3ef15123-9462-4947-924c-abfd20195661/0/ad77ed62da36f520a164a879b4433e13f1a44172ee29b0d49994911beac1e76c/original.png",
+  "description": "<p>When you Gather with this tool, roll 1d4.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": true,
+  "type": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "subtype": "fcb2eb2e-58cb-4dbc-bde5-a83b0ff91555",
+  "grade": "",
+  "weight": 4,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3ef15123-9462-4947-924c-abfd20195661/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3ef15123-9462-4947-924c-abfd20195661/0/ad77ed62da36f520a164a879b4433e13f1a44172ee29b0d49994911beac1e76c/original.png"
+      }
+    ]
+  }
+}

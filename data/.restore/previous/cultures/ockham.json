@@ -1,0 +1,69 @@
+{
+  "id": "0c876a74-a89b-42dc-b76a-4592a0478d81",
+  "conceptType": "CULTURE",
+  "name": "Ockham",
+  "description": "<p>This is a town that gets burnt to the ground. Your story can start before it happens or after it happens, but it happens.</p><p>Before it happens, it's the center of trade for a broad, green, bread-basket region that includes the outlying hamlets of Eashing, Wattle and Send. There is a different festival nearly every week, each drawing a different patchwork of folk from the surrounding fields and hills. The land is plentiful and life is thundering blissful towards death.</p><p>After it happens - and it's up to you when and why and how it happens - it is a place agape, newly awake to the full depth of cruelty and horror that this world contains. There is a wandering time, a casting-about for meaning. But as the people begin to dig through the charred ruin of their former lives, they pick out the nails from the ashes. What will they do with their anger? What will they become?</p>",
+  "isDeleted": false,
+  "featuredArtUrls": [
+    "https://images.renaissancegame.com/midjourney/v1/278d2797-a260-43db-87e8-5639df48152e/1/0c92fcf3be601802581d40e2a58fce5f7a8efafd71078df4800c0f65cb9270ea/original.png"
+  ],
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/308a2b3a-4b13-43b8-b089-71a57bc1364b/2/6633e0c222391aa7e84894e0afb0eb9e0745dcf55f67a9920b9fde6c0fc40ef0/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/077407d0-f6fb-4245-81ae-07c31bbce5d9/1/0860a717feee1b218b422417e9612be96130bc2bf3bdf43f0ad642da7de8826c/original.png",
+  "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
+  "playlists": [
+    "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/ockham-before/pl.u-yZyVjgLCqRNX7y?theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark\"></iframe>",
+    "<iframe allow=\"autoplay *; encrypted-media *;\" frameborder=\"0\" height=\"450\" style=\"width:100%;max-width:660px;overflow:hidden;background:transparent;\" sandbox=\"allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation\" src=\"https://embed.music.apple.com/us/playlist/ockham-after/pl.u-zPyLJMgCxaR5Xr?theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark&theme=dark\"></iframe>"
+  ],
+  "hooks": [
+    {
+      "id": "8c66ff02-ec2c-4ded-960b-06d5ee8e3d22",
+      "name": "The Road Is Not Safe",
+      "description": "<p>Farmers and merchants have been arriving in town with empty carts, bruised faces and high tempers. It seems a troop of bandits has been raiding on the road with increasing frequency, and the mayor has been slow to address the problem. Under duress from an angry mob, the mayor offers a reward for anyone who can put an end to this trouble on the road.</p>",
+      "gmNotes": "<p>Should Our Heroes take up the call, they should readily find tracks leading to a cave. What follows should be a jolly-good cave crawl, perhaps two or three chambers in length, with reasonably challenging but surmountable bandit and bandit-adjacent foes.</p><p>The final, much-larger chamber should reveal an organized operation of theft and repackaging-for-resale, being led by... the mayor(!), who has humped themself double-time to get here before Our Heroes and intends to destroy them with something unexpected and powerful: perhaps a faithful ogre in a pit or some other less-blunt instrument?</p><p>Should Our Heroes prove victorious and should they choose to return to Ockham, perhaps it becomes apparent that others in town were secretly invested in this operation and are less than pleased at its demise. What trouble have they stirred up for themselves?</p><p>Bonus points for foreshadowing this illicit operation with items and/or foodstuffs for sale in town at the outset of the quest that are of notable quality and mysterious origin. Further accolades for including in the large cave chamber noncombatant laborers, kitchen staff, etc. who were ignorant of the evil of their employer's machinations and who muddy the moral waters of Our Heroes' putting things to rights.</p>",
+      "index": 0
+    },
+    {
+      "id": "ef3e441b-455e-4b91-95b8-58263289d699",
+      "name": "A Mysterious Advertisement",
+      "description": "<p>One morning, mysterious posters appear all over town, advertising \"Geori Rempler's Traveling School of the Adventuring Arts\" - an institution nobody has ever heard of. Prospective students are to appear at the Grand Fountain at noon on the next festival day.</p>",
+      "gmNotes": "<p>Geori Rempler turns out to be an apparently experienced adventurer who offers a three-part, fast-track course in exchange for half of any treasure found during the course.</p><p>The first part of the course should be simple, relatively easy, should present a clear moral imperative and should secure enough treasure to entice Our Heroes to continue the course.</p><p>The second should be similarly straightforward, but a danger should present itself that requires Prof. Rempler to reveal a degree of surprising or even frightening power previously hidden. The treasure is proportionately larger.</p><p>The third part should either:</p><p>A) reveal Prof. Rempler to have stumbled into something very unexpected, dangerous and beyond his skill: he will perish unless Our Heroes intervene; or</p><p>B) reveal Prof. Rempler to be exploiting Our Heroes in some way - perhaps by bringing them into a dangerous situation as expendable forces, or by turning on them and attempting to rob them once a particularly large take of treasure is secured.</p>",
+      "index": 1
+    },
+    {
+      "id": "9d8c7dee-7177-49c5-9738-ce8d9976e04e",
+      "name": "Rapier For Sale",
+      "description": "<p>On a busy festival day, a nervous man is standing in the middle of the Festival Square attempting to sell a very fancy bejeweled rapier. His garments suggest a scholar more than a merchant and he is doing a very bad job convincing passersby of the rapier's great value.</p>",
+      "gmNotes": "<p>The man is indeed a scholar whose research led him to visit this region in search of a long-lost artifact of great cultural, magical and military significance - the very rapier he's \"selling.\" He will not offer this information readily, and his frequent nervous glances into the crowd may indicate a connection with a few tough-looking ruffians keeping a close eye on him. These latter are of course local ne'er-do-wells who caught wind of his discovery and who now hope to make some easy coin from the forced sale of the item.</p><p>These goons will flee if confronted with lethal force, but will return in much greater numbers at the next opportunity for an ambush - perhaps breaking into Our Heroes' lodgings in the middle of the night?</p><p>Should Our Heroes manage to foil these threats and secure the scholar's safety, he will share his research with them. If he is killed or otherwise lost in the shuffle, they should find their way to his lodgings, where his research is gathered in a journal.</p><p>Either way, the research indicates that there are a number of other companion artifacts that are worth Questing after. What is their number? What is their significance? What is their power? Who else might be after them?</p>",
+      "index": 2
+    }
+  ],
+  "localFlavor": {
+    "names": "Hugh, Albie, Benedict, Miles, Rupert, Imogen, Stickney, Harriet, Tamsin, Elspeth, Marnie, Rowan, Kit, June, Enid, Robin, Edmund, Cecily, Anselm, Palfrey, Lettice, Simeon",
+    "occupations": "Butcher, Baker, Brewer, Chandler, Shepherd, Miller, Broker, Blacksmith, Carpenter, Cooper, Weaver, Potter, Tanner, Carney,  Mason, Thatcher, Midwife, Gardener",
+    "publicHouses": "The Stripey Pig, Barley Mow, The Green Woman, The Sign Of The Bear, The Running Mare, Stickney's Tavern, Cricketer's, The Shepherd's Legs, The Black Swan",
+    "vittles": "Cider, Mead, Barley Bread, Oat Porridge, Smoked Shad, Salted Pork, Stewed Lentils, Hard Cheese, Fresh Apples, Pickled Onions, Roasted Turnips, Honey Cakes, Black Pudding, Small Beer, Snipe-On-A-Stick",
+    "pointsOfInterest": "The Festival Square, The Grand Fountain, The Exchange House, The Tithing Barn, The Hollow Tree, Cheese Hill, Ledgeward's Clover Farm, The Falls At Ottershaw",
+    "floraFauna": "Oak, Willow, Beech, Elderberry, Wild Garlic, Nettles, Foxglove, Crow, Hedgehog, Vole, Red Deer, Silver Minnow, Screech Owl, Toad, Lark"
+  },
+  "lastModified": "2026-11-09T17:04:18.356Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/278d2797-a260-43db-87e8-5639df48152e/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/278d2797-a260-43db-87e8-5639df48152e/1/0c92fcf3be601802581d40e2a58fce5f7a8efafd71078df4800c0f65cb9270ea/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/308a2b3a-4b13-43b8-b089-71a57bc1364b/0_2_2048_N.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/308a2b3a-4b13-43b8-b089-71a57bc1364b/2/6633e0c222391aa7e84894e0afb0eb9e0745dcf55f67a9920b9fde6c0fc40ef0/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/077407d0-f6fb-4245-81ae-07c31bbce5d9/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/077407d0-f6fb-4245-81ae-07c31bbce5d9/1/0860a717feee1b218b422417e9612be96130bc2bf3bdf43f0ad642da7de8826c/original.png"
+      }
+    ]
+  }
+}

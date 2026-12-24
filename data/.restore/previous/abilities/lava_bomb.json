@@ -1,0 +1,23 @@
+{
+  "id": "76d0f3b6-94d6-4a55-962a-fefb74f52fd0",
+  "isDeleted": false,
+  "createdAt": "2026-11-24T14:23:54.530Z",
+  "lastModified": "2026-11-29T16:31:47.048Z",
+  "name": "Lava Bomb",
+  "artUrl": null,
+  "description": "<p>Roll Dexterity vs Defense against a creature within medium range. On a pass, 1d4+BODY damage.</p>",
+  "successes": "<p>✨: +1d damage.</p><p>🌞: On a pass, the creature takes an additional 1d4 damage at the start of its next turn.</p>",
+  "improvements": [],
+  "source": "8ed6067c-6899-41b7-9bd0-a56d8b9d4b5f",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": null,
+  "xpCost": 5,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

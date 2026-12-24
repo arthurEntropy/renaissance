@@ -1,0 +1,24 @@
+{
+  "id": "b11eb6ec-7cd1-4bf0-92d0-574786ed6b52",
+  "isDeleted": false,
+  "lastModified": "2026-12-14T18:24:30.858Z",
+  "name": "Veteran's Instincts",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e97dd9c5-a80c-4ddc-894f-3b48053b02d5/1/1d578c14b5304c6a143bb3d2af09f8f5637a54061c5cfb8443c758373781f501/original.png",
+  "description": "<p>At the beginning of each combat, for each level of <em>Swagger </em>you have, choose one:</p><ul><li><p>Your initiative roll is favored.</p></li><li><p>Two of your allies' initiative rolls are favored.</p></li><li><p>Choose up to three creatures within long range. You learn their current Defense scores.</p></li></ul><p><strong>Describe how you size up the battlefield.</strong></p>",
+  "source": "45ca935d-938b-4974-961c-4171cc388904",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": 10,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e97dd9c5-a80c-4ddc-894f-3b48053b02d5/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e97dd9c5-a80c-4ddc-894f-3b48053b02d5/1/1d578c14b5304c6a143bb3d2af09f8f5637a54061c5cfb8443c758373781f501/original.png"
+      }
+    ]
+  }
+}

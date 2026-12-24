@@ -1,0 +1,23 @@
+{
+  "id": "31fa6af1-f845-4e11-a58c-a685dbddca70",
+  "isDeleted": true,
+  "createdAt": "2026-12-04T16:00:12.853Z",
+  "lastModified": "2026-12-04T16:01:44.004Z",
+  "name": "New Ability",
+  "artUrl": null,
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": false,
+  "actionCost": null,
+  "mpCost": null,
+  "xpCost": null,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

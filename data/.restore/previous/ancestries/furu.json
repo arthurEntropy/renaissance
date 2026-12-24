@@ -1,0 +1,37 @@
+{
+  "id": "d5e3228b-1d04-4503-8ec6-3210d420c082",
+  "conceptType": "ANCESTRY",
+  "name": "Furu",
+  "description": "<p>The Furu arose in quiet lands where watchfulness meant survival. They developed exceptional powers of observation and recall, and in their havens they filled the silence with stories. Typically tall and striking, with owl-like features, their eyes are piercing and their vestigial wings allow them to glide and perch in high places: the better to observe.</p>",
+  "isDeleted": false,
+  "featuredArtUrls": [
+    "https://images.renaissancegame.com/midjourney/v1/4d48d295-4aa2-46bb-9db0-448f8c241347/1/dd3c96240e168fd73c09ce3fb9a35be29826346d277f62e35c2f4cc045afe11e/original.png"
+  ],
+  "backgroundImage": "",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/7e60824c-94bc-4137-a4f5-5d1fe560553d/2/8cbc0a41cf70e0e985f2da47e3db185744b6b73e1e30a5f733a57071700f0579/original.png",
+  "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
+  "lastModified": "2026-08-28T17:48:08.572Z",
+  "physiology": {
+    "heightMin": 6,
+    "heightMax": 7,
+    "weightMin": 100,
+    "weightMax": 325,
+    "lifespan": 120,
+    "speed": 30
+  },
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4d48d295-4aa2-46bb-9db0-448f8c241347/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4d48d295-4aa2-46bb-9db0-448f8c241347/1/dd3c96240e168fd73c09ce3fb9a35be29826346d277f62e35c2f4cc045afe11e/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/7e60824c-94bc-4137-a4f5-5d1fe560553d/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7e60824c-94bc-4137-a4f5-5d1fe560553d/2/8cbc0a41cf70e0e985f2da47e3db185744b6b73e1e30a5f733a57071700f0579/original.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "71514016-e2a6-4a6d-97e7-df00d89d94d3",
+  "isDeleted": false,
+  "lastModified": "2026-07-10T23:53:49.025Z",
+  "name": "Tumble",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/11b3a992-59ef-4738-be92-fe6c674b49bf/2/decd36062bf69fe879cddf3f1f7c6a520e76aeb8eda3ff83b1c9f1557495ba7a/original.png",
+  "description": "<p>This turn, whenever you would provoke an opportunity attack from a creature, first roll Dexterity vs Dexterity against the creature. On a win, they do not get to make an opportunity attack.</p><p><strong>Describe how you move past them.</strong></p>",
+  "improvements": [],
+  "source": "e10d7d9f-9d93-46b0-9846-d60241031644",
+  "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
+  "mpCost": 0,
+  "xpCost": 10,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/11b3a992-59ef-4738-be92-fe6c674b49bf/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/11b3a992-59ef-4738-be92-fe6c674b49bf/2/decd36062bf69fe879cddf3f1f7c6a520e76aeb8eda3ff83b1c9f1557495ba7a/original.png"
+      }
+    ]
+  }
+}

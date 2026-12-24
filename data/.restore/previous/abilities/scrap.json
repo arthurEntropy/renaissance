@@ -1,0 +1,33 @@
+{
+  "id": "7e6d8553-5f46-4c1b-99da-cb40a64bb334",
+  "isDeleted": false,
+  "createdAt": "2026-12-08T14:35:45.469Z",
+  "lastModified": "2026-12-09T14:43:52.114Z",
+  "name": "Scrap",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/bfead1d5-8766-4595-80f5-56abab943931/2/4fb69d9d6a967aebee12d5b4cdd353e150647fb2c63fd9737eea137b7f8150f3/original.png",
+  "description": "<p><em>Preparation time: the task time of the workbench you're using.</em></p><p>You destroy an existing item and salvage materials from it. Choose and gain 1 material from the item's type's form, of a Keeping equal to half the item's Keeping, rounded up.</p><p>The workbench indicates which the types of materials and the highest-possible Keeping of materials it can salvage. <em>For example, a workbench with \"</em>Scrap 3: metal\"<em> can salvage metal materials of Keeping 3 or less.</em></p><p><strong>Describe your process.</strong></p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": false,
+  "actionCost": "c7ea4889-0dc9-40cb-a437-70329cac43ab",
+  "mpCost": null,
+  "xpCost": 20,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/bfead1d5-8766-4595-80f5-56abab943931/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bfead1d5-8766-4595-80f5-56abab943931/2/4fb69d9d6a967aebee12d5b4cdd353e150647fb2c63fd9737eea137b7f8150f3/original.png"
+      }
+    ]
+  }
+}

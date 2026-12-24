@@ -1,0 +1,44 @@
+{
+  "id": "c0e152e4-13b2-4001-b955-4e983debb0a9",
+  "isDeleted": false,
+  "createdAt": "2026-12-03T15:34:44.836Z",
+  "lastModified": "2026-12-10T21:20:36.934Z",
+  "name": "Fine Axe",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/0c14317c-1ac5-46d2-85f1-147024ad669d/0/a42c02834a58d27dee4e530e262a08d99d291969ceb98d21b76768e4e3368df1/original.png",
+  "description": "<p>When you Gather with this tool, roll 1d8.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "keeping": "4d5e6f7a-8b9c-4d0e-1f2a-3b4c5d6e7f8a",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": true,
+  "type": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "subtype": "fcb2eb2e-58cb-4dbc-bde5-a83b0ff91555",
+  "grade": "",
+  "weight": 6,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/0c14317c-1ac5-46d2-85f1-147024ad669d/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/0c14317c-1ac5-46d2-85f1-147024ad669d/0/a42c02834a58d27dee4e530e262a08d99d291969ceb98d21b76768e4e3368df1/original.png"
+      }
+    ]
+  }
+}

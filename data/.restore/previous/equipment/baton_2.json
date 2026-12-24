@@ -1,0 +1,49 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:18:51.907Z",
+  "name": "Baton",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/79c35fab-3ef5-448e-8846-cc3201955b30/0/fa2b1677793f388331fb3ec13c4eb015d5b60ca58b6c2da7c836e67da1d33dc8/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "be62ac3d-7168-4779-8274-e60574a2fd27",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "ab765755-b7c9-47ac-b62f-34f069e00dc3",
+  "grade": "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
+  "weight": 2,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [
+    6
+  ],
+  "engagementDice": [
+    6
+  ],
+  "engagementSuccesses": [
+    "e1f2a3b4-c5d6-47e8-f9a0-b1c2d3e4f5a6"
+  ],
+  "defenseBonus": 0,
+  "id": "0fcc778d-5a09-42c4-869a-6d6a184c1fca",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/79c35fab-3ef5-448e-8846-cc3201955b30/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/79c35fab-3ef5-448e-8846-cc3201955b30/0/fa2b1677793f388331fb3ec13c4eb015d5b60ca58b6c2da7c836e67da1d33dc8/original.png"
+      }
+    ]
+  }
+}

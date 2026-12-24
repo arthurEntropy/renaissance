@@ -1,0 +1,24 @@
+{
+  "name": "River Valley",
+  "description": "A lowland corridor carved by a river over ages, with fertile alluvial soil and forested or cultivated banks.",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6596f6a4-731e-4315-b9e3-094060526ea8/0/1af2d680fa665b808b14774f042e7380cc037b297e3ed61cbdc52692174aea42/original.png",
+  "tags": [
+    "forest",
+    "water",
+    "temperate"
+  ],
+  "index": 26,
+  "id": "a0d750b7-fa88-4de8-a5ad-83fb2715903a",
+  "createdAt": "2026-03-04T13:54:37.411Z",
+  "lastModified": "2026-03-04T14:58:09.040Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6596f6a4-731e-4315-b9e3-094060526ea8/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6596f6a4-731e-4315-b9e3-094060526ea8/0/1af2d680fa665b808b14774f042e7380cc037b297e3ed61cbdc52692174aea42/original.png"
+      }
+    ]
+  }
+}

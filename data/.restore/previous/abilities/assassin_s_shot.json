@@ -1,0 +1,26 @@
+{
+  "id": "41988eb5-709a-4f65-972d-ac2e2c5b2ee0",
+  "isDeleted": false,
+  "createdAt": "2026-02-03T15:30:26.965Z",
+  "lastModified": "2026-07-11T19:17:38.038Z",
+  "name": "Assassin's Shot",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d504ea7b-6da3-439e-9abb-5e75a1c351e0/1/1f72b19185677b71504ff5040bef4a8cdbd354878167f1fe95a6bf336c915c38/original.png",
+  "description": "<p>The next time you attack with a projectile weapon this turn, +1d damage and the attack inflicts Injury on any hit.</p><p><strong>Describe how you carefully take aim.</strong></p>",
+  "source": "10f46ecd-e6f5-4d3b-b510-d4035ab24f56",
+  "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
+  "mpCost": 3,
+  "xpCost": 15,
+  "manaCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d504ea7b-6da3-439e-9abb-5e75a1c351e0/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d504ea7b-6da3-439e-9abb-5e75a1c351e0/1/1f72b19185677b71504ff5040bef4a8cdbd354878167f1fe95a6bf336c915c38/original.png"
+      }
+    ]
+  }
+}

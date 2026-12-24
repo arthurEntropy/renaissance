@@ -1,0 +1,45 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:30:50.666Z",
+  "name": "Shortbow",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5a48fceb-cd9d-4d68-987b-2a32b5e9dbd6/3/47c33355ac8a5123aaa4262d1adc4087127124d947e17dba43a39893883e37c8/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "40086e18-eaba-411a-b4ec-7a0a7fd42d37",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "b4946b09-e149-4896-8129-6d7d8b58a6ff",
+  "grade": "847d1092-fd43-4d58-b3da-002e6f3b7f3d",
+  "weight": 2,
+  "reach": 0,
+  "range": "6fa411a9-72ad-43e3-bca0-d4684fca010e",
+  "twoHanded": true,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [
+    8
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "2a0db4c1-461d-420a-bcec-7ba2b1e9f4e9",
+  "hasDifficulty": false,
+  "projectile": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/5a48fceb-cd9d-4d68-987b-2a32b5e9dbd6/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5a48fceb-cd9d-4d68-987b-2a32b5e9dbd6/3/47c33355ac8a5123aaa4262d1adc4087127124d947e17dba43a39893883e37c8/original.png"
+      }
+    ]
+  }
+}

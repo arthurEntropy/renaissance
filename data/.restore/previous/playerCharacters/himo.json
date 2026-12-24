@@ -1,0 +1,417 @@
+{
+  "id": "54f77e58-eca4-4e28-ac76-6d55493470cc",
+  "isDeleted": false,
+  "createdAt": "2026-08-17T14:48:57.453Z",
+  "lastModified": "2026-12-09T16:01:00.796Z",
+  "characterType": "playerCharacter",
+  "name": "Himo",
+  "featuredArtUrls": [
+    "https://images.renaissancegame.com/midjourney/v1/8ca5d116-21d5-4a5f-bb7c-7ceaf793a311/3/f59925e181a6682cf9efdc7de447ae73af73f37205da57f0e7b5ea1c05ca7fb0/original.png"
+  ],
+  "speed": {
+    "current": 30,
+    "base": 30
+  },
+  "notes": "",
+  "body": 2,
+  "heart": 1,
+  "wits": 1,
+  "skills": [
+    {
+      "key": "awe",
+      "ranks": 0,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "strength",
+      "ranks": 0,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "dexterity",
+      "ranks": 2,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "fortitude",
+      "ranks": 0,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "craft",
+      "ranks": 0,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "perform",
+      "ranks": 0,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "insight",
+      "ranks": 0,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "courtesy",
+      "ranks": 0,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 1
+    },
+    {
+      "key": "spirit",
+      "ranks": 1,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "aid",
+      "ranks": 0,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "persuade",
+      "ranks": 0,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "awareness",
+      "ranks": 0,
+      "isFavored": true,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "stealth",
+      "ranks": 1,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "lore",
+      "ranks": 0,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    },
+    {
+      "key": "riddle",
+      "ranks": 0,
+      "isFavored": false,
+      "isIllFavored": false,
+      "diceMod": 0,
+      "manualDiceMod": 0
+    }
+  ],
+  "endurance": {
+    "current": 0,
+    "base": 10
+  },
+  "hope": {
+    "current": 2,
+    "base": 2
+  },
+  "defense": {
+    "current": 5,
+    "base": 5
+  },
+  "load": 0,
+  "shadow": 0,
+  "injury": 0,
+  "states": {
+    "weary": false,
+    "twiceWeary": false,
+    "miserable": false,
+    "twiceMiserable": false,
+    "helpless": false,
+    "twiceHelpless": false
+  },
+  "conditions": {
+    "insecure": false,
+    "guilty": false,
+    "angry": false,
+    "afraid": false,
+    "troubled": false
+  },
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "engagementDiceStatuses": {},
+  "equipment": [
+    {
+      "id": "3d63f295-8941-4ffe-8f4c-d4de52da87a4",
+      "quantity": 1,
+      "isCarried": true,
+      "columnIndex": 0,
+      "isWielding": true,
+      "collapsed": true
+    },
+    {
+      "id": "6bd54a13-d544-4839-bb45-8a8a4c8f9c91",
+      "quantity": 1,
+      "isCarried": true,
+      "columnIndex": 0,
+      "isWielding": true,
+      "collapsed": true
+    },
+    {
+      "id": "2b7188c1-2572-41fa-ad1f-9bc9048d862a",
+      "quantity": 1,
+      "isCarried": true,
+      "columnIndex": 1,
+      "collapsed": false,
+      "isWielding": false
+    },
+    {
+      "id": "08e17dc7-290d-4e61-a988-167eda78766a",
+      "quantity": 1,
+      "isCarried": true,
+      "columnIndex": 2,
+      "collapsed": false,
+      "isWielding": true
+    }
+  ],
+  "groupEquipmentBySource": false,
+  "groupEquipmentByCustom": false,
+  "equipmentSortOption": "",
+  "equipmentCustomGroups": [],
+  "mp": {
+    "current": 4,
+    "base": 5
+  },
+  "abilities": [
+    {
+      "id": "fb35bc3c-5ba9-407f-b978-6b8c17544d0e",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 0
+    },
+    {
+      "id": "7a3a36dc-c379-4a19-89aa-f2c4f523adae",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 0
+    },
+    {
+      "id": "65276c5e-17c0-41f8-a835-2190516aca1b",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 0
+    },
+    {
+      "id": "fd87a011-8929-4388-aa3e-85218e0ab375",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 0
+    },
+    {
+      "id": "d9ee0cb0-438c-4c9b-918b-fb846cf92211",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 0
+    },
+    {
+      "id": "9d6d82e0-bc0d-4f68-85dd-c2f3e2e17597",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 1
+    },
+    {
+      "id": "0be14c83-458a-41f4-b5ac-29c2b4266ea5",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 1
+    },
+    {
+      "id": "ea5b56c6-375f-4426-84be-cf4df79b7505",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 1
+    },
+    {
+      "id": "4b472223-80bd-437d-b57e-2ff52ab2a3eb",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 2
+    },
+    {
+      "id": "eda4441e-db9f-400a-b4f8-fce91ffb11a7",
+      "collapsed": true,
+      "showImprovements": false,
+      "showSuccesses": false,
+      "isActive": false,
+      "columnIndex": 2
+    }
+  ],
+  "groupAbilitiesBySource": false,
+  "groupAbilitiesByManaColor": false,
+  "groupAbilitiesByCustom": false,
+  "abilitySortOption": "",
+  "abilityCustomGroups": [],
+  "autoCalculations": {
+    "load": true,
+    "states": true,
+    "baseEndurance": true,
+    "baseHope": true,
+    "baseDefense": true
+  },
+  "rollStats": {
+    "skillChecks": {
+      "attempts": 30,
+      "successes": 30,
+      "totalSum": 385,
+      "bestTotal": 27,
+      "hardestSuccess": null,
+      "bySkill": {
+        "Dexterity": 24,
+        "Craft": 2,
+        "Stealth": 2,
+        "Awareness": 1,
+        "Fortitude": 1
+      },
+      "solCount": 1,
+      "morteCount": 1,
+      "successCount": 14
+    },
+    "contests": {
+      "engagement": {
+        "wins": 1,
+        "losses": 4,
+        "draws": 1
+      },
+      "contest": {
+        "wins": 0,
+        "losses": 0,
+        "draws": 0
+      }
+    },
+    "xpEarned": 85,
+    "xpSpent": 0,
+    "treasureEarned": 105,
+    "treasureSpent": 208
+  },
+  "biomeTags": [
+    "mountain",
+    "water",
+    "temperate"
+  ],
+  "biomeId": "f673cbca-b0a0-42da-8921-c8583d287a0a",
+  "nimbleStep": 0,
+  "swagger": 0,
+  "swaggerIconIndex": 0,
+  "swaggerColor": "#ffffff",
+  "manaPool": {
+    "white": [],
+    "blue": [],
+    "black": [],
+    "red": [],
+    "green": [],
+    "colorless": []
+  },
+  "witchcraftTokens": [],
+  "witchFamiliar": null,
+  "summonerVessels": [],
+  "hunterTraps": [
+    {
+      "id": "7572f907-9e12-4234-bc43-422473fd7388",
+      "difficulty": 9,
+      "imageUrl": "/assets/wolf_trap-BxLxSTHf.png"
+    },
+    {
+      "id": "2852f308-39e1-4b9c-b1fc-e1ecbbfb1809",
+      "difficulty": null,
+      "imageUrl": "/assets/spiky_pit-DDRMZ_Zo.png"
+    },
+    {
+      "id": "ca564f94-f220-41fa-8e3f-48eaf997f1fe",
+      "difficulty": null,
+      "imageUrl": "/assets/lasso-BdSimWVP.png"
+    }
+  ],
+  "campaignId": null,
+  "ownerId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
+  "isPublicPreview": false,
+  "sectionOrder": [],
+  "martialTrainingOverrides": {
+    "rangedGrades": []
+  },
+  "pronouns": "he/him",
+  "ancestryIds": [
+    "f5cda222-6c69-4ae9-bc0d-761729cd8e2e"
+  ],
+  "cultureIds": [
+    "61e2ce55-1954-4e8e-b1b3-b249ae915fa7"
+  ],
+  "mestiereId": "10f46ecd-e6f5-4d3b-b510-d4035ab24f56",
+  "age": 243,
+  "heightFeet": 5,
+  "heightInches": 4,
+  "weight": 179,
+  "keeping": "4d5e6f7a-8b9c-4d0e-1f2a-3b4c5d6e7f8a",
+  "treasure": 4,
+  "xp": 9,
+  "description": "",
+  "updatedAt": "2026-12-09T16:01:00.796Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8ca5d116-21d5-4a5f-bb7c-7ceaf793a311/0_3_2048_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8ca5d116-21d5-4a5f-bb7c-7ceaf793a311/3/f59925e181a6682cf9efdc7de447ae73af73f37205da57f0e7b5ea1c05ca7fb0/original.png"
+      }
+    ]
+  }
+}

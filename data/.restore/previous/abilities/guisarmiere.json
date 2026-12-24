@@ -1,0 +1,44 @@
+{
+  "id": "c43c4a45-e40c-41eb-ab9b-6ff10ee7ba87",
+  "isDeleted": false,
+  "lastModified": "2026-12-14T18:25:06.451Z",
+  "name": "Guisarmiere",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a82d85c6-f0b8-445d-9357-7e66501f5fe0/1/a1e0da8b99c0e09738d4bd42c4f64f675894d0679911b57e8ea14ca2dbdc2fdc/original.png",
+  "description": "<p>You gain martial training in great polearms.</p><p>While wielding any polearm, you have the following abilities:</p><ul><li><p>You may spend a half action to make a melee attack with the butt end. The damage die for this attack is a d4. You may spend 1 MP to upgrade the damage die for one butt attack to a d6.</p></li><li><p>Any time you attack with a polearm - not the butt end - and you roll max damage, you may spend 1 MP to inflict Injury.</p></li></ul><p><strong>Describe how you wield your polearm.</strong></p>",
+  "improvements": [
+    {
+      "name": "Takedown",
+      "description": "<p>Whenever you roll max damage for an attack made with either end of a polearm, you may roll Strength vs Dexterity against the creature you hit. On a win, the creature is knocked prone.</p>",
+      "xpCost": 10,
+      "id": "a9f71e5f-12a2-51ff-980f-6e2e3ce647ac"
+    },
+    {
+      "name": "Brace For Impact",
+      "description": "<p>While wielding a polearm two-handed, you may spend an action to brace it against the ground. For the next round, as long as you don't move from your position:</p><ul><li><p>You gain +WITS Defense.</p></li><li><p>The first time a creature makes a melee attack against you, roll Strength vs Dexterity instead of rolling engagement. On a win, you land a hit with your polearm and it deals max damage.</p></li></ul>",
+      "xpCost": 10,
+      "id": "17ec45d2-efef-5f34-92a3-6dfa2dc69868"
+    },
+    {
+      "name": "Polearm Master",
+      "description": "<p>While wielding a polearm two-handed, if you make an opportunity attack and land a hit, the creature's movement is stopped and they cannot move further this turn.</p>",
+      "xpCost": 15,
+      "id": "f284b986-0bd2-5098-b6d0-4daec9d23195"
+    }
+  ],
+  "source": "45ca935d-938b-4974-961c-4171cc388904",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": 15,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a82d85c6-f0b8-445d-9357-7e66501f5fe0/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a82d85c6-f0b8-445d-9357-7e66501f5fe0/1/a1e0da8b99c0e09738d4bd42c4f64f675894d0679911b57e8ea14ca2dbdc2fdc/original.png"
+      }
+    ]
+  }
+}

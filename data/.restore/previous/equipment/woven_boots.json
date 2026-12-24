@@ -1,0 +1,30 @@
+{
+  "type": "1cc02e7b-cdaf-477c-a198-6be0ad5ab47f",
+  "createdAt": "2026-05-21T15:55:35.050Z",
+  "lastModified": "2026-06-24T13:01:26.132Z",
+  "isTemplate": false,
+  "name": "Woven Boots",
+  "subtype": "3b179003-c623-425f-8d16-c41b4204758b",
+  "grade": "ad30b114-3c19-413f-aad2-5f270bd95684",
+  "weight": 2,
+  "defenseBonus": 1,
+  "engagementDice": [],
+  "damageDice": [],
+  "reach": 0,
+  "id": "765ffc32-f419-428b-970a-255ac7709859",
+  "source": "352c844b-6d4f-4b61-b475-315421a453e7",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d8907cb2-0322-4e5d-b956-d876fa37dca7/1/0cbe927575fa9e754a7edb22c902f1e54b14b5325631d2189b216c17b42f8fb4/original.png",
+  "keeping": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d8907cb2-0322-4e5d-b956-d876fa37dca7/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d8907cb2-0322-4e5d-b956-d876fa37dca7/1/0cbe927575fa9e754a7edb22c902f1e54b14b5325631d2189b216c17b42f8fb4/original.png"
+      }
+    ]
+  }
+}

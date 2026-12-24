@@ -7,7 +7,7 @@
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Choose a creature within medium range and roll Spirit vs Spirit. On a win, the creature is banished to a harmless demiplane. When the spell ends, it returns to the space it left, or the nearest unoccupied space. </p><p><strong>Describe the banishment.</strong></p>",
   "successes": "<p>✨: You may sustain the spell for 1 additional minute.</p><p>🌞: The spell does not require concentration and lasts for 1 day.</p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
-  "school": "19af0449-55e0-49ee-93c1-58d4daaaf9a5",
+  "school": null,
   "isMagical": true,
   "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
   "mpCost": 4,
@@ -23,5 +23,7 @@
         "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bdeaf458-f00f-4cec-9e4b-4e13c43ec7f5/0/d474c31f78d2c61b795ea6f59a7fa5433ebc0a3421e2ee40060908fef474a673/original.png"
       }
     ]
-  }
+  },
+  "isCharm": false,
+  "isCurse": true
 }

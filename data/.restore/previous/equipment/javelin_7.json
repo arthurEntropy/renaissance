@@ -1,0 +1,45 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-07-30T14:28:37.953Z",
+  "name": "Javelin",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/4c25aae1-659b-4c93-96a6-287bf538985b/1/24fe2d05c8619915332f22ae53392b86a552179ce471ec4e00c7088e1a961da6/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "5a639d7b-847a-468b-9bbe-5275d31fdf66",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "b4946b09-e149-4896-8129-6d7d8b58a6ff",
+  "grade": "847d1092-fd43-4d58-b3da-002e6f3b7f3d",
+  "weight": 2,
+  "reach": 0,
+  "range": "6fa411a9-72ad-43e3-bca0-d4684fca010e",
+  "twoHanded": false,
+  "thrown": true,
+  "finesse": false,
+  "piercing": true,
+  "damageDice": [
+    8
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "6a059615-8f55-481e-8c20-fc025f3e61c3",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/4c25aae1-659b-4c93-96a6-287bf538985b/0_1.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4c25aae1-659b-4c93-96a6-287bf538985b/1/24fe2d05c8619915332f22ae53392b86a552179ce471ec4e00c7088e1a961da6/original.png"
+      }
+    ]
+  }
+}

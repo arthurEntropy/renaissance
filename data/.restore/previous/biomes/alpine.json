@@ -1,0 +1,23 @@
+{
+  "name": "Alpine",
+  "description": "High-altitude terrain above the treeline, characterized by rocky slopes, sparse vegetation, and harsh, snowy winters.",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/147ec285-692a-475b-8328-5d809e34af95/3/613b1f961bd79c5ca48712c49828d41f334a2732e918ca460cd2c6aaa36f48e6/original.png",
+  "tags": [
+    "mountain",
+    "cold"
+  ],
+  "index": 0,
+  "id": "021bed37-ac2f-454b-84cf-0bbc51c35075",
+  "createdAt": "2026-03-04T13:54:37.411Z",
+  "lastModified": "2026-03-04T16:00:41.369Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/147ec285-692a-475b-8328-5d809e34af95/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/147ec285-692a-475b-8328-5d809e34af95/3/613b1f961bd79c5ca48712c49828d41f334a2732e918ca460cd2c6aaa36f48e6/original.png"
+      }
+    ]
+  }
+}

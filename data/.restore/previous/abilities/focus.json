@@ -1,0 +1,28 @@
+{
+  "id": "ef25e6c3-e0b2-426b-96dd-2e25e9c87a63",
+  "isDeleted": false,
+  "createdAt": "2026-01-28T15:37:37.174Z",
+  "lastModified": "2026-08-04T01:32:35.956Z",
+  "name": "Focus",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8efb4409-2111-496f-a2c2-01f78b5dceb8/3/19383135198319ec6b9996c13b667109b94ced44f3765bca98fec989665bc090/original.png",
+  "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Uncheck a Condition. If you did, a creature you choose within short range takes +1d to rolls for a skill you choose. If the Condition you unchecked was Guilty, they instead take +2d.</p><p><strong>Describe the focus you grant them.</strong></p>",
+  "source": "49f10189-9634-4083-933b-fa74c2583b87",
+  "isMagical": true,
+  "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
+  "mpCost": null,
+  "xpCost": 15,
+  "manaCost": "",
+  "canBeActive": true,
+  "hasDifficulty": false,
+  "school": null,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8efb4409-2111-496f-a2c2-01f78b5dceb8/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8efb4409-2111-496f-a2c2-01f78b5dceb8/3/19383135198319ec6b9996c13b667109b94ced44f3765bca98fec989665bc090/original.png"
+      }
+    ]
+  }
+}

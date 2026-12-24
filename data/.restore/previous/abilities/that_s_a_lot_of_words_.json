@@ -1,0 +1,24 @@
+{
+  "id": "b485f7a7-ecf2-4899-8eb6-16de70aad279",
+  "isDeleted": false,
+  "lastModified": "2026-07-17T18:01:14.980Z",
+  "name": "That's A Lot Of Words...",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a8e9803f-a916-4c18-a716-88307d5e83f3/1/28929f191336de08d37629fb53ca63dad1390545bc7a9840bfa833f5ed81b08f/original.png",
+  "description": "<p><em>Trigger: An ability would force into a contest.</em></p><p>Once per rest: You may roll with Strength instead of the skill specified by the ability.</p><p><strong>Describe how you refuse to engage.</strong></p>",
+  "source": "e0a69b6f-38f9-4fa5-a1ef-5e5777299e82",
+  "actionCost": "c4df395c-8284-4c4f-bf01-e293ed51c58c",
+  "mpCost": 2,
+  "xpCost": 10,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a8e9803f-a916-4c18-a716-88307d5e83f3/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a8e9803f-a916-4c18-a716-88307d5e83f3/1/28929f191336de08d37629fb53ca63dad1390545bc7a9840bfa833f5ed81b08f/original.png"
+      }
+    ]
+  }
+}

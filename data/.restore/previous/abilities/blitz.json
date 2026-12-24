@@ -1,0 +1,23 @@
+{
+  "id": "1bd62243-5fdc-486b-a9e1-a14e08a7ba4e",
+  "isDeleted": false,
+  "createdAt": "2026-11-29T16:45:29.567Z",
+  "lastModified": "2026-11-29T16:49:36.637Z",
+  "name": "Blitz",
+  "artUrl": null,
+  "description": "<p>Whenever you roll initiative, double your roll result.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "26d227ef-9dfb-4a8c-ae91-65764541888a",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": 10,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

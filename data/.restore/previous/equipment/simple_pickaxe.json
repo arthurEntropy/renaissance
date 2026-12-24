@@ -1,0 +1,44 @@
+{
+  "id": "7b5997ce-e352-4765-bba5-a64a2ee501b1",
+  "isDeleted": false,
+  "createdAt": "2026-12-03T15:34:44.836Z",
+  "lastModified": "2026-12-10T21:31:16.744Z",
+  "name": "Simple Pickaxe",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8445ba12-3508-42c0-b043-e799e54986e2/2/3e36716ed268bbcae7071e87e5b796e509143f65a33b087be6e975536e76b20a/original.png",
+  "description": "<p>When you Gather with this tool, roll 1d6.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "keeping": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": true,
+  "type": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "subtype": "fcb2eb2e-58cb-4dbc-bde5-a83b0ff91555",
+  "grade": "",
+  "weight": 6,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8445ba12-3508-42c0-b043-e799e54986e2/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8445ba12-3508-42c0-b043-e799e54986e2/2/3e36716ed268bbcae7071e87e5b796e509143f65a33b087be6e975536e76b20a/original.png"
+      }
+    ]
+  }
+}

@@ -1,21 +1,21 @@
 {
   "id": "8e346eb3-1e72-4b3f-971c-497eac98a06c",
   "isDeleted": false,
-  "lastModified": "2026-12-15T19:15:51.375Z",
+  "lastModified": "2026-12-21T14:42:02.608Z",
   "name": "Nimble",
   "artUrl": "https://images.renaissancegame.com/midjourney/v1/50c1cfc5-07c3-4455-84fd-d6d7dc6149cb/2/40bf622cc6f974fcac8f6937121e8c2f739079812e9ef52d01bddb406510b07f/original.png",
-  "description": "<p>Your base Speed is permanently doubled, but you start each of your turns with no actions. You may convert movement into actions at a rate of one half action per 10 ft, spending as much movement as you like in this way each turn.</p><p>Additionally:</p><ul><li><p>Your jump distance and height are doubled.</p></li><li><p>You can run up vertical surfaces up to ¼ your Speed as if it were flat ground.</p></li><li><p>You take no damage from falling up to ¼ your Speed if all your limbs are unrestrained.</p></li><li><p>Getting up from prone only costs you movement equal to ¼ your Speed.</p></li></ul><p>All the effects of this ability are suspended while you are wearing any armor.</p><p><strong>Describe your agility.</strong></p>",
+  "description": "<p>Your base Speed is permanently doubled, but you start each of your turns with 0 actions. You may convert movement into actions at a rate of one half action per 10 ft, spending as much movement as you like in this way each turn. Additionally:</p><ul><li><p>Your jump distance and height are doubled.</p></li><li><p>You can run up vertical surfaces up to ¼ your Speed as if they were flat ground.</p></li><li><p>You take no damage from falling up to ¼ your Speed if all your limbs are free.</p></li><li><p>Getting up from prone only costs you movement equal to ¼ your Speed.</p></li></ul><p>All the effects of this ability are suspended while you are wearing any armor.</p><p><strong>Describe your agility.</strong></p>",
   "improvements": [
     {
       "name": "Hard To Pin Down",
       "description": "<p>You may also convert movement into engagement dice at a rate of one d4 per 10 ft.</p>",
-      "xpCost": 5,
+      "xpCost": 10,
       "id": "baa4641b-caf0-5680-abf1-5a6cae7c0f3d"
     },
     {
       "name": "Ready To Spring",
       "description": "<p>You may spend movement equal to half your Speed to assume a ready position. If you do, for the next round, each time a creature makes a melee attack against you, skip engagement and instead roll Dexterity vs Dexterity, treating the outcome as if it were the outcome of an engagement.</p>",
-      "xpCost": 10,
+      "xpCost": 15,
       "id": "050b6440-b906-5a90-a0f9-5201ed941562"
     },
     {

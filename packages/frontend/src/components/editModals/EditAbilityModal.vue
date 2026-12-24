@@ -24,6 +24,17 @@
         </label>
       </div>
 
+      <div v-if="editedAbility.isMagical" class="form-group centered">
+        <label for="isCharm">
+          <input type="checkbox" id="isCharm" v-model="editedAbility.isCharm" />
+          Charm
+        </label>
+        <label for="isCurse">
+          <input type="checkbox" id="isCurse" v-model="editedAbility.isCurse" />
+          Curse
+        </label>
+      </div>
+
       <!-- Name -->
       <div class="form-group vertical">
         <label for="name" class="left-aligned">Name:</label>
@@ -173,6 +184,21 @@ const { editedData: editedAbility, save, deleteItem, handleOverlayClick } = useE
 // Channeler source check
 const sourcesStore = useSourcesStore()
 const abilitySchoolsStore = useAbilitySchoolsStore()
+
+watch(() => editedAbility.value.isMagical, (isMagical) => {
+  if (!isMagical) {
+    editedAbility.value.isCharm = false
+    editedAbility.value.isCurse = false
+  }
+}, { immediate: true })
+
+watch(() => editedAbility.value.isCharm, (isCharm) => {
+  if (isCharm) editedAbility.value.isCurse = false
+}, { immediate: true })
+
+watch(() => editedAbility.value.isCurse, (isCurse) => {
+  if (isCurse) editedAbility.value.isCharm = false
+}, { immediate: true })
 
 const isChannelerSource = computed(() => {
   const source = sourcesStore.getSourceById(editedAbility.value.source)

@@ -1,0 +1,21 @@
+{
+  "id": "1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d",
+  "name": "Wretched",
+  "description": "",
+  "cost": 0,
+  "imageUrl": "https://images.renaissancegame.com/midjourney/v1/fc59fb0f-bd92-46eb-8253-68d4cb4e1590/0/8f799fe9b6a34cf546104a0f051e5a63e9fc3d62da125f63e08c5a412e6d9e65/original.png",
+  "gratuiti": "Nothing.",
+  "isDeleted": false,
+  "lastModified": "2026-05-19T15:33:21.514Z",
+  "index": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/fc59fb0f-bd92-46eb-8253-68d4cb4e1590/0_0.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fc59fb0f-bd92-46eb-8253-68d4cb4e1590/0/8f799fe9b6a34cf546104a0f051e5a63e9fc3d62da125f63e08c5a412e6d9e65/original.png"
+      }
+    ]
+  }
+}

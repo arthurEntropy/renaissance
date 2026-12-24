@@ -1,0 +1,45 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-07-16T19:52:37.021Z",
+  "name": "Arbalest",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6788cd7d-c36b-4499-bac1-f8b35137d504/3/46b943b9d20e336f4f821f0e073660572f4c2a410a91c6d98a92d971827f8687/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "352c844b-6d4f-4b61-b475-315421a453e7",
+  "school": null,
+  "keeping": "4d5e6f7a-8b9c-4d0e-1f2a-3b4c5d6e7f8a",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "b4946b09-e149-4896-8129-6d7d8b58a6ff",
+  "grade": "ebcc2bcb-8221-4ca0-bef3-000fb7e59e96",
+  "weight": 12,
+  "reach": 0,
+  "range": "6fa411a9-72ad-43e3-bca0-d4684fca010e",
+  "twoHanded": true,
+  "thrown": false,
+  "finesse": false,
+  "piercing": true,
+  "damageDice": [
+    10
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "1d57c9cf-5926-4b96-8630-224209c31f57",
+  "hasDifficulty": false,
+  "projectile": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6788cd7d-c36b-4499-bac1-f8b35137d504/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6788cd7d-c36b-4499-bac1-f8b35137d504/3/46b943b9d20e336f4f821f0e073660572f4c2a410a91c6d98a92d971827f8687/original.png"
+      }
+    ]
+  }
+}

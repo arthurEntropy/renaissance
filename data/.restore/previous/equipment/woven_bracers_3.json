@@ -1,0 +1,44 @@
+{
+  "isDeleted": false,
+  "name": "Woven Bracers",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/fe0ce4c9-ddf4-45d3-a064-efa60f7a8cb6/2/9cc3ccd5685f02dfb5b7efa09335e5d53a10a5526f1815c9b34d513463150f5f/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "55c314d3-11ec-4d2d-921d-241b4132f737",
+  "school": null,
+  "keeping": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": false,
+  "type": "1cc02e7b-cdaf-477c-a198-6be0ad5ab47f",
+  "subtype": "55827e95-5119-4f75-9922-9a58be27827b",
+  "grade": "ad30b114-3c19-413f-aad2-5f270bd95684",
+  "weight": 2,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 1,
+  "id": "3038d569-57cd-4e07-a7af-71bb034bb457",
+  "createdAt": "2026-10-09T17:31:26.206Z",
+  "lastModified": "2026-11-11T01:10:06.633Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/fe0ce4c9-ddf4-45d3-a064-efa60f7a8cb6/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fe0ce4c9-ddf4-45d3-a064-efa60f7a8cb6/2/9cc3ccd5685f02dfb5b7efa09335e5d53a10a5526f1815c9b34d513463150f5f/original.png"
+      }
+    ]
+  }
+}

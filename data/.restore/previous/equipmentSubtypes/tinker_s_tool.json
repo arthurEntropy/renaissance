@@ -1,0 +1,10 @@
+{
+  "id": "fcb2eb2e-58cb-4dbc-bde5-a83b0ff91555",
+  "isDeleted": false,
+  "createdAt": "2026-12-03T15:34:23.769Z",
+  "lastModified": "2026-12-03T16:36:12.618Z",
+  "name": "Tinker's Tool",
+  "parentTypeId": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "description": "Tools used by Tinkers for gathering.",
+  "index": 2
+}

@@ -1,0 +1,41 @@
+{
+  "id": "a918fcbe-8b9b-424b-83f6-933284cc71e7",
+  "createdAt": "2026-03-06T20:46:40.608Z",
+  "lastModified": "2026-12-10T15:56:56.775Z",
+  "name": "Way of the Tooth",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/96e96eaf-246d-437c-b625-86dd23137148/2/0c7bf21c514b8793c0111f11bf228ddf64068e346d9c2a985b09f95299782a45/original.png",
+  "description": "<p>You have access to all <em>Way of the Tooth</em> abilities.</p><p>You take on the aspect of a predatory animal: your canine teeth and fingernails grow long and sharp, your pupils become vertical slits and your hair grows thicker and in more places on your body. This change grants you these benefits:</p><ul><li><p>Your Awe rolls are favored.</p></li><li><p>You may roll Spirit instead of Strength to make unarmed melee attacks, dealing 1d6+BODY damage on a hit.</p></li></ul><p><strong>Describe your new appearance.</strong></p>",
+  "improvements": [
+    {
+      "name": "Vicious",
+      "description": "<p>Whenever you land a hit with an unarmed melee attack, +1d to the damage roll.</p>",
+      "xpCost": 15,
+      "id": "4f770f4b-6f3f-4c5e-9a53-b8aad19ef8c8"
+    },
+    {
+      "name": "Red Frenzy",
+      "description": "<p>When you spend an action to make an unarmed melee attack, you may make a second unarmed melee attack against the same target, using the engagement result from the first attack.</p>",
+      "xpCost": 30,
+      "id": "478130b7-a236-465e-84a5-16b89f2a6238"
+    }
+  ],
+  "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
+  "school": "0be89610-8361-4d2e-ab5c-da6e6722458e",
+  "isMagical": false,
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "xpCost": 30,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/96e96eaf-246d-437c-b625-86dd23137148/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/96e96eaf-246d-437c-b625-86dd23137148/2/0c7bf21c514b8793c0111f11bf228ddf64068e346d9c2a985b09f95299782a45/original.png"
+      }
+    ]
+  }
+}

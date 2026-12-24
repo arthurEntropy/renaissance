@@ -1,0 +1,23 @@
+{
+  "id": "846b9f4c-f038-4f38-af75-07303010e0bb",
+  "isDeleted": false,
+  "createdAt": "2026-11-24T15:06:57.922Z",
+  "lastModified": "2026-11-24T15:08:53.191Z",
+  "name": "Teleport",
+  "artUrl": null,
+  "description": "<p>You disappear and reappear in a space within short range.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "846dfa85-03d9-45c9-8cf8-90d96f9f7e6e",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
+  "mpCost": 1,
+  "xpCost": 15,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

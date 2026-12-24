@@ -1,0 +1,21 @@
+{
+  "id": "5e6f7a8b-9c0d-4e1f-2a3b-4c5d6e7f8a9b",
+  "name": "Opulent",
+  "description": "",
+  "cost": 4,
+  "imageUrl": "https://images.renaissancegame.com/midjourney/v1/28268ac1-a7e2-456e-8597-9e028ce842eb/1/45c42a65a36880eca178b0618838576da4e8dbb87280ce002abfc8a65b53ee2a/original.png",
+  "gratuiti": "The finest clothing, food and drink that can be procured - some from distant lands. An abundance of excellent tools and traveling gear. A mount and/or valet (noncombatant), if you choose.",
+  "isDeleted": false,
+  "lastModified": "2026-05-19T15:33:21.536Z",
+  "index": 4,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/28268ac1-a7e2-456e-8597-9e028ce842eb/0_1.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/28268ac1-a7e2-456e-8597-9e028ce842eb/1/45c42a65a36880eca178b0618838576da4e8dbb87280ce002abfc8a65b53ee2a/original.png"
+      }
+    ]
+  }
+}

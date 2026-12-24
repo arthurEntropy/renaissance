@@ -1,0 +1,49 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:25:23.336Z",
+  "name": "Boar Spear",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3ae42179-cb1f-44c5-86c1-e7d7589c1da8/2/12e7d337e430547055988b9b16bfcb29c26bbedf55346a6a6d2c942ffa9fb8bf/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "55494a30-a1bb-47c3-aae9-2db3a5bfcb8b",
+  "school": null,
+  "keeping": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "3d4f28d9-d757-4789-b3a2-0e9fffda4fc0",
+  "grade": "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
+  "weight": 2,
+  "reach": 0,
+  "range": null,
+  "twoHanded": true,
+  "thrown": false,
+  "finesse": false,
+  "piercing": true,
+  "damageDice": [
+    6
+  ],
+  "engagementDice": [
+    6
+  ],
+  "engagementSuccesses": [
+    "e1f2a3b4-c5d6-47e8-f9a0-b1c2d3e4f5a6"
+  ],
+  "defenseBonus": 0,
+  "id": "f85eddee-278d-4b56-a16f-de52cb89e5ec",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3ae42179-cb1f-44c5-86c1-e7d7589c1da8/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3ae42179-cb1f-44c5-86c1-e7d7589c1da8/2/12e7d337e430547055988b9b16bfcb29c26bbedf55346a6a6d2c942ffa9fb8bf/original.png"
+      }
+    ]
+  }
+}

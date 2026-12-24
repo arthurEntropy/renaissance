@@ -1,0 +1,27 @@
+{
+  "id": "e16343e2-35aa-4a42-b8f3-9105aad87780",
+  "isDeleted": false,
+  "createdAt": "2026-01-27T21:30:12.553Z",
+  "lastModified": "2026-08-04T00:10:36.185Z",
+  "name": "Deflect",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/775ecb8b-7669-49a2-8f70-a193e5192740/1/73ca0d00d801d416eb445c68778a4e7b16791f75963c873deddde7bfcf83bffe/original.png",
+  "description": "<p><em>Trigger: A creature within short range would take damage.</em></p><p>Reduce the damage by 1d4+HEART.</p><p>Check a Condition. If the condition you checked was Troubled, prevent an additional 1d4 of the damage.</p><p><strong>Describe how you deflect the blow.</strong></p>",
+  "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
+  "isMagical": true,
+  "actionCost": "c4df395c-8284-4c4f-bf01-e293ed51c58c",
+  "mpCost": null,
+  "xpCost": 5,
+  "manaCost": "W",
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/775ecb8b-7669-49a2-8f70-a193e5192740/0_1_384_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/775ecb8b-7669-49a2-8f70-a193e5192740/1/73ca0d00d801d416eb445c68778a4e7b16791f75963c873deddde7bfcf83bffe/original.png"
+      }
+    ]
+  }
+}

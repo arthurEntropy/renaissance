@@ -2,8 +2,10 @@
     <div v-if="content || $slots.successes || $slots['before-description'] || $slots['after-description'] || $slots['below-description'] || $slots['top-badge']"
         class="card-description" :class="[additionalClasses, { 'has-top-badge': !!$slots['top-badge'] }]"
         @click="handleDescriptionClick" @mouseover="handleRangeHintMouseover" @mouseleave="handleRangeHintMouseleave">
-        <!-- Bookmark badge for magic items/abilities -->
-        <slot name="top-badge"></slot>
+        <!-- Classification and school badges for magic items/abilities -->
+        <div v-if="$slots['top-badge']" class="card-top-badges">
+            <slot name="top-badge"></slot>
+        </div>
 
         <!-- Content to display before the description -->
         <slot name="before-description"></slot>
@@ -114,6 +116,18 @@ function handleRangeHintMouseleave(event) {
 
 .card-description>div {
     padding: 1px var(--space-md);
+}
+
+.card-top-badges {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: var(--space-sm);
+    z-index: var(--z-raised);
+    pointer-events: none;
+    padding: 0 !important;
 }
 
 /* Mana-color tinted backgrounds for Channeler spell descriptions */

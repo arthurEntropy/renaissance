@@ -1,14 +1,14 @@
 {
   "id": "d4c43cb4-a4d4-4f27-ae4a-6334bb84ea46",
   "isDeleted": false,
-  "lastModified": "2026-07-21T17:54:10.517Z",
+  "lastModified": "2026-12-22T02:20:24.821Z",
   "name": "Close Ranks",
   "artUrl": "https://images.renaissancegame.com/midjourney/v1/f3626633-06df-4300-b720-341aae5dce08/2/210da7c8428cc7c467035e517518602d52f735d4f0d35419eaa780af4ec2e232/original.png",
-  "description": "<p>While you and at least one ally are adjacent to one another, you and all adjacent allies gain +5 Defense.</p><p>Once per round, you may spend a half action or 1 MP to give an adjacent ally +1d on their next attack roll.</p><p><strong>Describe how you form up.</strong></p>",
+  "description": "<p>While you and at least one ally are adjacent to one another, you and all adjacent allies gain +5 Defense.</p><p>Once per round, you may spend a half action or 1 MP to give an adjacent ally +1d on their next attack roll made within 1 round.</p><p><strong>Describe how you form up.</strong></p>",
   "improvements": [
     {
       "name": "Shield Wall",
-      "description": "<p>While you and at least one ally are adjacent to one another and each of you is wielding a shield, you and each adjacent ally automatically win engagement.</p>",
+      "description": "<p>While you and at least one ally are adjacent to one another and each of you is wielding a shield, you and each adjacent ally automatically win any engagement in which you are the defender - no rolls required.</p>",
       "xpCost": 5,
       "id": "5a5f4617-1dfe-591f-bbe9-b77b8de3ee4f"
     },

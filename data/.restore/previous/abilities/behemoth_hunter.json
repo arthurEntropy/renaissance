@@ -1,0 +1,20 @@
+{
+  "source": "c114dc0e-d6ca-4115-be35-684dead36de2",
+  "id": "40c8cb14-1fee-4240-a5dc-50ce40d9c089",
+  "createdAt": "2026-06-19T16:05:24.516Z",
+  "lastModified": "2026-07-12T21:56:42.607Z",
+  "name": "Behemoth Hunter",
+  "description": "<p><em>You've encountered huge monsters in the deep places of the world and you know how to deal with them.</em></p><p>Whenever you attack a creature whose size is 3 or more greater than yours, the attack roll is favored and, on a hit, +1d damage.</p><p><strong>Describe how you find the creature's weakness.</strong></p>",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/637e1565-f854-41a4-9270-b7c2b3976bb2/2/787b342c426d5d6db35c364efe59dd731f3acaa6c67fa98f2317177b438991a0/original.png",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/637e1565-f854-41a4-9270-b7c2b3976bb2/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/637e1565-f854-41a4-9270-b7c2b3976bb2/2/787b342c426d5d6db35c364efe59dd731f3acaa6c67fa98f2317177b438991a0/original.png"
+      }
+    ]
+  }
+}

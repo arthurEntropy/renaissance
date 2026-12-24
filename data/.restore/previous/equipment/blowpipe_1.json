@@ -1,0 +1,45 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:28:15.914Z",
+  "name": "Blowpipe",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7a3f12b6-1550-486a-bd44-7fdda3a49d90/0/f734e28773ad60569b87a1a4d26a8372c2e51ec6b0a265d9977d26893172574d/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "c02c53d1-b456-45d0-a048-6fc941cacc03",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "b4946b09-e149-4896-8129-6d7d8b58a6ff",
+  "grade": "ad30b114-3c19-413f-aad2-5f270bd95684",
+  "weight": 1,
+  "reach": 0,
+  "range": "c8e24244-5f2f-42a5-848c-1a4371dd1922",
+  "twoHanded": true,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [
+    4
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "4e4d30f4-3477-4ebc-88fd-cd2c7e57b2b6",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/7a3f12b6-1550-486a-bd44-7fdda3a49d90/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7a3f12b6-1550-486a-bd44-7fdda3a49d90/0/f734e28773ad60569b87a1a4d26a8372c2e51ec6b0a265d9977d26893172574d/original.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "71c52847-7265-4c53-82c0-5b89a8f32998",
+  "isDeleted": false,
+  "createdAt": "2026-04-21T13:17:53.642Z",
+  "lastModified": "2026-04-21T13:18:09.590Z",
+  "name": "Hunter's Trap",
+  "parentTypeId": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "description": "Traps that require the expertise from the Hunter mestiere.",
+  "index": 1
+}

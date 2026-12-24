@@ -1,0 +1,44 @@
+{
+  "id": "d4c32558-7bd1-425f-863a-df448431d9f6",
+  "isDeleted": false,
+  "createdAt": "2026-12-04T17:07:42.714Z",
+  "lastModified": "2026-12-10T21:58:37.220Z",
+  "name": "Simple Grimoire",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a92702ed-7342-4165-97fb-52a0bcdd9558/0/d32cc060d004318eb98d99b41a6914c7f1162966c600ca21b2309a8d9cd5939d/original.png",
+  "description": "<p><strong>Enchant</strong>: d10</p><p><em>Task time: 10 minutes</em></p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "keeping": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": false,
+  "type": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "subtype": "d32e0571-54c4-434f-b5fd-d75d3d4bbfe9",
+  "grade": null,
+  "weight": 0,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a92702ed-7342-4165-97fb-52a0bcdd9558/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a92702ed-7342-4165-97fb-52a0bcdd9558/0/d32cc060d004318eb98d99b41a6914c7f1162966c600ca21b2309a8d9cd5939d/original.png"
+      }
+    ]
+  }
+}

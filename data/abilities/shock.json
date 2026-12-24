@@ -1,0 +1,26 @@
+{
+  "id": "38aee0f6-4084-4ad7-9361-65634913cd2c",
+  "createdAt": "2026-04-23T12:34:52.804Z",
+  "lastModified": "2026-12-22T14:56:50.239Z",
+  "name": "Shock",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/96f2ebe8-fc98-41d9-9fae-6486fc263e2e/0/908bcb1a2e9f9a64d508d9e3180103e787741c98cde64730c8a46a1938922633/original.png",
+  "description": "<p>Uncheck a Condition. If you did, roll Spirit vs Dexterity against an adjacent creature. Your roll is favored if the target is wearing metal. On a win, the creature takes 1d4 damage, and it can’t use reactions until the start of its next turn.</p><p>If the Condition you unchecked was Angry, +1d damage.</p><p><strong>Describe the shock.</strong></p>",
+  "successes": "<p>✨: +1d damage.</p><p>🌞: On a win, the creature takes -1 action for 1 round.</p>",
+  "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
+  "isMagical": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "xpCost": 5,
+  "manaCost": "R",
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/96f2ebe8-fc98-41d9-9fae-6486fc263e2e/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/96f2ebe8-fc98-41d9-9fae-6486fc263e2e/0/908bcb1a2e9f9a64d508d9e3180103e787741c98cde64730c8a46a1938922633/original.png"
+      }
+    ]
+  }
+}

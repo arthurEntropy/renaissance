@@ -2,7 +2,7 @@
   "id": "68983bda-9934-4315-9378-f654a9ec00eb",
   "isDeleted": false,
   "createdAt": "2026-11-30T14:39:07.401Z",
-  "lastModified": "2026-11-30T16:30:32.857Z",
+  "lastModified": "2026-12-21T19:03:12.981Z",
   "characterType": "playerCharacter",
   "name": "Yrsa",
   "featuredArtUrls": [
@@ -153,7 +153,7 @@
   },
   "defense": {
     "current": 4,
-    "base": 4
+    "base": 5
   },
   "load": 3,
   "shadow": 0,
@@ -335,9 +335,9 @@
         "draws": 0
       }
     },
-    "xpEarned": 17,
+    "xpEarned": 25,
     "xpSpent": 0,
-    "treasureEarned": 9,
+    "treasureEarned": 10,
     "treasureSpent": 0
   },
   "biomeTags": [],
@@ -356,7 +356,18 @@
   },
   "witchcraftTokens": [],
   "witchFamiliar": null,
-  "summonerVessels": [],
+  "summonerVessels": [
+    {
+      "id": "bc87ce5e-8a4f-423a-9a1d-840c339cb1e8",
+      "isActive": true,
+      "isSummoned": true,
+      "imageUrl": "ballGlow",
+      "keeping": "4d5e6f7a-8b9c-4d0e-1f2a-3b4c5d6e7f8a",
+      "vesselNote": "",
+      "beastId": "eca539f5-619b-4d96-a50c-1b92478c17e5",
+      "friendship": 3
+    }
+  ],
   "hunterTraps": [],
   "campaignId": null,
   "ownerId": "dKLeSmonNhc6zNc2QYmUKFWIsFs1",
@@ -372,7 +383,7 @@
     "3531c0c2-5f33-4421-ab1f-24e2e6ba82a1",
     "a3a54cb6-09c4-42e3-b142-3053b7c1d4e8"
   ],
-  "mestiereId": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
+  "mestiereId": "558abd15-f90f-40d7-80d8-df73a37f977c",
   "age": 29,
   "heightFeet": 4,
   "heightInches": 2,
@@ -381,7 +392,7 @@
   "treasure": 1,
   "xp": 8,
   "description": "",
-  "updatedAt": "2026-11-30T16:30:32.857Z",
+  "updatedAt": "2026-12-21T19:03:12.981Z",
   "imageMigration": {
     "migrated": true,
     "images": [
@@ -391,5 +402,6 @@
         "targetUrl": "https://images.renaissancegame.com/midjourney/v1/288f124b-86d2-4da9-ac21-16f1a8745363/3/d685635d7004bbfb23d701e4b2046313cb46e00977a5ed42c147af0c69f34507/original.png"
       }
     ]
-  }
+  },
+  "revision": 10
 }

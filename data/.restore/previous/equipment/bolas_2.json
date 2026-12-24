@@ -1,0 +1,45 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:28:28.384Z",
+  "name": "Bolas",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/81393d35-b424-4f20-8437-45c1f22a1c28/3/6648fbd2903399aaeedff92e528746277f1b3a2c1a04eeb397d6193e0c9d86c6/original.png",
+  "description": "<p>(Ensnare mechanic)</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "5a639d7b-847a-468b-9bbe-5275d31fdf66",
+  "school": null,
+  "keeping": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "b4946b09-e149-4896-8129-6d7d8b58a6ff",
+  "grade": "ad30b114-3c19-413f-aad2-5f270bd95684",
+  "weight": 1,
+  "reach": 0,
+  "range": "55e83a64-59b5-4d1a-b30f-2a01ff020a0b",
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [
+    4
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "9d2387ba-334d-4c84-8890-c15aa95ab066",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/81393d35-b424-4f20-8437-45c1f22a1c28/0_3.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/81393d35-b424-4f20-8437-45c1f22a1c28/3/6648fbd2903399aaeedff92e528746277f1b3a2c1a04eeb397d6193e0c9d86c6/original.png"
+      }
+    ]
+  }
+}

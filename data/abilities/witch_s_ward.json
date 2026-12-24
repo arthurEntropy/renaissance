@@ -1,0 +1,34 @@
+{
+  "id": "5b9967f3-a2f9-4515-a94f-d00ca8147cf3",
+  "createdAt": "2026-03-10T13:09:04.363Z",
+  "lastModified": "2026-12-22T20:16:12.109Z",
+  "name": "Witch's Ward",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/dea3d886-1a15-4737-bd34-525f2d7aeda3/0/ac73b306001a73ce874b3b3b9c2e620019a7c8d6de3576261b1eec76bd332db4/original.png",
+  "description": "<p><em>Casting time: 1 minute.</em></p><p>Choose an area no larger than short range in any dimension. For the next day, you are alerted whenever a creature enters the warded area. You may name certain creatures or types of creatures that will not trigger this effect.</p><p>Choose whether the you are alerted audibly or mentally. If audible, the area makes a sound you choose that can be heard out to long range. If mental, you sense the warning in your mind, waking you if you're sleeping.</p><p><strong>Describe how you cast the ward.</strong></p>",
+  "successes": "",
+  "improvements": [
+    {
+      "name": "Greater Witch's Ward",
+      "description": "<p>You may instead spend 8 hours casting this spell to extend the maximum dimension of the warded area to long range and make its effects last for 1 year.</p>",
+      "xpCost": 5,
+      "id": "e05fad58-d75e-4c6f-819a-30be5770976e"
+    }
+  ],
+  "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
+  "isMagical": true,
+  "actionCost": "c7ea4889-0dc9-40cb-a437-70329cac43ab",
+  "mpCost": 1,
+  "xpCost": 5,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/dea3d886-1a15-4737-bd34-525f2d7aeda3/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/dea3d886-1a15-4737-bd34-525f2d7aeda3/0/ac73b306001a73ce874b3b3b9c2e620019a7c8d6de3576261b1eec76bd332db4/original.png"
+      }
+    ]
+  }
+}

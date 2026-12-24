@@ -1,0 +1,24 @@
+{
+  "id": "8a7df3fe-8920-45d1-998b-23afbd4e1d3e",
+  "createdAt": "2026-02-27T19:46:00.597Z",
+  "lastModified": "2026-03-17T01:34:49.120Z",
+  "name": "From Downtown",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f8a2fd15-9674-48de-a79b-27b7287c55c9/2/2aa014f4da525c7b31a77623f90c5f3208a58801596efe4320af69e9cdfce2b6/original.png",
+  "description": "<p>Make a ranged attack with your orb against a target beyond twice its normal range but within three times that range. The attack roll is ill-favored. On a hit, the orb deals triple damage and teleports back to you as normal.</p><p><strong>Describe your long shot.</strong></p>",
+  "source": "a07490af-2d77-4968-9adc-0a2a7c84ef70",
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": 3,
+  "xpCost": 15,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f8a2fd15-9674-48de-a79b-27b7287c55c9/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f8a2fd15-9674-48de-a79b-27b7287c55c9/2/2aa014f4da525c7b31a77623f90c5f3208a58801596efe4320af69e9cdfce2b6/original.png"
+      }
+    ]
+  }
+}

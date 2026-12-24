@@ -1,0 +1,34 @@
+{
+  "id": "18d87a10-1a25-493c-a549-7644744788f1",
+  "isDeleted": false,
+  "createdAt": "2026-01-30T16:58:31.702Z",
+  "lastModified": "2026-12-11T16:23:26.172Z",
+  "name": "Composure",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7f80d922-d8f5-4210-9e85-92eb5c5501ce/0/a4c3255a4b8f7593a77293715608d0ee192fb02f37e3dae85aee9fd804f14083/original.png",
+  "description": "<p>You may spend any number of MP to gain an equal number of temporary d4 engagement dice, which persist for 1 round.</p><p><strong>Describe your poise in battle.</strong></p>",
+  "improvements": [
+    {
+      "name": "Poise",
+      "description": "<p>You instead gain two temporary d4 engagement dice per 1 MP you spend in this way.</p>",
+      "xpCost": 15,
+      "id": "8efc52bd-b89a-469a-8728-ab800c5e3c66"
+    }
+  ],
+  "source": "4eccfe5d-de19-4bc5-8c9c-374d793d67f0",
+  "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
+  "mpCost": null,
+  "xpCost": 10,
+  "manaCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/7f80d922-d8f5-4210-9e85-92eb5c5501ce/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7f80d922-d8f5-4210-9e85-92eb5c5501ce/0/a4c3255a4b8f7593a77293715608d0ee192fb02f37e3dae85aee9fd804f14083/original.png"
+      }
+    ]
+  }
+}

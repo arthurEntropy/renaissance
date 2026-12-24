@@ -1,0 +1,45 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:17:16.094Z",
+  "name": "Stiletto",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/556642c3-ef51-49d3-a3d3-0908e2f16995/1/8b9af4b1211a01d691b4ae01c79e2cedf1a89d7158bf29a8cbb5667dff3bc903/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "352c844b-6d4f-4b61-b475-315421a453e7",
+  "school": null,
+  "keeping": "4d5e6f7a-8b9c-4d0e-1f2a-3b4c5d6e7f8a",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "ab765755-b7c9-47ac-b62f-34f069e00dc3",
+  "grade": "ad30b114-3c19-413f-aad2-5f270bd95684",
+  "weight": 1,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": true,
+  "piercing": true,
+  "damageDice": [
+    8
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "b72fe341-9d6f-4745-ad68-ee7d00b8f6ba",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/556642c3-ef51-49d3-a3d3-0908e2f16995/0_1.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/556642c3-ef51-49d3-a3d3-0908e2f16995/1/8b9af4b1211a01d691b4ae01c79e2cedf1a89d7158bf29a8cbb5667dff3bc903/original.png"
+      }
+    ]
+  }
+}

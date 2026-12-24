@@ -1,5 +1,6 @@
 <template>
   <base-card v-bind="$attrs" :item="ability" :metaInfo="traitOrMp" :collapsed="collapsed" :editable="editable"
+    :magical-badge-label="abilityBadgeLabel"
     @edit="$emit('edit', ability)" :collapsible="collapsible" @update:collapsed="$emit('update:collapsed', $event)"
     @roll-link="handleRollLinkWithBiome" :itemType="ItemType.ABILITY"
     :class="[$attrs.class, biomeLinkClass, { 'ability-card--active': isAbilityActive, 'ability-card--with-difficulty': isShowingDifficulty }]"
@@ -225,6 +226,12 @@ const traitOrMp = computed(() => {
   }
   if (props.ability.mpCost) parts.push(`${props.ability.mpCost} MP`)
   return parts.join(', ')
+})
+
+const abilityBadgeLabel = computed(() => {
+  if (props.ability.isCurse) return 'CURSE'
+  if (props.ability.isCharm) return 'CHARM'
+  return 'SPELL'
 })
 
 const characterHasBaseAbility = computed(() => {

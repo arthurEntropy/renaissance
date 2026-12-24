@@ -1,0 +1,26 @@
+{
+  "id": "906b18a7-c889-4bbb-917e-8ebdb3d42ec4",
+  "createdAt": "2026-04-23T14:46:58.852Z",
+  "lastModified": "2026-12-22T15:02:17.090Z",
+  "name": "Ball of Fire",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/de9ed6ea-1321-4a3e-b5c8-f07ebd3ea28b/3/8c25595ebfe4e7a1da651ccb93c133e942950718711b72c539eb3305a811ee79/original.png",
+  "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Uncheck a Condition. If you did, choose an unoccupied space within medium range. A 5-foot-diameter sphere of fire appears there. Roll Spirit to set the Difficulty.</p><p>The sphere emits light out to medium range, and anything flammable objects it touches become aflame. You may spend a half action to move the sphere up to your Speed. It can move over obstacles and gaps no larger than its diameter.</p><p>If the sphere strikes a creature, the sphere stops and cannot move further this turn. Any creature that comes into contact with the sphere or ends its turn adjacent to it must roll Dexterity against the Difficulty. On a failure, the creature takes 1d6 damage and becomes aflame. On a pass, half damage.</p><p>If the Condition you unchecked was Angry, +1d damage.</p><p><strong>Describe the sphere.</strong></p>",
+  "successes": "<p>✨: The first time the sphere deals damage each round, +1d.</p><p>🌞: The sphere increases to 10 ft in diameter, it deals +1d damage, and when you move it, you may move it an additional 10 ft.</p>",
+  "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
+  "isMagical": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "xpCost": 10,
+  "manaCost": "RR",
+  "canBeActive": true,
+  "hasDifficulty": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/de9ed6ea-1321-4a3e-b5c8-f07ebd3ea28b/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/de9ed6ea-1321-4a3e-b5c8-f07ebd3ea28b/3/8c25595ebfe4e7a1da651ccb93c133e942950718711b72c539eb3305a811ee79/original.png"
+      }
+    ]
+  }
+}

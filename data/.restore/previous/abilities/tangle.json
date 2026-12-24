@@ -1,0 +1,29 @@
+{
+  "id": "9183a545-a700-468f-88b5-95e4a93ad760",
+  "createdAt": "2026-03-05T00:48:02.841Z",
+  "lastModified": "2026-07-16T15:12:23.250Z",
+  "name": "Tangle",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d1391f20-11c3-4192-9374-d1962a4fde62/1/51c9401c0840316f046c0a521b20818b9d6143f0bad639103869c90879478296/original.png",
+  "description": "<p>Choose a point within long range. All mundane plants within medium range of that point become thick and overgrown, becoming difficult terrain that costs quadruple movement instead of the normal double movement. You can exclude areas within the effect's range as you choose.</p><p><strong>Describe the growth.</strong></p>",
+  "improvements": [],
+  "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
+  "school": "f8572abf-975d-4007-b007-4cbe9bfdec01",
+  "isMagical": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": 3,
+  "xpCost": 15,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d1391f20-11c3-4192-9374-d1962a4fde62/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d1391f20-11c3-4192-9374-d1962a4fde62/1/51c9401c0840316f046c0a521b20818b9d6143f0bad639103869c90879478296/original.png"
+      }
+    ]
+  }
+}

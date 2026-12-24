@@ -57,11 +57,12 @@
             :content="item.description || ''" :additionalClasses="descriptionManaClass"
             @roll-link="emit('roll-link', $event)">
             <template v-if="showTopBadges" #top-badge>
-              <div class="magical-badges-container">
-                <div v-if="showMagicalBadge" class="magical-badge spell-badge">{{ spellBadgeText }}</div>
-                <div v-if="showSchoolBadge" class="magical-badge school-badge" :style="schoolBadgeStyle">{{
-                  schoolBadgeText }}</div>
+              <div v-if="showMagicalBadge" class="magical-badge"
+                :class="`magical-badge--${magicalBadgeText.toLowerCase()}`">
+                {{ magicalBadgeText }}
               </div>
+              <div v-if="showSchoolBadge" class="magical-badge school-badge" :style="schoolBadgeStyle">{{
+                schoolBadgeText }}</div>
             </template>
             <template #before-description>
               <slot name="before-description"></slot>
@@ -128,6 +129,7 @@ const props = defineProps({
   deleteFabVariant: { type: String, default: FAB_TYPES.DELETE },
   collapsible: { type: Boolean, default: true },
   itemType: { type: String, default: ItemType.ABILITY },
+  magicalBadgeLabel: { type: String, default: null },
   fallbackBackgroundUrl: { type: String, default: null },
   // Set to true when the parent card has slot content (before/after-description) to render.
   // When false and item has no description text, biome tags, or badges, CardDescription is hidden.
@@ -209,8 +211,10 @@ const showBiomeTags = computed(() =>
 // Show SPELL/MAGIC badge only when explicitly marked magical
 const showMagicalBadge = computed(() => !!props.item.isMagical)
 
-// Spell badge label: "SPELL" for abilities, "MAGIC" for equipment
-const spellBadgeText = computed(() => props.itemType === ItemType.ABILITY ? 'SPELL' : 'MAGIC')
+// Spell badge label: allows abilities to substitute CHARM or CURSE.
+const magicalBadgeText = computed(() =>
+  props.magicalBadgeLabel ?? (props.itemType === ItemType.ABILITY ? 'SPELL' : 'MAGIC')
+)
 
 // Show a separate school badge for abilities that have a school assigned
 const showSchoolBadge = computed(() =>
@@ -322,17 +326,6 @@ const handleCollapsed = () => {
   padding-bottom: var(--space-lg);
 }
 
-.magical-badges-container {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  gap: var(--space-sm);
-  z-index: var(--z-raised);
-  pointer-events: none;
-}
-
 .magical-badge {
   position: relative;
   background: var(--badge-color, rgba(6, 182, 212, 0.8));
@@ -355,6 +348,14 @@ const handleCollapsed = () => {
   border-left: 10px solid transparent;
   border-right: 10px solid transparent;
   border-top: 7px solid var(--badge-color, rgba(6, 182, 212, 0.8));
+}
+
+.magical-badge--charm {
+  --badge-color: color-mix(in srgb, var(--color-charm) 80%, transparent);
+}
+
+.magical-badge--curse {
+  --badge-color: color-mix(in srgb, var(--color-curse) 80%, transparent);
 }
 
 .name-container {

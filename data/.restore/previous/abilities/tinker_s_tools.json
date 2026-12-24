@@ -1,0 +1,33 @@
+{
+  "id": "45f988df-b243-4d4e-b7ea-71aedce8b227",
+  "isDeleted": false,
+  "createdAt": "2026-12-03T15:55:02.612Z",
+  "lastModified": "2026-12-09T19:04:49.807Z",
+  "name": "Tinker's Tools",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b164a7bc-9e67-4b72-a4f1-6b2b50f940ed/3/128052659d928390679f396f87fab5187671946926ed013a13bf50616ce2fe57/original.png",
+  "description": "<p>You are trained in the use of <em>tinker's tools</em>, a special item type. Whenever you gain or create a new tinker's tool, set its Difficulty to equal its Keeping. All tinker's tools can fit through the opening of your <em>Bag of Hoarding</em>. When you gain this ability, choose and gain two tinker's tools of Keeping 1.</p><p>Once per rest, you may spend time gathering materials - a special item type - from the surrounding environment, using your tinker's tools:</p><ul><li><p>If you spend 1 hour, choose 1 tool.</p></li><li><p>If you spend 2 hours, choose 2 tools.</p></li><li><p>If you spend 4 hours, choose 3 tools.</p></li><li><p>If you spend 8 hours, choose 4 tools.</p></li></ul><p style=\"text-align: left;\">At the end of the time spent, use the die provided by each tinker's tool to roll on the materials table for the current biome and gain the indicated items. Then reduce each tool's Difficulty by 1. If this reduces it to 0, the tool is broken and cannot be repaired.</p><p><strong>Describe how you maintain your tools.</strong></p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": false,
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": null,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b164a7bc-9e67-4b72-a4f1-6b2b50f940ed/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b164a7bc-9e67-4b72-a4f1-6b2b50f940ed/3/128052659d928390679f396f87fab5187671946926ed013a13bf50616ce2fe57/original.png"
+      }
+    ]
+  }
+}

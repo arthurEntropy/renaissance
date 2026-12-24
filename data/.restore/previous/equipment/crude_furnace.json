@@ -1,0 +1,44 @@
+{
+  "id": "bd404510-056d-4810-9c43-5a2fdae6f8ad",
+  "isDeleted": false,
+  "createdAt": "2026-12-03T16:36:37.465Z",
+  "lastModified": "2026-12-10T21:49:46.318Z",
+  "name": "Crude Furnace",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/def3d123-534a-4b99-97ac-116dee20a92b/2/989b3469dd13488c28ca16442952935cdd414049e11ec0c72601ad1eb052e35b/original.png",
+  "description": "<p><strong>Cook 2</strong>: metal, stone, earth</p><p><em>Task time: 1 hour</em></p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": true,
+  "type": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "subtype": "d32e0571-54c4-434f-b5fd-d75d3d4bbfe9",
+  "grade": null,
+  "weight": 50,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/def3d123-534a-4b99-97ac-116dee20a92b/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/def3d123-534a-4b99-97ac-116dee20a92b/2/989b3469dd13488c28ca16442952935cdd414049e11ec0c72601ad1eb052e35b/original.png"
+      }
+    ]
+  }
+}

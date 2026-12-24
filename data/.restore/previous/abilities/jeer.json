@@ -1,0 +1,23 @@
+{
+  "id": "db4c452b-cfd5-4c90-8962-3e1ddb7e7be7",
+  "isDeleted": false,
+  "createdAt": "2026-11-29T20:43:43.051Z",
+  "lastModified": "2026-11-29T20:50:32.209Z",
+  "name": "Jeer",
+  "artUrl": null,
+  "description": "<p>Roll Perform vs Hope against a creature within medium range that can hear you. On a win, for the next round, the first skill check that creature makes in ill-favored.</p>",
+  "successes": "<p>✨: On a win, for the next round, the creature takes -1d on its first skill check.</p><p>🌞: On a win, the creature checks a Condition.</p>",
+  "improvements": [],
+  "source": "26d227ef-9dfb-4a8c-ae91-65764541888a",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
+  "mpCost": 1,
+  "xpCost": 5,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

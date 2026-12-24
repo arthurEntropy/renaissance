@@ -1,0 +1,45 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:29:01.255Z",
+  "name": "Plumbata",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/3ae9e16b-79fd-41a6-bc69-5ac150ab3597/1/2060048ee9bbcaff79cffc05b260fcc587e5ce82e144ee4eb564eb09236e3c0d/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "3085883d-e74b-40aa-84a9-af6fccb3d98e",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "b4946b09-e149-4896-8129-6d7d8b58a6ff",
+  "grade": "ad30b114-3c19-413f-aad2-5f270bd95684",
+  "weight": 1,
+  "reach": 0,
+  "range": "6fa411a9-72ad-43e3-bca0-d4684fca010e",
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": true,
+  "damageDice": [
+    4
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "1b1c9c34-fb45-4e4e-8280-07c6e382f0c8",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/3ae9e16b-79fd-41a6-bc69-5ac150ab3597/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/3ae9e16b-79fd-41a6-bc69-5ac150ab3597/1/2060048ee9bbcaff79cffc05b260fcc587e5ce82e144ee4eb564eb09236e3c0d/original.png"
+      }
+    ]
+  }
+}

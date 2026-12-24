@@ -1,10 +1,10 @@
 {
   "id": "1e9dec02-69e5-4963-a765-19cfdc02e6ff",
   "isDeleted": false,
-  "lastModified": "2026-07-16T13:10:42.941Z",
+  "lastModified": "2026-12-22T02:32:38.245Z",
   "name": "Second Attack",
   "artUrl": "https://images.renaissancegame.com/midjourney/v1/c291dbdd-7d12-4dc2-939d-83ba5213dff6/0/84ac60016916a7950855851e76db5c9e695769e6ea4bce1cd966f0e891d24fcc/original.png",
-  "description": "<p>Whenever you use an action on your turn to make a melee attack, you may instead make two attacks, rolling engagement for each attack.</p><p><strong>Describe your technique.</strong></p>",
+  "description": "<p>Whenever you use an action on your turn to make a melee attack, you may make a second attack. If the attack is against the same target as the first, use the same engagement result.</p><p><strong>Describe your technique.</strong></p>",
   "improvements": [
     {
       "name": "Third Attack",

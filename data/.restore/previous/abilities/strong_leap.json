@@ -1,0 +1,24 @@
+{
+  "id": "de38ad38-f841-41b2-9b4e-e9028b7db3f5",
+  "isDeleted": false,
+  "lastModified": "2026-05-15T18:54:25.923Z",
+  "name": "Strong Leap",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b93c6129-dba0-4061-9e3b-2837844a5042/1/802936d7fd3dad42ef0be0843a9e2077ef6ffa9a1ad0ca08753cfc0dd77ed8a9/original.png",
+  "description": "<p><em>Your powerful legs can propel you through the air.</em></p><p>You can leap a distance up to your Speed. This distance counts as part of your movement.</p><p><strong>Describe your leap.</strong></p>",
+  "source": "f9e8d7c6-b5a4-9382-7165-0f9e8d7c6b5a",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b93c6129-dba0-4061-9e3b-2837844a5042/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b93c6129-dba0-4061-9e3b-2837844a5042/1/802936d7fd3dad42ef0be0843a9e2077ef6ffa9a1ad0ca08753cfc0dd77ed8a9/original.png"
+      }
+    ]
+  }
+}

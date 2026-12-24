@@ -1,0 +1,45 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:33:04.695Z",
+  "name": "Hand Crossbow",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/7f2e649f-058b-4751-a779-c9aa38a6b196/0/fb24724bf1c4245dbc414937038701fafc91be6232186ab54bf87a51a0a9b9fc/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "c114dc0e-d6ca-4115-be35-684dead36de2",
+  "school": null,
+  "keeping": "4d5e6f7a-8b9c-4d0e-1f2a-3b4c5d6e7f8a",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "b4946b09-e149-4896-8129-6d7d8b58a6ff",
+  "grade": "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
+  "weight": 5,
+  "reach": 0,
+  "range": "55e83a64-59b5-4d1a-b30f-2a01ff020a0b",
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [
+    6
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "b333b023-765e-4fd9-9a54-3a13cbc4a54a",
+  "hasDifficulty": false,
+  "projectile": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/7f2e649f-058b-4751-a779-c9aa38a6b196/0_0.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7f2e649f-058b-4751-a779-c9aa38a6b196/0/fb24724bf1c4245dbc414937038701fafc91be6232186ab54bf87a51a0a9b9fc/original.png"
+      }
+    ]
+  }
+}

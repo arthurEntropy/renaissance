@@ -1,0 +1,19 @@
+{
+  "name": "Spooky",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/bc63ecdb-e27a-4f71-83b1-0481f4a40b9a/3/dc5afe1dbf65aa869e16c34661517f52c807b3dabb247f89d4a79917ab05bedb/original.png",
+  "index": 4,
+  "conceptType": "BEAST_ITEM_THEME",
+  "id": "27cb6e69-76ec-4a0f-9c1b-7213558930b2",
+  "createdAt": "2026-07-22T01:52:07.029Z",
+  "lastModified": "2026-11-24T13:53:48.724Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/bc63ecdb-e27a-4f71-83b1-0481f4a40b9a/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bc63ecdb-e27a-4f71-83b1-0481f4a40b9a/3/dc5afe1dbf65aa869e16c34661517f52c807b3dabb247f89d4a79917ab05bedb/original.png"
+      }
+    ]
+  }
+}

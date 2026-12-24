@@ -1,0 +1,27 @@
+{
+  "id": "39a3e592-7836-4333-b336-64e75694dc98",
+  "isDeleted": false,
+  "createdAt": "2026-01-22T15:43:13.160Z",
+  "lastModified": "2026-08-04T00:24:58.300Z",
+  "name": "Dark Ritual",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/57be2795-cd8f-471d-8d40-09ea2e652a3c/0/5f9bef8b8000203bb9f70599a8ae720ad2e4fb7cd7de662c4466bf78f4ac3fa2/original.png",
+  "description": "<p>Add three black mana to your mana pool. You lose BODY Endurance.</p><p>Check 2 Conditions. If one of the Conditions you checked was Afraid, you instead lose 1 Endurance.</p><p><strong>Describe the ritual.</strong></p>",
+  "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
+  "isMagical": true,
+  "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
+  "mpCost": null,
+  "xpCost": 5,
+  "manaCost": "B",
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/57be2795-cd8f-471d-8d40-09ea2e652a3c/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/57be2795-cd8f-471d-8d40-09ea2e652a3c/0/5f9bef8b8000203bb9f70599a8ae720ad2e4fb7cd7de662c4466bf78f4ac3fa2/original.png"
+      }
+    ]
+  }
+}

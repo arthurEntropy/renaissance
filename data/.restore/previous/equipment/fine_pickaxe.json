@@ -1,0 +1,44 @@
+{
+  "id": "6bb79010-1921-4322-b7c9-8bd768102225",
+  "isDeleted": false,
+  "createdAt": "2026-12-03T15:34:44.836Z",
+  "lastModified": "2026-12-10T21:31:00.984Z",
+  "name": "Fine Pickaxe",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/35f79800-0f3f-4948-8747-e16ca7959783/1/e8bece7265bd2a80b07afd83f0875a58a47ce0184dc33ee145c12d60a1d6ba1c/original.png",
+  "description": "<p>When you Gather with this tool, roll 1d8.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "keeping": "4d5e6f7a-8b9c-4d0e-1f2a-3b4c5d6e7f8a",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": true,
+  "type": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "subtype": "fcb2eb2e-58cb-4dbc-bde5-a83b0ff91555",
+  "grade": "",
+  "weight": 6,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/35f79800-0f3f-4948-8747-e16ca7959783/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/35f79800-0f3f-4948-8747-e16ca7959783/1/e8bece7265bd2a80b07afd83f0875a58a47ce0184dc33ee145c12d60a1d6ba1c/original.png"
+      }
+    ]
+  }
+}
