@@ -41,7 +41,13 @@ export function useCharacterStatWatchers(selectedCharacter, allEquipment, { onSa
   // Capture the character at queue time so the correct character is saved even
   // if selectedCharacter changes before the debounce fires (e.g. popup closes).
   let pendingChar = null
-  let lastObserved
+  const observedContent = (character) => {
+    if (!character) return
+    const { revision, updatedAt, lastModified, ...content } = character
+    return JSON.stringify(content)
+  }
+  let lastObserved = observedContent(selectedCharacter.value)
+  let observedCharacterId = selectedCharacter.value?.id
 
   async function performSave() {
     isSaving = true
@@ -66,8 +72,17 @@ export function useCharacterStatWatchers(selectedCharacter, allEquipment, { onSa
 
   watch(selectedCharacter, (newCharacter) => {
     if (!newCharacter) return
-    const { revision, updatedAt, lastModified, ...content } = newCharacter
-    const observed = JSON.stringify(content)
+    const observed = observedContent(newCharacter)
+    if (newCharacter.id !== observedCharacterId) {
+      observedCharacterId = newCharacter.id
+      lastObserved = observed
+      pendingChar = null
+      if (saveTimeout) {
+        clearTimeout(saveTimeout)
+        saveTimeout = null
+      }
+      return
+    }
     // Skip when the change originated from a socket broadcast.
     if (charactersStore.isSocketUpdatePending(newCharacter.id)) {
       lastObserved = observed

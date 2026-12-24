@@ -3,11 +3,11 @@
   <div id="app" class="app" :class="{ 'overlay-background': shouldShowOverlay }">
     <div v-if="reloadRequired" role="alert" class="tabletop-conflict-notice">
       Application data may have changed. Reload before continuing; unsaved changes will be lost.
-      <button type="button" @click="reloadPage">Reload</button>
+      <ActionButton variant="primary" size="small" text="Reload" @click="reloadPage" />
     </div>
     <div v-if="tabletopConflictNotice" role="alert" class="tabletop-conflict-notice">
       {{ tabletopConflictNotice }}
-      <button type="button" @click="tabletopConflictNotice = null">Dismiss</button>
+      <ActionButton variant="neutral" size="small" text="Dismiss" @click="tabletopConflictNotice = null" />
     </div>
 
     <!-- Mobile Side Menu -->
@@ -105,6 +105,7 @@ import InvitesModal from '@/components/features/campaigns/InvitesModal.vue'
 import CreateCampaignModal from '@/components/features/campaigns/CreateCampaignModal.vue'
 import CardPreviewOverlay from '@/components/ui/cards/preview/CardPreviewOverlay.vue'
 import ConfirmModal from '@/components/ui/modals/ConfirmModal.vue'
+import ActionButton from '@/components/ui/buttons/ActionButton.vue'
 import CampaignBadge from '@/components/features/campaigns/CampaignBadge.vue'
 import PinnedTokensContainer from '@/components/features/characterSelection/PinnedTokensContainer.vue'
 import ActiveAbilitiesContainer from '@/components/features/characterSelection/ActiveAbilitiesContainer.vue'
