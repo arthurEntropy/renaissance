@@ -1,0 +1,76 @@
+{
+  "id": "e10d7d9f-9d93-46b0-9846-d60241031644",
+  "conceptType": "MESTIERE",
+  "name": "Acrobat",
+  "description": "<p><em>The gap is wide, but you've got to make it anyway. You run forward, spacing your steps carefully - one, two, three - anchor your pole against the lip of the roof, tighten your grip and spring upward, propelled high over the busy alleyway below. As you complete an elegant arc downward you see the captain turn, noticing you, but too late. Using the momentum of your fall, you bring your pole down squarely on the crown of his helmet with a satisfying clang. He goes down. His guards wheel around to come to his defense, but you use the rebound of the initial blow to your advantage, bringing your pole down and around you in a wide sweep, knocking the legs out from under all three of them. You leap over the tangle of bodies and make a beeline for the doorway that leads down into the mansion. By the time the guards manage to get back to their feet, you're already gone.</em></p><p>Acrobats can run further, jump higher, climb faster and get to more places than anyone else. They aren't the hardest hitters on the battlefield, but they are incredibly difficult to pin down, leaping into and out of melee range before their opponents can react, striking from a distance with unusual weapons, or disabling a foe with carefully placed strikes.</p><p>The Acrobat mestiere uses Speed as a resource. With the <em>Nimble</em> ability, you are granted an exceptional range of movement, but you may choose to exchange that movement incrementally for actions, unleashing a surprisingly fierce barrage of attacks when you need to. This flexibility is the core of the Acrobat discipline, but you will also learn up to four additional special fighting techniques, specializing in the acrobat's pole, rope &amp; chain weapons, shuriken and/or pressure point attacks. You will not be well-armored, so careful and quick movement is your first line of defense.</p><p>The Acrobat mestiere is among the most concise and focused. It gives you a lot of tactical options with a small number of abilities, gives you training in only a few types of weapons, and sidesteps the MP system entirely.</p><h3>Play an Acrobat if you want to:</h3><ul><li><p><strong>Go where no one else can</strong>, scaling, vaulting, and threading through environments with an ease that makes the impossible look routine.</p></li><li><p><strong>Use movement itself as a resource</strong>, converting your speed into actions, attacks, and advantages that others simply cannot replicate.</p></li><li><p><strong>Fight with unconventional weapons and techniques</strong>, from a long pole to chain weapons to precisely targeted strikes that disable a foe's body piece by piece.</p></li></ul><h3>Questions to consider when making an Acrobat:</h3><ul><li><p>Where did they train? A traveling circus, a martial arts tradition, a life spent free-running across urban rooftops, or some other experience?</p></li><li><p>What weapon or fighting style feels most like an extension of who they are? Is there a philosophy behind that affinity?</p></li><li><p>How do they feel about their own physical capability? Is it a source of pride and identity, or just a tool they use without much reflection?</p></li><li><p>Are they a performer as well as a fighter? Does everyone know what they can do, or do they keep it in reserve?</p></li><li><p>What is a place they have reached that no one thought reachable - and what did they find there?</p></li></ul><p></p>",
+  "isDeleted": false,
+  "featuredArtUrls": [
+    "https://images.renaissancegame.com/midjourney/v1/b0fff4ff-247e-48c6-ac5a-0a736dffb494/0/22e2f7263c6f86fb922794c3ed0e782c06c0449c812741a9b5b5645253943300/original.png"
+  ],
+  "backgroundImage": "https://images.renaissancegame.com/midjourney/v1/b5080eea-b264-48f9-b5bf-bfe09a416fce/1/5a66735d6d05d4ee17922e0318cb07cc850b4424a5cefe3cb5d07f5e330793be/original.png",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/bb5d780e-88ee-4d7e-a4c0-94fe2eceb64f/3/5b58390bcd8589dd283dc382ea06b49444183047f199832272951503e15c53f0/original.png",
+  "expansion": "",
+  "novizio": {
+    "description": "<p>You have developed your speed and agility to a level that sets you apart. You have at least some limited experience defending yourself, and have received basic training in one special fighting technique.</p>",
+    "martialTraining": {
+      "meleeGrades": [
+        "ad30b114-3c19-413f-aad2-5f270bd95684"
+      ],
+      "polearmGrades": [],
+      "rangedGrades": [],
+      "firearmGrades": [],
+      "armorGrades": []
+    },
+    "martialTrainingNotes": "",
+    "engagementDice": [
+      {
+        "dieSize": 4
+      },
+      {
+        "dieSize": 4
+      },
+      {
+        "dieSize": 4
+      },
+      {
+        "dieSize": 4
+      }
+    ],
+    "engagementSuccesses": [
+      "b2c3d4e5-f6a7-48b9-c0d1-e2f3a4b5c6d7",
+      "d4e5f6a7-b8c9-40d1-e2f3-a4b5c6d7e8f9",
+      "e5f6a7b8-c9d0-41e2-f3a4-b5c6d7e8f9a0",
+      "c9d0e1f2-a3b4-45c6-d7e8-f9a0b1c2d3e4"
+    ],
+    "engagementDiceNotes": "",
+    "engagementSuccessNotes": "",
+    "baseMP": 0,
+    "baseMpNotes": "<p>Acrobat abilities do not have an MP cost.</p>",
+    "abilities": "<p><em>Nimble</em> and choose one, ignoring its XP cost: <em>Pole Training, Rope &amp; Chain Weapon Training, Shuriken Training, </em>or <em>Pressure Point Training</em>. Unless you chose Pressure Point Training, choose and gain one weapon appropriate to your training from this mestiere or from one of your home cultures.</p>",
+    "spellcasting": "",
+    "gratuiti": "<p>Clothes and footwear that are easy to move in, a spool of wrist wrap, a small pouch of chalk.</p>"
+  },
+  "lastModified": "2026-12-15T18:58:51.290Z",
+  "hooks": [],
+  "playlists": [],
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b0fff4ff-247e-48c6-ac5a-0a736dffb494/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b0fff4ff-247e-48c6-ac5a-0a736dffb494/0/22e2f7263c6f86fb922794c3ed0e782c06c0449c812741a9b5b5645253943300/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/b5080eea-b264-48f9-b5bf-bfe09a416fce/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b5080eea-b264-48f9-b5bf-bfe09a416fce/1/5a66735d6d05d4ee17922e0318cb07cc850b4424a5cefe3cb5d07f5e330793be/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/bb5d780e-88ee-4d7e-a4c0-94fe2eceb64f/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bb5d780e-88ee-4d7e-a4c0-94fe2eceb64f/3/5b58390bcd8589dd283dc382ea06b49444183047f199832272951503e15c53f0/original.png"
+      }
+    ]
+  }
+}

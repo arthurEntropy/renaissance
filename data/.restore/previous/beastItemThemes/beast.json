@@ -1,0 +1,19 @@
+{
+  "name": "Beast",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/9717801f-7222-444c-81a2-b15e891d616a/2/b24dff0b69287a323e70dafa0cf15be062591868dfa3af6dba3f62e130b8c547/original.png",
+  "index": 3,
+  "conceptType": "BEAST_ITEM_THEME",
+  "id": "4064763c-377d-46f8-bc9a-74e1e621e875",
+  "createdAt": "2026-07-22T01:51:32.350Z",
+  "lastModified": "2026-07-22T01:57:13.537Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9717801f-7222-444c-81a2-b15e891d616a/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9717801f-7222-444c-81a2-b15e891d616a/2/b24dff0b69287a323e70dafa0cf15be062591868dfa3af6dba3f62e130b8c547/original.png"
+      }
+    ]
+  }
+}

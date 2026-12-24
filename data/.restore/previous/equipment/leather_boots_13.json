@@ -1,0 +1,44 @@
+{
+  "isDeleted": false,
+  "name": "Leather Boots",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2c4b422c-b710-4b8f-be44-8cc2f095ada6/1/29e67a67e8128ef1dbab351beb153e02b385d12a12f699d0a8678590efeab84c/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "55cfd313-75c6-4f83-9361-39af123f6f38",
+  "school": null,
+  "keeping": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": false,
+  "type": "1cc02e7b-cdaf-477c-a198-6be0ad5ab47f",
+  "subtype": "9b83b280-d799-4177-9e98-5bab995116e5",
+  "grade": "ad30b114-3c19-413f-aad2-5f270bd95684",
+  "weight": 2,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 1,
+  "id": "5adbda79-a763-499a-97bd-53706e299d52",
+  "createdAt": "2026-10-09T17:31:26.166Z",
+  "lastModified": "2026-11-11T13:35:26.901Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2c4b422c-b710-4b8f-be44-8cc2f095ada6/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2c4b422c-b710-4b8f-be44-8cc2f095ada6/1/29e67a67e8128ef1dbab351beb153e02b385d12a12f699d0a8678590efeab84c/original.png"
+      }
+    ]
+  }
+}

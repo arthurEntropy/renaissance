@@ -1,0 +1,22 @@
+{
+  "id": "7a3a36dc-c379-4a19-89aa-f2c4f523adae",
+  "createdAt": "2026-02-26T02:45:13.867Z",
+  "lastModified": "2026-07-15T01:28:52.209Z",
+  "name": "Keen-Eyed",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/f5eca682-4054-4a4e-8b39-b1bfb363d51a/3/92cfed0a6913e6d0f19ff4d0fbecaf30f0c152d1b4658f5d3089c6cf97e3ec3c/original.png",
+  "description": "<p><em>Your ancestors developed their eyesight in wide open spaces.</em></p><p>Your Awareness rolls are favored.</p><p>Additionally, you can see objects in detail as if they were only half their actual distance from you.</p><p><strong>Describe your exceptional vision.</strong></p>",
+  "source": "f5cda222-6c69-4ae9-bc0d-761729cd8e2e",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/f5eca682-4054-4a4e-8b39-b1bfb363d51a/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f5eca682-4054-4a4e-8b39-b1bfb363d51a/3/92cfed0a6913e6d0f19ff4d0fbecaf30f0c152d1b4658f5d3089c6cf97e3ec3c/original.png"
+      }
+    ]
+  }
+}

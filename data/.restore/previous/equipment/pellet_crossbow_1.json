@@ -1,0 +1,45 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:31:23.427Z",
+  "name": "Pellet Crossbow",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ac37bf34-130e-4f3c-9b4f-0e51b1c66f2f/3/a21d9f29ca4a2dfe28f03565438eb5bb682949694c3c9326aa4a318b0f55ba79/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "5a639d7b-847a-468b-9bbe-5275d31fdf66",
+  "school": null,
+  "keeping": "4d5e6f7a-8b9c-4d0e-1f2a-3b4c5d6e7f8a",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "b4946b09-e149-4896-8129-6d7d8b58a6ff",
+  "grade": "ad30b114-3c19-413f-aad2-5f270bd95684",
+  "weight": 3,
+  "reach": 0,
+  "range": "6fa411a9-72ad-43e3-bca0-d4684fca010e",
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [
+    4
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "7ba1175a-cc48-4a1c-afa2-e8e6a09370d3",
+  "hasDifficulty": false,
+  "projectile": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ac37bf34-130e-4f3c-9b4f-0e51b1c66f2f/0_3.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ac37bf34-130e-4f3c-9b4f-0e51b1c66f2f/3/a21d9f29ca4a2dfe28f03565438eb5bb682949694c3c9326aa4a318b0f55ba79/original.png"
+      }
+    ]
+  }
+}

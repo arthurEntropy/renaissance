@@ -1,0 +1,32 @@
+{
+  "id": "1e9dec02-69e5-4963-a765-19cfdc02e6ff",
+  "isDeleted": false,
+  "lastModified": "2026-07-16T13:10:42.941Z",
+  "name": "Second Attack",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c291dbdd-7d12-4dc2-939d-83ba5213dff6/0/84ac60016916a7950855851e76db5c9e695769e6ea4bce1cd966f0e891d24fcc/original.png",
+  "description": "<p>Whenever you use an action on your turn to make a melee attack, you may instead make two attacks, rolling engagement for each attack.</p><p><strong>Describe your technique.</strong></p>",
+  "improvements": [
+    {
+      "name": "Third Attack",
+      "description": "<p>You may make a third attack.</p>",
+      "xpCost": 50,
+      "id": "81cff859-42e5-5774-a870-d06914c22386"
+    }
+  ],
+  "source": "d4dce5e2-e767-464d-91f0-c40b47f788b3",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": 20,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c291dbdd-7d12-4dc2-939d-83ba5213dff6/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c291dbdd-7d12-4dc2-939d-83ba5213dff6/0/84ac60016916a7950855851e76db5c9e695769e6ea4bce1cd966f0e891d24fcc/original.png"
+      }
+    ]
+  }
+}

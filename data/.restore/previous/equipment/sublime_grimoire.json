@@ -1,0 +1,44 @@
+{
+  "id": "89561cd5-798e-42f2-8ef2-460ccc626293",
+  "isDeleted": false,
+  "createdAt": "2026-12-04T17:07:42.714Z",
+  "lastModified": "2026-12-10T22:00:10.219Z",
+  "name": "Sublime Grimoire",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/75c32e3c-51a4-4c65-a9e3-5d6afee3e70a/3/01e9e8bbf635e1edec90a716780e3baa0fecd227b7c6419efb8861b13b7fbc80/original.png",
+  "description": "<p><strong>Enchant</strong>: d20</p><p><em>Task time: 1 action</em></p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "keeping": "5e6f7a8b-9c0d-4e1f-2a3b-4c5d6e7f8a9b",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": false,
+  "type": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "subtype": "d32e0571-54c4-434f-b5fd-d75d3d4bbfe9",
+  "grade": null,
+  "weight": 0,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/75c32e3c-51a4-4c65-a9e3-5d6afee3e70a/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/75c32e3c-51a4-4c65-a9e3-5d6afee3e70a/3/01e9e8bbf635e1edec90a716780e3baa0fecd227b7c6419efb8861b13b7fbc80/original.png"
+      }
+    ]
+  }
+}

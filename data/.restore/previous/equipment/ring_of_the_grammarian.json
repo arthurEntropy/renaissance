@@ -1,0 +1,43 @@
+{
+  "id": "b2235478-d2a6-4ccd-8cde-bd7efc35fd59",
+  "isDeleted": false,
+  "createdAt": "2026-02-18T13:58:03.946Z",
+  "lastModified": "2026-08-28T15:42:35.499Z",
+  "name": "Ring of the Grammarian",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/ba258b2a-6926-4ffe-ba17-e63aeb29a0a6/0/da8a653020cefbce51b77aa18c5fc5ca2915c11522fe52c3ee8cd41d132389af/original.png",
+  "description": "<p>Once per rest, you may replace one letter of a spell's name with one other letter. The GM then interprets the new spell name, defining an effect of similar potency.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": null,
+  "school": null,
+  "keeping": "917cb5ee-f996-4a84-be4a-47a43c25c15a",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": true,
+  "type": "07e3c504-605e-495e-96d3-6b4177516821",
+  "subtype": null,
+  "grade": "",
+  "weight": 0,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/ba258b2a-6926-4ffe-ba17-e63aeb29a0a6/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ba258b2a-6926-4ffe-ba17-e63aeb29a0a6/0/da8a653020cefbce51b77aa18c5fc5ca2915c11522fe52c3ee8cd41d132389af/original.png"
+      }
+    ]
+  }
+}

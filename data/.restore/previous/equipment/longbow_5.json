@@ -1,0 +1,45 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:30:55.554Z",
+  "name": "Longbow",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/e1f41193-3025-4b79-8b6b-e0434093056c/2/d4ff8a834abd84857a04aa7eda9cfb4081ddefdb95b26f15bcb6321e7f0453f4/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "be62ac3d-7168-4779-8274-e60574a2fd27",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "b4946b09-e149-4896-8129-6d7d8b58a6ff",
+  "grade": "a9023254-92ed-4c54-9840-5a7577c1aa1f",
+  "weight": 3,
+  "reach": 0,
+  "range": "a352823a-b88d-4ddb-9356-5d7ea89e1b0c",
+  "twoHanded": true,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [
+    12
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "69881aa6-b9c8-4b27-8135-97dc713b928b",
+  "hasDifficulty": false,
+  "projectile": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/e1f41193-3025-4b79-8b6b-e0434093056c/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/e1f41193-3025-4b79-8b6b-e0434093056c/2/d4ff8a834abd84857a04aa7eda9cfb4081ddefdb95b26f15bcb6321e7f0453f4/original.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "b9c632c4-c564-4c94-afed-4b2ca60dd146",
+  "isDeleted": false,
+  "createdAt": "2026-12-04T17:05:43.300Z",
+  "lastModified": "2026-12-10T21:38:10.241Z",
+  "name": "Simple Cauldron",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/812d90f1-1f69-4c9b-98c3-ddffec2f445c/2/34ab4153d2f54adb0922526f70841e46a7a745110ea5ea18851ed6d0884441c7/original.png",
+  "description": "<p><strong>Cook 2</strong>: plant, animal</p><p><em>Task time: 10 minutes</em></p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "keeping": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": false,
+  "type": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "subtype": "d32e0571-54c4-434f-b5fd-d75d3d4bbfe9",
+  "grade": null,
+  "weight": 0,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/812d90f1-1f69-4c9b-98c3-ddffec2f445c/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/812d90f1-1f69-4c9b-98c3-ddffec2f445c/2/34ab4153d2f54adb0922526f70841e46a7a745110ea5ea18851ed6d0884441c7/original.png"
+      }
+    ]
+  }
+}

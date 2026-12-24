@@ -1,0 +1,32 @@
+{
+  "id": "c93d20c3-2fa2-4001-837d-cf38629b9c1a",
+  "isDeleted": false,
+  "lastModified": "2026-12-11T16:17:37.629Z",
+  "name": "Good Form",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/6e339ed7-3dca-44dc-89b2-bebeabfbfd6e/0/54cde0a31d93e71675c3c239ac48269801c66ff968d6956b97db3407f0864130/original.png",
+  "description": "<p>When you roll for engagement, you may always re-roll one of your engagement dice before any success effects or dice pairs are resolved.</p><p>Whenever you win an engagement, you gain 1 MP. Whenever you lose an engagement, you gain 1 XP.</p><p><strong>Describe your form.</strong></p>",
+  "improvements": [
+    {
+      "name": "Excellent Form",
+      "description": "<p>You may always re-roll up to 2 engagement dice before resolving.</p>",
+      "xpCost": 15,
+      "id": "9c694b3a-f5d5-5a55-999c-09514ea7c995"
+    }
+  ],
+  "source": "4eccfe5d-de19-4bc5-8c9c-374d793d67f0",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6e339ed7-3dca-44dc-89b2-bebeabfbfd6e/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6e339ed7-3dca-44dc-89b2-bebeabfbfd6e/0/54cde0a31d93e71675c3c239ac48269801c66ff968d6956b97db3407f0864130/original.png"
+      }
+    ]
+  }
+}

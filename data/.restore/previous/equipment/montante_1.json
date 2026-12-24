@@ -1,0 +1,52 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:23:41.660Z",
+  "name": "Montante",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d6c2a29e-21bd-407c-b247-18cbbf44e2b3/2/728193542a2b6eebe17ff6a652f6ba505109e6e45aaaf68e8ac4356d8448ff22/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "c114dc0e-d6ca-4115-be35-684dead36de2",
+  "school": null,
+  "keeping": "5e6f7a8b-9c0d-4e1f-2a3b-4c5d6e7f8a9b",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "ab765755-b7c9-47ac-b62f-34f069e00dc3",
+  "grade": "ebcc2bcb-8221-4ca0-bef3-000fb7e59e96",
+  "weight": 5,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [
+    10
+  ],
+  "engagementDice": [
+    10
+  ],
+  "engagementSuccesses": [
+    "b2c3d4e5-f6a7-48b9-c0d1-e2f3a4b5c6d7",
+    "e1f2a3b4-c5d6-47e8-f9a0-b1c2d3e4f5a6",
+    "d4e5f6a7-b8c9-40d1-e2f3-a4b5c6d7e8f9",
+    "f6a7b8c9-d0e1-42f3-a4b5-c6d7e8f9a0b1"
+  ],
+  "defenseBonus": 0,
+  "id": "f3e46733-2f71-4f61-9bdc-f159b7c28253",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d6c2a29e-21bd-407c-b247-18cbbf44e2b3/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d6c2a29e-21bd-407c-b247-18cbbf44e2b3/2/728193542a2b6eebe17ff6a652f6ba505109e6e45aaaf68e8ac4356d8448ff22/original.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "670a86d8-f547-40c4-b4fd-2a5979022960",
+  "isDeleted": false,
+  "createdAt": "2026-02-05T00:21:28.638Z",
+  "lastModified": "2026-03-11T23:21:14.388Z",
+  "name": "Cleansing Ward",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/50c600d6-fa65-40de-883b-fa517ecc9a68/2/636b2d7b7b76d7695976c1ade72b1af524540415ca6ba6c75ecabb9c3e5dad11/original.png",
+  "description": "<p>You touch a creature. For the next hour, any time a spell would impose effects upon the creature which last 1 round or longer, all of the spell's effects instead end at the start of the creature's next turn.</p><p><strong>Describe how you cast the ward.</strong></p>",
+  "improvements": [
+    {
+      "name": "Shared Ward",
+      "description": "<p>You may spend 2 additional MP to extend the benefits of this spell to one additional creature you touch.</p>",
+      "xpCost": 15,
+      "id": "6aab7b8b-eeb0-462c-bdfc-41841f590ce9"
+    }
+  ],
+  "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
+  "isMagical": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": 2,
+  "xpCost": 10,
+  "manaCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/50c600d6-fa65-40de-883b-fa517ecc9a68/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/50c600d6-fa65-40de-883b-fa517ecc9a68/2/636b2d7b7b76d7695976c1ade72b1af524540415ca6ba6c75ecabb9c3e5dad11/original.png"
+      }
+    ]
+  }
+}

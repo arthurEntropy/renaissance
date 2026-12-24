@@ -1,0 +1,33 @@
+{
+  "id": "31761371-d9e5-4b01-b2d9-afeada58e9ef",
+  "isDeleted": false,
+  "createdAt": "2026-12-03T14:57:00.379Z",
+  "lastModified": "2026-12-09T14:05:44.148Z",
+  "name": "Bag of Hoarding",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/52ad37c2-d916-4761-8e2d-fc8b775d9aba/0/02ed37989ed7b5c54046de5a75b5805f17969f6a65b4bccae1d0d0361fbebc28/original.png",
+  "description": "<p>You have a magic bag that can hold objects without contributing to your Load. The opening of the bag is 1 ft x 1 ft. Any object placed fully within the bag is stored in one of the bag's 36 slots and can be retrieved by thinking of the item while reaching into the bag. You can store multiple identical items in the same slot:</p><ul><li><p>Up to 64 identical items weighing no more than 1 lb each.</p></li><li><p>Up to 16 identical items weighing no more than 5 lbs each.</p></li></ul><p>If you attempt to put an item in the bag when all slots are full, the bag ejects it. Moving any quantity of identical items in or out of the bag costs a half action.</p><p>The bag only works for you and its magic is tied to your wellbeing: whenever you are knocked unconscious, the bag turns inside out, ejecting its contents in random directions and to random distances within short range. While inside out, the bag is mundane. You may restore the bag's magic by spending an action to turn it right-side-out.</p><p><strong>Describe your bag.</strong></p><p></p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": false,
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": null,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/52ad37c2-d916-4761-8e2d-fc8b775d9aba/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/52ad37c2-d916-4761-8e2d-fc8b775d9aba/0/02ed37989ed7b5c54046de5a75b5805f17969f6a65b4bccae1d0d0361fbebc28/original.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "5ab4a72a-e794-4206-b554-45a43834bb8c",
+  "isDeleted": false,
+  "createdAt": "2026-11-30T02:24:33.020Z",
+  "lastModified": "2026-11-30T02:26:58.231Z",
+  "name": "Burst of Strength",
+  "artUrl": null,
+  "description": "<p>For the next minute, you can lift, push or pull objects up to 10 times your weight and your Speed is temporarily quadrupled.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "27cb6e69-76ec-4a0f-9c1b-7213558930b2",
+  "school": null,
+  "isMagical": true,
+  "isBeastAbility": true,
+  "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
+  "mpCost": 6,
+  "xpCost": 30,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

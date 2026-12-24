@@ -1,0 +1,26 @@
+{
+  "id": "b20b4f5e-7c7c-4b43-b180-991cf07d0712",
+  "isDeleted": false,
+  "lastModified": "2026-03-12T20:29:34.746Z",
+  "name": "Channel",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/97ae27de-76f5-4313-bc52-2601156959b3/0/534e92e294496743bd05ffdce8b64afc5f7de5bb39cbc4d86bfb763493a68b67/original.png",
+  "description": "<p>Add one mana of any color to your mana pool. If you have already used this ability this turn, check a Condition.</p><p><strong>Describe how you channel mana.</strong></p>",
+  "successes": "",
+  "source": "28e3c10e-e400-47f0-954f-d0c38e5ec0fa",
+  "isMagical": false,
+  "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
+  "mpCost": null,
+  "xpCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/97ae27de-76f5-4313-bc52-2601156959b3/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/97ae27de-76f5-4313-bc52-2601156959b3/0/534e92e294496743bd05ffdce8b64afc5f7de5bb39cbc4d86bfb763493a68b67/original.png"
+      }
+    ]
+  }
+}

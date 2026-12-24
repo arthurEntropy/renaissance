@@ -1,0 +1,24 @@
+{
+  "id": "e50350ea-0c67-4c29-bd54-f4f255ba2ffe",
+  "isDeleted": false,
+  "lastModified": "2026-05-15T17:45:53.391Z",
+  "name": "Dwarven Resilience",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a29da715-1f70-4593-8a0d-3f1f8e7beff0/1/57d98d71f195eb474910e82bd1f0861e52f90721e3caae750e3fc1eae2463355/original.png",
+  "description": "<p><em>You stay on your feet when others would fall.</em></p><p>Once per rest, if damage would reduce your Endurance to 0, it instead reduces your Endurance to 1.</p><p><strong>Describe how you get back up.</strong></p>",
+  "source": "adc655c1-1d9c-433f-a0eb-41f93cf3ee07",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a29da715-1f70-4593-8a0d-3f1f8e7beff0/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a29da715-1f70-4593-8a0d-3f1f8e7beff0/1/57d98d71f195eb474910e82bd1f0861e52f90721e3caae750e3fc1eae2463355/original.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "65f9dc5c-9bc5-479d-86ed-2db0584f0403",
+  "createdAt": "2026-04-08T12:49:25.720Z",
+  "lastModified": "2026-12-14T21:12:11.176Z",
+  "name": "Illusory Terrain",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1047980c-a890-4a2c-8892-3e86222e1680/3/3fbf8ec6c5ccf1f827b5b48e46ea3bf5e9e2ed66c5424851f7e0a69ba53e5f7d/original.png",
+  "description": "<p><em>Casting time: 10 minutes.</em></p><p>You create an illusion out to far range that transforms the appearance, sounds, and smells of the surrounding natural terrain. For example, a marsh might appear as a desert, or a sheer cliff as a gentle slope.</p><p>The illusion lasts for 1 day and withstands scrutiny through all senses except touch.</p><p>Creatures and constructed features within the area (such as buildings and roads) are not altered, though they may be partially or fully obscured by the illusory terrain. The illusion may not create the appearance of creatures or constructed features.</p><p><strong>Describe the illusory terrain.</strong></p>",
+  "source": "dab3e414-0118-49be-9779-4e3018cdba71",
+  "school": "7ba974f1-287b-472f-be0d-74bfd62bb761",
+  "isMagical": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": 4,
+  "xpCost": 20,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/1047980c-a890-4a2c-8892-3e86222e1680/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1047980c-a890-4a2c-8892-3e86222e1680/3/3fbf8ec6c5ccf1f827b5b48e46ea3bf5e9e2ed66c5424851f7e0a69ba53e5f7d/original.png"
+      }
+    ]
+  }
+}

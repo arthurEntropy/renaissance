@@ -1,0 +1,37 @@
+{
+  "id": "134acec3-0e13-42e1-9d75-7999340d458c",
+  "conceptType": "ANCESTRY",
+  "name": "Giantkin",
+  "description": "<p>Some say that the Giantkin were formed from the earth. Others say that when, long ago, the Great Giants lay down in sleep and became the mountains, some small few of them remained waking and mingled with peoples of lesser stature. Whatever their true origin, the Giantkin stand taller than all others, and bear an unmatched affinity for the earth and its creatures.</p>",
+  "isDeleted": false,
+  "featuredArtUrls": [
+    "https://images.renaissancegame.com/midjourney/v1/20207a5c-0193-4b5a-84b7-519887005460/2/a1789e90e786dfda6c8b078f0a11857e01528157e1f75ada370186b342f92d84/original.png"
+  ],
+  "backgroundImage": "",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/4306cf43-e21d-4494-a5f4-0d24a3dbcd7f/1/7450698d47feb1e2e9756f372ee47d211c3eb1a87628c149e63fc14206b0b762/original.png",
+  "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
+  "lastModified": "2026-04-24T15:07:43.866Z",
+  "physiology": {
+    "heightMin": 7,
+    "heightMax": 9,
+    "weightMin": 275,
+    "weightMax": 700,
+    "lifespan": 200,
+    "speed": 30
+  },
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/20207a5c-0193-4b5a-84b7-519887005460/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/20207a5c-0193-4b5a-84b7-519887005460/2/a1789e90e786dfda6c8b078f0a11857e01528157e1f75ada370186b342f92d84/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/4306cf43-e21d-4494-a5f4-0d24a3dbcd7f/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/4306cf43-e21d-4494-a5f4-0d24a3dbcd7f/1/7450698d47feb1e2e9756f372ee47d211c3eb1a87628c149e63fc14206b0b762/original.png"
+      }
+    ]
+  }
+}

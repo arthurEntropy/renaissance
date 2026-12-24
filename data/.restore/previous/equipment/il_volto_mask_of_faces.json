@@ -1,0 +1,43 @@
+{
+  "id": "90851f66-f951-4367-8b9d-0fb198199a1b",
+  "isDeleted": false,
+  "createdAt": "2026-04-03T14:42:00.582Z",
+  "lastModified": "2026-12-15T16:25:35.918Z",
+  "name": "Il Volto, Mask of Faces",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1e087152-a2ca-46da-b41e-6e66073212dd/0/d658a1cd1561de059ef2cde1b458771438bb7b03f9efe3083d1df19bf6dfaf0d/original.png",
+  "description": "<p>Discovery Skill: Perform</p><p style=\"text-align: left;\">The domain of this mask is <em>identity</em>. Its techniques include imitation, caricature, parody, melodrama, and other adjustments to voice, posture and demeanor.</p><p style=\"text-align: left;\">While wearing this mask, when you roll Perform, +1d.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "dab3e414-0118-49be-9779-4e3018cdba71",
+  "school": "7182a00c-40d0-4044-aeaa-6dd75e1afcd5",
+  "keeping": "5e6f7a8b-9c0d-4e1f-2a3b-4c5d6e7f8a9b",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": true,
+  "type": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "subtype": "d9dd4c74-670e-49d5-a3a7-11150203f262",
+  "grade": "",
+  "weight": 0,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/1e087152-a2ca-46da-b41e-6e66073212dd/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1e087152-a2ca-46da-b41e-6e66073212dd/0/d658a1cd1561de059ef2cde1b458771438bb7b03f9efe3083d1df19bf6dfaf0d/original.png"
+      }
+    ]
+  }
+}

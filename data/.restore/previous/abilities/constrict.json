@@ -1,0 +1,23 @@
+{
+  "id": "5e1844ca-ffeb-44a6-bf35-8a12783fd52b",
+  "isDeleted": false,
+  "createdAt": "2026-11-24T14:04:18.186Z",
+  "lastModified": "2026-11-24T14:09:14.619Z",
+  "name": "Constrict",
+  "artUrl": null,
+  "description": "<p>You tighten your grip on one creature you're currently grappling, dealing 1d4+BODY damage to it.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "bad44c1a-9e0f-420c-88cf-bdb869bc63d4",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
+  "mpCost": null,
+  "xpCost": 15,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false
+}

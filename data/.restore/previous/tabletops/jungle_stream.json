@@ -1,0 +1,204 @@
+{
+  "id": "d4f5f712-f4f2-40aa-b75f-537acb7d16db",
+  "isDeleted": false,
+  "createdAt": "2026-08-17T20:29:13.179Z",
+  "lastModified": "2026-08-26T18:48:43.582Z",
+  "campaignId": "84b00fc0-eae8-4808-9151-949bf59928ff",
+  "name": "Jungle Stream",
+  "backgroundImage": {
+    "url": "https://images.renaissancegame.com/midjourney/v1/6d632e24-9e01-49aa-83ac-1736c8aa6056/3/a330ecf9fff37bd87805e66a4eb60d3f14e5442e1cc54c68b1543a477db475cd/original.png",
+    "naturalWidth": 1456,
+    "naturalHeight": 816
+  },
+  "items": [
+    {
+      "id": "78b31f1e-85f5-4a8a-a5a2-02c1685129ad",
+      "characterId": "54f77e58-eca4-4e28-ac76-6d55493470cc",
+      "isBeast": false,
+      "isNpc": false,
+      "name": "Himo",
+      "portraitUrl": "https://images.renaissancegame.com/midjourney/v1/8ca5d116-21d5-4a5f-bb7c-7ceaf793a311/3/f59925e181a6682cf9efdc7de447ae73af73f37205da57f0e7b5ea1c05ca7fb0/original.png",
+      "size": 1,
+      "x": 400,
+      "y": 120,
+      "zIndex": 2
+    },
+    {
+      "id": "2eae2619-787a-4bd8-9744-3b9e19520530",
+      "characterId": "c4883e09-8543-42e5-a69d-26bbae78d44e",
+      "isBeast": false,
+      "isNpc": false,
+      "name": "Pimlan",
+      "portraitUrl": "https://images.renaissancegame.com/midjourney/v1/cbaeac9c-8720-44f8-b904-bc79ab523e7d/3/e3aa3e123ab571a74344ca0ade68b44a9be4c0b1847d2a2f843a6f4180dba6c6/original.png",
+      "size": 1,
+      "x": 440,
+      "y": 120,
+      "zIndex": 3
+    },
+    {
+      "id": "e886cb7c-b01b-4a71-90ba-66fc3d49d0db",
+      "characterId": "285cc523-b6f4-41cc-83b6-91915f207c8a",
+      "isBeast": false,
+      "isNpc": false,
+      "name": "Sergio",
+      "portraitUrl": "https://images.renaissancegame.com/midjourney/v1/c845873a-6dc7-47cc-89e1-1903a4dc622d/0/9925ec01fe7f79d14542200a70afc8ca4a38a8d7d7b7ef8acccfe77b9e160c17/original.png",
+      "size": 1,
+      "x": 400,
+      "y": 160,
+      "zIndex": 4
+    },
+    {
+      "id": "decb8c21-2c69-4aa6-84d7-84d167f5e0e7",
+      "characterId": "13e267c3-f608-466d-9a8d-7442dcd5a7d4",
+      "isBeast": false,
+      "isNpc": false,
+      "name": "Sukha",
+      "portraitUrl": "https://images.renaissancegame.com/midjourney/v1/95c9a8b1-d0a7-4b44-9c87-91a500f4db7d/1/44c6ad7e5181c3dfcee0db9576760cae6998fffa5afc6d1af8723881e568e3a1/original.png",
+      "size": 1,
+      "x": 440,
+      "y": 160,
+      "zIndex": 5
+    },
+    {
+      "id": "647d3152-923a-4ff5-91e0-1df0f77bf988",
+      "characterId": "628c2cfa-245d-4631-bd1c-a68cf3bfad97",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Treant 🅒",
+      "portraitUrl": "https://images.renaissancegame.com/midjourney/v1/f9abdc94-3a4a-4f34-9877-e7748234c084/1/7335fc3927b24d2b53ce57b38e61f34318461bab73e9e1588f02a672774f4cc7/original.png",
+      "size": 3,
+      "x": 1200,
+      "y": 240,
+      "zIndex": 9
+    },
+    {
+      "id": "f3e474c4-f650-47c6-ba16-c61de20e4caf",
+      "characterId": "9bb4a2f9-1ee9-4c76-913d-582c32136153",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Spore Hound 🅤",
+      "portraitUrl": "https://images.renaissancegame.com/midjourney/v1/39ad5992-8dc0-48f7-9e24-e9633e4377ae/1/724e88a26b12099f72227a4bc6f8054d46c61af8e8fc401af7a31f65f44aca00/original.png",
+      "size": 1,
+      "x": 1040,
+      "y": 440,
+      "zIndex": 10
+    },
+    {
+      "id": "0450f0a8-c217-42f1-b6ee-ed11f9c4dbb2",
+      "characterId": "b506b50d-c8b4-49c5-9526-8db0126e7260",
+      "isBeast": true,
+      "isNpc": false,
+      "name": "Spore Hound 🅟",
+      "portraitUrl": "https://images.renaissancegame.com/midjourney/v1/39ad5992-8dc0-48f7-9e24-e9633e4377ae/1/724e88a26b12099f72227a4bc6f8054d46c61af8e8fc401af7a31f65f44aca00/original.png",
+      "size": 1,
+      "x": 1360,
+      "y": 440,
+      "zIndex": 11
+    }
+  ],
+  "transform": {
+    "scale": 1.1663999999999997,
+    "x": -86.63438924522916,
+    "y": 89.46356534339537
+  },
+  "gridSize": 40,
+  "gridColor": "#ffffff",
+  "gridOpacity": 0.06,
+  "mapScale": 1,
+  "showPaths": true,
+  "radiusAreas": [],
+  "rollLog": [],
+  "combatGroups": [
+    {
+      "id": "group-1787684026251-hmc3pw",
+      "name": "Team Vengeance",
+      "combatants": [
+        {
+          "id": "pc:54f77e58-eca4-4e28-ac76-6d55493470cc",
+          "type": "pc",
+          "characterId": "54f77e58-eca4-4e28-ac76-6d55493470cc"
+        },
+        {
+          "id": "pc:c4883e09-8543-42e5-a69d-26bbae78d44e",
+          "type": "pc",
+          "characterId": "c4883e09-8543-42e5-a69d-26bbae78d44e"
+        },
+        {
+          "id": "pc:285cc523-b6f4-41cc-83b6-91915f207c8a",
+          "type": "pc",
+          "characterId": "285cc523-b6f4-41cc-83b6-91915f207c8a"
+        },
+        {
+          "id": "pc:13e267c3-f608-466d-9a8d-7442dcd5a7d4",
+          "type": "pc",
+          "characterId": "13e267c3-f608-466d-9a8d-7442dcd5a7d4"
+        }
+      ]
+    },
+    {
+      "id": "group-1787684053951-m7jad9",
+      "name": "Forest Defenders",
+      "combatants": [
+        {
+          "id": "beast:628c2cfa-245d-4631-bd1c-a68cf3bfad97",
+          "type": "beast",
+          "characterId": "628c2cfa-245d-4631-bd1c-a68cf3bfad97"
+        },
+        {
+          "id": "beast:9bb4a2f9-1ee9-4c76-913d-582c32136153",
+          "type": "beast",
+          "characterId": "9bb4a2f9-1ee9-4c76-913d-582c32136153"
+        },
+        {
+          "id": "beast:b506b50d-c8b4-49c5-9526-8db0126e7260",
+          "type": "beast",
+          "characterId": "b506b50d-c8b4-49c5-9526-8db0126e7260"
+        }
+      ]
+    }
+  ],
+  "pixelsPerMile": 40,
+  "characterTokenSize": 40,
+  "cultureTokenSize": 60,
+  "cultureTokensLocked": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6d632e24-9e01-49aa-83ac-1736c8aa6056/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6d632e24-9e01-49aa-83ac-1736c8aa6056/3/a330ecf9fff37bd87805e66a4eb60d3f14e5442e1cc54c68b1543a477db475cd/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/8ca5d116-21d5-4a5f-bb7c-7ceaf793a311/0_3_2048_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8ca5d116-21d5-4a5f-bb7c-7ceaf793a311/3/f59925e181a6682cf9efdc7de447ae73af73f37205da57f0e7b5ea1c05ca7fb0/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/cbaeac9c-8720-44f8-b904-bc79ab523e7d/0_3_2048_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/cbaeac9c-8720-44f8-b904-bc79ab523e7d/3/e3aa3e123ab571a74344ca0ade68b44a9be4c0b1847d2a2f843a6f4180dba6c6/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/c845873a-6dc7-47cc-89e1-1903a4dc622d/0_0_2048_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c845873a-6dc7-47cc-89e1-1903a4dc622d/0/9925ec01fe7f79d14542200a70afc8ca4a38a8d7d7b7ef8acccfe77b9e160c17/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/95c9a8b1-d0a7-4b44-9c87-91a500f4db7d/0_1_2048_N.webp",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/95c9a8b1-d0a7-4b44-9c87-91a500f4db7d/1/44c6ad7e5181c3dfcee0db9576760cae6998fffa5afc6d1af8723881e568e3a1/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/f9abdc94-3a4a-4f34-9877-e7748234c084/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/f9abdc94-3a4a-4f34-9877-e7748234c084/1/7335fc3927b24d2b53ce57b38e61f34318461bab73e9e1588f02a672774f4cc7/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/39ad5992-8dc0-48f7-9e24-e9633e4377ae/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/39ad5992-8dc0-48f7-9e24-e9633e4377ae/1/724e88a26b12099f72227a4bc6f8054d46c61af8e8fc401af7a31f65f44aca00/original.png"
+      }
+    ]
+  }
+}

@@ -1,10 +1,10 @@
 {
   "id": "324647ca-8a6f-4e3c-8c44-a7bdb8fb837f",
   "isDeleted": false,
-  "lastModified": "2026-07-21T17:42:20.169Z",
+  "lastModified": "2026-12-22T02:23:27.501Z",
   "name": "Rally",
   "artUrl": "https://images.renaissancegame.com/midjourney/v1/d292ae2f-7bdc-4a50-adb7-cebf3ff56804/3/ff7374971029cc8a2ae2a63b10777a08e74f1888ec5a961285eafe162cf97ab7/original.png",
-  "description": "<p>Once per rest: If your current Endurance is less than half of your base Endurance, regain Endurance equal to twice your BODY score.</p><p><strong>Describe how you find a reserve of strength.</strong></p>",
+  "description": "<p>Once per rest: If your current Endurance is less than half your base Endurance, regain Endurance equal to twice your BODY score.</p><p><strong>Describe how you find a reserve of strength.</strong></p>",
   "improvements": [
     {
       "id": "7a4b8c9d-e2f1-4567-8901-234567890abc",
@@ -15,7 +15,7 @@
     {
       "id": "9c6d0e1f-f4f3-6789-0123-4567890abcde",
       "name": "Rallying Cry",
-      "description": "<p>You may spend 2 MP to have any adjacent allies also regain Endurance equal to their BODY scores.</p>",
+      "description": "<p>You may spend 2 MP to have each adjacent ally also regain Endurance equal to their BODY scores.</p>",
       "xpCost": 10
     },
     {

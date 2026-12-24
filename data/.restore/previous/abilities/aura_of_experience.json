@@ -1,0 +1,38 @@
+{
+  "id": "c447c4d5-d5f1-4f1a-9246-cb3881d30ed8",
+  "isDeleted": false,
+  "lastModified": "2026-12-11T21:51:13.543Z",
+  "name": "Aura Of Experience",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2a5f27b4-8cc0-4e50-b0c0-9b5abbca6af9/2/642de5e49aabcd01dbc30fe9e60aa77cc994798d991bea1821806ccdec9b87fb/original.png",
+  "description": "<p>Allies within short range of you get +1d to attack rolls.</p><p>Additionally, for each different Culture of origin among the weapons and armor you are wielding or wearing, your base MP increases by 1.</p><p><strong>Describe your presence on the battlefield.</strong></p>",
+  "improvements": [
+    {
+      "name": "Inspiring",
+      "description": "<p>Whenever you roll 🌞 on an attack roll, an ally within short range may spend a reaction to make a melee attack.</p>",
+      "xpCost": 10,
+      "id": "fe501c7d-0d44-5dee-b652-025ff40791ad"
+    },
+    {
+      "name": "Put Your Backs Into It",
+      "description": "<p>Allies within short range may spend Endurance equal to their BODY score before making an attack roll. If they do and land a hit, +1d to the damage roll.</p>",
+      "xpCost": 10,
+      "id": "c4d67aa6-fa4b-5cd8-9259-75b810f28afa"
+    }
+  ],
+  "source": "45ca935d-938b-4974-961c-4171cc388904",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": "",
+  "xpCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2a5f27b4-8cc0-4e50-b0c0-9b5abbca6af9/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2a5f27b4-8cc0-4e50-b0c0-9b5abbca6af9/2/642de5e49aabcd01dbc30fe9e60aa77cc994798d991bea1821806ccdec9b87fb/original.png"
+      }
+    ]
+  }
+}

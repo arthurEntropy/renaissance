@@ -1,0 +1,31 @@
+{
+  "type": "1cc02e7b-cdaf-477c-a198-6be0ad5ab47f",
+  "createdAt": "2026-05-21T15:55:35.050Z",
+  "lastModified": "2026-08-28T15:35:41.700Z",
+  "isTemplate": false,
+  "name": "Champion's Helm",
+  "subtype": "353e7289-649b-4a54-ae7a-2cddf7db22a9",
+  "grade": "a9023254-92ed-4c54-9840-5a7577c1aa1f",
+  "weight": 5,
+  "defenseBonus": 5,
+  "engagementDice": [],
+  "damageDice": [],
+  "reach": 0,
+  "id": "e8167728-a261-412c-a6ce-284d63a46556",
+  "source": "c114dc0e-d6ca-4115-be35-684dead36de2",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/133bab3c-2ee9-4e96-b86d-469bbdce981d/2/1c56171eb2c99014339a9b1bb08c3b8edb8cfc2b9e068343ac37df1e81893dd0/original.png",
+  "keeping": "5e6f7a8b-9c0d-4e1f-2a3b-4c5d6e7f8a9b",
+  "hasDifficulty": false,
+  "projectile": false,
+  "engagementSuccesses": [],
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/133bab3c-2ee9-4e96-b86d-469bbdce981d/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/133bab3c-2ee9-4e96-b86d-469bbdce981d/2/1c56171eb2c99014339a9b1bb08c3b8edb8cfc2b9e068343ac37df1e81893dd0/original.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "11e062df-7e8b-476b-b43a-d8003661b2ff",
+  "isDeleted": false,
+  "lastModified": "2026-07-30T19:09:49.293Z",
+  "name": "Eat, Drink & Be Merry",
+  "description": "<p><em>You always pack a special drink or foodstuff and know when to bring it out to boost morale.</em></p><p>Once per Quest, you may upgrade the Quest's Keeping by one tier for one rest. When you do, each member of the Quest gains 1 Hope.</p><p><strong>Describe what you bring out to share.</strong></p>",
+  "source": "0c876a74-a89b-42dc-b76a-4592a0478d81",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d96a3cc0-7752-47eb-a929-64ac165288d9/1/2095a69af7a399aa4f45bb4fe7472aea6a749041492a4d3de79d922648ab505e/original.png",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d96a3cc0-7752-47eb-a929-64ac165288d9/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d96a3cc0-7752-47eb-a929-64ac165288d9/1/2095a69af7a399aa4f45bb4fe7472aea6a749041492a4d3de79d922648ab505e/original.png"
+      }
+    ]
+  }
+}

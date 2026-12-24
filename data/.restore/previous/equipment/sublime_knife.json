@@ -1,0 +1,44 @@
+{
+  "id": "f7ffed73-52d3-42ad-8053-8e65d329dd00",
+  "isDeleted": false,
+  "createdAt": "2026-12-03T15:34:44.836Z",
+  "lastModified": "2026-12-10T21:27:59.964Z",
+  "name": "Sublime Knife",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/d8155de9-9294-49eb-be07-f26cf7f6275c/3/55e152c2550c55242c6e7aef2ec63845ba41787f272d06da9cc21d5c349bf2ea/original.png",
+  "description": "<p>When you Gather with this tool, roll 1d10.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "keeping": "5e6f7a8b-9c0d-4e1f-2a3b-4c5d6e7f8a9b",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": true,
+  "type": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "subtype": "fcb2eb2e-58cb-4dbc-bde5-a83b0ff91555",
+  "grade": "",
+  "weight": 6,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d8155de9-9294-49eb-be07-f26cf7f6275c/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d8155de9-9294-49eb-be07-f26cf7f6275c/3/55e152c2550c55242c6e7aef2ec63845ba41787f272d06da9cc21d5c349bf2ea/original.png"
+      }
+    ]
+  }
+}

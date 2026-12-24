@@ -1,0 +1,46 @@
+{
+  "isDeleted": false,
+  "name": "Crossbow",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b27a273a-c504-4fd0-bbf8-8154426bec0f/2/82be5c712918f990f3ac91df8b2431d2fe3e3a59da8ee8a55d295870163198e4/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "72dc5437-4072-4e9e-8e9f-0316fab002bb",
+  "school": null,
+  "keeping": "4d5e6f7a-8b9c-4d0e-1f2a-3b4c5d6e7f8a",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "b4946b09-e149-4896-8129-6d7d8b58a6ff",
+  "grade": "847d1092-fd43-4d58-b3da-002e6f3b7f3d",
+  "weight": 5,
+  "reach": 0,
+  "range": "6fa411a9-72ad-43e3-bca0-d4684fca010e",
+  "twoHanded": true,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": true,
+  "damageDice": [
+    8
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "c71f57d5-681f-4e3c-b9d6-ae5f13dd47ea",
+  "createdAt": "2026-10-09T17:31:15.510Z",
+  "lastModified": "2026-11-11T14:56:18.449Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b27a273a-c504-4fd0-bbf8-8154426bec0f/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b27a273a-c504-4fd0-bbf8-8154426bec0f/2/82be5c712918f990f3ac91df8b2431d2fe3e3a59da8ee8a55d295870163198e4/original.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "8ed6067c-6899-41b7-9bd0-a56d8b9d4b5f",
+  "conceptType": "BEAST_ITEM_THEME",
+  "name": "Fire",
+  "description": "",
+  "featuredArtUrls": [],
+  "backgroundImage": "",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/d305e4df-1e21-4fd1-a693-bc7debdf0561/0/106e1e0bedadd96be575eff9325073f3cfa47d6b67d29c763c556aa4d37813f4/original.png",
+  "expansion": "",
+  "isDeleted": false,
+  "index": 0,
+  "createdAt": "2026-07-21T00:00:00.000Z",
+  "lastModified": "2026-07-22T01:50:24.271Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/d305e4df-1e21-4fd1-a693-bc7debdf0561/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d305e4df-1e21-4fd1-a693-bc7debdf0561/0/106e1e0bedadd96be575eff9325073f3cfa47d6b67d29c763c556aa4d37813f4/original.png"
+      }
+    ]
+  }
+}

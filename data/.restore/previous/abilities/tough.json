@@ -1,0 +1,38 @@
+{
+  "id": "2f40fa98-f90a-4eb8-b626-999b000fa4b2",
+  "isDeleted": false,
+  "lastModified": "2026-07-16T15:37:23.015Z",
+  "name": "Tough",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/126d9d4d-00de-4181-b446-b48192667554/1/4d67a9de4ecb8ce09a812bb75077bf58e47e1c3822212a22a04805ce11fb4de0/original.png",
+  "description": "<p>Multiply your BODY score by 6 instead of 5 when calculating your base Endurance.</p><p>At any time during combat, as a free action, you may spend 2 Endurance to gain 1 MP.</p><p><strong>Describe how you throw yourself into battle.</strong></p>",
+  "improvements": [
+    {
+      "name": "Measured Step",
+      "description": "<p>At the beginning of each of your turns, you may choose to reduce your Speed for 1 round. For every 5 ft you reduce it by, ignore 5 lbs of weight from the equipment you're carrying when calculating Load.</p>",
+      "xpCost": 15,
+      "id": "1d81ceb0-1bff-4b4d-9659-4f47ab1a4f6e"
+    },
+    {
+      "name": "Mighty",
+      "description": "<p>Each time you roll damage for a melee attack, instead of adding your BODY score to the result, add twice your BODY score.</p>",
+      "xpCost": 30,
+      "id": "6423364a-eaaf-468b-8717-b00df6dfb0ec"
+    }
+  ],
+  "source": "1e4131c7-8a6f-422c-998a-5147600c946e",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/126d9d4d-00de-4181-b446-b48192667554/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/126d9d4d-00de-4181-b446-b48192667554/1/4d67a9de4ecb8ce09a812bb75077bf58e47e1c3822212a22a04805ce11fb4de0/original.png"
+      }
+    ]
+  }
+}

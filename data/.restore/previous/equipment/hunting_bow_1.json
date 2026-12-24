@@ -1,0 +1,45 @@
+{
+  "id": "60d8ec28-8e4f-4789-83cf-9338a8f4ee0e",
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:28:49.836Z",
+  "name": "Hunting Bow",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1891edd9-350f-4b47-8434-6eba962ad04b/1/cb69e24b5f5f74eced6476aa8e01a1a957b163fc2a92fda9804f4a2f18e4efc5/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "0c876a74-a89b-42dc-b76a-4592a0478d81",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "b4946b09-e149-4896-8129-6d7d8b58a6ff",
+  "grade": "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
+  "weight": 1,
+  "reach": 0,
+  "range": "c8e24244-5f2f-42a5-848c-1a4371dd1922",
+  "twoHanded": true,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [
+    6
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "hasDifficulty": false,
+  "projectile": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/1891edd9-350f-4b47-8434-6eba962ad04b/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1891edd9-350f-4b47-8434-6eba962ad04b/1/cb69e24b5f5f74eced6476aa8e01a1a957b163fc2a92fda9804f4a2f18e4efc5/original.png"
+      }
+    ]
+  }
+}

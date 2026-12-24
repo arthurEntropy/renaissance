@@ -1,0 +1,23 @@
+{
+  "id": "f90926c6-c4ad-4b47-99a3-fc01a63526fe",
+  "isDeleted": false,
+  "createdAt": "2026-11-30T13:11:12.598Z",
+  "lastModified": "2026-11-30T13:18:20.468Z",
+  "name": "Envelop",
+  "artUrl": null,
+  "description": "<p>Roll Strength vs Strength against an adjacent creature. On a win, the creature is pulled into your space, becomes grappled, and your roll result becomes the Difficulty. While it is grappled in this way, it is pulled with you when you move.</p><p>At the beginning of each of the creature's turns, it must roll Fortitude against the Difficulty. On a failure, it takes 1d6+BODY damage.</p><p>The creature may spend an action to roll Strength against the Difficulty. On a pass, it moves to the nearest unoccupied space adjacent to you and is no longer grappled.</p><p>If the creature dies while enveloped, you may choose and gain one of its abilities.</p>",
+  "successes": "<p>✨: Increase the Difficulty by 1.</p><p>🌞: Increase the Difficulty by 3.</p>",
+  "improvements": [],
+  "source": "97adb8c8-3812-401d-b324-60320679ea81",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": null,
+  "xpCost": 40,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": true
+}

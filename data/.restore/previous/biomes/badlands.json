@@ -1,0 +1,24 @@
+{
+  "name": "Badlands",
+  "description": "Rugged terrain of steeply eroded buttes, pinnacles, and gullies carved by wind and water from soft sedimentary rock.",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/51681691-c5a6-429a-bca7-989dd4f454b6/0/374ee1ea9fde9d9c880d6b29be1769e0842f1b1db54705850fae4505fff7ab62/original.png",
+  "tags": [
+    "mountain",
+    "desert",
+    "hot"
+  ],
+  "index": 1,
+  "id": "ab90525f-903d-4219-b974-0da8e8007630",
+  "createdAt": "2026-03-04T13:54:37.411Z",
+  "lastModified": "2026-03-04T15:35:26.922Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/51681691-c5a6-429a-bca7-989dd4f454b6/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/51681691-c5a6-429a-bca7-989dd4f454b6/0/374ee1ea9fde9d9c880d6b29be1769e0842f1b1db54705850fae4505fff7ab62/original.png"
+      }
+    ]
+  }
+}

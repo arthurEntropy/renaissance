@@ -1,0 +1,50 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:11:12.114Z",
+  "name": "Adz",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/de31a3e7-783b-498c-a5e5-b45a70a0051f/3/64c26a85af41cc9b0808aaf23fb8f4d293001ef58a48316dbbfd3099aa57b45a/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "3085883d-e74b-40aa-84a9-af6fccb3d98e",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "ab765755-b7c9-47ac-b62f-34f069e00dc3",
+  "grade": "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
+  "weight": 1,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [
+    6
+  ],
+  "engagementDice": [
+    6
+  ],
+  "engagementSuccesses": [
+    "e1f2a3b4-c5d6-47e8-f9a0-b1c2d3e4f5a6",
+    "b4c5d6e7-f8a9-40b1-c2d3-e4f5a6b7c8d9"
+  ],
+  "defenseBonus": 0,
+  "id": "e1e708c7-7384-4ca4-8980-f72260846a5d",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/de31a3e7-783b-498c-a5e5-b45a70a0051f/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/de31a3e7-783b-498c-a5e5-b45a70a0051f/3/64c26a85af41cc9b0808aaf23fb8f4d293001ef58a48316dbbfd3099aa57b45a/original.png"
+      }
+    ]
+  }
+}

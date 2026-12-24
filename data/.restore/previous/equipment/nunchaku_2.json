@@ -1,0 +1,50 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-07-30T13:03:15.197Z",
+  "name": "Nunchaku",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/2c68b54b-a9c7-4012-af41-bc42d9fd3343/3/9ac60d3fb4c2423d5fa8e60b4097f69c2f77fddca6604f31e6b9e1db5039e1d9/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "be62ac3d-7168-4779-8274-e60574a2fd27",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "ab765755-b7c9-47ac-b62f-34f069e00dc3",
+  "grade": "ad30b114-3c19-413f-aad2-5f270bd95684",
+  "weight": 2,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": true,
+  "piercing": false,
+  "damageDice": [
+    2
+  ],
+  "engagementDice": [
+    4,
+    4
+  ],
+  "engagementSuccesses": [
+    "b2c3d4e5-f6a7-48b9-c0d1-e2f3a4b5c6d7"
+  ],
+  "defenseBonus": 0,
+  "id": "a5c128c5-9d03-4d20-936f-562cabfdac02",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/2c68b54b-a9c7-4012-af41-bc42d9fd3343/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/2c68b54b-a9c7-4012-af41-bc42d9fd3343/3/9ac60d3fb4c2423d5fa8e60b4097f69c2f77fddca6604f31e6b9e1db5039e1d9/original.png"
+      }
+    ]
+  }
+}

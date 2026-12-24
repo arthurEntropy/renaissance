@@ -1,0 +1,25 @@
+{
+  "id": "af7cb384-c64a-42c3-a5be-7cb270623f5f",
+  "createdAt": "2026-04-06T14:01:57.146Z",
+  "lastModified": "2026-12-14T19:34:12.378Z",
+  "name": "Unsettling Presence",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b4d5aeb8-9ea2-447d-80b6-b211f928f6ae/2/e4d526c6c644884739be51119490e2c9358524e35cb9fbd7ea025d0f53bdf04d/original.png",
+  "description": "<p>While wearing a Mesmer's mask, when you target a creature with a Mesmer ability, you gain +1d on skill checks for that ability for each Condition the creature has checked. If an ability targets multiple creatures, use the creature with the fewest Conditions checked to determine this bonus.</p><p>If any of the creatures have ever seen your unmasked face, you gain no bonus.</p><p><strong>Describe your unsettling presence.</strong></p>",
+  "improvements": [],
+  "source": "dab3e414-0118-49be-9779-4e3018cdba71",
+  "isMagical": false,
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "xpCost": "",
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b4d5aeb8-9ea2-447d-80b6-b211f928f6ae/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b4d5aeb8-9ea2-447d-80b6-b211f928f6ae/2/e4d526c6c644884739be51119490e2c9358524e35cb9fbd7ea025d0f53bdf04d/original.png"
+      }
+    ]
+  }
+}

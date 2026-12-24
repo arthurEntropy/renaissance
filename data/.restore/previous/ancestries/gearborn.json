@@ -1,0 +1,37 @@
+{
+  "id": "cfd7bf18-3a9a-4b4e-a9a9-c7069dd822c3",
+  "conceptType": "ANCESTRY",
+  "name": "Gearborn",
+  "description": "<p>Fashioned from materials and for purposes now obscure, the Gearborn wake into a world that remembers nothing of those who made them. Tall, short, fragile, sturdy, dextrous, awkward: their forms are as varied as the tasks they were designed for. As they move through a changed world, they work to apply their unique physiology to new tasks and find new meaning.</p>",
+  "isDeleted": false,
+  "featuredArtUrls": [
+    "https://images.renaissancegame.com/midjourney/v1/6f95a939-4378-49cc-ac4c-8f99d962a4c1/2/56ad2e459fcbb7f291948e22728fb2632106593254994730909fe3bfe3656d6d/original.png"
+  ],
+  "backgroundImage": "",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/27dc5718-9778-4461-bbb9-ba249c4ea10d/0/62ce301d0da7642fe514b4eb287a1e99237a039c1da5693c02ff92a482a94b9f/original.png",
+  "expansion": "e46f4320-a414-4300-95d5-397ba717d982",
+  "lastModified": "2026-04-24T14:59:31.629Z",
+  "physiology": {
+    "heightMin": 3,
+    "heightMax": 8,
+    "weightMin": 150,
+    "weightMax": 1000,
+    "lifespan": 0,
+    "speed": 30
+  },
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/6f95a939-4378-49cc-ac4c-8f99d962a4c1/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/6f95a939-4378-49cc-ac4c-8f99d962a4c1/2/56ad2e459fcbb7f291948e22728fb2632106593254994730909fe3bfe3656d6d/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/27dc5718-9778-4461-bbb9-ba249c4ea10d/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/27dc5718-9778-4461-bbb9-ba249c4ea10d/0/62ce301d0da7642fe514b4eb287a1e99237a039c1da5693c02ff92a482a94b9f/original.png"
+      }
+    ]
+  }
+}

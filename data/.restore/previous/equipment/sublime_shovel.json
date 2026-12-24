@@ -1,0 +1,44 @@
+{
+  "id": "136de587-644a-4cd5-85f9-d9b1681744d9",
+  "isDeleted": false,
+  "createdAt": "2026-12-03T15:34:44.836Z",
+  "lastModified": "2026-12-10T21:34:30.047Z",
+  "name": "Sublime Shovel",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c13bcebc-a504-4b14-9426-e541b8afa3bb/2/dbf1d2b33f558f99f747901f6072334ce384c6b967367a6bd0f64d50f838812b/original.png",
+  "description": "<p>When you Gather with this tool, roll 1d10.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "keeping": "5e6f7a8b-9c0d-4e1f-2a3b-4c5d6e7f8a9b",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": true,
+  "type": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "subtype": "fcb2eb2e-58cb-4dbc-bde5-a83b0ff91555",
+  "grade": "",
+  "weight": 6,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c13bcebc-a504-4b14-9426-e541b8afa3bb/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c13bcebc-a504-4b14-9426-e541b8afa3bb/2/dbf1d2b33f558f99f747901f6072334ce384c6b967367a6bd0f64d50f838812b/original.png"
+      }
+    ]
+  }
+}

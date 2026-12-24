@@ -1,0 +1,24 @@
+{
+  "id": "7e55ed19-1588-4c98-9cc6-338f3af0acc0",
+  "isDeleted": false,
+  "lastModified": "2026-09-21T15:22:23.450Z",
+  "name": "Loremaster",
+  "description": "<p><em>You carry innumerable tales with you and know how to draw upon them in need.</em></p><p>Once per rest, when an effect would force you to roll a skill other than Lore, you may roll Lore instead.</p><p><strong>Describe the tale you recall.</strong></p>",
+  "source": "f66ab54f-ef77-4d04-9ae3-ca575615a6d1",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/a6b179e3-48c0-4fc4-b912-57c635b7892f/2/1079c8ad3f1979c2ee529396547d644a382bc61a5f66ccd1553dd12eaa2a689c/original.png",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/a6b179e3-48c0-4fc4-b912-57c635b7892f/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/a6b179e3-48c0-4fc4-b912-57c635b7892f/2/1079c8ad3f1979c2ee529396547d644a382bc61a5f66ccd1553dd12eaa2a689c/original.png"
+      }
+    ]
+  }
+}

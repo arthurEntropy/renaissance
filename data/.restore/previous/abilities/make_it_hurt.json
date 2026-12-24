@@ -1,0 +1,24 @@
+{
+  "id": "76025af2-a4d6-4e91-bcec-2815f575f4dd",
+  "isDeleted": false,
+  "lastModified": "2026-03-17T00:33:04.493Z",
+  "name": "Make It Hurt",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/43a16bac-9951-4eb9-b5e5-e026e1150220/1/d8b32ed4ab1737554d679a5f3f8ddb4771ecce1da1535ea04a70342c144b7818/original.png",
+  "description": "<p>The next time you hit a creature with an attack this turn and deal damage, you automatically inflict Injury on the creature.</p><p><strong>Describe how you make it hurt.</strong></p>",
+  "source": "1e4131c7-8a6f-422c-998a-5147600c946e",
+  "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
+  "mpCost": 3,
+  "xpCost": 15,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/43a16bac-9951-4eb9-b5e5-e026e1150220/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/43a16bac-9951-4eb9-b5e5-e026e1150220/1/d8b32ed4ab1737554d679a5f3f8ddb4771ecce1da1535ea04a70342c144b7818/original.png"
+      }
+    ]
+  }
+}

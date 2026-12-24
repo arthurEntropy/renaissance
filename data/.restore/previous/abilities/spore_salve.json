@@ -1,0 +1,28 @@
+{
+  "id": "7fdd9a89-d136-4af0-b6e5-face150a7583",
+  "createdAt": "2026-03-06T18:59:02.184Z",
+  "lastModified": "2026-12-11T16:00:17.708Z",
+  "name": "Spore Salve",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1b3115fe-16b6-4274-b8b3-60245008c878/0/d9d07175ba9837bc2162d037d44cee05ae78da35d9e0eca1f091213bb8500d39/original.png",
+  "description": "<p>Your Symbiotes emit a puff of healing spores. A creature you touch regains 1d4+HEART Endurance.</p><p><strong>Describe the spores.</strong></p>",
+  "source": "937d52da-0ebf-4d74-b3ee-be395f2f5d0a",
+  "school": "c1bc149a-25c9-4414-a736-1a6cdffb5719",
+  "isMagical": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": 1,
+  "xpCost": 10,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/1b3115fe-16b6-4274-b8b3-60245008c878/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1b3115fe-16b6-4274-b8b3-60245008c878/0/d9d07175ba9837bc2162d037d44cee05ae78da35d9e0eca1f091213bb8500d39/original.png"
+      }
+    ]
+  }
+}

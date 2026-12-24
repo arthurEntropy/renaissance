@@ -1,0 +1,33 @@
+{
+  "id": "764daf8a-83e4-49fb-903d-47a7357a734e",
+  "isDeleted": false,
+  "createdAt": "2026-12-08T14:35:13.229Z",
+  "lastModified": "2026-12-09T14:44:06.092Z",
+  "name": "Cook",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8aa8fb71-03fb-42ff-992e-8601b0867f3a/0/a421580dfdf936b2a1df74eba36c10a1ca3920399d01c6a0949bc36dd1d123a0/original.png",
+  "description": "<p><em>Preparation time: the task time of the workbench you're using.</em></p><p>You convert any quantity of identical materials to materials of the next-highest keeping tier, producing 1 unit for every 2 units expended.</p><p>The workbench indicates the types and highest Keeping of materials it can intake. <em>For example, a workbench with \"</em>Cook 3: stone\"<em> can intake stone materials of Keeping 3 or less.</em></p><p><strong>Describe your process.</strong></p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": false,
+  "actionCost": "c7ea4889-0dc9-40cb-a437-70329cac43ab",
+  "mpCost": null,
+  "xpCost": 20,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8aa8fb71-03fb-42ff-992e-8601b0867f3a/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8aa8fb71-03fb-42ff-992e-8601b0867f3a/0/a421580dfdf936b2a1df74eba36c10a1ca3920399d01c6a0949bc36dd1d123a0/original.png"
+      }
+    ]
+  }
+}

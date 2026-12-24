@@ -1,0 +1,37 @@
+{
+  "id": "b6f7cc3e-f689-4cd9-a8ed-73bf5e7f0fef",
+  "conceptType": "ANCESTRY",
+  "name": "Mousefolk",
+  "description": "<p>Rodent-like in feature and modest in stature, the Mousefolk are easy to underestimate. They carry within them a quiet attunement to divine presence, like an ear for music. Sacred beings find the Mousefolk unusually easy to hear, and are in turn unusually willing to listen.</p>",
+  "isDeleted": false,
+  "featuredArtUrls": [
+    "https://images.renaissancegame.com/midjourney/v1/7a1fcf86-49b5-4371-b51c-de1799128ab6/3/9dfcf77962873139b3b11d1a418bfaa732b02d404a28974f05d76e145bc5b2fa/original.png"
+  ],
+  "backgroundImage": "",
+  "cardBackgroundImage": "https://images.renaissancegame.com/midjourney/v1/ecc09774-1264-4f1e-9778-593263887818/3/98131cf77009f492e0f41cdf4f54caddd11e2bb2e63487755a553ca769e5a392/original.png",
+  "expansion": "824cad94-3a4a-4df3-b81a-ede17b84644b",
+  "lastModified": "2026-11-10T16:17:33.779Z",
+  "physiology": {
+    "heightMin": 3,
+    "heightMax": 4,
+    "weightMin": 30,
+    "weightMax": 100,
+    "lifespan": 100,
+    "speed": 25
+  },
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/7a1fcf86-49b5-4371-b51c-de1799128ab6/0_3.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/7a1fcf86-49b5-4371-b51c-de1799128ab6/3/9dfcf77962873139b3b11d1a418bfaa732b02d404a28974f05d76e145bc5b2fa/original.png"
+      },
+      {
+        "originalUrl": "https://cdn.midjourney.com/ecc09774-1264-4f1e-9778-593263887818/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/ecc09774-1264-4f1e-9778-593263887818/3/98131cf77009f492e0f41cdf4f54caddd11e2bb2e63487755a553ca769e5a392/original.png"
+      }
+    ]
+  }
+}

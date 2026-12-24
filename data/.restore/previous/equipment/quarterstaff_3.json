@@ -1,0 +1,49 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:22:27.654Z",
+  "name": "Quarterstaff",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/584e6d82-6fc3-4f6f-8258-a34d0cf064a4/0/eb770906eddba0a15a372570bb5ab90f40a3e2d920f2b6ffad2ecc708c7c6095/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "352c844b-6d4f-4b61-b475-315421a453e7",
+  "school": null,
+  "keeping": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "ab765755-b7c9-47ac-b62f-34f069e00dc3",
+  "grade": "b92d3394-2c64-487f-8c90-c56ea1cbd3f3",
+  "weight": 4,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": true,
+  "piercing": false,
+  "damageDice": [
+    4
+  ],
+  "engagementDice": [
+    4
+  ],
+  "engagementSuccesses": [
+    "e1f2a3b4-c5d6-47e8-f9a0-b1c2d3e4f5a6"
+  ],
+  "defenseBonus": 0,
+  "id": "db643be0-3248-46b1-bbcd-1a02be889b46",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/584e6d82-6fc3-4f6f-8258-a34d0cf064a4/0_0.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/584e6d82-6fc3-4f6f-8258-a34d0cf064a4/0/eb770906eddba0a15a372570bb5ab90f40a3e2d920f2b6ffad2ecc708c7c6095/original.png"
+      }
+    ]
+  }
+}

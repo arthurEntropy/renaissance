@@ -1,0 +1,45 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-07-31T13:46:09.566Z",
+  "name": "Shuriken",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/9ed070f3-f291-4ab8-8a96-a63d32ca2fbf/0/5aa3acccb18c0d109401f4b413d819a384e888508e6f7aec2956d9eb35d04707/original.png",
+  "description": "<p>Attacks made with Shuriken only cost one half action.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "cdc93466-8327-4096-a8c2-04cccf3e3835",
+  "school": null,
+  "keeping": "4d5e6f7a-8b9c-4d0e-1f2a-3b4c5d6e7f8a",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "dfa9e6e6-f759-47ce-b267-de70ccc885cd",
+  "grade": "ad30b114-3c19-413f-aad2-5f270bd95684",
+  "weight": 1,
+  "reach": 0,
+  "range": "c8e24244-5f2f-42a5-848c-1a4371dd1922",
+  "twoHanded": false,
+  "thrown": true,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [
+    2
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "71447a92-c240-4084-b840-66a78b5b7333",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/9ed070f3-f291-4ab8-8a96-a63d32ca2fbf/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/9ed070f3-f291-4ab8-8a96-a63d32ca2fbf/0/5aa3acccb18c0d109401f4b413d819a384e888508e6f7aec2956d9eb35d04707/original.png"
+      }
+    ]
+  }
+}

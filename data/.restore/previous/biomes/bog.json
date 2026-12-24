@@ -1,0 +1,23 @@
+{
+  "name": "Bog",
+  "description": "Waterlogged, acidic peatland dominated by sphagnum moss and adapted shrubs, slowly accumulating deep layers of organic matter.",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/46e0745c-dd31-4d6f-8daf-704073ddf1ec/3/8b18bf25718b7ed34a1f831f8f8cae13361dcba1a9d3e0f9c16f8c7d1cca5f20/original.png",
+  "tags": [
+    "wetland",
+    "temperate"
+  ],
+  "index": 3,
+  "id": "2a7cce7d-af82-41e3-88de-de7376eb0385",
+  "createdAt": "2026-03-04T13:54:37.411Z",
+  "lastModified": "2026-03-04T14:10:44.889Z",
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/46e0745c-dd31-4d6f-8daf-704073ddf1ec/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/46e0745c-dd31-4d6f-8daf-704073ddf1ec/3/8b18bf25718b7ed34a1f831f8f8cae13361dcba1a9d3e0f9c16f8c7d1cca5f20/original.png"
+      }
+    ]
+  }
+}

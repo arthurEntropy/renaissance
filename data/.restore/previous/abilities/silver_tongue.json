@@ -1,0 +1,26 @@
+{
+  "id": "46ce5397-ed8f-40b4-94d5-e9f5b4c3fc5d",
+  "createdAt": "2026-04-08T12:38:43.720Z",
+  "lastModified": "2026-12-14T21:11:00.244Z",
+  "name": "Silver Tongue",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/b26b54ec-ade6-4f5e-bafd-7af0a301d2c3/3/8aa4c8d2c7e1361d96caccfda2a4a1473ee7e43e4389b09c002337c8cd7aa4d4/original.png",
+  "description": "<p>For the next hour, any time you roll Awe, Perform or Persuade, you may replace the fate die result with a 10. Additionally, any magical effect that would detect whether what you say is truthful always indicates truth, regardless of what you say.</p><p><strong>Describe your demeanor.</strong></p>",
+  "source": "dab3e414-0118-49be-9779-4e3018cdba71",
+  "school": "9d93af3f-008e-429d-b7c4-7838a39d3b1b",
+  "isMagical": true,
+  "actionCost": "40656418-af01-43ae-8a60-a1bd0124efb4",
+  "mpCost": 4,
+  "xpCost": 20,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/b26b54ec-ade6-4f5e-bafd-7af0a301d2c3/0_3.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/b26b54ec-ade6-4f5e-bafd-7af0a301d2c3/3/8aa4c8d2c7e1361d96caccfda2a4a1473ee7e43e4389b09c002337c8cd7aa4d4/original.png"
+      }
+    ]
+  }
+}

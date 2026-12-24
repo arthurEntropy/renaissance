@@ -1,0 +1,44 @@
+{
+  "id": "6bb1605f-219a-46bb-bf58-9b98ec4564b3",
+  "isDeleted": false,
+  "createdAt": "2026-12-03T16:36:37.465Z",
+  "lastModified": "2026-12-10T22:02:46.226Z",
+  "name": "Crude Workbench",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/bb01baa6-8de5-4623-9a01-e89e9023bb6a/2/169b0b83eceab7e98b271c4af19456573ef4526a789b7ca6e531058b2d45e14b/original.png",
+  "description": "<p><strong>Craft 2</strong>: tinker's tools, workbenches. light and common melee, polearm and ranged weapons. Light and common armor/shields.</p><p><strong>Repair 1</strong></p><p><em>Task time: 1 hour</em></p>",
+  "successes": null,
+  "improvements": [],
+  "source": "21bd354f-8468-4057-971c-5afc0d20b571",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "isBeastEquipment": false,
+  "hasDifficulty": true,
+  "type": "1571c2a7-1abb-45df-b703-a051868486a8",
+  "subtype": "d32e0571-54c4-434f-b5fd-d75d3d4bbfe9",
+  "grade": null,
+  "weight": 10,
+  "reach": 0,
+  "range": null,
+  "twoHanded": false,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "projectile": false,
+  "damageDice": [],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/bb01baa6-8de5-4623-9a01-e89e9023bb6a/0_2.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/bb01baa6-8de5-4623-9a01-e89e9023bb6a/2/169b0b83eceab7e98b271c4af19456573ef4526a789b7ca6e531058b2d45e14b/original.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "3626a325-5896-4ebe-97e2-d00770e38585",
+  "isDeleted": false,
+  "createdAt": "2026-11-29T21:38:21.925Z",
+  "lastModified": "2026-11-29T22:01:43.150Z",
+  "name": "Dark Feast",
+  "artUrl": null,
+  "description": "<p>Roll Stealth vs Dexterity against a creature you touch. On a win, you take the creature's head or a limb into your mouth and begin consuming it. The creature takes 1d4 damage and your roll result becomes the Difficulty. If you chose head, the creature cannot see or hear. If you chose a limb, the creature temporarily loses use of that limb. If the limb is a leg, its Speed is halved.</p><p>While holding the creature in this way, your Speed becomes 0, attack rolls against you are favored, and you may spend an action to choose one:</p><ul><li><p>You deal 1d4 damage to the creature.</p></li><li><p>Increase the Difficulty by 2.</p></li></ul><p>The creature may spend an action to roll Strength against the Difficulty to attempt to break free. On a pass, this ability's effects end. On a failure, increase the Difficulty by 2.</p><p>You may only use this ability against one creature at a time.</p>",
+  "successes": null,
+  "improvements": [],
+  "source": "bad44c1a-9e0f-420c-88cf-bdb869bc63d4",
+  "school": null,
+  "isMagical": false,
+  "isBeastAbility": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "mpCost": null,
+  "xpCost": 10,
+  "manaCost": null,
+  "biomeTagsAugment": [],
+  "biomeTagsInhibit": [],
+  "canBeActive": false,
+  "hasDifficulty": true
+}

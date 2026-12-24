@@ -1,0 +1,27 @@
+{
+  "id": "7283814f-6904-4508-b127-4aa80901cb90",
+  "createdAt": "2026-04-23T17:23:31.142Z",
+  "lastModified": "2026-10-13T00:30:20.401Z",
+  "name": "Cone of Cold",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/5ec5bc7c-a63b-4470-9148-3f5fc914f34d/0/ab60972258ae73442cea59012db7cf5d1732177b286757e2a6ce7f306161fc64/original.png",
+  "description": "<p>Choose a point within medium range. Uncheck any number of Conditions and roll Spirit vs Fortitude against each creature within short range of that point. On each win, for each Condition you unchecked, the creature takes 2d8 damage. On each loss, half damage.</p><p>Either way, total the amount of damage dealt. You regain half that much Endurance.</p><p><strong>Describe the cold.</strong></p>",
+  "successes": "<p>✨: +1d damage.</p><p>🌞: You instead regain the full amount of damage dealt in Endurance.</p>",
+  "source": "49f10189-9634-4083-933b-fa74c2583b87",
+  "isMagical": true,
+  "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
+  "xpCost": 35,
+  "manaCost": "",
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "school": null,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/5ec5bc7c-a63b-4470-9148-3f5fc914f34d/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/5ec5bc7c-a63b-4470-9148-3f5fc914f34d/0/ab60972258ae73442cea59012db7cf5d1732177b286757e2a6ce7f306161fc64/original.png"
+      }
+    ]
+  }
+}

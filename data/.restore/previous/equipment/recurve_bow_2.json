@@ -1,0 +1,45 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:30:03.017Z",
+  "name": "Recurve Bow",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/8cccf722-0d97-4fc3-a534-8740760c0282/2/d90f95fe55de17811c5798a819fdf011c8df0cf069a9ca81898f2f3df609ba4a/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "61e2ce55-1954-4e8e-b1b3-b249ae915fa7",
+  "school": null,
+  "keeping": "3c4d5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "b4946b09-e149-4896-8129-6d7d8b58a6ff",
+  "grade": "ebcc2bcb-8221-4ca0-bef3-000fb7e59e96",
+  "weight": 2,
+  "reach": 0,
+  "range": "6fa411a9-72ad-43e3-bca0-d4684fca010e",
+  "twoHanded": true,
+  "thrown": false,
+  "finesse": false,
+  "piercing": false,
+  "damageDice": [
+    10
+  ],
+  "engagementDice": [],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "b1ded4ca-8f7c-4a9b-98f9-924d670c2091",
+  "hasDifficulty": false,
+  "projectile": true,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/8cccf722-0d97-4fc3-a534-8740760c0282/0_2.jpeg",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/8cccf722-0d97-4fc3-a534-8740760c0282/2/d90f95fe55de17811c5798a819fdf011c8df0cf069a9ca81898f2f3df609ba4a/original.png"
+      }
+    ]
+  }
+}

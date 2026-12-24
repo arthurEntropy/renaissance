@@ -1,0 +1,25 @@
+{
+  "id": "05f788f2-cf7a-4bf0-a65c-e41bbe0f5ea3",
+  "isDeleted": false,
+  "lastModified": "2026-09-25T15:27:52.521Z",
+  "name": "Strong Swimmer",
+  "description": "<p><em>Your time beneath the waves made you a strong swimmer.</em></p><p>Swimming does not cost you extra movement, and the amount of time you can hold your breath before suffocating is doubled.</p><p><strong>Describe how you move effortlessly through water.</strong></p>",
+  "source": "55c314d3-11ec-4d2d-921d-241b4132f737",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/fa5bb370-48d4-4d6a-bfe9-633fe6da63b4/0/dc95c0178a4402da14c28bf2eb2578aeef5a42f9b5fe6dea6eb78c1db7710d53/original.png",
+  "school": null,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/fa5bb370-48d4-4d6a-bfe9-633fe6da63b4/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/fa5bb370-48d4-4d6a-bfe9-633fe6da63b4/0/dc95c0178a4402da14c28bf2eb2578aeef5a42f9b5fe6dea6eb78c1db7710d53/original.png"
+      }
+    ]
+  }
+}

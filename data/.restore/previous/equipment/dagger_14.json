@@ -1,0 +1,47 @@
+{
+  "isDeleted": false,
+  "createdAt": "2026-05-06T17:55:10.305Z",
+  "lastModified": "2026-06-24T14:12:07.816Z",
+  "name": "Dagger",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/c12cf284-64ca-457a-83b2-bef4d3c5d16c/1/6e71d60bd6cc3e9d214c4d375b41758db90b46d1d3f03577c1a31cbce026d3be/original.png",
+  "description": "",
+  "successes": null,
+  "improvements": [],
+  "source": "be62ac3d-7168-4779-8274-e60574a2fd27",
+  "school": null,
+  "keeping": "2b3c4d5e-6f7a-4b8c-9d0e-1f2a3b4c5d6e",
+  "isCustom": false,
+  "isTemplate": false,
+  "isMagical": false,
+  "type": "9b22f01b-1c40-4f10-abec-00b4d279197f",
+  "subtype": "ab765755-b7c9-47ac-b62f-34f069e00dc3",
+  "grade": "ad30b114-3c19-413f-aad2-5f270bd95684",
+  "weight": 1,
+  "reach": 0,
+  "range": "55e83a64-59b5-4d1a-b30f-2a01ff020a0b",
+  "twoHanded": false,
+  "thrown": true,
+  "finesse": true,
+  "piercing": false,
+  "damageDice": [
+    4
+  ],
+  "engagementDice": [
+    4
+  ],
+  "engagementSuccesses": [],
+  "defenseBonus": 0,
+  "id": "757d1a89-81fb-4b99-8ecd-79ff24fe4dec",
+  "hasDifficulty": false,
+  "projectile": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/c12cf284-64ca-457a-83b2-bef4d3c5d16c/0_1.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/c12cf284-64ca-457a-83b2-bef4d3c5d16c/1/6e71d60bd6cc3e9d214c4d375b41758db90b46d1d3f03577c1a31cbce026d3be/original.png"
+      }
+    ]
+  }
+}

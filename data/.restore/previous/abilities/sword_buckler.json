@@ -1,0 +1,28 @@
+{
+  "id": "f85bb409-f0f2-4ba7-a921-fa6a567e995f",
+  "isDeleted": false,
+  "createdAt": "2026-01-30T17:12:44.609Z",
+  "lastModified": "2026-12-11T16:39:05.266Z",
+  "name": "Sword & Buckler",
+  "artUrl": "https://images.renaissancegame.com/midjourney/v1/1a2a042a-d45a-47ee-ba72-1a2dc6a556cd/0/b1908500c77cb1e450f6b70f51fc46d1df331da2636441f5d70c1c2a5e49a9d2/original.png",
+  "description": "<p>You gain double the normal Defense bonus granted by any light shield you are wielding.</p><p><strong>Describe your technique.</strong></p>",
+  "successes": "",
+  "improvements": [],
+  "source": "4eccfe5d-de19-4bc5-8c9c-374d793d67f0",
+  "actionCost": "f83f4bdb-440b-4d95-a01f-bd322b7f8be1",
+  "mpCost": null,
+  "xpCost": 15,
+  "manaCost": null,
+  "canBeActive": false,
+  "hasDifficulty": false,
+  "imageMigration": {
+    "migrated": true,
+    "images": [
+      {
+        "originalUrl": "https://cdn.midjourney.com/1a2a042a-d45a-47ee-ba72-1a2dc6a556cd/0_0.png",
+        "migrated": true,
+        "targetUrl": "https://images.renaissancegame.com/midjourney/v1/1a2a042a-d45a-47ee-ba72-1a2dc6a556cd/0/b1908500c77cb1e450f6b70f51fc46d1df331da2636441f5d70c1c2a5e49a9d2/original.png"
+      }
+    ]
+  }
+}
