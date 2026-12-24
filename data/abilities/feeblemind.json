@@ -7,7 +7,7 @@
   "description": "<p>Roll Spirit vs Spirit against a creature within medium range.</p><p>On a win, the creature’s WITS and HEART scores become 0, they temporarily lose all ranks in all skills under WITS and HEART, and your roll result becomes the Difficulty. The creature retains its memories, but can’t communicate intelligibly, cast spells, or use magic items. At the end of each week, the creature can repeat its Spirit roll against the Difficulty. On a pass, the spell ends.</p><p>On a loss, the creature takes 3d8+HEART damage.</p><p><strong>Describe the effects of the curse.</strong></p>",
   "successes": "<p>✨: An additional week must pass before the creature can attempt to end the spell.</p><p>🌞: Each subsequent time the creature rolls Spirit against the Difficulty, its roll is Ill-Favored.</p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
-  "school": "19af0449-55e0-49ee-93c1-58d4daaaf9a5",
+  "school": null,
   "isMagical": true,
   "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
   "mpCost": 6,
@@ -23,5 +23,7 @@
         "targetUrl": "https://images.renaissancegame.com/midjourney/v1/65843112-9fc8-4593-83f5-3b1a3dfd2e66/3/fc63bc5911efb4835b79d5e9e28c0029754bbc624d6543d858d48e49e439f5e3/original.png"
       }
     ]
-  }
+  },
+  "isCharm": false,
+  "isCurse": true
 }

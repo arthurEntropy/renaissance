@@ -7,7 +7,7 @@
   "artUrl": "https://images.renaissancegame.com/midjourney/v1/754dd7b4-aa29-491f-88ba-b8063c1c7461/1/318fd650e8e9eabf78f82abf9e02559d31fbbe803b495299a5b0ccb40d97e0df/original.png",
   "description": "<p><em>Concentration, up to 8 hours.</em></p><p>Roll Spirit vs Spirit against a creature within medium range. On a win, choose a subject of conversation. Whenever the creature attempts to speak about the chosen subject, you, or this spell, a phenomenon of your choice emerges from its mouth instead of the intended words:</p><ul><li><p>Small, harmless plants or animals of your choosing</p></li><li><p>Mud, pitch, slime or a similar substance</p></li><li><p>Unrelated rhymes, aphorisms or nonsense</p></li><li><p>Unrelated blunt confessions or comments about things or people it can see</p></li></ul><p>Telepathic communication circumvents this spell, but writing about the subject results in crude renderings of the chosen effect.</p><p>If the creature has been dishonest, ungrateful or rude to you, its roll is ill-favored, the spell doesn’t require concentration and lasts indefinitely, or until you spend an action to end it.</p><p><strong>Describe the effects of the curse.</strong></p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
-  "school": "19af0449-55e0-49ee-93c1-58d4daaaf9a5",
+  "school": null,
   "isMagical": true,
   "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
   "mpCost": 2,
@@ -24,5 +24,7 @@
         "targetUrl": "https://images.renaissancegame.com/midjourney/v1/754dd7b4-aa29-491f-88ba-b8063c1c7461/1/318fd650e8e9eabf78f82abf9e02559d31fbbe803b495299a5b0ccb40d97e0df/original.png"
       }
     ]
-  }
+  },
+  "isCharm": false,
+  "isCurse": true
 }

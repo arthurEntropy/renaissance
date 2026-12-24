@@ -7,7 +7,7 @@
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Choose a creature within medium range and roll Spirit vs. Spirit. On a win, any time the creature rolls Strength, halve the result, and any time they deal damage with an attack made by rolling Strength, halve the damage. On a loss, they take -1d to Strength rolls.</p><p><strong>Describe the effects of the curse.</strong></p>",
   "successes": "<p>✨: You may sustain the spell for 1 additional minute.</p><p>🌞: On a win, repeat the halving a second time in both cases. On a loss, same effect as a normal win.</p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
-  "school": "19af0449-55e0-49ee-93c1-58d4daaaf9a5",
+  "school": null,
   "isMagical": true,
   "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
   "mpCost": 2,
@@ -23,5 +23,7 @@
         "targetUrl": "https://images.renaissancegame.com/midjourney/v1/d15327c5-47a8-43e5-bec9-df48fd176410/0/c13fd6beb3afb46630c1aeac171911e78c4df0e4965b8182554facf1717b939f/original.png"
       }
     ]
-  }
+  },
+  "isCharm": false,
+  "isCurse": true
 }

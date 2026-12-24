@@ -21,7 +21,7 @@
     }
   ],
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
-  "school": "19af0449-55e0-49ee-93c1-58d4daaaf9a5",
+  "school": null,
   "isMagical": true,
   "actionCost": "c4df395c-8284-4c4f-bf01-e293ed51c58c",
   "mpCost": 2,
@@ -38,5 +38,7 @@
         "targetUrl": "https://images.renaissancegame.com/midjourney/v1/521987bd-6780-40ef-83e7-787592074f76/3/e4ac371ac9ca5437cbd544e2b2c4d3fcd9df5a061d8db195cfcaa1a6bd62d2bd/original.png"
       }
     ]
-  }
+  },
+  "isCharm": false,
+  "isCurse": true
 }

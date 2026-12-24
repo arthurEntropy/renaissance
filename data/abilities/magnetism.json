@@ -23,5 +23,7 @@
       }
     ]
   },
-  "school": "19af0449-55e0-49ee-93c1-58d4daaaf9a5"
+  "school": null,
+  "isCharm": false,
+  "isCurse": true
 }

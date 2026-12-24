@@ -8,7 +8,7 @@
   "description": "<p><em>Concentration, up to 1 minute.</em></p><p>Roll Spirit vs Spirit against a creature within medium range. On a win, each time the creature casts a spell or invokes a magical trait that deals damage or forces a creature into a contest, it takes 1d8+ HEART damage. On a loss, half damage.</p><p><strong>Describe the effects of the curse.</strong></p>",
   "successes": "<p>✨: +1d damage.</p><p>🌞: Whenever the triggering event happens, the creature also becomes the target of its own spell or magical trait.</p>",
   "source": "162ae4db-7a67-4770-8a2c-7e9883da14f6",
-  "school": "19af0449-55e0-49ee-93c1-58d4daaaf9a5",
+  "school": null,
   "isMagical": true,
   "actionCost": "662f778f-5995-4f20-bc8c-a0f078a2125c",
   "mpCost": 1,
@@ -25,5 +25,7 @@
         "targetUrl": "https://images.renaissancegame.com/midjourney/v1/20a0a23b-7ebe-49c8-85ca-07f460717cee/0/7c05710b72372b870f4447bd5e568f2fbe89027575ce5f9d8d77a00337184502/original.png"
       }
     ]
-  }
+  },
+  "isCharm": false,
+  "isCurse": true
 }
