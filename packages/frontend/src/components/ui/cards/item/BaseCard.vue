@@ -61,6 +61,9 @@
                 :class="`magical-badge--${magicalBadgeText.toLowerCase()}`">
                 {{ magicalBadgeText }}
               </div>
+              <div v-if="showAttunementBadge" class="magical-badge attunement-badge">
+                REQUIRES ATTUNEMENT
+              </div>
               <div v-if="showSchoolBadge" class="magical-badge school-badge" :style="schoolBadgeStyle">{{
                 schoolBadgeText }}</div>
             </template>
@@ -130,6 +133,7 @@ const props = defineProps({
   collapsible: { type: Boolean, default: true },
   itemType: { type: String, default: ItemType.ABILITY },
   magicalBadgeLabel: { type: String, default: null },
+  showAttunementBadge: { type: Boolean, default: false },
   fallbackBackgroundUrl: { type: String, default: null },
   // Set to true when the parent card has slot content (before/after-description) to render.
   // When false and item has no description text, biome tags, or badges, CardDescription is hidden.
@@ -221,8 +225,10 @@ const showSchoolBadge = computed(() =>
   (props.itemType === ItemType.ABILITY || props.itemType === ItemType.EQUIPMENT) && !!props.item.school
 )
 
-// Render the top badge area if either the SPELL/MAGIC badge or school badge should show
-const showTopBadges = computed(() => showMagicalBadge.value || showSchoolBadge.value)
+// Render the top badge area if a classification, attunement, or school badge should show
+const showTopBadges = computed(() =>
+  showMagicalBadge.value || props.showAttunementBadge || showSchoolBadge.value
+)
 
 // School badge label: just the school name
 const schoolBadgeText = computed(() => {
@@ -356,6 +362,10 @@ const handleCollapsed = () => {
 
 .magical-badge--curse {
   --badge-color: color-mix(in srgb, var(--color-curse) 80%, transparent);
+}
+
+.attunement-badge {
+  --badge-color: color-mix(in srgb, var(--color-attunement) 80%, transparent);
 }
 
 .name-container {

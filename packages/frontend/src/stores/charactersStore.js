@@ -20,6 +20,7 @@ export const useCharactersStore = defineStore('characters', () => {
   // The last-viewed character (player, NPC, or beast). Drives the badge rail and CharacterSheet.
   const selectedCharacter = ref(null)
   const confirmedCharacters = new Map()
+  const updateQueues = new Map()
   let generation = 0
   const serialize = (character) => JSON.stringify(character)
 
@@ -73,6 +74,7 @@ export const useCharactersStore = defineStore('characters', () => {
   const reset = () => {
     generation++
     confirmedCharacters.clear()
+    updateQueues.clear()
     base.reset()
     selectedCharacter.value = null
     rehydrated = false
@@ -139,31 +141,44 @@ export const useCharactersStore = defineStore('characters', () => {
   })
 
   const update = async (entity) => {
-    const requestGeneration = generation
     const snapshot = JSON.parse(serialize(entity))
-    const local = selectedCharacter.value?.id === entity.id ? selectedCharacter.value : base.getById(entity.id)
-    const localBefore = local && serialize(local)
-    const updatedEntity = await CharacterService.update(snapshot)
-    if (requestGeneration !== generation) return updatedEntity
-    const current = selectedCharacter.value?.id === entity.id ? selectedCharacter.value : base.getById(entity.id)
-    if (current && current !== entity && (current !== local || serialize(current) !== localBefore)) {
-      reloadForCharacterConflict()
+    const requestGeneration = generation
+    const previous = updateQueues.get(entity.id)
+    const operation = (previous
+      ? previous.catch(() => null)
+      : Promise.resolve(null)
+    ).then(async (previousUpdate) => {
+      if (
+        previousUpdate?.id === entity.id &&
+        Number.isSafeInteger(previousUpdate.revision) &&
+        snapshot.revision === previousUpdate.revision - 1
+      ) {
+        snapshot.revision = previousUpdate.revision
+      }
+
+      const updatedEntity = await CharacterService.update(snapshot)
+      if (requestGeneration !== generation) return updatedEntity
+
+      confirmedCharacters.set(entity.id, serialize(updatedEntity))
+      const current = selectedCharacter.value?.id === entity.id ? selectedCharacter.value : base.getById(entity.id)
+      if (current) {
+        mergeCharacterAcknowledgement(current, snapshot, updatedEntity)
+      }
+      const idx = base.allItems.value.findIndex((c) => c.id === entity.id)
+      if (idx !== -1 && current) {
+        base.allItems.value[idx] = current
+      } else if (idx !== -1) {
+        base.allItems.value[idx] = updatedEntity
+      }
       return updatedEntity
+    })
+
+    updateQueues.set(entity.id, operation)
+    try {
+      return await operation
+    } finally {
+      if (updateQueues.get(entity.id) === operation) updateQueues.delete(entity.id)
     }
-    confirmedCharacters.set(entity.id, serialize(updatedEntity))
-    if (current === entity) {
-      mergeCharacterAcknowledgement(current, snapshot, updatedEntity)
-    } else if (current) {
-      markSocketUpdate(entity.id)
-      Object.assign(current, updatedEntity)
-    }
-    const idx = base.allItems.value.findIndex((c) => c.id === entity.id)
-    if (idx !== -1 && current) {
-      base.allItems.value[idx] = current
-    } else if (idx !== -1) {
-      base.allItems.value[idx] = updatedEntity
-    }
-    return updatedEntity
   }
 
   const transferOwnership = async (characterId, newOwnerId) => {

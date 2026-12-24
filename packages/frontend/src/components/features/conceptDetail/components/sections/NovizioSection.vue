@@ -76,7 +76,7 @@
 
         <!-- Abilities -->
         <div class="novizio-subsection">
-          <strong>ABILITIES</strong>
+          <strong>STARTING ABILITIES</strong>
           <text-editor v-model="localNovizio.abilities" placeholder="Abilities..." height="80px" :auto-height="true"
             class="novizio-text-editor novizio-text-editor--spaced" />
         </div>

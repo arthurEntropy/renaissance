@@ -219,7 +219,7 @@ async function handleRemove() {
 }
 
 .badge--summoned {
-    border-color: var(--color-accent-cyan);
+    border-color: var(--color-token-border-summoned);
 }
 
 /* Ghost slot */
@@ -392,7 +392,7 @@ async function handleRemove() {
 }
 
 .badge__summon-toggle--summoned {
-    background: var(--color-accent-cyan);
+    background: var(--color-token-border-summoned);
     color: var(--color-bg-primary);
 }
 

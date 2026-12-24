@@ -28,6 +28,13 @@
         </label>
       </div>
 
+      <div v-if="editedEquipment.isMagical" class="form-group centered">
+        <label for="requiresAttunement">
+          <input type="checkbox" id="requiresAttunement" v-model="editedEquipment.requiresAttunement" />
+          REQUIRES ATTUNEMENT
+        </label>
+      </div>
+
       <!-- Name -->
       <div class="form-group vertical">
         <label for="name" class="left-aligned">Name:</label>
@@ -298,6 +305,12 @@ const authStore = useAuthStore()
 const isAdmin = computed(() => authStore.isAdmin)
 
 const { editedData: editedEquipment, save: baseSave, deleteItem, handleOverlayClick } = useEditModalForm(props, emit)
+
+watch(() => editedEquipment.value.isMagical, (isMagical) => {
+  if (!isMagical) {
+    editedEquipment.value.requiresAttunement = false
+  }
+}, { immediate: true })
 
 // Ensure engagementSuccesses is always an array (older data may be missing this field)
 if (!Array.isArray(editedEquipment.value.engagementSuccesses)) {
