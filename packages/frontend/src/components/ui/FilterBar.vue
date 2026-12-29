@@ -29,7 +29,7 @@
 
             <!-- Cards/Table Toggle -->
             <div v-if="showViewToggle" class="view-toggle" role="group" aria-label="View mode">
-                <button v-for="option in VIEW_MODE_OPTIONS" :key="option.value" type="button" class="size-button"
+                <button v-for="option in resolvedViewOptions" :key="option.value" type="button" class="size-button"
                     :class="{ selected: localViewMode === option.value }" @click="localViewMode = option.value">
                     {{ option.label }}
                 </button>
@@ -174,12 +174,17 @@ const props = defineProps({
         type: Boolean,
         default: false,
     },
+    viewOptions: {
+        type: Array,
+        default: null,
+    },
 })
 
 const VIEW_MODE_OPTIONS = [
     { value: 'cards', label: 'Cards' },
     { value: 'table', label: 'Table' },
 ]
+const resolvedViewOptions = computed(() => props.viewOptions || VIEW_MODE_OPTIONS)
 
 defineEmits(['add'])
 

@@ -4,7 +4,7 @@
     <!-- Filter Bar -->
     <FilterBar v-model:searchQuery="searchQueryLocal" v-model:selectedTags="selectedTagsLocal"
       v-model:groupBy="groupByLocal" v-model:orderBy="sortOptionLocal" v-model:viewMode="viewModeLocal"
-      :show-view-toggle="showViewToggle" :tag-groups="resolvedTagGroups" :tag-picker-mode="tagPickerMode"
+      :show-view-toggle="showViewToggle" :view-options="viewOptions" :tag-groups="resolvedTagGroups" :tag-picker-mode="tagPickerMode"
       :multiselect="tagMultiselect" :group-options="groupOptions" :order-options="sortOptions"
       :show-add-button="isAdmin" search-placeholder="Search..." :tag-search-placeholder="tagSearchPlaceholder"
       :stats="stats" :hide-to-top-button="hideToTopButton" @add="createItem">
@@ -72,6 +72,7 @@ const props = defineProps({
   constrainToColumnWidths: { type: Boolean, default: false },
   viewMode: { type: String, default: 'cards' },
   showViewToggle: { type: Boolean, default: false },
+  viewOptions: { type: Array, default: null },
 })
 
 const emit = defineEmits(['update:searchQuery', 'update:sourceFilter', 'update:tagFilters', 'update:groupBy', 'update:sortOption', 'update:viewMode', 'create', 'load-more', 'select-letter'])

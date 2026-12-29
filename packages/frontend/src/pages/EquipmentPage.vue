@@ -1,10 +1,51 @@
 <template>
+    <CardPrintWorkspace v-if="isAdmin && viewMode === 'print'" item-type="equipment" :items="allFilteredEquipment"
+        v-model:search-query="searchQuery" v-model:tag-filters="equipmentTagFilters" v-model:group-by="groupByOption"
+        v-model:sort-option="sortOption" v-model:view-mode="viewMode" :tag-groups="equipmentTagGroups"
+        :group-options="groupByOptions" :sort-options="sortOptions" tag-picker-mode="cascade"
+        tag-search-placeholder="Filter by tags..." @edit="openEditEquipmentModal">
+        <template #additional-filters>
+            <label v-if="selectedCharacter" class="template-toggle">
+                <input type="checkbox" v-model="hideUntrained" />
+                <span>Hide Untrained</span>
+            </label>
+            <div class="top-row-actions">
+                <div class="toggle-column">
+                    <label class="template-toggle">
+                        <input type="checkbox" v-model="templatesOnly" />
+                        <span>Templates Only</span>
+                    </label>
+                    <label class="template-toggle">
+                        <input type="checkbox" v-model="showTemplates" />
+                        <span>Show Templates</span>
+                    </label>
+                </div>
+                <div class="toggle-column">
+                    <label class="template-toggle">
+                        <input type="checkbox" v-model="beastEquipmentOnly" />
+                        <span>Beast Equipment Only</span>
+                    </label>
+                    <label class="template-toggle">
+                        <input type="checkbox" v-model="showBeastEquipment" />
+                        <span>Show Beast Equipment</span>
+                    </label>
+                </div>
+            </div>
+        </template>
+        <template #modals>
+            <EditEquipmentModal v-if="showEditEquipmentModal" :equipment="equipmentToEdit"
+                @update="saveEditedEquipment" @close="closeEditEquipmentModal"
+                @delete="deleteEquipment(equipmentToEdit)" />
+        </template>
+    </CardPrintWorkspace>
+
     <!-- Table view (grouped or ungrouped) -->
-    <ItemTableLayout v-if="viewMode === 'table'" v-model:searchQuery="searchQuery"
+    <ItemTableLayout v-else-if="viewMode === 'table'" v-model:searchQuery="searchQuery"
         v-model:tagFilters="equipmentTagFilters" v-model:groupBy="groupByOption" v-model:viewMode="viewMode"
         :columns="tableColumns" :items="allFilteredEquipment" :groups="groupByOption ? groupedEquipment : null"
         group-persistence-key="equipment-table-groups" :group-options="groupByOptions" :sort-options="sortOptions"
         :stats="stats" :tag-groups="equipmentTagGroups" tag-picker-mode="cascade" :tag-multiselect="true"
+        :view-options="equipmentViewOptions"
         tag-search-placeholder="Filter by tags..." :show-view-toggle="true" :hide-to-top-button="showEditEquipmentModal"
         @table-width="tableWidth = $event" @create="createEquipment">
 
@@ -105,7 +146,8 @@
     <!-- Flat/Ungrouped view using ItemCardsLayout -->
     <ItemCardsLayout v-else-if="!groupByOption" v-model:searchQuery="searchQuery"
         v-model:tagFilters="equipmentTagFilters" v-model:groupBy="groupByOption" v-model:sortOption="sortOption"
-        v-model:viewMode="viewMode" :show-view-toggle="canShowTable" v-bind="layoutProps" @create="createEquipment"
+        v-model:viewMode="viewMode" :show-view-toggle="isAdmin || canShowTable" :view-options="equipmentViewOptions"
+        v-bind="layoutProps" @create="createEquipment"
         :alphabet-items="allFilteredEquipment" @load-more="loadMore" @select-letter="jumpToLetter">
 
         <template #additional-filters>
@@ -168,7 +210,8 @@
     <div v-else class="equipment-page">
         <FilterBar v-model:searchQuery="searchQuery" v-model:selectedTags="equipmentTagFilters"
             v-model:groupBy="groupByOption" v-model:orderBy="sortOption" v-model:viewMode="viewMode"
-            :show-view-toggle="canShowTable" :tag-groups="equipmentTagGroups" :tag-picker-mode="'cascade'"
+            :show-view-toggle="isAdmin || canShowTable" :view-options="equipmentViewOptions"
+            :tag-groups="equipmentTagGroups" :tag-picker-mode="'cascade'"
             :multiselect="true" :group-options="groupByOptions" :order-options="sortOptions" :show-add-button="isAdmin"
             search-placeholder="Search equipment..." :tag-search-placeholder="'Filter by tags...'" :stats="stats"
             :hide-to-top-button="showEditEquipmentModal" @add="createEquipment">
@@ -267,6 +310,7 @@ import EquipmentKeepingBadge from '@/components/ui/cards/item/EquipmentKeepingBa
 import ChipTag from '@/components/ui/chips/ChipTag.vue'
 import FilterBar from '@/components/ui/FilterBar.vue'
 import GroupedColumnGrid from '@/components/ui/layouts/GroupedColumnGrid.vue'
+import CardPrintWorkspace from '@/components/features/cardPrinting/CardPrintWorkspace.vue'
 
 // Stores
 const equipmentStore = useEquipmentStore()
@@ -314,6 +358,16 @@ const sources = computed(() => sourcesStore.sources)
 const sortOptions = computed(() => filterAdminSortOptions(EQUIPMENT_SORT_OPTIONS, isAdmin.value))
 
 const groupByOptions = EQUIPMENT_GROUP_BY_OPTIONS
+const equipmentViewOptions = computed(() => isAdmin.value
+    ? [
+        { value: 'cards', label: 'Cards' },
+        { value: 'table', label: 'Table' },
+        { value: 'print', label: 'Print' },
+    ]
+    : [
+        { value: 'cards', label: 'Cards' },
+        { value: 'table', label: 'Table' },
+    ])
 
 const TAG_PREFIX = {
     ...FILTER_TAG_PREFIXES,

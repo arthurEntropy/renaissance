@@ -24,27 +24,7 @@
         @mouseover="handlePropertyHintMouseover" @mouseleave="handlePropertyHintMouseleave">
         <em v-html="equipmentPropertiesDisplay"></em>
       </div>
-    </template>
 
-    <!-- Keeping badge positioned relative to main description when character owns any improvements OR when improvements are expanded -->
-    <template #description-badge>
-      <BadgeDisplay
-        v-if="showKeepingBadge && (effectiveKeepingCost !== null || !!character) && (characterOwnsAnyImprovements || showImprovements)"
-        type="keeping" :value="effectiveKeepingCost" :is-owned="characterHasBaseEquipment" :asImprovementBadge="true"
-        :is-interactive="!!character && !readonlyBadge"
-        :hidden-by-default="keepingBadgeHiddenByDefault || (effectiveKeepingCost === null && !characterHasBaseEquipment)"
-        @toggle="handleBaseEquipmentToggle" />
-      <!-- Attack roll FAB — shown for weapon-type items when a character context is present.
-           showAttackFab can be set to false by card-preview overlays when the viewer
-           is not the character owner and not a GM. -->
-      <div v-if="isWeapon && character && showAttackFab" class="attack-roll-fab-host">
-        <FloatingActionButton :variant="FAB_TYPES.ATTACK" :size="FAB_SIZES.SMALL"
-          :visibility="showAttackSkillMenu ? FAB_VISIBILITIES.ALWAYS : FAB_VISIBILITIES.ON_HOVER"
-          @click.stop="handleAttackButtonClick" />
-      </div>
-    </template>
-
-    <template #after-description>
       <!-- Defense bonus display -->
       <div v-if="equipment.defenseBonus > 0" class="defense-bonus-display text-stroke">
         +{{ equipment.defenseBonus }} Defense
@@ -90,7 +70,27 @@
         <ChipTag v-for="success in engagementSuccesses" :key="success.id" :text="success.name"
           :rounded="CHIP_TAG_ROUNDED.FULL" :tooltip="{ description: success.description, sources: success.sources }" />
       </div>
+    </template>
 
+    <!-- Keeping badge positioned relative to main description when character owns any improvements OR when improvements are expanded -->
+    <template #description-badge>
+      <BadgeDisplay
+        v-if="showKeepingBadge && (effectiveKeepingCost !== null || !!character) && (characterOwnsAnyImprovements || showImprovements)"
+        type="keeping" :value="effectiveKeepingCost" :is-owned="characterHasBaseEquipment" :asImprovementBadge="true"
+        :is-interactive="!!character && !readonlyBadge"
+        :hidden-by-default="keepingBadgeHiddenByDefault || (effectiveKeepingCost === null && !characterHasBaseEquipment)"
+        @toggle="handleBaseEquipmentToggle" />
+      <!-- Attack roll FAB — shown for weapon-type items when a character context is present.
+           showAttackFab can be set to false by card-preview overlays when the viewer
+           is not the character owner and not a GM. -->
+      <div v-if="isWeapon && character && showAttackFab" class="attack-roll-fab-host">
+        <FloatingActionButton :variant="FAB_TYPES.ATTACK" :size="FAB_SIZES.SMALL"
+          :visibility="showAttackSkillMenu ? FAB_VISIBILITIES.ALWAYS : FAB_VISIBILITIES.ON_HOVER"
+          @click.stop="handleAttackButtonClick" />
+      </div>
+    </template>
+
+    <template #after-description>
       <!-- Successes section (✨/🌞/💀 style) -->
       <SuccessesSection v-if="equipment.successes" :successes="equipment.successes" :is-expanded="showSuccesses"
         @update:isExpanded="toggleSuccesses" @roll-link="$emit('roll-link', $event)" />

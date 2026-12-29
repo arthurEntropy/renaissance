@@ -1,7 +1,33 @@
 <template>
+  <CardPrintWorkspace v-if="isAdmin && viewMode === 'print'" item-type="ability" :items="allFilteredAbilities"
+    v-model:search-query="searchQuery" v-model:tag-filters="abilityTagFilters" v-model:group-by="groupByOption"
+    v-model:sort-option="sortOption" v-model:view-mode="viewMode" :tag-groups="abilityTagGroups"
+    :group-options="groupByOptions" :sort-options="sortOptions" tag-picker-mode="cascade"
+    tag-search-placeholder="Filter by tags..." @edit="openEditAbilityModal">
+    <template #additional-filters>
+      <div class="top-row-actions">
+        <div class="toggle-column">
+          <label class="beast-toggle">
+            <input type="checkbox" v-model="beastAbilitiesOnly" />
+            <span>Beast Abilities Only</span>
+          </label>
+          <label class="beast-toggle">
+            <input type="checkbox" v-model="showBeastAbilities" />
+            <span>Show Beast Abilities</span>
+          </label>
+        </div>
+      </div>
+    </template>
+    <template #modals>
+      <EditAbilityModal v-if="showEditAbilityModal" :ability="abilityToEdit" :sources="sources"
+        @update="saveEditedAbility" @close="closeEditAbilityModal" @delete="deleteAbility(abilityToEdit)" />
+    </template>
+  </CardPrintWorkspace>
+
   <!-- Flat/Ungrouped view using ItemCardsLayout -->
-  <ItemCardsLayout v-if="!groupByOption" v-model:searchQuery="searchQuery"
+  <ItemCardsLayout v-else-if="!groupByOption" v-model:searchQuery="searchQuery"
     v-model:tagFilters="abilityTagFilters" v-model:groupBy="groupByOption" v-model:sortOption="sortOption"
+    v-model:viewMode="viewMode" :show-view-toggle="isAdmin" :view-options="viewOptions"
     v-bind="layoutProps" @create="createAbility" :alphabet-items="allFilteredAbilities" @load-more="loadMore"
     @select-letter="jumpToLetter">
 
@@ -52,6 +78,7 @@
     <!-- Filter Bar -->
     <FilterBar v-model:searchQuery="searchQuery" v-model:selectedTags="abilityTagFilters"
       v-model:groupBy="groupByOption" v-model:orderBy="sortOption" :tag-groups="abilityTagGroups"
+      v-model:viewMode="viewMode" :show-view-toggle="isAdmin" :view-options="viewOptions"
       :tag-picker-mode="'cascade'" :multiselect="true" :group-options="groupByOptions" :order-options="sortOptions"
       :show-add-button="isAdmin" search-placeholder="Search abilities..." :tag-search-placeholder="'Filter by tags...'"
       :stats="stats" :hide-to-top-button="showEditAbilityModal" @add="createAbility">
@@ -155,6 +182,7 @@ import EditAbilityModal from '@/components/editModals/EditAbilityModal.vue'
 import ItemCardsLayout from '@/components/ui/layouts/ItemCardsLayout.vue'
 import FilterBar from '@/components/ui/FilterBar.vue'
 import GroupedColumnGrid from '@/components/ui/layouts/GroupedColumnGrid.vue'
+import CardPrintWorkspace from '@/components/features/cardPrinting/CardPrintWorkspace.vue'
 import { getManaCostColors } from '@/utils/calculateManaCost'
 import { SOURCE_COLLECTION_TYPES } from '@/constants/sourceTypes'
 import {
@@ -188,6 +216,7 @@ const {
 
 // Reactive state
 const sortOption = ref('')
+const viewMode = ref('cards')
 const groupByOption = ref('')
 const searchQuery = ref('')
 const abilityTagFilters = ref([])
@@ -208,6 +237,10 @@ const groupByOptions = [
   { value: 'mana-color', label: 'Mana Color' },
   { value: 'source', label: 'Source' },
   { value: 'action-type', label: 'Action Cost' },
+]
+const viewOptions = [
+  { value: 'cards', label: 'Cards' },
+  { value: 'print', label: 'Print' },
 ]
 
 const TAG_PREFIX = {
@@ -564,6 +597,7 @@ const stats = computed(() => [
 // Filter persistence - auto-initializes
 useFilterPersistence('abilities', {
   sortOption,
+  viewMode,
   groupByOption,
   searchQuery,
   abilityTagFilters,

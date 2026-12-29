@@ -14,6 +14,7 @@ import { createBaseEntity } from './baseEntity.js'
  * @property {HTMLString} description - Ability description
  * @property {HTMLString|null} [successes] - Success outcomes (✨/🌞/💀)
  * @property {Improvement[]} [improvements] - Ability improvements, purchaseable with XP
+ * @property {number[]} [printSideFontSizes=[14]] - Logical font size for each printable side
  * @property {UUID|null} source - Source concept UUID (ancestry, culture, mestiere, world element)
  * @property {UUID|null} school - Ability school UUID reference (only for mestiere-sourced abilities)
  * @property {boolean} isMagical - Whether this ability is magical (referred to as a "spell" in the rules/UI)
@@ -52,6 +53,7 @@ export function createDefaultAbility() {
     description: '',
     successes: null,
     improvements: [],
+    printSideFontSizes: [14],
     source: null,
     school: null,
     isMagical: false,
