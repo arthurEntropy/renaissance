@@ -3,6 +3,7 @@
         <template #PersonalSettings>
             <CollapsibleAdminSection title="Personal Settings"><UserSettings /></CollapsibleAdminSection>
         </template>
+        <template #CardPrinting><CardPrintSettingsPanel /></template>
 
         <template #UserManagement><UserManager /></template>
 
@@ -244,6 +245,7 @@ import AdminCleanupPanel from '@/components/features/admin/AdminCleanupPanel.vue
 import AdminReportingPanel from '@/components/features/admin/AdminReportingPanel.vue'
 import UserManager from '@/components/features/admin/UserManager.vue'
 import UserSettings from '@/components/features/admin/UserSettings.vue'
+import CardPrintSettingsPanel from '@/components/features/admin/CardPrintSettingsPanel.vue'
 import { useExpansionsStore } from '@/stores/expansionsStore'
 import { useEquipmentTypesStore } from '@/stores/equipmentTypesStore'
 import { useEquipmentSubtypesStore } from '@/stores/equipmentSubtypesStore'
@@ -268,7 +270,7 @@ const toolNames = [
     'Ability Schools', 'Art Placeholders', 'Background Images', 'Beast Item Themes', 'Beast Types', 'Biomes',
     'Data Cleanup', 'Data Sync', 'Data Viewer', 'Engagement Successes', 'Equipment Grades',
     'Equipment Ranges', 'Equipment Subtypes', 'Equipment Types', 'Expansions', 'Keeping',
-    'Personal Settings', 'Reporting', 'Skill Check Successes', 'User Management'
+    'Card Printing', 'Personal Settings', 'Reporting', 'Skill Check Successes', 'User Management'
 ]
 
 const expansionsStore = useExpansionsStore()

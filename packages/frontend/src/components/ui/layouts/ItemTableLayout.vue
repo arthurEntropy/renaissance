@@ -4,6 +4,7 @@
         <div class="filter-bar-wrapper">
             <FilterBar v-model:searchQuery="searchQueryLocal" v-model:selectedTags="selectedTagsLocal"
                 v-model:groupBy="groupByLocal" v-model:viewMode="viewModeLocal" :show-view-toggle="showViewToggle"
+                :view-options="viewOptions"
                 :order-options="sortOptions" :order-disabled="true" :tag-groups="tagGroups"
                 :tag-picker-mode="tagPickerMode" :multiselect="tagMultiselect" :group-options="groupOptions"
                 :show-add-button="isAdmin" search-placeholder="Search..." :tag-search-placeholder="tagSearchPlaceholder"
@@ -128,6 +129,7 @@ const props = defineProps({
     hideToTopButton: { type: Boolean, default: false },
     viewMode: { type: String, default: 'table' },
     showViewToggle: { type: Boolean, default: false },
+    viewOptions: { type: Array, default: null },
 })
 
 const emit = defineEmits(['update:searchQuery', 'update:tagFilters', 'update:groupBy', 'update:viewMode', 'create', 'table-width'])

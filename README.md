@@ -214,6 +214,19 @@ while using the Data Viewer or restoring a backup, and have everyone reload.
 Failed saves display a retry control, but unsaved changes are not durable across
 page reloads or closing a sheet.
 
+### Printable ability and equipment cards
+
+Admins can select **Print** on the Abilities and Equipment pages to preview and
+download printable 750 × 1050 PNG card sides. The current filters determine the
+candidate set, and each card can be included or excluded before export. Individual
+sides and a ZIP containing front/back folders and a manifest are available.
+
+Shared layout sliders are managed from **Admin → Card Printing**. One-sided
+cards use their own background image on the back. The backend image proxy used during rendering is intentionally
+restricted to configured Renaissance image hosts, so arbitrary remote URLs are
+not fetched by the server. After downloading, extract the archive and use
+Printing Proxies' custom image uploader to select the generated PNG files.
+
 Curated reference content and runtime data currently coexist in `data/`.
 User profiles, invitations, player characters, campaigns, NPC instances and
 tabletops should be treated as private; credentials belong only in secret

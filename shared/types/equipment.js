@@ -13,6 +13,7 @@ import { createBaseEntity } from './baseEntity.js'
  * @property {HTMLString} description - Equipment description
  * @property {HTMLString|null} [successes] - Success outcomes (✨/🌞/💀)
  * @property {Improvement[]} [improvements] - Equipment improvements, purchaseable with XP
+ * @property {number[]} [printSideFontSizes=[14]] - Logical font size for each printable side
  * @property {UUID|null} source - Source concept UUID (ancestry, culture, mestiere, world element)
  * @property {UUID|null} school - Ability school UUID reference (only for mestiere-sourced equipment)
  * @property {UUID|null} keeping - Keeping level UUID reference
@@ -63,6 +64,7 @@ export function createDefaultEquipment() {
     description: '',
     successes: null,
     improvements: [],
+    printSideFontSizes: [14],
     source: null,
     school: null,
     keeping: null,

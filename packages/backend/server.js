@@ -18,6 +18,11 @@ import {
 import { exportData, importData } from './controllers/adminDataController.js'
 import { listFiles, readFile, createFile, updateFile, deleteFile } from './controllers/adminFilesController.js'
 import { uploadImage } from './controllers/imageUploadController.js'
+import {
+  getCardPrintSettings,
+  updateCardPrintSettings,
+} from './controllers/cardPrintSettingsController.js'
+import { proxyCardPrintImage } from './controllers/cardPrintImageController.js'
 import { scanUnusedImages, deleteUnusedImages } from './controllers/adminImageCleanupController.js'
 import { sendDiscordMessage } from './controllers/discordController.js'
 import { setupEngagementHandlers } from './controllers/sessionController.js'
@@ -186,6 +191,11 @@ app.get('/admin/cleanup/scan', verifyToken, requireAuth, requireAdmin, scanClean
 app.post('/admin/cleanup/delete', verifyToken, requireAuth, requireAdmin, deleteCleanupItems)
 app.get('/admin/cleanup/images', verifyToken, requireAuth, requireAdmin, scanUnusedImages)
 app.post('/admin/cleanup/images/delete', verifyToken, requireAuth, requireAdmin, deleteUnusedImages)
+
+// Admin card printing configuration
+app.get('/card-print-settings', verifyToken, requireAuth, requireAdmin, getCardPrintSettings)
+app.put('/card-print-settings', verifyToken, requireAuth, requireAdmin, updateCardPrintSettings)
+app.get('/card-print-image', proxyCardPrintImage)
 
 // Campaign routes (all require auth + approval)
 app.use('/campaigns', requireAuth, requireApproved)
